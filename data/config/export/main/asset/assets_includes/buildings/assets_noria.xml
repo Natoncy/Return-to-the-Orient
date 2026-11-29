@@ -12,6 +12,8 @@
 				<Building>
 					<BuildModeRandomRotation>180</BuildModeRandomRotation>
 					<AssociatedRegions>Mod3</AssociatedRegions>
+					<!-- the AI can't irrigate with a slot-less source: it uses the River Noria 1404004103 instead -->
+					<SecondPartyRelevant>0</SecondPartyRelevant>
 				</Building>
 				<Blocking />
 				<Cost>

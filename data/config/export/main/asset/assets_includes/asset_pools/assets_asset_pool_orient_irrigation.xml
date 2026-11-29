@@ -14,7 +14,7 @@
 							<Asset>1404000212</Asset>
 						</Item>
 						<Item>
-							<Asset>1404004103</Asset> <!-- Orient Water Pump: the AI's irrigation source on river slots -->
+							<Asset>1404004103</Asset> <!-- River Noria: the AI's irrigation source on river slots (its chain 1404004104 stays locked) -->
 						</Item>
 						<Item>
 							<Asset>1404000214</Asset>

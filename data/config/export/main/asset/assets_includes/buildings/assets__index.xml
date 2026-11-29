@@ -17,8 +17,6 @@
     <Include File="assets_logistic_orient_03.xml" />
     
     <Include File="assets_noria.xml" />
-    <!-- after the Noria: the AI takes the last irrigation source of a region (see the file) -->
-    <Include File="production/assets_river_orient_02_water_pump.xml" />
     <Include File="assets_orient_hacienda.xml" />
     <Include File="assets_orient_bedouin_camp.xml" />
 

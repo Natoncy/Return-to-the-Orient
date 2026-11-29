@@ -30,17 +30,18 @@
         </Asset>
     </ModOp>
 
-    <!-- AI only (in no construction menu): Enbesa's irrigation chain 117782 pattern, canal + the Orient Water Pump
-         1404004103 on river slots. The AI's irrigation source per region is the last qualifying building it knows;
-         this chain sits after the Noria chains in case that list comes from production chains (see
-         assets_river_orient_02_water_pump.xml). -->
+    <!-- AI only: Enbesa's irrigation chain 117782 pattern, canal + the River Noria 1404004103 on river slots.
+         The AI only knows buildings it reaches through the construction menus, so this chain is listed in the Orient
+         menus (Nomad tier, materials) but never unlocked or unhidden: players don't see it.
+         See assets_river_orient_02_river_noria.xml. -->
     <ModOp Type="addNextSibling" GUID="1404000214">
         <Asset>
             <Template>ProductionChain</Template>
             <Values>
                 <Standard>
                     <GUID>1404004104</GUID>
-                    <Name>orient AI irrigation chain (water pump)</Name>
+                    <Name>orient AI irrigation chain (river noria)</Name>
+                    <IconFilename>data/graphics/icons/irrigation/icon_basin_orient.png</IconFilename>
                 </Standard>
                 <ProductionChain>
                     <Building>1404004229</Building>

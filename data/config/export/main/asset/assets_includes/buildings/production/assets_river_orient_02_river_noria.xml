@@ -1,0 +1,66 @@
+<ModOps>
+
+    <!-- River Noria (AI only): the Noria on a river slot, built on Enbesa's Water Pump 114544 (river slot irrigation
+         source). The AI irrigates only the Enbesa way: it plans its region's irrigation source on a river slot and digs
+         a canal from the slot's connector to its city. With the slot-less Noria 1404000212 (copied from a scenario
+         without AI) every AI settle attempt failed in that irrigation plan (diagnostic DLL, 2026-11-25/29).
+         The AI only knows buildings it reaches through the construction menus: the chain 1404004104 is listed there but
+         stays hidden, and the Noria has SecondPartyRelevant 0, so this is the only irrigation source the AI sees.
+         Players can't place it: Orient river slots use the Generic panel (SlotBuildings River -> Agate Collector).
+         Footprint and canal connector stay exactly the pump's (5x4, connector 0/1): the AI's canal goal is a fixed point
+         of the river slot, so a Noria moved inland left its canal unconnected and froze the game (2026-11-29). Work area:
+         the pump's 120271 (station on the far bank + channel bridge), inherited.
+         Model: .misc_data/tools/river_noria/make.js (Noria turned onto the pump footprint, pump ifo logic). -->
+    <ModOp Type="addNextSibling" GUID="114544">
+        <Asset>
+            <BaseAssetGUID>114544</BaseAssetGUID>
+            <!--river_colony02_03 (Water Pump), Africa-->
+            <Values>
+                <Standard>
+                    <GUID>1404004103</GUID>
+                    <Name>river_orient_02 (River Noria)</Name>
+                    <IconFilename>data/graphics/icons/irrigation/icon_basin_orient.png</IconFilename>
+                </Standard>
+                <Building>
+                    <AssociatedRegions>Mod3</AssociatedRegions>
+                </Building>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>1000</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/orient/noria_river/s_noria_river.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/buildings/orient/noria_river/s_noria_river.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>1404004103</DefaultSkinName>
+                    </Skins>
+                </Object>
+                <Mesh />
+                <Selection>
+                    <ParticipantMessageArcheType>Mod8</ParticipantMessageArcheType>
+                </Selection>
+                <Text>
+                    <TextOverride>1404000212</TextOverride>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- allowed on river slots (the RiverslotFeature lists every river slot building) -->
+    <ModOp Type="add" GUID="131694" Path="/Values/RiverSlotFeature/RiverslotBuildings">
+        <Item>
+            <Building>1404004103</Building>
+        </Item>
+    </ModOp>
+
+</ModOps>

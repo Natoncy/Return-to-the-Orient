@@ -156,9 +156,11 @@
                     <WorldMapAsset>data/graphics/ui/3d_objects/world_map/clickable_orient.cfg</WorldMapAsset>
                     <SecondPartyReferenceUnlock>1404005137</SecondPartyReferenceUnlock>
                     <SecondPartyForceFollowPlayer>0</SecondPartyForceFollowPlayer>
+                    <!-- The AIs' population goal in the Orient (vanilla: top tier x a few hundred). 1 Nomad made them
+                         stop after one house; without a goal they build nothing. -->
                     <SecondPartyMotivation>
-                        <TargetPopulation>1404000010</TargetPopulation>
-                        <TargetAmount>1</TargetAmount>
+                        <TargetPopulation>1404000011</TargetPopulation>
+                        <TargetAmount>350</TargetAmount>
                     </SecondPartyMotivation>
                 </Session>
                 <Text>

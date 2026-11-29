@@ -16,8 +16,7 @@
 
     <Include File="assets_mining_orient_01_silver_ore_mine.xml" />
     <Include File="assets_river_orient_01_agate_collector.xml" />
-    <!-- assets_river_orient_02_water_pump.xml is included from buildings/assets__index.xml, after the Noria -->
-
+    <Include File="assets_river_orient_02_river_noria.xml" />
 
     
 </ModOps>

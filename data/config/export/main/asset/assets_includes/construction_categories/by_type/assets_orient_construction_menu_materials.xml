@@ -17,6 +17,11 @@
                         <Item>
                             <Building>1404000214</Building>
                         </Item>
+                        <!-- River Noria chain for the AI: the AI only knows buildings in the menus. Stays locked and
+                             hidden (in no pool), so players never see it. -->
+                        <Item>
+                            <Building>1404004104</Building>
+                        </Item>
                         <Item>
                             <Building>1404009002</Building>
                         </Item>
