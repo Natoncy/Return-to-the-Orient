@@ -30,5 +30,29 @@
         </Asset>
     </ModOp>
 
+    <!-- AI only (in no construction menu): Enbesa's irrigation chain 117782 pattern, canal + the Orient Water Pump
+         1404004103 on river slots. The AI's irrigation source per region is the last qualifying building it knows;
+         this chain sits after the Noria chains in case that list comes from production chains (see
+         assets_river_orient_02_water_pump.xml). -->
+    <ModOp Type="addNextSibling" GUID="1404000214">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004104</GUID>
+                    <Name>orient AI irrigation chain (water pump)</Name>
+                </Standard>
+                <ProductionChain>
+                    <Building>1404004229</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>1404004103</Building>
+                        </Item>
+                    </Tier1>
+                </ProductionChain>
+                <Locked/>
+            </Values>
+        </Asset>
+    </ModOp>
 
 </ModOps>

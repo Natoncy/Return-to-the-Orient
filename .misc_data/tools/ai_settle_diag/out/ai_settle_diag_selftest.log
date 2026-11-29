@@ -1,0 +1,19 @@
+07:10:18.872 [38992:40244]   TrySettle              rva 0x1A379B0 OK
+07:10:18.872 [38992:40244]   plan                   rva 0x1A28240 OK
+07:10:18.872 [38992:40244]   planner init           rva 0x1A43FA0 OK
+07:10:18.872 [38992:40244]   construct              rva 0x1A2C7F0 OK
+07:10:18.872 [38992:40244]   Kontor GUID (stub)     rva 0x0B0CD70 OK (stub -> rva 0xF4E20D0)
+07:10:18.872 [38992:40244]   fine grid              rva 0x1B926F0 OK
+07:10:18.872 [38992:40244]   Kontor rect            rva 0x1B94BD0 OK
+07:10:18.872 [38992:40244]   ring flood             rva 0x1B955B0 OK
+07:10:18.872 [38992:40244]   irrigation init        rva 0x1A4C510 OK
+07:10:18.872 [38992:40244]   island grid (stub)     rva 0x1B98C80 OK (stub -> rva 0xF889CA0)
+07:10:18.872 [38992:40244]   block grid (stub)      rva 0x1B979B0 OK (stub -> rva 0xF888B50)
+07:10:18.872 [38992:40244]   object registration    rva 0x1A499D0 OK
+07:10:18.872 [38992:40244]   step 1A48DC0           rva 0x1A48DC0 OK
+07:10:18.872 [38992:40244]   city block             rva 0x1A49400 OK
+07:10:18.872 [38992:40244]   step 1A48740           rva 0x1A48740 OK
+07:10:18.872 [38992:40244]   step 1B9A5A0           rva 0x1B9A5A0 OK
+07:10:18.872 [38992:40244]   irrigation plan        rva 0x1A4DD90 OK
+07:10:18.872 [38992:40244]   irrigation candidate   rva 0x1A648D0 OK
+07:10:18.872 [38992:40244] Self-test: 18 of 18 hook signatures match.

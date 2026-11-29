@@ -38,6 +38,32 @@
 	<!-- Quay system -->
 	<ModOp Type="add" GUID="101339" Path="/Values/Building/AssociatedRegions" Condition="/Values/Building/AssociatedRegions">;Mod3</ModOp>
 
+	<!-- Quay Street SA: the Mod3 region's CoastGUIDReplacements (assets_region.xml) turn Orient streets on coast tiles into it.
+	     Vanilla regions only ever replace with a quay street of their own region (New World: 131865 is Colony01).
+	     Colony01-only, it is the prime suspect for AI settle missions in the Orient ending in coast errors.
+	     Same fix as ai_settlement 2a0bcc5f1, which never reached develop. -->
+	<ModOp Type="add" GUID="131865" Path="/Values/Building/AssociatedRegions">;Mod3</ModOp>
+
+	<!-- Helper buildings the Orient references but that were not valid in Mod3 (audit 2026-11-24).
+	     Skins, icons and other road types are left out on purpose (canal crossings, AI street choice).
+	     101308: picking asset of Quay Street SA. 18269/18270: Orient bridge ground plates. 100691: invisible quay
+	     (pearl diver, Advanced Pier). 117680: camel field fence. 1012xx/1025xx: fences of the creative fields. -->
+	<ModOp Type="add" GUID="101308,18269,18270,100691,117680,101200,101201,102507,102508,102509,102510,102511" Path="/Values/Building/AssociatedRegions">;Mod3</ModOp>
+
+	<!-- Same, for buildings on the default region list (Meta;Moderate;Colony01;Arctic, no own entry): the Orient quay decals
+	     (Region QuayGroundDecal/QuayInvisibleGroundDecal + harbour buildings). Fallback like 101339 if another mod already
+	     added a list. Not the rail bridge 101384: vanilla Enbesa rails use it although it is not valid in Africa either. -->
+	<ModOp Type="add" GUID="102460,102459,132528,132529" Path="/Values/Building" Condition="!/Values/Building/AssociatedRegions">
+		<AssociatedRegions>Meta;Moderate;Colony01;Arctic;Mod3</AssociatedRegions>
+	</ModOp>
+	<ModOp Type="add" GUID="102460,102459,132528,132529" Path="/Values/Building/AssociatedRegions" Condition="/Values/Building/AssociatedRegions[not(contains(., 'Mod3'))]">;Mod3</ModOp>
+
+	<!-- Enbesa river work area (template default Africa). The Agate Collector work area 1404003904 inherits it. -->
+	<ModOp Type="add" GUID="120274" Path="/Values/Building" Condition="!/Values/Building/AssociatedRegions">
+		<AssociatedRegions>Africa;Mod3</AssociatedRegions>
+	</ModOp>
+	<ModOp Type="add" GUID="120274" Path="/Values/Building/AssociatedRegions" Condition="/Values/Building/AssociatedRegions[not(contains(., 'Mod3'))]">;Mod3</ModOp>
+
 	<!-- Rails -->
     <ModOp Type="replace" GUID="119035" Path="Values/Locked">
         <Locked/>
