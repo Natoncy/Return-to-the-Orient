@@ -762,6 +762,16 @@
       <Text>灌漑</Text>
     </Text>
     <Text>
+      <GUID>1404004103</GUID>
+      <!-- IrrigationPropagationSource | River Noria | River Noria -->
+      <Text>河川ノリア</Text>
+    </Text>
+    <Text>
+      <GUID>1404004104</GUID>
+      <!-- ProductionChain | River Irrigation | River Irrigation -->
+      <Text>河川灌漑</Text>
+    </Text>
+    <Text>
       <GUID>1404000217</GUID>
       <!--  | harbor_orient_01 (Depot) | Depot -->
       <Text>デポ</Text>

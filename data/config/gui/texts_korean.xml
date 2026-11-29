@@ -762,6 +762,16 @@
       <Text>관개</Text>
     </Text>
     <Text>
+      <GUID>1404004103</GUID>
+      <!-- IrrigationPropagationSource | River Noria | River Noria -->
+      <Text>강 노리아</Text>
+    </Text>
+    <Text>
+      <GUID>1404004104</GUID>
+      <!-- ProductionChain | River Irrigation | River Irrigation -->
+      <Text>하천 관개</Text>
+    </Text>
+    <Text>
       <GUID>1404000217</GUID>
       <!--  | harbor_orient_01 (Depot) | Depot -->
       <Text>정거장</Text>

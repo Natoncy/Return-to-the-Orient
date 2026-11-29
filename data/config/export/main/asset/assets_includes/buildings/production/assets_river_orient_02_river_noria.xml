@@ -1,16 +1,19 @@
 <ModOps>
 
-    <!-- River Noria (AI only): the Noria on a river slot, built on Enbesa's Water Pump 114544 (river slot irrigation
-         source). The AI irrigates only the Enbesa way: it plans its region's irrigation source on a river slot and digs
-         a canal from the slot's connector to its city. With the slot-less Noria 1404000212 (copied from a scenario
-         without AI) every AI settle attempt failed in that irrigation plan (diagnostic DLL, 2026-11-25/29).
-         The AI only knows buildings it reaches through the construction menus: the chain 1404004104 is listed there but
-         stays hidden, and the Noria has SecondPartyRelevant 0, so this is the only irrigation source the AI sees.
-         Players can't place it: Orient river slots use the Generic panel (SlotBuildings River -> Agate Collector).
+    <!-- River Noria: the Noria on a river slot, built on Enbesa's Water Pump 114544 (river slot irrigation source).
+         The AI irrigates only the Enbesa way: it plans its region's irrigation source on a river slot and digs a canal
+         from the slot's connector to its city. With the slot-less Noria 1404000212 (copied from a scenario without AI)
+         every AI settle attempt failed in that irrigation plan (diagnostic DLL, 2026-11-25/29).
+         The AI only knows buildings it reaches through the construction menus: the chain 1404004104 is listed there, and
+         the Noria has SecondPartyRelevant 0, so this is the only irrigation source the AI sees.
+         Players build it from the same chain (unlocked with the irrigation pool 1404000771) by placing it on a river slot.
          Footprint and canal connector stay exactly the pump's (5x4, connector 0/1): the AI's canal goal is a fixed point
          of the river slot, so a Noria moved inland left its canal unconnected and froze the game (2026-11-29). Work area:
          the pump's 120271 (station on the far bank + channel bridge), inherited.
-         Model: .misc_data/tools/river_noria/make.js (Noria turned onto the pump footprint, pump ifo logic). -->
+         Model: .misc_data/tools/river_noria/make.js (Noria turned, scaled to 5/6 to fit the footprint, pipe on the
+         connector, no terrain adaption, ashlar foundation reaching into the river bed, topped by the Noria's own ground
+         texture and its walls covered by the islands' Enbesa hill rocks as fixed props; pump ifo logic). -->
+
     <ModOp Type="addNextSibling" GUID="114544">
         <Asset>
             <BaseAssetGUID>114544</BaseAssetGUID>
@@ -50,7 +53,12 @@
                     <ParticipantMessageArcheType>Mod8</ParticipantMessageArcheType>
                 </Selection>
                 <Text>
-                    <TextOverride>1404000212</TextOverride>
+                    <LocaText>
+                        <English>
+                            <Text>River Noria</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
                 </Text>
             </Values>
         </Asset>

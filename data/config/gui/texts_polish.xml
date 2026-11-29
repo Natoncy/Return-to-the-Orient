@@ -762,6 +762,16 @@
       <Text>Nawadnianie</Text>
     </Text>
     <Text>
+      <GUID>1404004103</GUID>
+      <!-- IrrigationPropagationSource | River Noria | River Noria -->
+      <Text>Noria rzeczna</Text>
+    </Text>
+    <Text>
+      <GUID>1404004104</GUID>
+      <!-- ProductionChain | River Irrigation | River Irrigation -->
+      <Text>Nawadnianie rzeczne</Text>
+    </Text>
+    <Text>
       <GUID>1404000217</GUID>
       <!--  | harbor_orient_01 (Depot) | Depot -->
       <Text>Magazyn</Text>

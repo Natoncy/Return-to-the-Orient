@@ -2,9 +2,9 @@
   <BoundingBox>
     <Name>BoundingBox</Name>
     <Position>
-      <xf>0.0327</xf>
-      <yf>2.7466</yf>
-      <zf>-1.2627</zf>
+      <xf>-0.198186</xf>
+      <yf>0.339874</yf>
+      <zf>-2.082614</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -13,17 +13,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>3.5574</xf>
-      <yf>4.0669</yf>
-      <zf>2.5112</zf>
+      <xf>4.293004</xf>
+      <yf>5.338023</yf>
+      <zf>3.339796</zf>
     </Extents>
   </BoundingBox>
   <MeshBoundingBox>
     <Name>MeshBoundingBox</Name>
     <Position>
-      <xf>-0.022362</xf>
-      <yf>1.427015</yf>
-      <zf>-1.476862</zf>
+      <xf>-0.018635</xf>
+      <yf>1.189179</yf>
+      <zf>-1.147385</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -32,9 +32,9 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>3.017081</xf>
-      <yf>1.742745</yf>
-      <zf>2.048158</zf>
+      <xf>2.514234</xf>
+      <yf>1.452288</yf>
+      <zf>1.706798</zf>
     </Extents>
   </MeshBoundingBox>
   <DisableFeedbackArea>0</DisableFeedbackArea>
@@ -61,8 +61,8 @@
     <Name>infolayer</Name>
     <Position>
       <xf>0</xf>
-      <yf>3.699951</yf>
-      <zf>-1.5</zf>
+      <yf>3.083293</yf>
+      <zf>-1.166667</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -108,45 +108,45 @@
   </BuildBlocker>
   <FeedbackBlocker>
     <Position>
-      <xf>-3</xf>
-      <zf>-2.5</zf>
+      <xf>-2.5</xf>
+      <zf>-2</zf>
     </Position>
     <Position>
-      <xf>-2</xf>
-      <zf>-2.5</zf>
+      <xf>-1.666667</xf>
+      <zf>-2</zf>
     </Position>
     <Position>
-      <xf>-2</xf>
-      <zf>-3</zf>
+      <xf>-1.666667</xf>
+      <zf>-2.416667</zf>
     </Position>
     <Position>
-      <xf>2.5</xf>
-      <zf>-3</zf>
+      <xf>2.083333</xf>
+      <zf>-2.416667</zf>
     </Position>
     <Position>
-      <xf>2.5</xf>
-      <zf>-3.5</zf>
+      <xf>2.083333</xf>
+      <zf>-2.833333</zf>
     </Position>
     <Position>
-      <xf>-3</xf>
-      <zf>-3.5</zf>
+      <xf>-2.5</xf>
+      <zf>-2.833333</zf>
     </Position>
   </FeedbackBlocker>
   <FeedbackBlocker>
     <Position>
-      <xf>-2</xf>
+      <xf>-1.666667</xf>
       <zf>0.5</zf>
     </Position>
     <Position>
-      <xf>-2</xf>
-      <zf>0</zf>
+      <xf>-1.666667</xf>
+      <zf>0.083333</zf>
     </Position>
     <Position>
-      <xf>1</xf>
-      <zf>0</zf>
+      <xf>0.833333</xf>
+      <zf>0.083333</zf>
     </Position>
     <Position>
-      <xf>1</xf>
+      <xf>0.833333</xf>
       <zf>0.5</zf>
     </Position>
   </FeedbackBlocker>
@@ -154,8 +154,8 @@
     <Name>Hitbox_0</Name>
     <Position>
       <xf>0</xf>
-      <yf>0.099854</yf>
-      <zf>-1.5</zf>
+      <yf>0.083211</yf>
+      <zf>-1.166667</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -164,17 +164,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>2.899902</xf>
-      <yf>0.099854</yf>
-      <zf>1.899902</zf>
+      <xf>2.416585</xf>
+      <yf>0.083211</yf>
+      <zf>1.583252</zf>
     </Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox_1</Name>
     <Position>
-      <xf>1.726807</xf>
-      <yf>1.110352</yf>
-      <zf>-1.400879</zf>
+      <xf>1.439006</xf>
+      <yf>0.925293</yf>
+      <zf>-1.084066</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -183,17 +183,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>-0.905518</xf>
-      <yf>1.150391</yf>
-      <zf>1.625732</zf>
+      <xf>-0.754598</xf>
+      <yf>0.958659</yf>
+      <zf>1.354777</zf>
     </Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox_2</Name>
     <Position>
-      <xf>0.337646</xf>
-      <yf>1.599365</yf>
-      <zf>-1.151123</zf>
+      <xf>0.281372</xf>
+      <yf>1.332804</yf>
+      <zf>-0.875936</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -202,17 +202,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>0.339844</xf>
-      <yf>1.449951</yf>
-      <zf>1.648193</zf>
+      <xf>0.283203</xf>
+      <yf>1.208293</yf>
+      <zf>1.373494</zf>
     </Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox_3</Name>
     <Position>
-      <xf>-1.53418</xf>
-      <yf>1.100586</yf>
-      <zf>-1.982666</zf>
+      <xf>-1.278483</xf>
+      <yf>0.917155</yf>
+      <zf>-1.568888</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -221,17 +221,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>0.339844</xf>
-      <yf>1.149902</yf>
-      <zf>1.148193</zf>
+      <xf>0.283203</xf>
+      <yf>0.958252</yf>
+      <zf>0.956828</zf>
     </Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox_4</Name>
     <Position>
-      <xf>-2.452393</xf>
-      <yf>0.611328</yf>
-      <zf>-1.406738</zf>
+      <xf>-2.04366</xf>
+      <yf>0.50944</yf>
+      <zf>-1.088949</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -240,17 +240,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>0.5</xf>
-      <yf>0.599854</yf>
-      <zf>1.217529</zf>
+      <xf>0.416667</xf>
+      <yf>0.499878</yf>
+      <zf>1.014608</zf>
     </Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox_5</Name>
     <Position>
-      <xf>-0.006</xf>
-      <yf>0.75</yf>
-      <zf>-1.3829</zf>
+      <xf>-0.005</xf>
+      <yf>0.625</yf>
+      <zf>-1.069083</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -259,17 +259,17 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>2.8873</xf>
-      <yf>0.5</yf>
-      <zf>1.8542</zf>
+      <xf>2.406083</xf>
+      <yf>0.416667</yf>
+      <zf>1.545167</zf>
     </Extents>
   </IntersectBox>
   <IntersectBox>
     <Name>Hitbox_6</Name>
     <Position>
-      <xf>1.2437</xf>
-      <yf>1.75</yf>
-      <zf>-1.1538</zf>
+      <xf>1.036417</xf>
+      <yf>1.458333</yf>
+      <zf>-0.878167</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -278,9 +278,9 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>1.4706</xf>
-      <yf>0.5</yf>
-      <zf>1.6235</zf>
+      <xf>1.2255</xf>
+      <yf>0.416667</yf>
+      <zf>1.352917</zf>
     </Extents>
   </IntersectBox>
 </Info>

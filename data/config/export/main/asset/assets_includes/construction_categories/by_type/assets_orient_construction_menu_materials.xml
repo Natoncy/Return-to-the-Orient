@@ -17,8 +17,8 @@
                         <Item>
                             <Building>1404000214</Building>
                         </Item>
-                        <!-- River Noria chain for the AI: the AI only knows buildings in the menus. Stays locked and
-                             hidden (in no pool), so players never see it. -->
+                        <!-- River Irrigation chain (canal + River Noria on river slots), unlocked with the irrigation pool.
+                             The AI only knows buildings in the menus: this entry is how the AIs irrigate. -->
                         <Item>
                             <Building>1404004104</Building>
                         </Item>
