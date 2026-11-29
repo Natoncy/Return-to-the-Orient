@@ -53,11 +53,26 @@ const OFFSET = { x: 0, y: 0, z: FRONT + SCALE * (Z0 - FRONT) };
 // centred on the connector's x 0
 const PIPE_X = -0.5, PIPE_END_Z = 0.99, CONNECTOR_X = 0;
 const PIPE_SHIFT = { x: CONNECTOR_X - SCALE * PIPE_X, z: (PIPE_END_Z - FRONT) * (1 - SCALE) };
+// work area bridge: the channel (pump work area 120271's AreaPathConfig) follows a path baked into the island files:
+// each Orient slot's work area object (1404003913) holds a 2-point BezierPath from the far-bank station's slot_station
+// straight across to the river slot's slot_main (slot-local 0.86/0.48/-3.04, mining_blocker_orient_main_*.ifo). A
+// slot_main dummy on the building is ignored (tried 2026-11-29, no change in game). So the bridge is continued by a
+// static piece (user): the vanilla channel segment without its trestle legs (trough floor = path line, rim +0.13,
+// 20 cm wide), from that end point straight in (+z) to the domed building's wall at CHANNEL_WALL_Z, CHANNEL_EMBED deep,
+// through the free corridor between the big wheel (x <= 0.55) and a corner (x >= 1.1), measured by rays.
+const CHANNEL_SRC = 'D:/anno_data/1800/data/dlc06/graphics/buildings/special/river_mine_colony_02/rdm/riverslot_waterpump_channel_01_lod0.rdm';
+const CHANNEL_CFG = 'D:/anno_data/1800/data/dlc06/graphics/buildings/special/river_mine_colony_02/riverslot_waterpump_channel_01.cfg';
+const CHANNEL_REL = 'data/graphics/buildings/orient/noria_river/rdm/s_noria_river_channel_lod0.rdm';
+const SLOT_IFO = path.join(ROOT, 'data/graphics/landscape/terrain/mining_blockers/mining_blocker_orient/mining_blocker_orient_main_left.ifo');
+// it leaves the wall high up, just under the cream band of the brick wall (user's red box; wall face flat from 0.4 to
+// ~1.5 m) and slopes down to the bridge end: floor at CHANNEL_WALL_Y in the wall
+const CHANNEL_WALL_Z = -1.09, CHANNEL_WALL_Y = 1.15, CHANNEL_EMBED = 0.08;
 // foundation: the cream ashlar patch of the Noria atlas (2048x1024, px; its floor tiles, ~15 px per block), tiled
-// mirror-wise so a block is ~0.3 m (the Noria's own walls run at ~172 texels/m after scaling; their 9 cm tiles would
-// read as tiling, not as a foundation). The dark brick patch (1275..1450 x 110..250) came out almost black.
+// mirror-wise so a block is ~0.15 m (user: less zoomed in than the first ~0.3 m at 50 texels/m; the Noria's own walls
+// run at ~172 texels/m after scaling, whose 9 cm tiles would read as tiling, not as a foundation). The dark brick patch
+// (1275..1450 x 110..250) came out almost black.
 const ATLAS = [2048, 1024], BRICK = { u0: 1086, u1: 1194, v0: 734, v1: 812 };
-const TEXELS_PER_M = 50;
+const TEXELS_PER_M = 100;
 const FOUND_DEPTH = 4.5, FOUND_INSET = 0.01; // at least FOUND_DEPTH below 0, in whole tile rows
 // ground = foundation top: the Noria's 1404 ground texture (its never-loaded decal png) on a model quad
 const GROUND_SRC = path.join(ROOT, 'data/graphics/buildings/orient/noria2/maps/s_noria_ground_diff_0_0_512_1024.png');
@@ -133,14 +148,23 @@ function meshBuilder(tmpl, tex) {
   };
   return { verts, idx, quad };
 }
+// write only when the content changed: the running game keeps the mod's files open, and rewriting an unchanged file
+// then fails with a lock error (2026-11-29)
+function writeIfChanged(file, data) {
+  const buf = Buffer.isBuffer(data) ? data : Buffer.from(data, 'latin1');
+  if (fs.existsSync(file) && fs.readFileSync(file).equals(buf)) return false;
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, buf);
+  return true;
+}
 function saveMesh(M, mb, rel, min, max) {
   M.verts = mb.verts; M.idx = mb.idx;
-  const out = path.join(ROOT, rel);
-  fs.mkdirSync(path.dirname(out), { recursive: true });
-  RDM.save(M, out);
-  const f = fs.readFileSync(out);
+  const tmp = path.join(require('os').tmpdir(), 'noria_river_' + path.basename(rel));
+  RDM.save(M, tmp);
+  const f = fs.readFileSync(tmp);
+  fs.rmSync(tmp, { force: true });
   [...min, ...max].forEach((v, k) => f.writeFloatLE(v, M.m.entry + 28 + k * 4)); // Meta bbox
-  fs.writeFileSync(out, f);
+  writeIfChanged(path.join(ROOT, rel), f);
 }
 
 // ---- foundation mesh: open box (4 ashlar sides) under the ground rectangle, from the ground's height down
@@ -181,7 +205,7 @@ function makeGround() {
   fs.mkdirSync(maps, { recursive: true });
   [0, 1, 2].forEach(l => {
     require('child_process').execFileSync(TEXCONV, ['-nologo', '-y', '-f', 'BC7_UNORM', '-m', '0', '-w', String(W >> l), '-h', String(H >> l), '-o', tmp, png], { stdio: 'pipe' });
-    fs.copyFileSync(path.join(tmp, 'g.dds'), path.join(maps, path.basename(GROUND_TEX_REL, '.png') + '_' + l + '.dds'));
+    writeIfChanged(path.join(maps, path.basename(GROUND_TEX_REL, '.png') + '_' + l + '.dds'), fs.readFileSync(path.join(tmp, 'g.dds')));
   });
   fs.rmSync(tmp, { recursive: true, force: true });
   // mesh
@@ -337,7 +361,34 @@ function placeRocks(F) {
   return { props, min: lo, max: hi, main, cover0, cover1, samples: samples.length };
 }
 const rocks = placeRocks(found);
-const under = { min: found.min.map((v, k) => Math.min(v, rocks.min[k])), max: found.max.map((v, k) => Math.max(v, rocks.max[k])) };
+
+// ---- bridge end piece: the vanilla channel segment minus its legs, from the baked path's end into the Noria's wall
+function makeChannel() {
+  const t = fs.readFileSync(SLOT_IFO, 'latin1').replace(/\s+/g, ' ');
+  const m = /<Name>slot_main<\/Name> <Position> <xf>([^<]*)<\/xf> <yf>([^<]*)<\/yf> <zf>([^<]*)<\/zf>/.exec(t);
+  if (!m) throw new Error('no slot_main in ' + SLOT_IFO);
+  const E = [+m[1], +m[2], +m[3]];
+  const M = RDM.load(CHANNEL_SRC), verts = [], idx = [], remap = new Map();
+  for (let i = 0; i < M.idx.length; i += 3) { // keep the trough and its keel beam, drop the trestle legs (all below -0.2)
+    const tri = [M.idx[i], M.idx[i + 1], M.idx[i + 2]];
+    if (tri.some(v => RDM.P(M.verts[v])[1] < -0.2)) continue;
+    for (const v of tri) { if (!remap.has(v)) { remap.set(v, verts.length); verts.push(M.verts[v]); } idx.push(remap.get(v)); }
+  }
+  const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
+  for (const v of verts) RDM.P(v).forEach((q, k) => { lo[k] = Math.min(lo[k], q); hi[k] = Math.max(hi[k], q); });
+  saveMesh(M, { verts, idx }, CHANNEL_REL, lo, hi);
+  // mesh x (the trough's length) -> slot +z: yaw -90 deg (x' = -z, z' = x), then pitched up by a about the slot x axis
+  // (R_x(-a) takes +z to (0, sin a, cos a)); uniform scale to reach CHANNEL_EMBED into the wall
+  const dy = CHANNEL_WALL_Y - E[1], dz = CHANNEL_WALL_Z - E[2], a = Math.atan2(dy, dz), dir = [0, Math.sin(a), Math.cos(a)];
+  const len = Math.hypot(dy, dz) + CHANNEL_EMBED, sc = len / (hi[0] - lo[0]);
+  const q = qmul([Math.sin(-a / 2), 0, 0, Math.cos(-a / 2)], [0, -Math.SQRT1_2, 0, Math.SQRT1_2]);
+  const cx = (lo[0] + hi[0]) / 2, cz = (lo[2] + hi[2]) / 2;
+  const pos = [E[0] + cz * sc, E[1] + dir[1] * (len / 2 - cx * sc), E[2] + dir[2] * (len / 2 - cx * sc)];
+  return { pos, q, sc, deg: a * 180 / Math.PI, verts: verts.length, tris: idx.length / 3,
+    min: [pos[0] - hi[2] * sc, E[1] - 0.25, E[2]], max: [pos[0] - lo[2] * sc, E[1] + dy + 0.25, E[2] + dz + CHANNEL_EMBED] };
+}
+const channel = makeChannel();
+const under = { min: found.min.map((v, k) => Math.min(v, rocks.min[k], channel.min[k])), max: found.max.map((v, k) => Math.max(v, rocks.max[k], channel.max[k])) };
 
 // ---- cfg
 const src = fs.readFileSync(SRC_CFG, 'latin1');
@@ -389,7 +440,16 @@ cfg = cfg.replace(/<ADJUST_TO_TERRAIN_HEIGHT>1</g, '<ADJUST_TO_TERRAIN_HEIGHT>0<
     return '\t' + fb + '\n\n';
   };
   const ground = block(GROUND_RDM_REL, { cModelDiffTex: GROUND_TEX_REL, NORMAL_ENABLED: 0, METALLIC_TEX_ENABLED: 0, PARALLAX_MAPPING_ENABLED: 0, GLOW_ENABLED: 0, NIGHT_GLOW_ENABLED: 0 });
-  cfg = once(cfg, /<\/Models>/, () => block(FOUND_REL, {}) + ground + '\t</Models>', '</Models>');
+  // bridge end piece with the vanilla channel's own material (no terrain adaption, like vanilla)
+  const mats = /<Materials>[\s\S]*?<\/Materials>/.exec(fs.readFileSync(CHANNEL_CFG, 'latin1'))[0];
+  if (/ADJUST_TO_TERRAIN_HEIGHT>1/.test(mats)) throw new Error('channel material adapts to terrain');
+  const tr = [['Position.x', channel.pos[0]], ['Position.y', channel.pos[1]], ['Position.z', channel.pos[2]], ['Rotation.x', channel.q[0]],
+    ['Rotation.y', channel.q[1]], ['Rotation.z', channel.q[2]], ['Rotation.w', channel.q[3]], ['Scale', channel.sc]];
+  const channelBlock = '\t\t<Config>\n\t\t\t<ConfigType>MODEL</ConfigType>\n\t\t\t<IgnoreRuinState>0</IgnoreRuinState>\n' +
+    '\t\t\t<FileName>' + CHANNEL_REL + '</FileName>\n\t\t\t<Name></Name>\n\t\t\t<Transformer>\n\t\t\t\t<Config>\n' +
+    '\t\t\t\t\t<ConfigType>ORIENTATION_TRANSFORM</ConfigType>\n' + tr.map(([k, v]) => `\t\t\t\t\t<${k}>${fmt(v)}</${k}>\n`).join('') +
+    '\t\t\t\t</Config>\n\t\t\t</Transformer>\n' + mats.replace(/\r?\n/g, '\n') + '\n\t\t</Config>\n\n';
+  cfg = once(cfg, /<\/Models>/, () => block(FOUND_REL, {}) + ground + channelBlock + '\t</Models>', '</Models>');
 }
 // rocks: a second PROPCONTAINER (identity transform, no terrain adaption) with fixed PROPs
 {
@@ -473,8 +533,8 @@ ifo = lastClose(ifo,
   hits.map(h => noriaBox('IntersectBox', h)).join(''));
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
-fs.writeFileSync(path.join(OUT_DIR, 's_noria_river.cfg'), cfg, 'latin1');
-fs.writeFileSync(path.join(OUT_DIR, 's_noria_river.ifo'), crlf(ifo), 'latin1');
+writeIfChanged(path.join(OUT_DIR, 's_noria_river.cfg'), cfg);
+writeIfChanged(path.join(OUT_DIR, 's_noria_river.ifo'), crlf(ifo));
 console.log(`wrote ${OUT_DIR}: cfg (${n} transforms x${SCALE.toFixed(4)}, pipes moved ${fmt(PIPE_SHIFT.x)}/${fmt(PIPE_SHIFT.z)}, ` +
   `${adj} materials off terrain adaption, foundation ${found.verts} verts ${found.tris} tris, x ${fmt(found.min[0])}..${fmt(found.max[0])} ` +
   `z ${fmt(found.min[2])}..${fmt(found.max[2])} y ${fmt(found.min[1])}..${fmt(found.max[1])}, ground quad at ${GROUND_Y}, ${rocks.main} rocks + ${rocks.props.length - rocks.main} gap fillers, wall coverage ${(rocks.cover0 * 100).toFixed(1)}% -> ${(rocks.cover1 * 100).toFixed(1)}% of ${rocks.samples} rays), ifo (${hits.length} IntersectBoxes, ${feeds.length} FeedbackBlockers)`);

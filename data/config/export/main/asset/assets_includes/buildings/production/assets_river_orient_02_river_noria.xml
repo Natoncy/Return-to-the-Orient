@@ -9,10 +9,12 @@
          Players build it from the same chain (unlocked with the irrigation pool 1404000771) by placing it on a river slot.
          Footprint and canal connector stay exactly the pump's (5x4, connector 0/1): the AI's canal goal is a fixed point
          of the river slot, so a Noria moved inland left its canal unconnected and froze the game (2026-11-29). Work area:
-         the pump's 120271 (station on the far bank + channel bridge), inherited.
+         1404004105 below (the pump's station on the far bank in Orient dress); the channel bridge to it is the pump's,
+         along a route baked into the island files.
          Model: .misc_data/tools/river_noria/make.js (Noria turned, scaled to 5/6 to fit the footprint, pipe on the
          connector, no terrain adaption, ashlar foundation reaching into the river bed, topped by the Noria's own ground
-         texture and its walls covered by the islands' Enbesa hill rocks as fixed props; pump ifo logic). -->
+         texture and its walls covered by the islands' Enbesa hill rocks as fixed props, a static bridge piece from the
+         bridge's end up into the domed building's wall; pump ifo logic). -->
 
     <ModOp Type="addNextSibling" GUID="114544">
         <Asset>
@@ -60,6 +62,40 @@
                         </English>
                     </LocaText>
                 </Text>
+                <Slot>
+                    <SnapsToSlot>1</SnapsToSlot>
+                    <SlotType>River</SlotType>
+                    <WorkArea>1404004105</WorkArea>
+                    <WorkAreaPathSnapDummy>slot_main</WorkAreaPathSnapDummy>
+                </Slot>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- River Noria work area on the far bank: the pump's station 120271 in Orient dress (slide and basin in the Orient
+         canal's sandstone, the clay fence walls in the Noria's cream, Orient workers; model from
+         .misc_data/tools/river_noria/station.js). Everything else inherited, incl. the channel bridge (WorkAreaPath). -->
+    <ModOp Type="addNextSibling" GUID="120271">
+        <Asset>
+            <BaseAssetGUID>120271</BaseAssetGUID>
+            <!--river_colony02_03_workarea (Water Pump)-->
+            <Values>
+                <Standard>
+                    <GUID>1404004105</GUID>
+                    <Name>river_orient_02_workarea (River Noria)</Name>
+                    <IconFilename>data/graphics/icons/irrigation/icon_basin_orient.png</IconFilename>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/orient/noria_river/station/s_noria_river_station.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>1404004105</DefaultSkinName>
+                    </Skins>
+                </Object>
+                <Mesh />
             </Values>
         </Asset>
     </ModOp>
