@@ -48,25 +48,6 @@ Recommended optional mods: Noblesse Oblige (Ricky & Taludas) and New Horizons. W
 The mod content starts with a quest to complete an expedition by Madame Kahina.
 To unlock the quest and expedition you need to have 3000 Investors, 1800 Obreras and 1000 Elders.
 
-## New Products that can be used by other mods
-
-| Icon | Product | GUID | Shared mod |
-|------|---------|------|------------|
-|<img src="data/graphics/icons/products/icon_alembic.png" style="vertical-align: text-bottom;25px" width="25" />| Alembics | 1404005115 | Intetsch_sharedproduct_alembics |
-|<img src="data/graphics/icons/products/icon_arak.png" style="vertical-align: text-bottom;25px" width="25" />| Arak | 1404005120 | Intetsch_sharedproduct_arak |
-|<img src="data/graphics/icons/products/icon_astrolabe.png" style="vertical-align: text-bottom;25px" width="25" />| Astrolabes | 1404005131 | Intetsch_sharedproduct_astrolabes |
-|<img src="data/graphics/icons/products/icon_mix.png" style="vertical-align: text-bottom;25px" width="25" />| Flotation Concentrate | 1404000879 | Intetsch_sharedproduct_elmore_mixture |
-|<img src="data/graphics/icons/products/icon_moldy_bread.png" style="vertical-align: text-bottom;25px" width="25" />| Moldy Bread | 1404005095 | Intetsch_sharedproduct_moldy_bread |
-|<img src="data/graphics/icons/products/icon_mushrooms.png" style="vertical-align: text-bottom;25px" width="25" />| P. Parasiticum | 1404005054 | Intetsch_sharedproduct_mushrooms |
-|<img src="data/graphics/icons/products/icon_oud_perfume.png" style="vertical-align: text-bottom;25px" width="25" />| Oudh Perfume | 1404005059 | Intetsch_sharedproduct_oud_perfume |
-|<img src="data/graphics/icons/products/icon_oud.png" style="vertical-align: text-bottom;25px" width="25" />| Oudh | 1404005058 | Intetsch_sharedproduct_oud |
-|<img src="data/graphics/icons/products/icon_rammed_earth.png" style="vertical-align: text-bottom;25px" width="25" />| Rammed Earth | 1404009000 | natoncy_sharedproduct_rammed_earth |
-|| Roasted Coffee | 1404005125 | Intetsch_sharedproduct_roasted_coffee |
-
-Each of these products comes from its own shared submod (ModID in the last column), so other mods can depend on it and use the good without Return to the Orient. Without this mod they are only goods: a placeholder main factory is added, and they show up in the Foreign Trading Company import list (import_storagelist submods), not in the regular warehouse.
-
-Sultans Seals (1404000207) stay part of this mod and are not shared.
-
 ## Credits
 
 ### Development
