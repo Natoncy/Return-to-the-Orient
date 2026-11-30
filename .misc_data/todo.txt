@@ -30,7 +30,6 @@ Optional Mods: New Horizons
 TODO:
 
 v0.7.0
-- Check river slots
 - Add ships
     - balance Speed
     - AudioTexts Barking
@@ -41,6 +40,7 @@ v0.7.0
 Before v1.0.0
 - Revise which products are shared (can be produced and used by other mods independently), and which are specific to the orient/the mod
 - Check shared mods
+- Check river slots
 - Check all used guid exist
 - Check localizations
 - Fix mod loader errors/warnings
