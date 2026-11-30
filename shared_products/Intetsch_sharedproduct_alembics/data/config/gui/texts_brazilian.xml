@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404005115</GUID>
+      <!-- Product | alembics | Alembics -->
+      <Text>Alambiques</Text>
+    </Text>
+    <Text>
+      <GUID>1404005116</GUID>
+      <!-- Text | Alembics are oriental stills used for brewing all kinds of drinks and liquids. | Alembics are oriental stills used for brewing all kinds of drinks and liquids. -->
+      <Text>Os alambiques são caldeiras orientais usadas para preparar todo o tipo de bebidas e líquidos.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

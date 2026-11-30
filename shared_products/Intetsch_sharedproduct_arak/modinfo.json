@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "Intetsch_sharedproduct_arak",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_arak (Intetsch)",
+    "Chinese": "sharedproduct_arak (Intetsch)",
+    "French": "sharedproduct_arak (Intetsch)",
+    "German": " sharedproduct_arak (Intetsch)",
+    "Italian": "sharedproduct_arak (Intetsch)",
+    "Japanese": "sharedproduct_arak (Intetsch)",
+    "Korean": "sharedproduct_arak (Intetsch)",
+    "Polish": "sharedproduct_arak (Intetsch)",
+    "Russian": "sharedproduct_arak (Intetsch)",
+    "Spanish": "sharedproduct_arak (Intetsch)",
+    "Taiwanese": "sharedproduct_arak (Intetsch)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: Arak",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: Arak",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Intetsch"
+}

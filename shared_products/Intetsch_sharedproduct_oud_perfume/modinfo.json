@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "Intetsch_sharedproduct_oud_perfume",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_oud_perfume (Intetsch)",
+    "Chinese": "sharedproduct_oud_perfume (Intetsch)",
+    "French": "sharedproduct_oud_perfume (Intetsch)",
+    "German": " sharedproduct_oud_perfume (Intetsch)",
+    "Italian": "sharedproduct_oud_perfume (Intetsch)",
+    "Japanese": "sharedproduct_oud_perfume (Intetsch)",
+    "Korean": "sharedproduct_oud_perfume (Intetsch)",
+    "Polish": "sharedproduct_oud_perfume (Intetsch)",
+    "Russian": "sharedproduct_oud_perfume (Intetsch)",
+    "Spanish": "sharedproduct_oud_perfume (Intetsch)",
+    "Taiwanese": "sharedproduct_oud_perfume (Intetsch)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: Oudh Perfume",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: Oudh-Parfum",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Intetsch"
+}

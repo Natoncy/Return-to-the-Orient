@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404005059</GUID>
+      <!-- Product | Oudh Perfume | Oudh Perfume -->
+      <Text>Perfume de oudh</Text>
+    </Text>
+    <Text>
+      <GUID>1404005064</GUID>
+      <!-- Text | Known as "liquid gold", Oudh perfume is the most expensive and exquisite perfume in the world – and highly coveted by magnates. | Known as "liquid gold", Oudh perfume is the most expensive and exquisite perfume in the world – and highly coveted by magnates. -->
+      <Text>Conhecido como "ouro líquido", o perfume de oudh é o perfume mais caro e requintado do mundo, e muito cobiçado pelos magnatas.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

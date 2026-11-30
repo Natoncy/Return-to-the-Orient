@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404005125</GUID>
+      <!-- Product | Roasted Coffee | Roasted Coffee Beans -->
+      <Text>Обжаренные кофейные зёрна</Text>
+    </Text>
+    <Text>
+      <GUID>1404005126</GUID>
+      <!-- Text | Simple roasted coffee. | Simple roasted coffee. -->
+      <Text>Простой обжаренный кофе.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

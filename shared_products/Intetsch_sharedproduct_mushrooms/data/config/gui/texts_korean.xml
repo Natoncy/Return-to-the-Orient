@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404005054</GUID>
+      <!-- Product | P. parasiticum | P. parasiticum -->
+      <Text>P. parasiticum</Text>
+    </Text>
+    <Text>
+      <GUID>1404005065</GUID>
+      <!-- Text | Phaeoacremonium parasiticum – a special mould that triggers the formation of a unique resin in the agarwood tree. | Phaeoacremonium parasiticum – a special mould that triggers the formation of a unique resin in the agarwood tree. -->
+      <Text>Phaeoacremonium parasiticum - 침향나무에서 특별한 수지가 생성되도록 하는 특수한 곰팡이입니다.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

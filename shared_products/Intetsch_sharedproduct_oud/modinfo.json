@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "Intetsch_sharedproduct_oud",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_oud (Intetsch)",
+    "Chinese": "sharedproduct_oud (Intetsch)",
+    "French": "sharedproduct_oud (Intetsch)",
+    "German": " sharedproduct_oud (Intetsch)",
+    "Italian": "sharedproduct_oud (Intetsch)",
+    "Japanese": "sharedproduct_oud (Intetsch)",
+    "Korean": "sharedproduct_oud (Intetsch)",
+    "Polish": "sharedproduct_oud (Intetsch)",
+    "Russian": "sharedproduct_oud (Intetsch)",
+    "Spanish": "sharedproduct_oud (Intetsch)",
+    "Taiwanese": "sharedproduct_oud (Intetsch)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: Oudh",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: Oudh",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Intetsch"
+}

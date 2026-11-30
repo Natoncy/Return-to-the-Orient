@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404005115</GUID>
+      <!-- Product | alembics | Alembics -->
+      <Text>蒸餾器</Text>
+    </Text>
+    <Text>
+      <GUID>1404005116</GUID>
+      <!-- Text | Alembics are oriental stills used for brewing all kinds of drinks and liquids. | Alembics are oriental stills used for brewing all kinds of drinks and liquids. -->
+      <Text>蒸餾器是一種東方鍋爐，用於釀製各種飲品和液體。</Text>
+    </Text>
+  </ModOp>
+</ModOps>

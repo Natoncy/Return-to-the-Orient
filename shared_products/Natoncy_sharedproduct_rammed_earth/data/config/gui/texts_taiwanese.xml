@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404009000</GUID>
+      <!-- Product | Rammed Earth | Rammed Earth -->
+      <Text>夯土</Text>
+    </Text>
+    <Text>
+      <GUID>1404009001</GUID>
+      <!-- Text | Damp clay, packed layer upon layer between wooden boards and pounded hard. Walls of rammed earth stay cool through the desert noon and stand for centuries. | Damp clay, packed layer upon layer between wooden boards and pounded hard. Walls of rammed earth stay cool through the desert noon and stand for centuries. -->
+      <Text>潮濕的黏土在木板之間一層層填入並夯實。夯土牆在沙漠正午依然涼爽，可屹立數百年。</Text>
+    </Text>
+  </ModOp>
+</ModOps>

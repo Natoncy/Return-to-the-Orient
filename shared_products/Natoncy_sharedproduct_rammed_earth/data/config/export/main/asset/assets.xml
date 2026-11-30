@@ -1,0 +1,115 @@
+<ModOps>
+  <Group>
+    <!-- # Product: Rammed Earth -->
+    <ModOp Type="addNextSibling" GUID="114402">
+      <Asset>
+        <Template>Product</Template>
+        <Values>
+          <Standard>
+            <GUID>1404009000</GUID>
+            <Name>Rammed Earth</Name>
+            <IconFilename>data\modgraphics\ui\icon_rammed_earth.png</IconFilename>
+            <InfoDescription>1404009001</InfoDescription>
+          </Standard>
+          <Text>
+            <LocaText>
+              <English>
+                <Text>Rammed Earth</Text>
+              </English>
+            </LocaText>
+          </Text>
+          <Locked />
+          <Product>
+            <StorageLevel>Building</StorageLevel>
+            <ProductCategory>11707</ProductCategory>
+            <BasePrice>65</BasePrice>
+            <CivLevel>1</CivLevel>
+            <AssociatedRegion>Meta</AssociatedRegion>
+            <ProductionRegions />
+          </Product>
+          <ExpeditionAttribute>
+            <BaseMorale>5</BaseMorale>
+          </ExpeditionAttribute>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <!-- # Expeditions: NONE -->
+
+    <!-- # Storage List: NONE. Not in the regular warehouse (120055) on its own;
+         mods that use this good add it themselves (Return to the Orient does). -->
+
+    <!-- # Docklands: NONE -->
+
+    <!-- # Fake MainFactory -->
+    <ModOp Type="addNextSibling" GUID="1010295" Condition="!//FactoryBase[FactoryOutputs/Item/Product='1404009000']/IsMainFactory[text()='1']">
+      <Asset>
+        <Template>FactoryBuilding7</Template>
+        <Values>
+          <Standard>
+            <GUID>1404009908</GUID>
+            <Name>IsMainfactory_Fake: Rammed Earth</Name>
+            <IconFilename>data\modgraphics\ui\icon_rammed_earth.png</IconFilename>
+          </Standard>
+          <Building>
+            <AssociatedRegions>Moderate</AssociatedRegions>
+            <SecondPartyRelevant>0</SecondPartyRelevant>
+          </Building>
+          <Blocking />
+          <Object>
+            <Variations>
+              <Item>
+                <Filename>data\graphics\buildings\public\logistic_01\logistic_01.cfg</Filename>
+              </Item>
+            </Variations>
+          </Object>
+          <Locked />
+          <FactoryBase>
+            <FactoryOutputs>
+              <Item>
+                <Product>1404009000</Product>
+                <Amount>1</Amount>
+                <StorageAmount>4</StorageAmount>
+              </Item>
+            </FactoryOutputs>
+            <CycleTime>60</CycleTime>
+            <IsMainFactory>1</IsMainFactory>
+          </FactoryBase>
+          <Maintenance>
+            <Maintenances>
+              <Item>
+                <Product>1010017</Product>
+                <Amount>40</Amount>
+                <InactiveAmount>20</InactiveAmount>
+              </Item>
+              <Item>
+                <Product>1010052</Product>
+                <Amount>30</Amount>
+              </Item>
+            </Maintenances>
+          </Maintenance>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="118750">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>1404009001</GUID>
+            <Name>Rammed Earth fluff text</Name>
+          </Standard>
+          <Text>
+            <LocaText>
+              <English>
+                <Text>Damp clay, packed layer upon layer between wooden boards and pounded hard. Walls of rammed earth stay cool through the desert noon and stand for centuries.</Text>
+              </English>
+            </LocaText>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
+</ModOps>

@@ -1,40 +1,10 @@
 <ModOps>
 
-    <ModOp Type="addNextSibling" GUID="114340" >
-        <Asset>
-            <Template>Product</Template>
-            <Values>
-                <Standard>
-                    <GUID>1404005131</GUID>
-                    <Name>astrolabes</Name>
-                    <IconFilename>data/graphics/icons/products/icon_astrolabe.png</IconFilename>
-                    <InfoDescription>1404005133</InfoDescription>
-                </Standard>
-                <Locked />
-                <Product>
-                    <StorageLevel>Building</StorageLevel>
-                    <ProductCategory>11702</ProductCategory>
-                    <BasePrice>100</BasePrice>
-                    <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Mod3</AssociatedRegion>
-                    <ProductionRegions>
-                        <Item>
-                            <RegionType>Mod3</RegionType>
-                        </Item>
-                    </ProductionRegions>
-                </Product>
-                <ExpeditionAttribute/>
-            </Values>
-        </Asset>
-    </ModOp>
-
-    <!-- StandardProductStorageList -->
+    <!-- StandardProductStorageList: the good itself comes from shared submod Intetsch_sharedproduct_astrolabes -->
     <ModOp Type="add" GUID="120055" Path="Values/ProductStorageList/ProductList">
         <Item>
             <Product>1404005131</Product>
         </Item>
     </ModOp>
 
-
 </ModOps>
-

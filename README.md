@@ -50,19 +50,22 @@ To unlock the quest and expedition you need to have 3000 Investors, 1800 Obreras
 
 ## New Products that can be used by other mods
 
-| Icon | Product | GUID |
-|------|---------|------|
-|<img src="data/graphics/icons/products/icon_alembic.png" style="vertical-align: text-bottom;25px" width="25" />| Alembics | 1404005115 |
-|<img src="data/graphics/icons/products/icon_arak.png" style="vertical-align: text-bottom;25px" width="25" />| Arak | 1404005120 |
-|<img src="data/graphics/icons/products/icon_astrolabe.png" style="vertical-align: text-bottom;25px" width="25" />| Astrolabes | 1404005131 |
-|<img src="data/graphics/icons/products/icon_mix.png" style="vertical-align: text-bottom;25px" width="25" />| Flotation Concentrate | 1404000879 |
-|<img src="data/graphics/icons/products/icon_moldy_bread.png" style="vertical-align: text-bottom;25px" width="25" />| Moldy Bread | 1404005095 |
-|<img src="data/graphics/icons/products/icon_mushrooms.png" style="vertical-align: text-bottom;25px" width="25" />| P. Parasiticum | 1404005054 |
-|<img src="data/graphics/icons/products/icon_oud_perfume.png" style="vertical-align: text-bottom;25px" width="25" />| Oudh Perfume | 1404005059 |
-|<img src="data/graphics/icons/products/icon_oud.png" style="vertical-align: text-bottom;25px" width="25" />| Oudh | 1404005058 |
-|<img src="data/graphics/icons/products/icon_sultans_seal.png" style="vertical-align: text-bottom;25px" width="25" />| Sultans Seals | 1404000207 |
+| Icon | Product | GUID | Shared mod |
+|------|---------|------|------------|
+|<img src="data/graphics/icons/products/icon_alembic.png" style="vertical-align: text-bottom;25px" width="25" />| Alembics | 1404005115 | Intetsch_sharedproduct_alembics |
+|<img src="data/graphics/icons/products/icon_arak.png" style="vertical-align: text-bottom;25px" width="25" />| Arak | 1404005120 | Intetsch_sharedproduct_arak |
+|<img src="data/graphics/icons/products/icon_astrolabe.png" style="vertical-align: text-bottom;25px" width="25" />| Astrolabes | 1404005131 | Intetsch_sharedproduct_astrolabes |
+|<img src="data/graphics/icons/products/icon_mix.png" style="vertical-align: text-bottom;25px" width="25" />| Flotation Concentrate | 1404000879 | Intetsch_sharedproduct_elmore_mixture |
+|<img src="data/graphics/icons/products/icon_moldy_bread.png" style="vertical-align: text-bottom;25px" width="25" />| Moldy Bread | 1404005095 | Intetsch_sharedproduct_moldy_bread |
+|<img src="data/graphics/icons/products/icon_mushrooms.png" style="vertical-align: text-bottom;25px" width="25" />| P. Parasiticum | 1404005054 | Intetsch_sharedproduct_mushrooms |
+|<img src="data/graphics/icons/products/icon_oud_perfume.png" style="vertical-align: text-bottom;25px" width="25" />| Oudh Perfume | 1404005059 | Intetsch_sharedproduct_oud_perfume |
+|<img src="data/graphics/icons/products/icon_oud.png" style="vertical-align: text-bottom;25px" width="25" />| Oudh | 1404005058 | Intetsch_sharedproduct_oud |
+|<img src="data/graphics/icons/products/icon_rammed_earth.png" style="vertical-align: text-bottom;25px" width="25" />| Rammed Earth | 1404009000 | natoncy_sharedproduct_rammed_earth |
+|| Roasted Coffee | 1404005125 | Intetsch_sharedproduct_roasted_coffee |
 
-These products are added by the mod, but are specific to the Orient. This is the reason why they can be used by other mods, but not produced independently. This can change in the future.
+Each of these products comes from its own shared submod (ModID in the last column), so other mods can depend on it and use the good without Return to the Orient. Without this mod they are only goods: a placeholder main factory is added, and they show up in the Foreign Trading Company import list (import_storagelist submods), not in the regular warehouse.
+
+Sultans Seals (1404000207) stay part of this mod and are not shared.
 
 ## Credits
 
@@ -121,6 +124,7 @@ These products are added by the mod, but are specific to the Orient. This is the
 - import_storagelist_pearl_necklaces_natoncy by Natoncy
 - import_storagelist_pomegranate_juice_natoncy by Natoncy
 - import_storagelist_turbans_natoncy by Natoncy
+- import_storagelist_rammed_earth_natoncy by Natoncy
 - import_storagelist_aniseed_intetsch by Intetsch
 - import_storagelist_candied_dates_intetsch by Intetsch
 - import_storagelist_chickpeas_intetsch by Intetsch
@@ -132,6 +136,15 @@ These products are added by the mod, but are specific to the Orient. This is the
 - import_storagelist_roasted_pistachios_intetsch by Intetsch
 - import_storagelist_roasted_chickpeas_intetsch by Intetsch
 - import_storagelist_spiced_tea_intetsch by Intetsch
+- import_storagelist_alembics_intetsch by Intetsch
+- import_storagelist_arak_intetsch by Intetsch
+- import_storagelist_astrolabes_intetsch by Intetsch
+- import_storagelist_elmore_mixture_intetsch by Intetsch
+- import_storagelist_moldy_bread_intetsch by Intetsch
+- import_storagelist_mushrooms_intetsch by Intetsch
+- import_storagelist_oud_intetsch by Intetsch
+- import_storagelist_oud_perfume_intetsch by Intetsch
+- import_storagelist_roasted_coffee_intetsch by Intetsch
 
 #### Portraits (Natoncy)
 
@@ -159,6 +172,7 @@ These products are added by the mod, but are specific to the Orient. This is the
 - sharedproduct_mosaic
 - sharedproduct_pearl_necklaces
 - sharedproduct_pomegranate_juice
+- sharedproduct_rammed_earth
 - sharedproduct_rugs
 - sharedproduct_turbans
 
@@ -174,6 +188,15 @@ These products are added by the mod, but are specific to the Orient. This is the
 - sharedproduct_hummus
 - sharedproduct_roasted_chickpeas
 - sharedproduct_chickpeas
+- sharedproduct_alembics
+- sharedproduct_arak
+- sharedproduct_astrolabes
+- sharedproduct_elmore_mixture
+- sharedproduct_moldy_bread
+- sharedproduct_mushrooms
+- sharedproduct_oud
+- sharedproduct_oud_perfume
+- sharedproduct_roasted_coffee
 
 ## Translation
 

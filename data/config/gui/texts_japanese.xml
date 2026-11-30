@@ -2312,11 +2312,6 @@
       <Text>鉱石ドラムモジュール</Text>
     </Text>
     <Text>
-      <GUID>1404000879</GUID>
-      <!-- Product | Elmore Mixture | Flotation Concentrate -->
-      <Text>浮選濃縮物</Text>
-    </Text>
-    <Text>
       <GUID>1404000881</GUID>
       <!-- GuildhouseBuff | Concentrate Supplied | Concentrate Supplied -->
       <Text>供給される濃縮物</Text>
@@ -5772,11 +5767,6 @@
       <Text>オリエントの壁の接合部</Text>
     </Text>
     <Text>
-      <GUID>1404004884</GUID>
-      <!-- Text | Crushed ore, floated in oil and skimmed off for the smelter. | Crushed ore, floated in oil and skimmed off for the smelter. -->
-      <Text>砕いた鉱石を油に浮かべ、すくい取って製錬所へ送ったもの。</Text>
-    </Text>
-    <Text>
       <GUID>1404004885</GUID>
       <!-- Text | The Oriental Lighthouse is built in several phases. Once complete, beacons can be socketed in it, each strengthening all your ships of one type in every region. Only one lighthouse can be built per island. | The Oriental Lighthouse is built in several phases. Once complete, beacons can be socketed in it, each strengthening all your ships of one type in every region. Only one lighthouse can be built per island. -->
       <Text>東洋の灯台は複数の段階に分けて建設される。完成すれば灯火をセットでき、灯火はそれぞれ、すべての地域にある特定の種類のすべての船を強化する。灯台は1つの島に1つしか建設できない。</Text>
@@ -6097,11 +6087,6 @@
       <Text>菌類研究所：P. parasiticum</Text>
     </Text>
     <Text>
-      <GUID>1404005054</GUID>
-      <!-- Product | P. parasiticum | P. parasiticum -->
-      <Text>P. parasiticum</Text>
-    </Text>
-    <Text>
       <GUID>1404005055</GUID>
       <!-- FactoryBuilding7 | Infestation Cellar | Infestation Cellar -->
       <Text>感染貯蔵庫</Text>
@@ -6110,31 +6095,6 @@
       <GUID>1404005057</GUID>
       <!-- FactoryBuilding7 | Oudh Distillery | Oudh Distillery -->
       <Text>ウード蒸留所</Text>
-    </Text>
-    <Text>
-      <GUID>1404005058</GUID>
-      <!-- Product | Oudh | Oudh -->
-      <Text>ウード</Text>
-    </Text>
-    <Text>
-      <GUID>1404005059</GUID>
-      <!-- Product | Oudh Perfume | Oudh Perfume -->
-      <Text>ウード香水</Text>
-    </Text>
-    <Text>
-      <GUID>1404005063</GUID>
-      <!-- Text | An extremely valuable, intensely fragrant resin that the agarwood tree forms in response to a fungal infestation. | An extremely valuable, intensely fragrant resin that the agarwood tree forms in response to a fungal infestation. -->
-      <Text>沈香の木が菌の感染に反応して生み出す、非常に貴重で香り高い樹脂。</Text>
-    </Text>
-    <Text>
-      <GUID>1404005064</GUID>
-      <!-- Text | Known as "liquid gold", Oudh perfume is the most expensive and exquisite perfume in the world – and highly coveted by magnates. | Known as "liquid gold", Oudh perfume is the most expensive and exquisite perfume in the world – and highly coveted by magnates. -->
-      <Text>「液体の黄金」と呼ばれるウード香水は、世界で最も高価で気品ある香水であり、大富豪たちが熱望しています。</Text>
-    </Text>
-    <Text>
-      <GUID>1404005065</GUID>
-      <!-- Text | Phaeoacremonium parasiticum – a special mould that triggers the formation of a unique resin in the agarwood tree. | Phaeoacremonium parasiticum – a special mould that triggers the formation of a unique resin in the agarwood tree. -->
-      <Text>Phaeoacremonium parasiticum――沈香の木に特別な樹脂を生成させる特殊なカビ。</Text>
     </Text>
     <Text>
       <GUID>1404005066</GUID>
@@ -6202,19 +6162,9 @@
       <Text>アニス畑</Text>
     </Text>
     <Text>
-      <GUID>1404005095</GUID>
-      <!-- Product | Moldy Bread | Mouldy Bread -->
-      <Text>カビたパン</Text>
-    </Text>
-    <Text>
       <GUID>1404005096</GUID>
       <!-- GuildhouseBuff | Immature Production | Immature Production -->
       <Text>未成熟な生産</Text>
-    </Text>
-    <Text>
-      <GUID>1404005097</GUID>
-      <!-- Text | Good for nothing but compost, at best. | Good for nothing but compost, at best. -->
-      <Text>せいぜい堆肥にしか使えません。</Text>
     </Text>
     <Text>
       <GUID>1404005099</GUID>
@@ -6257,24 +6207,9 @@
       <Text>オリエンタル鍛冶場：アランビック</Text>
     </Text>
     <Text>
-      <GUID>1404005115</GUID>
-      <!-- Product | alembics | Alembics -->
-      <Text>アランビック</Text>
-    </Text>
-    <Text>
-      <GUID>1404005116</GUID>
-      <!-- Text | Alembics are oriental stills used for brewing all kinds of drinks and liquids. | Alembics are oriental stills used for brewing all kinds of drinks and liquids. -->
-      <Text>アランビックは、さまざまな飲み物や液体の醸造に使われる東洋の釜です。</Text>
-    </Text>
-    <Text>
       <GUID>1404005118</GUID>
       <!-- Text | Alembics are the standard of oriental brewing: all sorts of liquids and drinks can be brewed with them. Thanks to the copper they are made of, they spread the heat ideally and as evenly as possible. | Alembics are the standard of oriental brewing: all sorts of liquids and drinks can be brewed with them. Thanks to the copper they are made of, they spread the heat ideally and as evenly as possible. -->
       <Text>アランビックは東洋の醸造の定番です。さまざまな液体や飲み物を醸造できます。素材の銅のおかげで、熱が理想的に、できるだけ均一に行き渡ります。</Text>
-    </Text>
-    <Text>
-      <GUID>1404005120</GUID>
-      <!-- Product | arak | Arak -->
-      <Text>アラック</Text>
     </Text>
     <Text>
       <GUID>1404005121</GUID>
@@ -6282,24 +6217,9 @@
       <Text>アラック蒸留所</Text>
     </Text>
     <Text>
-      <GUID>1404005123</GUID>
-      <!-- Text | A strongly alcoholic blend of grapes and aniseed. Warms the soul from within. | A strongly alcoholic blend of grapes and aniseed. Warms the soul from within. -->
-      <Text>ブドウとアニスから造る強いお酒。魂を内側から温めます。</Text>
-    </Text>
-    <Text>
       <GUID>1404005124</GUID>
       <!-- Multifactory | Roastery: Coffee | Roastery: Coffee -->
       <Text>焙煎所: コーヒー</Text>
-    </Text>
-    <Text>
-      <GUID>1404005125</GUID>
-      <!-- Product | Roasted Coffee | Roasted Coffee Beans -->
-      <Text>焙煎コーヒー豆</Text>
-    </Text>
-    <Text>
-      <GUID>1404005126</GUID>
-      <!-- Text | Simple roasted coffee. | Simple roasted coffee. -->
-      <Text>シンプルな焙煎コーヒー。</Text>
     </Text>
     <Text>
       <GUID>1404005129</GUID>
@@ -6310,16 +6230,6 @@
       <GUID>1404005130</GUID>
       <!-- Multifactory | Oriental Workshop: Astrolabes | Oriental Workshop: Astrolabes -->
       <Text>オリエンタルワークショップ：アストロラーベ</Text>
-    </Text>
-    <Text>
-      <GUID>1404005131</GUID>
-      <!-- Product | astrolabes | Astrolabes -->
-      <Text>アストロラーベ</Text>
-    </Text>
-    <Text>
-      <GUID>1404005133</GUID>
-      <!-- Text | A precise oriental measuring instrument used to track the stars. | A precise oriental measuring instrument used to track the stars. -->
-      <Text>星の観測に使われる、精密な東洋の測定器です。</Text>
     </Text>
     <Text>
       <GUID>1404005135</GUID>
@@ -6830,16 +6740,6 @@
       <GUID>1404008143</GUID>
       <!-- Text | Increases the workforce of Nomads | Increases the workforce of Nomads -->
       <Text>遊牧民の労働力を増やします。</Text>
-    </Text>
-    <Text>
-      <GUID>1404009000</GUID>
-      <!-- Product | Rammed Earth | Rammed Earth -->
-      <Text>版築</Text>
-    </Text>
-    <Text>
-      <GUID>1404009001</GUID>
-      <!-- Text | Damp clay, packed layer upon layer between wooden boards and pounded hard. Walls of rammed earth stay cool through the desert noon and stand for centuries. | Damp clay, packed layer upon layer between wooden boards and pounded hard. Walls of rammed earth stay cool through the desert noon and stand for centuries. -->
-      <Text>湿った粘土を木の板の間に一層ずつ詰め、固く突き固めたもの。版築の壁は砂漠の真昼でも涼しく、何世紀も立ち続ける。</Text>
     </Text>
     <Text>
       <GUID>1404009002</GUID>

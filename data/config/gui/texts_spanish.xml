@@ -2312,11 +2312,6 @@
       <Text>Módulo de tambor de mineral</Text>
     </Text>
     <Text>
-      <GUID>1404000879</GUID>
-      <!-- Product | Elmore Mixture | Flotation Concentrate -->
-      <Text>Concentrado de flotación</Text>
-    </Text>
-    <Text>
       <GUID>1404000881</GUID>
       <!-- GuildhouseBuff | Concentrate Supplied | Concentrate Supplied -->
       <Text>Concentrado suministrado</Text>
@@ -5772,11 +5767,6 @@
       <Text>Unión de muro oriental</Text>
     </Text>
     <Text>
-      <GUID>1404004884</GUID>
-      <!-- Text | Crushed ore, floated in oil and skimmed off for the smelter. | Crushed ore, floated in oil and skimmed off for the smelter. -->
-      <Text>Mineral triturado, puesto a flotar en aceite y espumado para la fundición.</Text>
-    </Text>
-    <Text>
       <GUID>1404004885</GUID>
       <!-- Text | The Oriental Lighthouse is built in several phases. Once complete, beacons can be socketed in it, each strengthening all your ships of one type in every region. Only one lighthouse can be built per island. | The Oriental Lighthouse is built in several phases. Once complete, beacons can be socketed in it, each strengthening all your ships of one type in every region. Only one lighthouse can be built per island. -->
       <Text>El faro oriental se construye en varias fases. Una vez terminado, se le pueden colocar fanales, y cada uno refuerza todos tus barcos de un tipo en todas las regiones. Solo se puede construir un faro por isla.</Text>
@@ -6097,11 +6087,6 @@
       <Text>Laboratorio micológico: P. parasiticum</Text>
     </Text>
     <Text>
-      <GUID>1404005054</GUID>
-      <!-- Product | P. parasiticum | P. parasiticum -->
-      <Text>P. parasiticum</Text>
-    </Text>
-    <Text>
       <GUID>1404005055</GUID>
       <!-- FactoryBuilding7 | Infestation Cellar | Infestation Cellar -->
       <Text>Bodega de infección</Text>
@@ -6110,31 +6095,6 @@
       <GUID>1404005057</GUID>
       <!-- FactoryBuilding7 | Oudh Distillery | Oudh Distillery -->
       <Text>Destilería de oudh</Text>
-    </Text>
-    <Text>
-      <GUID>1404005058</GUID>
-      <!-- Product | Oudh | Oudh -->
-      <Text>Oudh</Text>
-    </Text>
-    <Text>
-      <GUID>1404005059</GUID>
-      <!-- Product | Oudh Perfume | Oudh Perfume -->
-      <Text>Perfume de oudh</Text>
-    </Text>
-    <Text>
-      <GUID>1404005063</GUID>
-      <!-- Text | An extremely valuable, intensely fragrant resin that the agarwood tree forms in response to a fungal infestation. | An extremely valuable, intensely fragrant resin that the agarwood tree forms in response to a fungal infestation. -->
-      <Text>Una resina extremadamente valiosa y de intenso aroma que el árbol de agar produce como reacción a una infección por hongos.</Text>
-    </Text>
-    <Text>
-      <GUID>1404005064</GUID>
-      <!-- Text | Known as "liquid gold", Oudh perfume is the most expensive and exquisite perfume in the world – and highly coveted by magnates. | Known as "liquid gold", Oudh perfume is the most expensive and exquisite perfume in the world – and highly coveted by magnates. -->
-      <Text>Conocido como "oro líquido", el perfume de oudh es el perfume más caro y exquisito del mundo, y los magnates lo codician.</Text>
-    </Text>
-    <Text>
-      <GUID>1404005065</GUID>
-      <!-- Text | Phaeoacremonium parasiticum – a special mould that triggers the formation of a unique resin in the agarwood tree. | Phaeoacremonium parasiticum – a special mould that triggers the formation of a unique resin in the agarwood tree. -->
-      <Text>Phaeoacremonium parasiticum: un moho especial que desencadena la formación de una resina única en el árbol de agar.</Text>
     </Text>
     <Text>
       <GUID>1404005066</GUID>
@@ -6202,19 +6162,9 @@
       <Text>Campo de anís</Text>
     </Text>
     <Text>
-      <GUID>1404005095</GUID>
-      <!-- Product | Moldy Bread | Mouldy Bread -->
-      <Text>Pan mohoso</Text>
-    </Text>
-    <Text>
       <GUID>1404005096</GUID>
       <!-- GuildhouseBuff | Immature Production | Immature Production -->
       <Text>Producción inmadura</Text>
-    </Text>
-    <Text>
-      <GUID>1404005097</GUID>
-      <!-- Text | Good for nothing but compost, at best. | Good for nothing but compost, at best. -->
-      <Text>Como mucho, sirve para compost.</Text>
     </Text>
     <Text>
       <GUID>1404005099</GUID>
@@ -6257,24 +6207,9 @@
       <Text>Herrería Oriental: Alambiques</Text>
     </Text>
     <Text>
-      <GUID>1404005115</GUID>
-      <!-- Product | alembics | Alembics -->
-      <Text>Alambiques</Text>
-    </Text>
-    <Text>
-      <GUID>1404005116</GUID>
-      <!-- Text | Alembics are oriental stills used for brewing all kinds of drinks and liquids. | Alembics are oriental stills used for brewing all kinds of drinks and liquids. -->
-      <Text>Los alambiques son calderas orientales que se usan para elaborar todo tipo de bebidas y líquidos.</Text>
-    </Text>
-    <Text>
       <GUID>1404005118</GUID>
       <!-- Text | Alembics are the standard of oriental brewing: all sorts of liquids and drinks can be brewed with them. Thanks to the copper they are made of, they spread the heat ideally and as evenly as possible. | Alembics are the standard of oriental brewing: all sorts of liquids and drinks can be brewed with them. Thanks to the copper they are made of, they spread the heat ideally and as evenly as possible. -->
       <Text>Los alambiques son el estándar de la destilería oriental: con ellos se pueden elaborar todo tipo de líquidos y bebidas. Gracias al cobre del que están hechos, reparten el calor de forma ideal y lo más uniforme posible.</Text>
-    </Text>
-    <Text>
-      <GUID>1404005120</GUID>
-      <!-- Product | arak | Arak -->
-      <Text>Arak</Text>
     </Text>
     <Text>
       <GUID>1404005121</GUID>
@@ -6282,24 +6217,9 @@
       <Text>Destilería de arak</Text>
     </Text>
     <Text>
-      <GUID>1404005123</GUID>
-      <!-- Text | A strongly alcoholic blend of grapes and aniseed. Warms the soul from within. | A strongly alcoholic blend of grapes and aniseed. Warms the soul from within. -->
-      <Text>Una mezcla de alta graduación de uva y anís. Calienta el alma desde dentro.</Text>
-    </Text>
-    <Text>
       <GUID>1404005124</GUID>
       <!-- Multifactory | Roastery: Coffee | Roastery: Coffee -->
       <Text>Tostadero: café</Text>
-    </Text>
-    <Text>
-      <GUID>1404005125</GUID>
-      <!-- Product | Roasted Coffee | Roasted Coffee Beans -->
-      <Text>Granos de café tostados</Text>
-    </Text>
-    <Text>
-      <GUID>1404005126</GUID>
-      <!-- Text | Simple roasted coffee. | Simple roasted coffee. -->
-      <Text>Café tostado, sin más.</Text>
     </Text>
     <Text>
       <GUID>1404005129</GUID>
@@ -6310,16 +6230,6 @@
       <GUID>1404005130</GUID>
       <!-- Multifactory | Oriental Workshop: Astrolabes | Oriental Workshop: Astrolabes -->
       <Text>Taller Oriental: Astrolabios</Text>
-    </Text>
-    <Text>
-      <GUID>1404005131</GUID>
-      <!-- Product | astrolabes | Astrolabes -->
-      <Text>Astrolabios</Text>
-    </Text>
-    <Text>
-      <GUID>1404005133</GUID>
-      <!-- Text | A precise oriental measuring instrument used to track the stars. | A precise oriental measuring instrument used to track the stars. -->
-      <Text>Un preciso instrumento de medición oriental que se usa para seguir las estrellas.</Text>
     </Text>
     <Text>
       <GUID>1404005135</GUID>
@@ -6830,16 +6740,6 @@
       <GUID>1404008143</GUID>
       <!-- Text | Increases the workforce of Nomads | Increases the workforce of Nomads -->
       <Text>Aumenta la mano de obra de los nómadas.</Text>
-    </Text>
-    <Text>
-      <GUID>1404009000</GUID>
-      <!-- Product | Rammed Earth | Rammed Earth -->
-      <Text>Tapial</Text>
-    </Text>
-    <Text>
-      <GUID>1404009001</GUID>
-      <!-- Text | Damp clay, packed layer upon layer between wooden boards and pounded hard. Walls of rammed earth stay cool through the desert noon and stand for centuries. | Damp clay, packed layer upon layer between wooden boards and pounded hard. Walls of rammed earth stay cool through the desert noon and stand for centuries. -->
-      <Text>Arcilla húmeda, apisonada capa a capa entre tablas de madera hasta endurecerse. Los muros de tapial se mantienen frescos bajo el sol del mediodía del desierto y resisten durante siglos.</Text>
     </Text>
     <Text>
       <GUID>1404009002</GUID>

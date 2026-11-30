@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404009000</GUID>
+      <!-- Product | Rammed Earth | Rammed Earth -->
+      <Text>Terra battuta</Text>
+    </Text>
+    <Text>
+      <GUID>1404009001</GUID>
+      <!-- Text | Damp clay, packed layer upon layer between wooden boards and pounded hard. Walls of rammed earth stay cool through the desert noon and stand for centuries. | Damp clay, packed layer upon layer between wooden boards and pounded hard. Walls of rammed earth stay cool through the desert noon and stand for centuries. -->
+      <Text>Argilla umida, pressata strato dopo strato tra assi di legno e battuta fino a indurirsi. I muri di terra battuta restano freschi sotto il sole di mezzogiorno del deserto e durano per secoli.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

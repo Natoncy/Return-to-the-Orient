@@ -41,6 +41,7 @@
     "import_storagelist_pearl_necklaces_natoncy",
     "import_storagelist_pomegranate_juice_natoncy",
     "import_storagelist_turbans_natoncy",
+    "import_storagelist_rammed_earth_natoncy",
     "import_storagelist_aniseed_intetsch",
     "import_storagelist_candied_dates_intetsch",
     "import_storagelist_chickpeas_intetsch",
@@ -51,7 +52,16 @@
     "import_storagelist_pistachios_intetsch",
     "import_storagelist_roasted_pistachios_intetsch",
     "import_storagelist_roasted_chickpeas_intetsch",
-    "import_storagelist_spiced_tea_intetsch"
+    "import_storagelist_spiced_tea_intetsch",
+    "import_storagelist_alembics_intetsch",
+    "import_storagelist_arak_intetsch",
+    "import_storagelist_astrolabes_intetsch",
+    "import_storagelist_elmore_mixture_intetsch",
+    "import_storagelist_moldy_bread_intetsch",
+    "import_storagelist_mushrooms_intetsch",
+    "import_storagelist_oud_intetsch",
+    "import_storagelist_oud_perfume_intetsch",
+    "import_storagelist_roasted_coffee_intetsch"
   ],
   "CreatorName": "Natoncy"
 }

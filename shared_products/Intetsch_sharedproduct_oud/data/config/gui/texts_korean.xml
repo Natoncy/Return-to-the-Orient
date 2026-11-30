@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404005058</GUID>
+      <!-- Product | Oudh | Oudh -->
+      <Text>우드</Text>
+    </Text>
+    <Text>
+      <GUID>1404005063</GUID>
+      <!-- Text | An extremely valuable, intensely fragrant resin that the agarwood tree forms in response to a fungal infestation. | An extremely valuable, intensely fragrant resin that the agarwood tree forms in response to a fungal infestation. -->
+      <Text>침향나무가 곰팡이 감염에 반응하여 만들어 내는, 매우 귀하고 향이 진한 수지입니다.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

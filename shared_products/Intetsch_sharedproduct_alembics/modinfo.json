@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "Intetsch_sharedproduct_alembics",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_alembics (Intetsch)",
+    "Chinese": "sharedproduct_alembics (Intetsch)",
+    "French": "sharedproduct_alembics (Intetsch)",
+    "German": " sharedproduct_alembics (Intetsch)",
+    "Italian": "sharedproduct_alembics (Intetsch)",
+    "Japanese": "sharedproduct_alembics (Intetsch)",
+    "Korean": "sharedproduct_alembics (Intetsch)",
+    "Polish": "sharedproduct_alembics (Intetsch)",
+    "Russian": "sharedproduct_alembics (Intetsch)",
+    "Spanish": "sharedproduct_alembics (Intetsch)",
+    "Taiwanese": "sharedproduct_alembics (Intetsch)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: Alembics",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: Alembiks",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Intetsch"
+}

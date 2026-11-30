@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "Intetsch_sharedproduct_moldy_bread",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_moldy_bread (Intetsch)",
+    "Chinese": "sharedproduct_moldy_bread (Intetsch)",
+    "French": "sharedproduct_moldy_bread (Intetsch)",
+    "German": " sharedproduct_moldy_bread (Intetsch)",
+    "Italian": "sharedproduct_moldy_bread (Intetsch)",
+    "Japanese": "sharedproduct_moldy_bread (Intetsch)",
+    "Korean": "sharedproduct_moldy_bread (Intetsch)",
+    "Polish": "sharedproduct_moldy_bread (Intetsch)",
+    "Russian": "sharedproduct_moldy_bread (Intetsch)",
+    "Spanish": "sharedproduct_moldy_bread (Intetsch)",
+    "Taiwanese": "sharedproduct_moldy_bread (Intetsch)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: Mouldy Bread",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: Verschimmeltes Brot",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Intetsch"
+}

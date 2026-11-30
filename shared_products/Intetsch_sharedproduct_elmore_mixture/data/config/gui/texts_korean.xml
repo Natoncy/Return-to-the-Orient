@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404000879</GUID>
+      <!-- Product | Elmore Mixture | Flotation Concentrate -->
+      <Text>부양 농축액</Text>
+    </Text>
+    <Text>
+      <GUID>1404004884</GUID>
+      <!-- Text | Crushed ore, floated in oil and skimmed off for the smelter. | Crushed ore, floated in oil and skimmed off for the smelter. -->
+      <Text>잘게 부순 광석을 기름에 띄워 걷어 낸 것으로, 제련소로 보내집니다.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

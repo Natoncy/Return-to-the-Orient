@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "Intetsch_sharedproduct_astrolabes",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_astrolabes (Intetsch)",
+    "Chinese": "sharedproduct_astrolabes (Intetsch)",
+    "French": "sharedproduct_astrolabes (Intetsch)",
+    "German": " sharedproduct_astrolabes (Intetsch)",
+    "Italian": "sharedproduct_astrolabes (Intetsch)",
+    "Japanese": "sharedproduct_astrolabes (Intetsch)",
+    "Korean": "sharedproduct_astrolabes (Intetsch)",
+    "Polish": "sharedproduct_astrolabes (Intetsch)",
+    "Russian": "sharedproduct_astrolabes (Intetsch)",
+    "Spanish": "sharedproduct_astrolabes (Intetsch)",
+    "Taiwanese": "sharedproduct_astrolabes (Intetsch)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: Astrolabes",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: Astrolabien",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Intetsch"
+}

@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "natoncy_sharedproduct_rammed_earth",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_rammed_earth (Natoncy)",
+    "Chinese": "sharedproduct_rammed_earth (Natoncy)",
+    "French": "sharedproduct_rammed_earth (Natoncy)",
+    "German": " sharedproduct_rammed_earth (Natoncy)",
+    "Italian": "sharedproduct_rammed_earth (Natoncy)",
+    "Japanese": "sharedproduct_rammed_earth (Natoncy)",
+    "Korean": "sharedproduct_rammed_earth (Natoncy)",
+    "Polish": "sharedproduct_rammed_earth (Natoncy)",
+    "Russian": "sharedproduct_rammed_earth (Natoncy)",
+    "Spanish": "sharedproduct_rammed_earth (Natoncy)",
+    "Taiwanese": "sharedproduct_rammed_earth (Natoncy)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: Rammed Earth",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: Stampflehm",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Natoncy"
+}

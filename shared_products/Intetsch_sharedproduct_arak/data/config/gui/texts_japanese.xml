@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404005120</GUID>
+      <!-- Product | arak | Arak -->
+      <Text>アラック</Text>
+    </Text>
+    <Text>
+      <GUID>1404005123</GUID>
+      <!-- Text | A strongly alcoholic blend of grapes and aniseed. Warms the soul from within. | A strongly alcoholic blend of grapes and aniseed. Warms the soul from within. -->
+      <Text>ブドウとアニスから造る強いお酒。魂を内側から温めます。</Text>
+    </Text>
+  </ModOp>
+</ModOps>

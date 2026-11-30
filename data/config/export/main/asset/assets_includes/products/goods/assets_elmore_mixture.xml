@@ -1,59 +1,10 @@
 <ModOps>
 
-    <ModOp Type="addNextSibling" GUID="114340">
-        <Asset>
-            <Template>Product</Template>
-            <Values>
-                <Standard>
-                    <GUID>1404000879</GUID>
-                    <Name>Elmore Mixture</Name>
-                    <IconFilename>data/graphics/icons/products/icon_mix.png</IconFilename>
-                    <InfoDescription>1404004884</InfoDescription>
-                </Standard>
-                <Locked />
-                <Product>
-                    <StorageLevel>Building</StorageLevel>
-                    <ProductCategory>11702</ProductCategory>
-                    <BasePrice>100</BasePrice>
-                    <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Mod3</AssociatedRegion>
-                    <ProductionRegions>
-                        <Item>
-                            <RegionType>Mod3</RegionType>
-                        </Item>
-                    </ProductionRegions>
-                </Product>
-                <ExpeditionAttribute/>
-            </Values>
-        </Asset>
-    </ModOp>
-
-    <!-- StandardProductStorageList -->
+    <!-- StandardProductStorageList: the good itself comes from shared submod Intetsch_sharedproduct_elmore_mixture -->
     <ModOp Type="add" GUID="120055" Path="Values/ProductStorageList/ProductList">
         <Item>
             <Product>1404000879</Product>
         </Item>
     </ModOp>
 
-    <ModOp Type="addNextSibling" GUID="118750">
-        <Asset>
-            <Template>Text</Template>
-            <Values>
-                <Standard>
-                    <GUID>1404004884</GUID>
-                    <Name>flotation concentrate fluff text</Name>
-                </Standard>
-                <Text>
-                    <LocaText>
-                        <English>
-                            <Text>Crushed ore, floated in oil and skimmed off for the smelter.</Text>
-                        </English>
-                    </LocaText>
-                </Text>
-            </Values>
-        </Asset>
-    </ModOp>
-
-
 </ModOps>
-

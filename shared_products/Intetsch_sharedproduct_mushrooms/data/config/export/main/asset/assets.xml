@@ -1,0 +1,106 @@
+<ModOps>
+  <Group>
+    <!-- # Product: P. parasiticum -->
+    <ModOp Type="addNextSibling" GUID="114340">
+      <Asset>
+        <Template>Product</Template>
+        <Values>
+          <Standard>
+            <GUID>1404005054</GUID>
+            <Name>P. parasiticum</Name>
+            <IconFilename>data\modgraphics\ui\icon_mushrooms.png</IconFilename>
+            <InfoDescription>1404005065</InfoDescription>
+          </Standard>
+          <Locked />
+          <Product>
+            <StorageLevel>Building</StorageLevel>
+            <ProductCategory>11702</ProductCategory>
+            <BasePrice>100</BasePrice>
+            <CivLevel>1</CivLevel>
+            <AssociatedRegion>Meta</AssociatedRegion>
+            <ProductionRegions />
+          </Product>
+          <ExpeditionAttribute />
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <!-- # Expeditions: NONE -->
+
+    <!-- # Storage List: NONE. Not in the regular warehouse (120055) on its own;
+         mods that use this good add it themselves (Return to the Orient does). -->
+
+    <!-- # Docklands: NONE -->
+
+    <!-- # Fake MainFactory -->
+    <ModOp Type="addNextSibling" GUID="1010295" Condition="!//FactoryBase[FactoryOutputs/Item/Product='1404005054']/IsMainFactory[text()='1']">
+      <Asset>
+        <Template>FactoryBuilding7</Template>
+        <Values>
+          <Standard>
+            <GUID>1404009905</GUID>
+            <Name>IsMainfactory_Fake: P. parasiticum</Name>
+            <IconFilename>data\modgraphics\ui\icon_mushrooms.png</IconFilename>
+          </Standard>
+          <Building>
+            <AssociatedRegions>Moderate</AssociatedRegions>
+            <SecondPartyRelevant>0</SecondPartyRelevant>
+          </Building>
+          <Blocking />
+          <Object>
+            <Variations>
+              <Item>
+                <Filename>data\graphics\buildings\public\logistic_01\logistic_01.cfg</Filename>
+              </Item>
+            </Variations>
+          </Object>
+          <Locked />
+          <FactoryBase>
+            <FactoryOutputs>
+              <Item>
+                <Product>1404005054</Product>
+                <Amount>1</Amount>
+                <StorageAmount>4</StorageAmount>
+              </Item>
+            </FactoryOutputs>
+            <CycleTime>60</CycleTime>
+            <IsMainFactory>1</IsMainFactory>
+          </FactoryBase>
+          <Maintenance>
+            <Maintenances>
+              <Item>
+                <Product>1010017</Product>
+                <Amount>40</Amount>
+                <InactiveAmount>20</InactiveAmount>
+              </Item>
+              <Item>
+                <Product>1010052</Product>
+                <Amount>30</Amount>
+              </Item>
+            </Maintenances>
+          </Maintenance>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="118750">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>1404005065</GUID>
+            <Name>P. Parasiticum Fluff</Name>
+          </Standard>
+          <Text>
+            <LocaText>
+              <English>
+                <Text>Phaeoacremonium parasiticum – a special mould that triggers the formation of a unique resin in the agarwood tree.</Text>
+              </English>
+            </LocaText>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
+</ModOps>

@@ -1,40 +1,10 @@
 <ModOps>
 
-    <ModOp Type="addNextSibling" GUID="114340" >
-        <Asset>
-            <Template>Product</Template>
-            <Values>
-                <Standard>
-                    <GUID>1404005125</GUID>
-                    <Name>Roasted Coffee</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/icon_roasted_coffee.png</IconFilename>
-                    <InfoDescription>1404005126</InfoDescription>
-                </Standard>
-                <Locked />
-                <Product>
-                    <StorageLevel>Building</StorageLevel>
-                    <ProductCategory>11702</ProductCategory>
-                    <BasePrice>100</BasePrice>
-                    <CivLevel>1</CivLevel>
-                    <AssociatedRegion>Mod3</AssociatedRegion>
-                    <ProductionRegions>
-                        <Item>
-                            <RegionType>Mod3</RegionType>
-                        </Item>
-                    </ProductionRegions>
-                </Product>
-                <ExpeditionAttribute/>
-            </Values>
-        </Asset>
-    </ModOp>
-
-    <!-- StandardProductStorageList -->
+    <!-- StandardProductStorageList: the good itself comes from shared submod Intetsch_sharedproduct_roasted_coffee -->
     <ModOp Type="add" GUID="120055" Path="Values/ProductStorageList/ProductList">
         <Item>
             <Product>1404005125</Product>
         </Item>
     </ModOp>
 
-
 </ModOps>
-

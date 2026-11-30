@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "Intetsch_sharedproduct_roasted_coffee",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_roasted_coffee (Intetsch)",
+    "Chinese": "sharedproduct_roasted_coffee (Intetsch)",
+    "French": "sharedproduct_roasted_coffee (Intetsch)",
+    "German": " sharedproduct_roasted_coffee (Intetsch)",
+    "Italian": "sharedproduct_roasted_coffee (Intetsch)",
+    "Japanese": "sharedproduct_roasted_coffee (Intetsch)",
+    "Korean": "sharedproduct_roasted_coffee (Intetsch)",
+    "Polish": "sharedproduct_roasted_coffee (Intetsch)",
+    "Russian": "sharedproduct_roasted_coffee (Intetsch)",
+    "Spanish": "sharedproduct_roasted_coffee (Intetsch)",
+    "Taiwanese": "sharedproduct_roasted_coffee (Intetsch)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: Roasted Coffee Beans",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: Geröstete Kaffeebohnen",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Intetsch"
+}

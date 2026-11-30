@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "Intetsch_sharedproduct_mushrooms",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_mushrooms (Intetsch)",
+    "Chinese": "sharedproduct_mushrooms (Intetsch)",
+    "French": "sharedproduct_mushrooms (Intetsch)",
+    "German": " sharedproduct_mushrooms (Intetsch)",
+    "Italian": "sharedproduct_mushrooms (Intetsch)",
+    "Japanese": "sharedproduct_mushrooms (Intetsch)",
+    "Korean": "sharedproduct_mushrooms (Intetsch)",
+    "Polish": "sharedproduct_mushrooms (Intetsch)",
+    "Russian": "sharedproduct_mushrooms (Intetsch)",
+    "Spanish": "sharedproduct_mushrooms (Intetsch)",
+    "Taiwanese": "sharedproduct_mushrooms (Intetsch)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: P. parasiticum",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: P. parasiticum",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Intetsch"
+}

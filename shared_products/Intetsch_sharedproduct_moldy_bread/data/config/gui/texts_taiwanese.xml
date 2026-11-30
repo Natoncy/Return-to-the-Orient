@@ -1,0 +1,14 @@
+﻿<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1404005095</GUID>
+      <!-- Product | Moldy Bread | Mouldy Bread -->
+      <Text>發霉的麵包</Text>
+    </Text>
+    <Text>
+      <GUID>1404005097</GUID>
+      <!-- Text | Good for nothing but compost, at best. | Good for nothing but compost, at best. -->
+      <Text>頂多只能拿去堆肥。</Text>
+    </Text>
+  </ModOp>
+</ModOps>

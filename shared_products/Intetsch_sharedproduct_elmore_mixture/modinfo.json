@@ -1,0 +1,44 @@
+{
+  "Version": "1.0",
+  "ModID": "Intetsch_sharedproduct_elmore_mixture",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "sharedproduct_elmore_mixture (Intetsch)",
+    "Chinese": "sharedproduct_elmore_mixture (Intetsch)",
+    "French": "sharedproduct_elmore_mixture (Intetsch)",
+    "German": " sharedproduct_elmore_mixture (Intetsch)",
+    "Italian": "sharedproduct_elmore_mixture (Intetsch)",
+    "Japanese": "sharedproduct_elmore_mixture (Intetsch)",
+    "Korean": "sharedproduct_elmore_mixture (Intetsch)",
+    "Polish": "sharedproduct_elmore_mixture (Intetsch)",
+    "Russian": "sharedproduct_elmore_mixture (Intetsch)",
+    "Spanish": "sharedproduct_elmore_mixture (Intetsch)",
+    "Taiwanese": "sharedproduct_elmore_mixture (Intetsch)"
+  },
+  "Description": {
+    "English": "# Extra Goods \n\n Extra Goods implemented by me for use in some of my mods. \n\n - New product: Flotation Concentrate",
+    "Chinese": null,
+    "French": null,
+    "German": "# Extra Goods \n\n Zusätzliche Waren, die von mir für einige meiner Mods implementiert wurden. \n\n - Neues Produkt: Flotationskonzentrat",
+    "Italian": null,
+    "Japanese": null,
+    "Korean": null,
+    "Polish": null,
+    "Russian": null,
+    "Spanish": null,
+    "Taiwanese": null
+  },
+  "CreatorName": "Intetsch"
+}
