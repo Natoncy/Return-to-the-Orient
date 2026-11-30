@@ -31,9 +31,9 @@
     </ModOp>
 
     <!-- River irrigation: Enbesa's irrigation chain 117782 pattern, canal + the River Noria 1404004103 on river slots.
-         Listed in the Orient menus (Nomad tier, materials) after the Noria chain and unlocked with it by the irrigation
-         pool 1404000771. The AI only knows buildings it reaches through the construction menus, so this entry is also
-         what lets the AIs irrigate. See assets_river_orient_02_river_noria.xml. -->
+         AI only: listed in the Orient menus (Nomad tier, materials) because the AI only knows buildings it reaches
+         through the construction menus, but kept locked (in no pool), so players never see it. The Noria 1404004103
+         itself is in the irrigation pool 1404000771 for the AI. See assets_river_orient_02_river_noria.xml. -->
     <ModOp Type="addNextSibling" GUID="1404000214">
         <Asset>
             <Template>ProductionChain</Template>

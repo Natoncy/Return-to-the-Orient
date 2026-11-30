@@ -80,4 +80,64 @@
         </Asset>
     </ModOp>
 
+    <!-- AI base unlocks, like vanilla Enbesa 114331 (ConditionAlwaysTrue): AIs never unlock the Orient session
+         1404000000, so 1.0 above never fires for them and the Bazaar stayed locked (AIs built no market).
+         Buildings only, no town hall items, so the human's Old World traders stay unchanged. -->
+    <ModOp Type="addNextSibling" GUID="1404000792">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004106</GUID>
+                    <Name>Intermediate Orient 1.0 - AI base</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionAlwaysTrue</Template>
+                        <Values>
+                            <Condition/>
+                            <ConditionAlwaysTrue/>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action/>
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>1404000845</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404000846</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404000016</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404001110</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404000147</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue/>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup/>
+            </Values>
+        </Asset>
+    </ModOp>
+
 </ModOps>

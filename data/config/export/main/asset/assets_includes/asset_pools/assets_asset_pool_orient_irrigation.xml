@@ -14,13 +14,10 @@
 							<Asset>1404000212</Asset>
 						</Item>
 						<Item>
-							<Asset>1404004103</Asset> <!-- River Noria: irrigation source on river slots (players and AI) -->
+							<Asset>1404004103</Asset> <!-- River Noria: the AI's irrigation source on river slots (its chain 1404004104 stays locked, so players never see it) -->
 						</Item>
 						<Item>
 							<Asset>1404000214</Asset>
-							</Item>
-							<Item>
-								<Asset>1404004104</Asset> <!-- River Irrigation chain (canal + River Noria) -->
 						</Item>
 						<Item>
 							<Asset>1404000920</Asset> <!-- This affects harbors, but can be here -->

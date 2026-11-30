@@ -6,7 +6,8 @@
          every AI settle attempt failed in that irrigation plan (diagnostic DLL, 2026-11-25/29).
          The AI only knows buildings it reaches through the construction menus: the chain 1404004104 is listed there, and
          the Noria has SecondPartyRelevant 0, so this is the only irrigation source the AI sees.
-         Players build it from the same chain (unlocked with the irrigation pool 1404000771) by placing it on a river slot.
+         AI only: the chain stays locked (in no pool), so players never see it; the Noria itself is unlocked by the
+         irrigation pool 1404000771 so the AI may build it.
          Footprint and canal connector stay exactly the pump's (5x4, connector 0/1): the AI's canal goal is a fixed point
          of the river slot, so a Noria moved inland left its canal unconnected and froze the game (2026-11-29). Work area:
          1404004105 below (the pump's station on the far bank in Orient dress); the channel bridge to it is the pump's,

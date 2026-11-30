@@ -41,7 +41,7 @@
                         <Item>
                             <Product>1404004247</Product>
                             <SupplyWeight>3</SupplyWeight>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <RequiredBuildings>
                                 <Item>
                                     <RequiredBuilding>1404004212</RequiredBuilding>
@@ -111,7 +111,7 @@
                             <MoneyValue>12</MoneyValue>
                             <FullWeightPopulationCount>1000</FullWeightPopulationCount>
                             <NoWeightPopulationCount>599</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <RequiredBuildings>
                                 <Item>
                                     <RequiredBuilding>1404004212</RequiredBuilding>
@@ -146,7 +146,7 @@
                             <MoneyValue>12</MoneyValue>
                             <FullWeightPopulationCount>2250</FullWeightPopulationCount>
                             <NoWeightPopulationCount>1499</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <RequiredBuildings>
                                 <Item>
                                     <RequiredBuilding>1404004212</RequiredBuilding>
@@ -273,7 +273,7 @@
                             <MoneyValue>3</MoneyValue>
                             <FullWeightPopulationCount>4500</FullWeightPopulationCount>
                             <NoWeightPopulationCount>3249</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <RequiredBuildings>
                                 <Item>
                                     <RequiredBuilding>1404004212</RequiredBuilding>
@@ -289,7 +289,7 @@
                             <ResearchValue>4</ResearchValue>
                             <FullWeightPopulationCount>600</FullWeightPopulationCount>
                             <NoWeightPopulationCount>299</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>15000003</Population>
                                 <MinPopulationAmount>1000</MinPopulationAmount>
@@ -302,7 +302,7 @@
                             <ResearchValue>4</ResearchValue>
                             <FullWeightPopulationCount>600</FullWeightPopulationCount>
                             <NoWeightPopulationCount>299</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <!-- no AdditionalGlobalUnlockRequirement: it only takes a population level, not skyscrapers.
                                  Like vanilla's own High Life needs, the stall's unlock (trigger 1404001260) gates it -->
                         </Item>
@@ -313,7 +313,7 @@
                             <ResearchValue>4</ResearchValue>
                             <FullWeightPopulationCount>1500</FullWeightPopulationCount>
                             <NoWeightPopulationCount>999</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>5403</Population>
                                 <MinPopulationAmount>1800</MinPopulationAmount>
@@ -326,7 +326,7 @@
                             <ResearchValue>4</ResearchValue>
                             <FullWeightPopulationCount>1500</FullWeightPopulationCount>
                             <NoWeightPopulationCount>999</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>15000004</Population>
                                 <MinPopulationAmount>3000</MinPopulationAmount>
@@ -339,7 +339,7 @@
                             <ResearchValue>4</ResearchValue>
                             <FullWeightPopulationCount>3250</FullWeightPopulationCount>
                             <NoWeightPopulationCount>2249</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <!-- no AdditionalGlobalUnlockRequirement, see Biscuits: gated by the stall's unlock
                                  (triggers 1404001263 / 1404004024) -->
                         </Item>
@@ -350,7 +350,7 @@
                             <ResearchValue>4</ResearchValue>
                             <FullWeightPopulationCount>3250</FullWeightPopulationCount>
                             <NoWeightPopulationCount>2249</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>5403</Population>
                                 <MinPopulationAmount>4000</MinPopulationAmount>
@@ -363,7 +363,7 @@
                             <ResearchValue>8</ResearchValue>
                             <FullWeightPopulationCount>6000</FullWeightPopulationCount>
                             <NoWeightPopulationCount>4499</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>15000004</Population>
                                 <MinPopulationAmount>5000</MinPopulationAmount>
@@ -376,7 +376,7 @@
                             <ResearchValue>8</ResearchValue>
                             <FullWeightPopulationCount>6000</FullWeightPopulationCount>
                             <NoWeightPopulationCount>4499</NoWeightPopulationCount>
-                            <IsConsideredByAI>1</IsConsideredByAI>
+                            <IsConsideredByAI>0</IsConsideredByAI>
                             <AdditionalGlobalUnlockRequirement>
                                 <Population>5403</Population>
                                 <MinPopulationAmount>6000</MinPopulationAmount>

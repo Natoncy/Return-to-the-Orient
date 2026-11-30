@@ -178,12 +178,7 @@
         </Asset>
     </ModOp>
 
-    <!-- GlobalBalancing -->
-    <ModOp Type="add" GUID="2001270" Path="Values/GlobalConfig/GUIDRegionReplacements/Item[6]/GUIDGroup">
-        <Mod3>
-            <AssetGUID>1404000147</AssetGUID>
-        </Mod3>
-    </ModOp>
+    <!-- GlobalBalancing: the Mod3 marketplace replacement (GUIDRegionReplacements Item[6]) is set in assets_region.xml -->
 
     <!-- all public services -->
     <ModOp Type="add" GUID="191501" Path="Values/ItemEffectTargetPool/EffectTargetGUIDs">

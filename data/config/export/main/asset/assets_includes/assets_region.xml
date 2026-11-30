@@ -1031,11 +1031,11 @@
             </GUIDGroup>
         </Item>
         <Item></Item>
-        <!-- result: 28 -->
+        <!-- result: 28 (marketplace group: the AI builds this as its market; was Enbesa's Bazaar 114518) -->
         <Item>
             <GUIDGroup>
                 <Mod3>
-                    <AssetGUID>114518</AssetGUID>
+                    <AssetGUID>1404000147</AssetGUID>
                 </Mod3>
             </GUIDGroup>
         </Item>
