@@ -63,3 +63,4 @@
 #*.RTF   diff=astextplain
 
 *.xml linguist-detectable=true
+*.lua linguist-detectable=true
