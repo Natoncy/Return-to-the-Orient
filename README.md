@@ -35,18 +35,21 @@ Your task is to establish a settlement in this deserted land, build a thriving c
 
 ## Requirements & Compatibility
 
-Required DLCs: Land of Lions
+Required DLCs: Land of Lions, New World Rising
 
-Optional DLCs: High Life, Tourist Season, Bright Harvest, Empire of the Skies and New World Rising
+Optional mods with exclusive new content: New Horizons
+
+Optional DLCs with new content: High Life, Tourist Season, Bright Harvest, and Empire of the Skies
+
+Optional mods: Noblesse Oblige (Ricky & Taludas)
 
 The mod is compatible with new and existing saves, regular and creative modes. Campaign and multiplayer were not tested but should work.
 
 No other mods are required but could be useful for the production of shared wares.
 Other mods should be compatible, this includes mods that add new regions (New Horizons) and new sessions (Kingsgrove, Mayabeque etc.).
-Recommended optional mods: Noblesse Oblige (Ricky & Taludas) and New Horizons. With New Horizons, you also get some new and exclusive content.
 
 The mod content starts with a quest to complete an expedition by Madame Kahina.
-To unlock the quest and expedition you need to have 3000 Investors, 1800 Obreras and 1000 Elders.
+To unlock the quest and expedition you need to have **3000 Investors**, **1800 Obreras** and **1000 Elders**.
 
 ## Credits
 
@@ -193,3 +196,7 @@ To unlock the quest and expedition you need to have 3000 Investors, 1800 Obreras
 - Traditional Chinese: TBD
 
 (all languages are still available, but translated with AI)
+
+See the [translation channel](https://discord.gg/4W8xtSsHxR) if you want to help with localisation.
+
+
