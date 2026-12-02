@@ -51,6 +51,15 @@ Other mods should be compatible, this includes mods that add new regions (New Ho
 The mod content starts with a quest to complete an expedition by Madame Kahina.
 To unlock the quest and expedition you need to have **3000 Investors**, **1800 Obreras** and **1000 Elders**.
 
+## Troubleshooting
+
+If you are experiencing shadow flickering after installing this mod, you probably have a lot of other mods installed.
+See this [flicker fix](https://mod.io/g/anno-1800/r/dll-flicker-fix) made by Natoncy for a solution, or, if you want an explanation, look [here](https://mod.io/g/anno-1800/r/flickering-problem)
+
+If you have participated in the beta, and new features are missing after an update, we have this [beta compatibility mod](insert link once released) 
+
+If you have any other issues, feel free to report them in this repo, start a discussion on mod.io or contact us in the modding Discord server.
+
 ## Credits
 
 ### Development
