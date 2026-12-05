@@ -99,6 +99,13 @@
 		</Item>
 	</ModOp>
 
+	<!-- Build menu: listed in the company's menu category 1404003204, after the silver ore dock (see there) -->
+	<ModOp Type="addNextSibling" GUID="1404003204" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1404003212']">
+		<Item>
+			<Building>1404003909</Building>
+		</Item>
+	</ModOp>
+
 	<ModOp Type="add" GUID="193897,193480,368" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
 		<Item>
 			<GUID>1404003909</GUID>

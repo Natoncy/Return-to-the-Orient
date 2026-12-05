@@ -102,6 +102,14 @@
 		</Item>
 	</ModOp>
 
+	<!-- Build menu: the company's modules are only offered through its menu category 1404003204 (ConstructionOptions alone
+	     shows nothing), so the dock is listed there, after the honey dock. Without this entry it is unlocked but invisible. -->
+	<ModOp Type="addNextSibling" GUID="1404003204" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1404003203']">
+		<Item>
+			<Building>1404003212</Building>
+		</Item>
+	</ModOp>
+
 	<!-- Buff targets, like the other Orient import docks -->
 	<ModOp Type="add" GUID="193897,193480" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
 		<Item>
