@@ -1,0 +1,41 @@
+<ModOps>
+
+    <!--
+        World map camera limits (WorldMapConfig 500475), widened for sessions in the east.
+
+        Camera coordinates are the same as the dummy positions in world_map_01.fc:
+            CenterX / StartX = fc x   (lower = further east)
+            CenterY / StartY = fc z   (lower = further north)
+        The camera may pan up to CloseMaxPanDistance (zoomed in) or FarMaxPanDistance
+        (zoomed out) away from CenterX/CenterY.
+
+        Session positions (fc x / z):
+            Old World 180023        -0.8  -0.3      New World 180025      16.1  10.5
+            Arctic 180045           14.2 -17.1      Enbesa 112132         -8.2  14.5
+            New Horizon 133700000  ~-20.4 -1.4      Return to the Orient -17.8  12.2
+            Paradise in Chains     -22.1   5.4      Roof of the World    -14.7 -14.5
+
+        Limits when zoomed in (the zoomed-out limits are 2 tighter on every side):
+            vanilla      center  6.3 2.2  pan 14/7.5 -> east  -7.7  west 20.3  north -11.8  south 16.2
+            New Horizon  center  4.3 0.2  pan 20/20  -> east -15.7  west 24.3  north -19.8  south 20.2
+            this mod     center -5.5 -1.5  pan 17.5/15.5 -> east -23.0  west 12.0  north -19.0  south 16.0
+        The center and the pan distance set all four edges together: to move only one edge,
+        shift the center by half the change and shrink the pan distance by the other half.
+
+        The start position (StartX/StartY, between the Old and the New World) is untouched.
+        Loads after New Horizon so these values win over its copy.
+    -->
+    <ModOp Type="replace" GUID="500475" Path="Values/WorldMapConfig/Camera/CenterX">
+        <CenterX>-5.5</CenterX>
+    </ModOp>
+    <ModOp Type="replace" GUID="500475" Path="Values/WorldMapConfig/Camera/CenterY">
+        <CenterY>-1.5</CenterY>
+    </ModOp>
+    <ModOp Type="replace" GUID="500475" Path="Values/WorldMapConfig/Camera/CloseMaxPanDistance">
+        <CloseMaxPanDistance>17.5</CloseMaxPanDistance>
+    </ModOp>
+    <ModOp Type="replace" GUID="500475" Path="Values/WorldMapConfig/Camera/FarMaxPanDistance">
+        <FarMaxPanDistance>15.5</FarMaxPanDistance>
+    </ModOp>
+
+</ModOps>

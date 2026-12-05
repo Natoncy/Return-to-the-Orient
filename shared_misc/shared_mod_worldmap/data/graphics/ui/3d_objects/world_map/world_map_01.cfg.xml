@@ -1,0 +1,5 @@
+<ModOps>
+    <!-- World map terrain (models) of the session mods: one file per session mod, world_map_01.cfg.[name].include.xml in this folder. Change those files, not this list. The list is written again by `python _dev/build.py` of Paradise in Chains from the files it finds here; a line added by hand for a new file works as well. -->
+    <Include File="world_map_01.cfg.kingsgrove.include.xml" />
+    <Include File="world_map_01.cfg.manuhiva.include.xml" />
+</ModOps>

@@ -1,0 +1,38 @@
+{
+  "Version": "1.0.0",
+  "ModID": "natoncy_shared_mod_worldmap",
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "English": "World Map (Natoncy)",
+    "Chinese": "World Map (Natoncy)",
+    "French": "World Map (Natoncy)",
+    "German": "World Map (Natoncy)",
+    "Italian": "World Map (Natoncy)",
+    "Japanese": "World Map (Natoncy)",
+    "Korean": "World Map (Natoncy)",
+    "Polish": "World Map (Natoncy)",
+    "Russian": "World Map (Natoncy)",
+    "Spanish": "World Map (Natoncy)",
+    "Taiwanese": "World Map (Natoncy)"
+  },
+  "Description": {
+    "English": "For modders: every change to the world map that the session mods share. Camera limits moved further east (and a little less north) so sessions east of the Old World stay reachable, and the terrain added for the sessions (North America, the Manuhiva archipelago). The markers and the ship routes to and from them are part of the session mods.",
+    "German": "Für Modder: alle Änderungen an der Weltkarte, die sich die Session-Mods teilen. Kameragrenzen weiter nach Osten (und etwas weniger nach Norden) verschoben, damit Sessions östlich der Alten Welt erreichbar bleiben, und das für die Sessions ergänzte Terrain (Nordamerika, der Manuhiva-Archipel). Die Markierungen und die Schiffsrouten von und zu ihnen gehören zu den Session-Mods."
+  },
+  "LoadAfterIds": [
+    "new_horizons_session"
+  ],
+  "CreatorName": "Natoncy"
+}

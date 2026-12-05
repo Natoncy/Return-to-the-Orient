@@ -80,6 +80,7 @@ P2=(
  "shared_misc/shared_ObjectDummies_serp"
  "shared_products/shared_agarwood_fridhmyr"
  "shared_misc/shared_decals_industry_jakob"
+ "shared_misc/shared_worldmap_camera"
  "shared_products/shared_goods_sulfuric_acid"
  "shared_products/shared_incense"
  "shared_products/shared_jakob_tools"
