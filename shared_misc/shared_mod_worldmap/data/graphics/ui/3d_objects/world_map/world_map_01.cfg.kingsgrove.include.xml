@@ -1,11 +1,7 @@
 <ModOps>
-
-    <!--
-        Eagle's Reach: the North America terrain of the world map (three models with their own textures in maps/) and
-        a second South America model; rdm/world_south_america.rdm replaces the vanilla model of the same name.
-        Kept by hand. Included by world_map_01.cfg.xml, which lists every world_map_01.cfg.[name].include.xml of this folder.
-    -->
-
+    <!-- The North America terrain used by Kingsgrove by Taludas-->
+    <!-- Kingsgrove adds the same four models itself. This mod loads after it (LoadAfterIds) and takes them out first, so each is drawn once. The rdm files here are Kingsgrove's with two fixes: real bounding boxes (Kingsgrove's are a placeholder of about 2 around the origin) and, in world_north_america and _02, 36 triangles made degenerate that stretched from 20 stray vertices 65 units east under the Old World. -->
+    <ModOp Type="remove" AllowNoMatch="1" Path="/Config/Models/Config[FileName='data\graphics\ui\3d_objects\world_map\rdm\world_north_america.rdm' or FileName='data\graphics\ui\3d_objects\world_map\rdm\world_north_america02.rdm' or FileName='data\graphics\ui\3d_objects\world_map\rdm\world_north_america03.rdm' or FileName='data\graphics\ui\3d_objects\world_map\rdm\world_south_america_02.rdm']" />
     <ModOp Type="add" Path="Config/Models">
         <Config>
             <ConfigType>MODEL</ConfigType>
