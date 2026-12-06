@@ -62,7 +62,13 @@
                                                 <Asset>1404000202</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>1404005007</Asset>
+                                                <Asset>1404000925</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404000927</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404000976</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>1404004851</Asset>
@@ -183,15 +189,6 @@
                                                 <Asset>1404000875</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>1404005010</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1404005011</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1404005008</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>1404005078</Asset>
                                             </Item>
                                             <Item>
@@ -277,6 +274,81 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>1404004870</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue/>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup/>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Fertilizer module (1404005007, clone of 25242) is Seeds of Change content: unlocked only with that DLC, like vanilla 12392 -->
+    <ModOp Type="addNextSibling" GUID="10138">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404001681</GUID>
+                    <Name>Intermediate Orient 2.0 Fertilizer</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition/>
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>1404000011</Context>
+                                <CounterAmount>1</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition/>
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>24961</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable/>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action/>
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>1404005007</Asset>
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>

@@ -3,8 +3,8 @@
     <!-- TEST ONLY - do not ship. Rename the folder to "-Natoncy_orient_test_unlock" or delete it to switch it off.
          Regular games get the Orient session at the start, like InitCreativeMode-Orient (1404000791) unlocks it in
          creative and the Q01 expedition unhides it. Intermediate Orient 1.0 then fires for the human at once.
-         UsedBySecondParties 0 keeps the session away from the AIs, so they still have to go through
-         triggers/assets_ai_settle.xml: switch to the Orient (Numpad 8) and they should follow. -->
+         UsedBySecondParties 0 keeps this trigger away from the AIs: they don't need the session unlocked, only the
+         AI settle gate 1404005137, which the last ModOp below opens at game start. -->
     <ModOp Type="addNextSibling" GUID="1404000791">
         <Asset>
             <Template>Trigger</Template>
@@ -35,10 +35,17 @@
                                             <Item>
                                                 <Asset>1404000000</Asset>
                                             </Item>
+                                            <!-- TEST: Envoy residence buildable from the start (normally 1.4, 300 Nomads) -->
+                                            <Item>
+                                                <Asset>1404000017</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
                                                 <Asset>1404000000</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404000017</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
@@ -60,10 +67,35 @@
         </Asset>
     </ModOp>
 
-    <!-- TEST ONLY: AIs follow the player into the Orient (like Arctic/Cape Trelawney/New Horizon) instead of choosing
-         when to expand there. The gate 1404005137 (Human0 has a Kontor in the Orient) still applies. -->
+    <!-- TEST ONLY: Envoy residence right after the Nomad residence in the Nomad tier menu and the City type menu,
+         so Envoys can be built directly instead of upgrading Nomads. -->
+    <ModOp Type="addNextSibling" GUID="1404000014" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1404000016']">
+        <Item>
+            <Building>1404000017</Building>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="1404000616" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1404000016']">
+        <Item>
+            <Building>1404000017</Building>
+        </Item>
+    </ModOp>
+
+    <!-- TEST ONLY: AIs follow the player into the Orient (like the Arctic) instead of choosing
+         when to expand there. -->
     <ModOp Type="replace" GUID="1404000000" Path="/Values/Session/SecondPartyForceFollowPlayer">
         <SecondPartyForceFollowPlayer>1</SecondPartyForceFollowPlayer>
+    </ModOp>
+
+    <!-- TEST ONLY: open the AI settle gate (session SecondPartyReferenceUnlock) at game start instead of after
+         Human0 settles an island in the Orient. Only new games: a save keeps its own copy of the old condition. -->
+    <ModOp Type="replace" GUID="1404005137" Path="/Values/Trigger/TriggerCondition">
+        <TriggerCondition>
+            <Template>ConditionAlwaysTrue</Template>
+            <Values>
+                <Condition />
+                <ConditionAlwaysTrue />
+            </Values>
+        </TriggerCondition>
     </ModOp>
 
 </ModOps>

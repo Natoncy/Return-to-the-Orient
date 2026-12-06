@@ -219,13 +219,9 @@
         </Asset>
     </ModOp>
 
-    <!-- the RiverSlot panel offers only the buildings listed in the RiverslotFeature (vanilla: 114544, 117743, 117744);
-         kept for any 117741 slot left in the Orient -->
-    <ModOp Type="add" GUID="131694" Path="/Values/RiverSlotFeature/RiverslotBuildings">
-        <Item>
-            <Building>1404003903</Building>
-        </Item>
-    </ModOp>
+    <!-- Not in the RiverslotFeature 131694: that list is what the RiverSlot panel of the vanilla slot 117741 shows,
+         with no region filter, so the collector appeared on Enbesa's river slots. The Orient islands only place
+         1404003905 (31 slots, none of 117741), whose Generic panel builds from the region's SlotBuildings. -->
 
     <!-- item effect target pools (all production) and workforce menu -->
     <ModOp Type="add" GUID="6000018,193856,368" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">

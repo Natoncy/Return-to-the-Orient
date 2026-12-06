@@ -213,9 +213,14 @@
 		</Asset>
 	</ModOp>
 
+	<!-- The Sand Pit 1404009003 is the real producer (the works only make the fake product), so it has to be in the
+	     production pools as well, or trade union items never reach the rammed earth output (as vanilla lists 24845). -->
 	<ModOp Type="add" GUID="6000018,193856,368" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
 		<Item>
 			<GUID>1404009002</GUID>
+		</Item>
+		<Item>
+			<GUID>1404009003</GUID>
 		</Item>
 	</ModOp>
 

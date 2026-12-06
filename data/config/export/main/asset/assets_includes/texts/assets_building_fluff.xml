@@ -321,6 +321,38 @@
 				</Text>
 			</Values>
 		</Asset>
+		<Asset>
+			<Template>Text</Template>
+			<Values>
+				<Standard>
+					<GUID>1404004894</GUID>
+					<Name>Riverbed_Sand_Description</Name>
+				</Standard>
+				<Text>
+					<LocaText>
+						<English>
+							<Text>Sand and gravel from the riverbed.</Text>
+						</English>
+					</LocaText>
+				</Text>
+			</Values>
+		</Asset>
+		<Asset>
+			<Template>Text</Template>
+			<Values>
+				<Standard>
+					<GUID>1404004895</GUID>
+					<Name>Storage_Tower_Fluff</Name>
+				</Standard>
+				<Text>
+					<LocaText>
+						<English>
+							<Text>Filled to the rafters, and the caravans keep coming.</Text>
+						</English>
+					</LocaText>
+				</Text>
+			</Values>
+		</Asset>
 	</ModOp>
 
 </ModOps>

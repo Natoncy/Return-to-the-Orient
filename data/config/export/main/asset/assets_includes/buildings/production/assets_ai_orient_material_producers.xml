@@ -1,0 +1,313 @@
+<ModOps>
+
+    <!-- AI-only producers for Rammed Earth and Agates (River Noria pattern, see assets_river_orient_02_river_noria.xml).
+         The players' producers are out of the AI's reach: Rammed Earth comes from the Sand Pit modules 1404009003 of a hub
+         that only makes a fake product, and the Agate Collector 1404003903 needs a river slot, which the AI must keep
+         for its River Noria (both are SecondPartyRelevant 0). Without them the AI can neither upgrade to Envoys
+         (rammed earth) nor make mosaics, chandeliers or turbans (agates).
+         These two are plain factories without modules or slots. The AI only knows buildings it reaches through the
+         construction menus: the chains 1404004108 and 1404004116 below are listed there (Nomad tier, materials) and
+         stay locked (in no pool), so players never see them. The buildings themselves are unlocked with the rammed
+         earth pool 1404001299 (1.3) and the mosaic pool 1404000782 (2.0) so the AI may build them. -->
+
+    <!-- Rammed Earth Works for the AI: clay -> rammed earth, 1 per 30 s (= the works with its six Sand Pits).
+         Cost and upkeep = the works 1404009002 plus six Sand Pits. -->
+    <ModOp Type="addNextSibling" GUID="1404000157">
+        <Asset>
+            <Template>FactoryBuilding7</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004107</GUID>
+                    <Name>production_orient_12_ai (Rammed Earth Works, AI only)</Name>
+                    <IconFilename>data/graphics/icons/products/icon_rammed_earth.png</IconFilename>
+                </Standard>
+                <Building>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Mod3</AssociatedRegions>
+                </Building>
+                <Blocking/>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2600</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1400201040</Ingredient>
+                            <!--Palm Wood-->
+                            <Amount>34</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/orient/rammed_earth_farm/rammed_earth_farm.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>1404004107</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <Mesh/>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList/>
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>Mod8</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text>
+                    <TextOverride>1404009002</TextOverride>
+                </Text>
+                <Constructable/>
+                <Locked/>
+                <SoundEmitter/>
+                <FeedbackController/>
+                <Infolayer/>
+                <UpgradeList/>
+                <Factory7/>
+                <FactoryBase>
+                    <FactoryInputs>
+                        <Item>
+                            <Product>1010201</Product>
+                            <!--Clay-->
+                            <Amount>1</Amount>
+                            <StorageAmount>4</StorageAmount>
+                        </Item>
+                    </FactoryInputs>
+                    <FactoryOutputs>
+                        <Item>
+                            <Product>1404009000</Product>
+                            <!--Rammed Earth-->
+                            <Amount>1</Amount>
+                            <StorageAmount>6</StorageAmount>
+                        </Item>
+                    </FactoryOutputs>
+                    <CycleTime>30</CycleTime>
+                    <IsMainFactory>0</IsMainFactory>
+                </FactoryBase>
+                <LogisticNode/>
+                <AmbientMoodProvider>
+                    <Murmur>None</Murmur>
+                </AmbientMoodProvider>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>120</Amount>
+                            <InactiveAmount>60</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>1404000012</Product>
+                            <!--Nomad workforce-->
+                            <Amount>40</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>5250</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable/>
+                <IncidentInfectable/>
+                <Industrializable>
+                    <BoostedByIndustrialization>0</BoostedByIndustrialization>
+                </Industrializable>
+                <Culture/>
+                <QuestObject/>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ElectrifiedEffect>0</ElectrifiedEffect>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider/>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Agate Collector for the AI: no river slot, no input, 1 agate per 30 s like the real collector.
+         Cost and upkeep = the Agate Collector 1404003903. -->
+    <ModOp Type="addNextSibling" GUID="1404000157">
+        <Asset>
+            <Template>FactoryBuilding7</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004109</GUID>
+                    <Name>river_orient_01_ai (Agate Collector, AI only)</Name>
+                    <IconFilename>data/modgraphics/ui/icon_agates.png</IconFilename>
+                </Standard>
+                <Building>
+                    <BuildModeRandomRotation>90</BuildModeRandomRotation>
+                    <AssociatedRegions>Mod3</AssociatedRegions>
+                </Building>
+                <Blocking/>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <Ingredient>1010017</Ingredient>
+                            <Amount>2500</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1400201040</Ingredient>
+                            <!--Palm Wood-->
+                            <Amount>20</Amount>
+                        </Item>
+                        <Item>
+                            <Ingredient>1404009000</Ingredient>
+                            <!--Rammed Earth-->
+                            <Amount>25</Amount>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/orient/river_orient_01/river_orient_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <DefaultSkinName>1404004109</DefaultSkinName>
+                        <DefaultSkinDescription>23853</DefaultSkinDescription>
+                        <DefaultSkinCategoryName>7312</DefaultSkinCategoryName>
+                    </Skins>
+                </Object>
+                <Mesh/>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList/>
+                        </Values>
+                    </OnSelection>
+                    <ParticipantMessageArcheType>Mod8</ParticipantMessageArcheType>
+                    <Colors>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Text>
+                    <TextOverride>1404003903</TextOverride>
+                </Text>
+                <Constructable/>
+                <Locked/>
+                <SoundEmitter/>
+                <FeedbackController/>
+                <Infolayer/>
+                <UpgradeList/>
+                <Factory7/>
+                <FactoryBase>
+                    <FactoryOutputs>
+                        <Item>
+                            <Product>1404003900</Product>
+                            <!--Agates-->
+                            <Amount>1</Amount>
+                            <StorageAmount>6</StorageAmount>
+                        </Item>
+                    </FactoryOutputs>
+                    <CycleTime>30</CycleTime>
+                    <IsMainFactory>0</IsMainFactory>
+                </FactoryBase>
+                <LogisticNode/>
+                <AmbientMoodProvider>
+                    <Murmur>None</Murmur>
+                </AmbientMoodProvider>
+                <Maintenance>
+                    <Maintenances>
+                        <Item>
+                            <Product>1010017</Product>
+                            <Amount>120</Amount>
+                            <InactiveAmount>60</InactiveAmount>
+                        </Item>
+                        <Item>
+                            <Product>1404000012</Product>
+                            <!--Nomad workforce-->
+                            <Amount>100</Amount>
+                        </Item>
+                    </Maintenances>
+                </Maintenance>
+                <Attackable>
+                    <AttackableType>IslandBuilding</AttackableType>
+                    <MaximumHitPoints>5250</MaximumHitPoints>
+                    <SelfHealPerHealTick>4</SelfHealPerHealTick>
+                </Attackable>
+                <Pausable/>
+                <IncidentInfectable/>
+                <Industrializable>
+                    <BoostedByIndustrialization>0</BoostedByIndustrialization>
+                </Industrializable>
+                <Culture/>
+                <QuestObject/>
+                <Electrifiable>
+                    <ElectricityBoost>0</ElectricityBoost>
+                    <ElectrifiedEffect>0</ElectrifiedEffect>
+                    <ShowPowerInObjectMenu>0</ShowPowerInObjectMenu>
+                </Electrifiable>
+                <EcoSystemProvider/>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- The two menu chains the AI reads. Locked and in no pool: players never see them. -->
+    <ModOp Type="addNextSibling" GUID="114566">
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004108</GUID>
+                    <Name>orient rammed earth chain (AI only)</Name>
+                    <IconFilename>data/graphics/icons/products/icon_rammed_earth.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>1404004107</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>1404001285</Building>
+                        </Item>
+                    </Tier1>
+                </ProductionChain>
+                <Locked/>
+                <Text>
+                    <TextOverride>1404009000</TextOverride>
+                </Text>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004116</GUID>
+                    <Name>orient agate chain (AI only)</Name>
+                    <IconFilename>data/modgraphics/ui/icon_agates.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>1404004109</Building>
+                </ProductionChain>
+                <Locked/>
+                <Text>
+                    <TextOverride>1404003900</TextOverride>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- unlock the two buildings (not the chains) together with the players' producers, so the AI may build them -->
+    <ModOp Type="add" GUID="1404001299" Path="/Values/AssetPool/AssetList">
+        <Item>
+            <Asset>1404004107</Asset>
+        </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="1404000782" Path="/Values/AssetPool/AssetList">
+        <Item>
+            <Asset>1404004109</Asset>
+        </Item>
+    </ModOp>
+
+</ModOps>

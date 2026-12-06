@@ -1,6 +1,11 @@
 # Usage: bash chain.sh  -> S1.xml, S2.xml, stage1.log, stage2.log in scratchpad/xt
 set -e
-X=$(ls -d ~/.vscode/extensions/jakobharder.anno-modding-tools-*/external/xmltest.exe | tail -1)
+# Extension 2.6+ ships annomod.exe ("annomod patch 1800 <target> <patch>") instead of xmltest.exe
+X=$(ls -d ~/.vscode/extensions/jakobharder.anno-modding-tools-*/external/xmltest.exe 2>/dev/null | tail -1)
+AM=$(ls -d ~/.vscode/extensions/jakobharder.anno-modding-tools-*/external/annomod.exe 2>/dev/null | tail -1)
+[ -n "$X$AM" ] || { echo "neither xmltest.exe nor annomod.exe found"; exit 1; }
+# xt <output> <target> <patch> [-p prepatch]... [-m modroot]
+xt() { local o=$1 t=$2 p=$3; shift 3; if [ -n "$X" ]; then "$X" -v "$@" -o "$o" "$t" "$p"; else "$AM" patch 1800 "$t" "$p" -v "$@" -o "$o"; fi; }
 R="C:/Users/maxim/Documents/Anno 1800/mods/[Addon] Return to the Orient"
 OUT="$(dirname "$0")/xt"; mkdir -p "$OUT"; cd "$OUT"
 V=D:/anno_data/1800/data/config/export/main/asset/assets.xml
@@ -12,7 +17,7 @@ P1=(
  "$R/shared_importdock/Taludas_shared_importdock_ebony"
 )
 args=(); for p in "${P1[@]}"; do args+=(-p "$p"); done
-"$X" -v "${args[@]}" -o S1.xml $V "$R/$A" -m "$R" > stage1.log 2>&1 || true
+xt S1.xml $V "$R/$A" "${args[@]}" -m "$R" > stage1.log 2>&1 || true
 P2=(
  "shared_misc/shared_Pools and Definitions"
  "shared_misc/shared_ow_tools_jakob"
@@ -80,7 +85,7 @@ P2=(
  "shared_misc/shared_ObjectDummies_serp"
  "shared_products/shared_agarwood_fridhmyr"
  "shared_misc/shared_decals_industry_jakob"
- "shared_misc/shared_worldmap_camera"
+ "shared_misc/shared_mod_worldmap"
  "shared_products/shared_goods_sulfuric_acid"
  "shared_products/shared_incense"
  "shared_products/shared_jakob_tools"
@@ -123,7 +128,7 @@ P2=(
  "shared_storagelist/import_storagelist_roasted_coffee_intetsch"
 )
 args=(); for p in "${P2[@]}"; do [ -d "$R/$p" ] || echo "MISSING $p"; args+=(-p "$R/$p"); done
-"$X" -v "${args[@]}" -o S2.xml S1.xml "$R/Natoncy_orient_after_other_mods/$A" -m "$R/Natoncy_orient_after_other_mods" > stage2.log 2>&1 || true
-"$X" -v -o S3.xml S2.xml "$R/shared_misc/shared_general_modules_kurila/$A" -m "$R/shared_misc/shared_general_modules_kurila" > stage3.log 2>&1 || true
+xt S2.xml S1.xml "$R/Natoncy_orient_after_other_mods/$A" "${args[@]}" -m "$R/Natoncy_orient_after_other_mods" > stage2.log 2>&1 || true
+xt S3.xml S2.xml "$R/shared_misc/shared_general_modules_kurila/$A" -m "$R/shared_misc/shared_general_modules_kurila" > stage3.log 2>&1 || true
 grep -hiE "warn|error|fail" stage1.log stage2.log stage3.log | grep -v "Condition not matching" | cut -c1-300
 ls -la S*.xml

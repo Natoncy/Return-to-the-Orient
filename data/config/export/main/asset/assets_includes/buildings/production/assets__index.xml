@@ -17,6 +17,7 @@
     <Include File="assets_mining_orient_01_silver_ore_mine.xml" />
     <Include File="assets_river_orient_01_agate_collector.xml" />
     <Include File="assets_river_orient_02_river_noria.xml" />
+    <Include File="assets_ai_orient_material_producers.xml" />
 
     
 </ModOps>

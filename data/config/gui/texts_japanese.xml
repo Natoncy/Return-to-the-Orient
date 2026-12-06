@@ -5807,6 +5807,16 @@
       <Text>運河から汲み上げた新鮮な水。</Text>
     </Text>
     <Text>
+      <GUID>1404004894</GUID>
+      <!-- Text | Sand and gravel from the riverbed. | Sand and gravel from the riverbed. -->
+      <Text>川底から採れる砂と砂利。</Text>
+    </Text>
+    <Text>
+      <GUID>1404004895</GUID>
+      <!-- Text | Filled to the rafters, and the caravans keep coming. | Filled to the rafters, and the caravans keep coming. -->
+      <Text>屋根までいっぱいなのに、隊商はまだやって来る。</Text>
+    </Text>
+    <Text>
       <GUID>1404004900</GUID>
       <!-- Fertility | Olive Fertility | Olive Fertility -->
       <Text>オリーブの生産力</Text>
@@ -6042,16 +6052,6 @@
       <Text>Wadi Al Zahirでのみ建設可能</Text>
     </Text>
     <Text>
-      <GUID>1404005039</GUID>
-      <!-- Product | Sulfuric Acid | Sulfuric Acid -->
-      <Text>硫酸</Text>
-    </Text>
-    <Text>
-      <GUID>1404005040</GUID>
-      <!-- Text | Perhaps best not touched with bare hands. Also known as oil of vitriol. | Perhaps best not touched with bare hands. Also known as oil of vitriol. -->
-      <Text>素手で触らない方がよいだろう。緑礬油とも呼ばれる。</Text>
-    </Text>
-    <Text>
       <GUID>1404005043</GUID>
       <!-- Text | Module | Module -->
       <Text>モジュール</Text>
@@ -6258,8 +6258,8 @@
     </Text>
     <Text>
       <GUID>1404007010</GUID>
-      <!-- Text | Where the dunes meet the sea, masons lay a broad foundation of mud brick and palm timber. One day a fire will burn here that guides every sail safely home. | Where the dunes meet the sea, masons lay a broad foundation of mud brick and palm timber. One day a fire will burn here that guides every sail safely home. -->
-      <Text>砂丘が海と出会う場所で、石工たちが日干しレンガとヤシ材で広い基礎を築いていく。いつの日か、ここに灯る火がすべての帆を無事に故郷へと導くだろう。</Text>
+      <!-- Text | Where the dunes meet the sea, masons lay a broad foundation of rammed earth and palm timber. One day a fire will burn here that guides every sail safely home. | Where the dunes meet the sea, masons lay a broad foundation of rammed earth and palm timber. One day a fire will burn here that guides every sail safely home. -->
+      <Text>砂丘が海と出会う場所で、石工たちが版築とヤシ材で広い基礎を築いていく。いつの日か、ここに灯る火がすべての帆を無事に故郷へと導くだろう。</Text>
     </Text>
     <Text>
       <GUID>1404007011</GUID>
@@ -7183,8 +7183,8 @@
     </Text>
     <Text>
       <GUID>1404005138</GUID>
-      <!-- Text | <Key> | Sultan licenses required -->
-      <Text>スルタンのライセンスが必要</Text>
+      <!-- Text | <Key> | Sultan's Seals required -->
+      <Text>スルタンの印章が必要</Text>
     </Text>
     <Text>
       <GUID>1404005142</GUID>
@@ -7218,7 +7218,7 @@
     </Text>
     <Text>
       <GUID>1404005147</GUID>
-      <!-- Text | <Key> | Must be provided through a channel. -->
+      <!-- Text | <Key> | Must be provided through a canal. -->
       <Text>チャンネルを通して提供される必要があります。</Text>
     </Text>
     <Text>
@@ -7653,8 +7653,8 @@
     </Text>
     <Text>
       <GUID>1404005167</GUID>
-      <!-- TradeShip | Oriental Trading Ship | Oriental Trading Ship -->
-      <Text>東洋商船</Text>
+      <!-- TradeShip | Dhow | Dhow -->
+      <Text>ダウ船</Text>
     </Text>
   </ModOp>
 </ModOps>

@@ -5807,6 +5807,16 @@
       <Text>從運河中汲取的清水。</Text>
     </Text>
     <Text>
+      <GUID>1404004894</GUID>
+      <!-- Text | Sand and gravel from the riverbed. | Sand and gravel from the riverbed. -->
+      <Text>取自河床的沙礫。</Text>
+    </Text>
+    <Text>
+      <GUID>1404004895</GUID>
+      <!-- Text | Filled to the rafters, and the caravans keep coming. | Filled to the rafters, and the caravans keep coming. -->
+      <Text>已經堆到屋頂，商隊卻還在源源不絕地到來。</Text>
+    </Text>
+    <Text>
       <GUID>1404004900</GUID>
       <!-- Fertility | Olive Fertility | Olive Fertility -->
       <Text>橄欖生產力</Text>
@@ -6042,16 +6052,6 @@
       <Text>只能在Wadi Al Zahir建造</Text>
     </Text>
     <Text>
-      <GUID>1404005039</GUID>
-      <!-- Product | Sulfuric Acid | Sulfuric Acid -->
-      <Text>硫酸</Text>
-    </Text>
-    <Text>
-      <GUID>1404005040</GUID>
-      <!-- Text | Perhaps best not touched with bare hands. Also known as oil of vitriol. | Perhaps best not touched with bare hands. Also known as oil of vitriol. -->
-      <Text>最好不要徒手觸碰。又稱礬油。</Text>
-    </Text>
-    <Text>
       <GUID>1404005043</GUID>
       <!-- Text | Module | Module -->
       <Text>模組</Text>
@@ -6258,8 +6258,8 @@
     </Text>
     <Text>
       <GUID>1404007010</GUID>
-      <!-- Text | Where the dunes meet the sea, masons lay a broad foundation of mud brick and palm timber. One day a fire will burn here that guides every sail safely home. | Where the dunes meet the sea, masons lay a broad foundation of mud brick and palm timber. One day a fire will burn here that guides every sail safely home. -->
-      <Text>在沙丘與大海相接之處，石匠們用泥磚和棕櫚木鋪下寬闊的地基。終有一天，這裡將燃起一團火光，引領每一片風帆平安歸航。</Text>
+      <!-- Text | Where the dunes meet the sea, masons lay a broad foundation of rammed earth and palm timber. One day a fire will burn here that guides every sail safely home. | Where the dunes meet the sea, masons lay a broad foundation of rammed earth and palm timber. One day a fire will burn here that guides every sail safely home. -->
+      <Text>在沙丘與大海相接之處，石匠們用夯土和棕櫚木鋪下寬闊的地基。終有一天，這裡將燃起一團火光，引領每一片風帆平安歸航。</Text>
     </Text>
     <Text>
       <GUID>1404007011</GUID>
@@ -7183,8 +7183,8 @@
     </Text>
     <Text>
       <GUID>1404005138</GUID>
-      <!-- Text | <Key> | Sultan licenses required -->
-      <Text>需要蘇丹的執照</Text>
+      <!-- Text | <Key> | Sultan's Seals required -->
+      <Text>需要蘇丹的印章</Text>
     </Text>
     <Text>
       <GUID>1404005142</GUID>
@@ -7218,7 +7218,7 @@
     </Text>
     <Text>
       <GUID>1404005147</GUID>
-      <!-- Text | <Key> | Must be provided through a channel. -->
+      <!-- Text | <Key> | Must be provided through a canal. -->
       <Text>必須通过通道提供 。</Text>
     </Text>
     <Text>
@@ -7653,8 +7653,8 @@
     </Text>
     <Text>
       <GUID>1404005167</GUID>
-      <!-- TradeShip | Oriental Trading Ship | Oriental Trading Ship -->
-      <Text>東方商船</Text>
+      <!-- TradeShip | Dhow | Dhow -->
+      <Text>阿拉伯帆船</Text>
     </Text>
   </ModOp>
 </ModOps>

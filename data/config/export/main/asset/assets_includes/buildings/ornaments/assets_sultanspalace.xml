@@ -37,21 +37,26 @@
 				</Building>
 				<Cost>
 					<Costs>
+						<!-- Top-tier seat of the Sultan (3.1): half the coins of vanilla's Palace (1,000,000), since any number
+						     may be built; materials above the Grand Mosque foundations' mosaics and near their palm/rammed earth. -->
 						<Item>
 							<Ingredient>1010017</Ingredient>
-							<Amount>200</Amount>
+							<Amount>500000</Amount>
 						</Item>
 						<Item>
 							<Ingredient>1400201040</Ingredient>
-							<Amount>0</Amount>
+							<!--Palm Wood-->
+							<Amount>150</Amount>
 						</Item>
 						<Item>
 							<Ingredient>1404009000</Ingredient>
-							<Amount>0</Amount>
+							<!--Rammed Earth-->
+							<Amount>250</Amount>
 						</Item>
 						<Item>
 							<Ingredient>1404000256</Ingredient>
-							<Amount>0</Amount>
+							<!--Mosaic-->
+							<Amount>150</Amount>
 						</Item>
 					</Costs>
 				</Cost>
@@ -101,7 +106,15 @@
 				<AmbientMoodProvider>
 					<AmbientMood>ResidenceTier1</AmbientMood>
 				</AmbientMoodProvider>
-				<Maintenance/>
+				<Maintenance>
+					<Maintenances>
+						<Item>
+							<Product>1010017</Product>
+							<Amount>500</Amount>
+							<InactiveAmount>500</InactiveAmount>
+						</Item>
+					</Maintenances>
+				</Maintenance>
 				<StorageBase/>
 				<Attackable>
 					<AttackableType>IslandBuilding</AttackableType>
@@ -525,7 +538,7 @@
 									</Entry>
 								</InheritanceMapV2>
 							</VectorElement>
-							<Amount>200</Amount>
+							<Amount>2500</Amount>
 						</Item>
 						<Item>
 							<VectorElement>
@@ -538,7 +551,7 @@
 								</InheritanceMapV2>
 							</VectorElement>
 							<Ingredient>1400201040</Ingredient>
-							<Amount>0</Amount>
+							<Amount>5</Amount>
 						</Item>
 						<Item>
 							<VectorElement>
@@ -551,7 +564,7 @@
 								</InheritanceMapV2>
 							</VectorElement>
 							<Ingredient>1404009000</Ingredient>
-							<Amount>0</Amount>
+							<Amount>10</Amount>
 						</Item>
 						<Item>
 							<VectorElement>
@@ -564,7 +577,7 @@
 								</InheritanceMapV2>
 							</VectorElement>
 							<Ingredient>1404000256</Ingredient>
-							<Amount>0</Amount>
+							<Amount>8</Amount>
 						</Item>
 						<Item>
 							<VectorElement>
@@ -655,7 +668,7 @@
 									</Entry>
 								</InheritanceMapV2>
 							</VectorElement>
-							<Amount>200</Amount>
+							<Amount>2500</Amount>
 						</Item>
 						<Item>
 							<VectorElement>
@@ -668,7 +681,7 @@
 								</InheritanceMapV2>
 							</VectorElement>
 							<Ingredient>1400201040</Ingredient>
-							<Amount>0</Amount>
+							<Amount>5</Amount>
 						</Item>
 						<Item>
 							<VectorElement>
@@ -681,7 +694,7 @@
 								</InheritanceMapV2>
 							</VectorElement>
 							<Ingredient>1404009000</Ingredient>
-							<Amount>0</Amount>
+							<Amount>10</Amount>
 						</Item>
 						<Item>
 							<VectorElement>
@@ -694,7 +707,7 @@
 								</InheritanceMapV2>
 							</VectorElement>
 							<Ingredient>1404000256</Ingredient>
-							<Amount>0</Amount>
+							<Amount>8</Amount>
 						</Item>
 						<Item>
 							<VectorElement>
@@ -742,7 +755,7 @@
 				<FeedbackController/>
 				<Ornament>
 					<OrnamentUnit>4</OrnamentUnit>
-					<OrnamentDescription>6013</OrnamentDescription>
+					<OrnamentDescription>5190</OrnamentDescription>
 				</Ornament>
 				<AmbientMoodProvider/>
 				<Pausable/>

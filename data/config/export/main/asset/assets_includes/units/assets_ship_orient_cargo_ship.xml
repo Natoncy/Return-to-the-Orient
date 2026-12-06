@@ -6,7 +6,7 @@
       <Values>
         <Standard>
           <GUID>1404005167</GUID>
-          <Name>Orient Cargo Ship</Name>
+          <Name>Orient Dhow</Name>
           <IconFilename>data/graphics/icons/ships/icon_ship_orient_cargo.png</IconFilename>
           <InfoDescription>1084</InfoDescription>
         </Standard>
@@ -57,7 +57,7 @@
         <Text>
           <LocaText>
             <English>
-              <Text>Oriental Trading Ship</Text>
+              <Text>Dhow</Text>
               <Status>Exported</Status>
             </English>
           </LocaText>
@@ -221,9 +221,25 @@
     </Asset>
   </ModOp>
 
-  <ModOp Type="add" GUID='193982' Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
+  <!-- Item target pools of a sailing trade ship, the same ones vanilla lists the Clipper 100441 in: all ships,
+       all sailships, all flammable ships, all trade ships (193982) and its three legacy trade ship pools. -->
+  <ModOp Type="add" GUID='191454,191455,1398,193982,190604,191457,193898' Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
     <Item>
       <GUID>1404005167</GUID>
+    </Item>
+  </ModOp>
+
+  <!-- AP - All PlayerShips: quests that accept "any ship of the player" (rescue quests, lost-Kontor triggers) -->
+  <ModOp Type="add" GUID='700151' Path="/Values/AssetPool/AssetList">
+    <Item>
+      <Asset>1404005167</Asset>
+    </Item>
+  </ModOp>
+
+  <!-- AP - TQ All Ships: counter pool of the "no ship left" tutorial quest -->
+  <ModOp Type="add" GUID='700065' Path="/Values/PlayerCounterContextPool/Contexts">
+    <Item>
+      <Asset>1404005167</Asset>
     </Item>
   </ModOp>
 

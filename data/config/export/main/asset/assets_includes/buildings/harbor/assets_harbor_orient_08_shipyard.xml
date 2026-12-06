@@ -1,8 +1,8 @@
 <ModOps>
 
     <!-- Oriental Shipyard: copy of the New World Sailing Shipyard (101277) on the Orient reskin shipyard_orient
-         (cream plaster, terracotta roof, red star frieze; no teal). Builds the Schooner (100438) and the Gunboat (100437)
-         as placeholders for Orient ships. Unlocked with pool 1404009701 at 3250 Envoys (2.6) and in creative mode. -->
+         (cream plaster, terracotta roof, red star frieze; no teal). Builds the Dhow (1404005167).
+         Building and ship are unlocked with pool 1404009701 at 3250 Envoys (2.6) and in creative mode. -->
     <ModOp Type="addNextSibling" GUID="101277">
         <Asset>
             <BaseAssetGUID>101277</BaseAssetGUID>
@@ -40,9 +40,6 @@
                     <AssemblyOptions>
                         <Item>
                             <Vehicle>1404005167</Vehicle>
-                        </Item>
-                        <Item>
-                            <Vehicle>100437</Vehicle>
                         </Item>
                     </AssemblyOptions>
                 </Shipyard>

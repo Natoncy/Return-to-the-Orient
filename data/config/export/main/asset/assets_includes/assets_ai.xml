@@ -311,85 +311,57 @@
     </ModOp>
 
     <!-- Profilspezifische Avenue-Stile (wie bei NH: 47,85 Grün / 79,83 Arkade / 80,84 Wände).
-         Sie setzen nur die Alleen-Stücke der City; die Zuordnung der Stile ist eine Design-Entscheidung. -->
- 
+         Sie setzen nur die Alleen-Stücke der City; die Zuordnung der Stile ist eine Design-Entscheidung.
+         Each op replaces the avenue pieces inside the one Mod3 block added above. They used to add a second
+         Mod3 block per profile, which left six profiles with two Mod3 entries (2026-12-06). -->
+
     <!-- Hecke: park_1x1_bush (NH: Enclosed Greenery) -->
-    <ModOp GUID='47,85' Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion" Type="add">
-        <Mod3>
-            <PerRegionEntry>
-                <PerUsage>
-                    <City>
-                        <AvenueOrnamental1x1End>
-                            <Ornamental>1404004873</Ornamental>
-                        </AvenueOrnamental1x1End>
-                        <AvenueOrnamentals1x1Middle>
-                            <Item>
-                                <Ornamental>1404004873</Ornamental>
-                            </Item>
-                        </AvenueOrnamentals1x1Middle>
-                    </City>
-                </PerUsage>
-            </PerRegionEntry>
-        </Mod3>
+    <ModOp GUID='47,85' Type="replace" Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion/Mod3/PerRegionEntry/PerUsage/City/AvenueOrnamental1x1End">
+        <AvenueOrnamental1x1End>
+            <Ornamental>1404004873</Ornamental>
+        </AvenueOrnamental1x1End>
     </ModOp>
- 
-    <!-- Zaun: orientFence01 (NH: Covered Walkway; Orient hat kein 1x1-Gegenstück, die Canopys haben OrnamentUnit 4) -->
-    <ModOp GUID='79,83' Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion" Type="add">
-        <Mod3>
-            <PerRegionEntry>
-                <PerUsage>
-                    <City>
-                        <AvenueOrnamental1x1End>
-                            <Ornamental>1404004205</Ornamental>
-                        </AvenueOrnamental1x1End>
-                        <AvenueOrnamentals1x1Middle>
-                            <Item>
-                                <Ornamental>1404004205</Ornamental>
-                            </Item>
-                        </AvenueOrnamentals1x1Middle>
-                    </City>
-                </PerUsage>
-            </PerRegionEntry>
-        </Mod3>
-    </ModOp>
- 
-    <!-- Nur 79: eigene City-Liste mit zusätzlichem großen Stück (NH: Gazebo 2x2 und Pagode 3x3).
-         Muss NACH der 79,83-Op stehen, weil sie in deren Mod3/.../City einfügt.
-         Hier: die City-Liste von oben plus orientFountain02 (OrnamentUnit 4) als Beispiel. -->
-    <ModOp GUID='79' Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion/Mod3/PerRegionEntry/PerUsage/City" Type="add">
-        <RegularOrnamentals>
+    <ModOp GUID='47,85' Type="replace" Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion/Mod3/PerRegionEntry/PerUsage/City/AvenueOrnamentals1x1Middle">
+        <AvenueOrnamentals1x1Middle>
             <Item>
-                <Ornamental>1404000380</Ornamental>
-                <RelativeProbabilityWithinSameSizeGroup>1000</RelativeProbabilityWithinSameSizeGroup>
+                <Ornamental>1404004873</Ornamental>
             </Item>
-            <Item><Ornamental>1404004200</Ornamental></Item>
-            <Item><Ornamental>1404004201</Ornamental></Item>
-            <Item><Ornamental>1404004202</Ornamental></Item>
-            <Item><Ornamental>1404004203</Ornamental></Item>
-            <Item><Ornamental>1404004871</Ornamental></Item>
-            <Item><Ornamental>1404004872</Ornamental></Item>
-            <Item><Ornamental>1404004206</Ornamental></Item>
-        </RegularOrnamentals>
-    </ModOp>
- 
-    <!-- Wand: orientStoneWallLarge (NH: Asian_Walls_Wood2) -->
-    <ModOp GUID='80,84' Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion" Type="add">
-        <Mod3>
-            <PerRegionEntry>
-                <PerUsage>
-                    <City>
-                        <AvenueOrnamental1x1End>
-                            <Ornamental>1404004851</Ornamental>
-                        </AvenueOrnamental1x1End>
-                        <AvenueOrnamentals1x1Middle>
-                            <Item>
-                                <Ornamental>1404004851</Ornamental>
-                            </Item>
-                        </AvenueOrnamentals1x1Middle>
-                    </City>
-                </PerUsage>
-            </PerRegionEntry>
-        </Mod3>
+        </AvenueOrnamentals1x1Middle>
     </ModOp>
 
+    <!-- Zaun: orientFence01 (NH: Covered Walkway; Orient hat kein 1x1-Gegenstück, die Canopys haben OrnamentUnit 4) -->
+    <ModOp GUID='79,83' Type="replace" Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion/Mod3/PerRegionEntry/PerUsage/City/AvenueOrnamental1x1End">
+        <AvenueOrnamental1x1End>
+            <Ornamental>1404004205</Ornamental>
+        </AvenueOrnamental1x1End>
+    </ModOp>
+    <ModOp GUID='79,83' Type="replace" Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion/Mod3/PerRegionEntry/PerUsage/City/AvenueOrnamentals1x1Middle">
+        <AvenueOrnamentals1x1Middle>
+            <Item>
+                <Ornamental>1404004205</Ornamental>
+            </Item>
+        </AvenueOrnamentals1x1Middle>
+    </ModOp>
+
+    <!-- Nur 79: zusätzliches großes Stück in der City-Liste (NH: Gazebo 2x2 und Pagode 3x3).
+         Hier: orientFountain02 (OrnamentUnit 4), an die City-Liste von oben angehängt. -->
+    <ModOp GUID='79' Type="add" Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion/Mod3/PerRegionEntry/PerUsage/City/RegularOrnamentals">
+        <Item>
+            <Ornamental>1404004206</Ornamental>
+        </Item>
+    </ModOp>
+
+    <!-- Wand: orientStoneWallLarge (NH: Asian_Walls_Wood2) -->
+    <ModOp GUID='80,84' Type="replace" Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion/Mod3/PerRegionEntry/PerUsage/City/AvenueOrnamental1x1End">
+        <AvenueOrnamental1x1End>
+            <Ornamental>1404004851</Ornamental>
+        </AvenueOrnamental1x1End>
+    </ModOp>
+    <ModOp GUID='80,84' Type="replace" Path="/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion/Mod3/PerRegionEntry/PerUsage/City/AvenueOrnamentals1x1Middle">
+        <AvenueOrnamentals1x1Middle>
+            <Item>
+                <Ornamental>1404004851</Ornamental>
+            </Item>
+        </AvenueOrnamentals1x1Middle>
+    </ModOp>
 </ModOps>

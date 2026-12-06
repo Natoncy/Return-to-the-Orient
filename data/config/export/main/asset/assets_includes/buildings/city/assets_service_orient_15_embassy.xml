@@ -139,7 +139,8 @@
                             <InactiveAmount>125</InactiveAmount>
                         </Item>
                         <Item>
-                            <Product>1010116</Product>
+                            <Product>1010117</Product>
+                            <!--Engineer workforce-->
                             <Amount>1000</Amount>
                         </Item>
                     </Maintenances>
@@ -211,6 +212,13 @@
 
     <!-- Investors construction menu, after the department store -->
     <ModOp Type="addNextSibling" GUID="500447" Path="/Values/ConstructionCategory/BuildingList/Item[Building='135100']">
+        <Item>
+            <Building>1404009400</Building>
+        </Item>
+    </ModOp>
+
+    <!-- Old World "City" category tab (500092, with Town Hall and Trade Union): appended as its last entry -->
+    <ModOp Type="add" GUID="500092" Path="/Values/ConstructionCategory/BuildingList">
         <Item>
             <Building>1404009400</Building>
         </Item>

@@ -101,11 +101,9 @@
         </Asset>
     </ModOp>
 
-    <!-- allowed on river slots (the RiverslotFeature lists every river slot building) -->
-    <ModOp Type="add" GUID="131694" Path="/Values/RiverSlotFeature/RiverslotBuildings">
-        <Item>
-            <Building>1404004103</Building>
-        </Item>
-    </ModOp>
+    <!-- Not in the RiverslotFeature 131694 any more (2026-12-06): that list is what the RiverSlot panel of the vanilla
+         slot 117741 shows, with no region filter, so the River Noria appeared on Enbesa's river slots. Placement on a
+         slot goes by Slot/SlotType. UNTESTED for the AI: if AIs stop building the River Noria, put this back:
+         ModOp Type="add" GUID="131694" Path="/Values/RiverSlotFeature/RiverslotBuildings" with Item/Building 1404004103 -->
 
 </ModOps>

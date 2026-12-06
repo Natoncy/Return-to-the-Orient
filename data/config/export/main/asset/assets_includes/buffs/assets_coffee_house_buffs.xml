@@ -221,6 +221,14 @@
                             <Product>1404001116</Product>                            <!-- Research Outpost: Orient scholars (no Market need) -->
                             <AdditionalSupply>2</AdditionalSupply>
                         </Item>
+                        <Item>
+                            <Product>1404008102</Product>                            <!-- Bedouin Camp radius: Bedouin tents (instead of the Market) -->
+                            <AdditionalSupply>2</AdditionalSupply>
+                        </Item>
+                        <Item>
+                            <Product>1404004247</Product>                            <!-- Palace radius: Palace Envoy Quarters (instead of the Market) -->
+                            <AdditionalSupply>2</AdditionalSupply>
+                        </Item>
                     </InputBenefitModifier>
                 </PopulationUpgrade>
                 <ResidenceUpgrade>

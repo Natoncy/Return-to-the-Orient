@@ -1,7 +1,7 @@
 <ModOps>
 
-    <!-- Oriental Shipyard 1404009700 and the ships it builds. Schooner (100438) and Gunboat (100437) are placeholders
-         for Orient ships; the Old World normally unlocks them long before (vanilla trigger 141003). -->
+    <!-- Oriental Shipyard 1404009700 and the ship it builds, the Dhow (1404005167).
+         The ship is locked by default, so it has to be in this pool. -->
     <ModOp Type="addNextSibling" GUID="118226">
         <Asset>
             <Template>AssetPool</Template>
@@ -16,10 +16,7 @@
                             <Asset>1404009700</Asset>
                         </Item>
                         <Item>
-                            <Asset>100438</Asset>
-                        </Item>
-                        <Item>
-                            <Asset>100437</Asset>
+                            <Asset>1404005167</Asset>
                         </Item>
                     </AssetList>
                 </AssetPool>

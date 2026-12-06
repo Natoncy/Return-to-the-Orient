@@ -8,10 +8,10 @@ const path = require('path');
 const STEP = 1000; // ms between two re-registrations
 const tiers = [
   ['1404000792', '1.0'],
-  ['1404000814', '1.1'], ['1404000815', '1.2'], ['1404000816', '1.3'], ['1404000817', '1.4'],
-  ['1404000818', '2.0'], ['1404004876', '2.0 Palm Trees'],
-  ['1404000819', '2.1'], ['1404001260', '2.1 Biscuits'],
-  ['1404001016', '2.2'],
+  ['1404000814', '1.1'], ['1404000815', '1.2'], ['1404000816', '1.3'], ['1404001680', '1.3 FlaK'], ['1404000817', '1.4'],
+  ['1404000818', '2.0'], ['1404004876', '2.0 Palm Trees'], ['1404001681', '2.0 Fertilizer'],
+  ['1404000819', '2.1'], ['1404001260', '2.1 Biscuits'], ['1404001682', '2.1 Bright Harvest'],
+  ['1404001016', '2.2'], ['1404001683', '2.2 Airship Platform'],
   ['1404007020', '2.2 Lighthouse'],
   ['1404000820', '2.3'], ['1404001270', '2.3 Ice Cream'],
   ['1404000821', '2.4'],
@@ -32,6 +32,9 @@ const creative = [
   ['1404005061', 'Orient New Horizons Creative Mode'],
   ['1404007026', 'Orient lighthouse creative unlock'],
   ['1404004877', 'InitCreativeMode-Orient Palm Trees'],
+  ['1404001684', 'InitCreativeMode-Orient Empire of the Skies'],
+  ['1404001685', 'InitCreativeMode-Orient Bright Harvest'],
+  ['1404001686', 'InitCreativeMode-Orient Seeds of Change'],
 ];
 
 const pad = (n) => ' '.repeat(n);

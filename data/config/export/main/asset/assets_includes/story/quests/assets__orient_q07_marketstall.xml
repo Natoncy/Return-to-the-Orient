@@ -319,36 +319,10 @@
                                     <ConditionQuestObjective>
                                         <TextCombinedContextValue>12714</TextCombinedContextValue>
                                     </ConditionQuestObjective>
+                                    <!-- Only the Pocket Watches stall: it unlocks at 300 Envoys (2.1) for everyone. The Biscuits
+                                         stall needs High Life and 15 level-2 Investor skyscrapers, which stalled the story. -->
                                     <ConditionPlayerCounter>
                                         <Context>1404000356</Context>
-                                        <CounterAmount>1</CounterAmount>
-                                        <CounterScope>Session</CounterScope>
-                                        <CounterScopeUseCurrentContext>0</CounterScopeUseCurrentContext>
-                                        <CounterScopeContext>1404000000</CounterScopeContext>
-                                    </ConditionPlayerCounter>
-                                    <ConditionQuestStatusQuo/>
-                                    <ConditionPropsExecutionPlaceSettings/>
-                                </Values>
-                            </Objective>
-                        </Item>
-                        <Item>
-                            <VectorElement>
-                                <InheritedIndex>0</InheritedIndex>
-                                <InheritanceMapV2>
-                                    <Entry>
-                                        <TemplateName>A7_QuestStatusQuo</TemplateName>
-                                        <Index>0</Index>
-                                    </Entry>
-                                </InheritanceMapV2>
-                            </VectorElement>
-                            <Objective>
-                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-                                <Values>
-                                    <ConditionQuestObjective>
-                                        <TextCombinedContextValue>12714</TextCombinedContextValue>
-                                    </ConditionQuestObjective>
-                                    <ConditionPlayerCounter>
-                                        <Context>1404000373</Context>
                                         <CounterAmount>1</CounterAmount>
                                         <CounterScope>Session</CounterScope>
                                         <CounterScopeUseCurrentContext>0</CounterScopeUseCurrentContext>

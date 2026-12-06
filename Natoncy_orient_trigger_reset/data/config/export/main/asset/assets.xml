@@ -192,7 +192,7 @@
                                 </Values>
                             </TriggerAction>
                         </Item>
-                        <!-- Intermediate Orient 1.4 -->
+                        <!-- Intermediate Orient 1.3 FlaK -->
                         <Item>
                             <TriggerAction>
                                 <Template>ActionDelayedActions</Template>
@@ -200,6 +200,38 @@
                                     <Action />
                                     <ActionDelayedActions>
                                         <ExecutionDelay>5000</ExecutionDelay>
+                                        <DelayedActions>
+                                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                            <Values>
+                                                <ActionList>
+                                                    <Actions>
+                                                        <Item>
+                                                            <Action>
+                                                                <Template>ActionRegisterTrigger</Template>
+                                                                <Values>
+                                                                    <Action />
+                                                                    <ActionRegisterTrigger>
+                                                                        <TriggerAsset>1404001680</TriggerAsset>
+                                                                    </ActionRegisterTrigger>
+                                                                </Values>
+                                                            </Action>
+                                                        </Item>
+                                                    </Actions>
+                                                </ActionList>
+                                            </Values>
+                                        </DelayedActions>
+                                    </ActionDelayedActions>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <!-- Intermediate Orient 1.4 -->
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDelayedActions</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDelayedActions>
+                                        <ExecutionDelay>6000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -231,7 +263,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>6000</ExecutionDelay>
+                                        <ExecutionDelay>7000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -263,7 +295,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>7000</ExecutionDelay>
+                                        <ExecutionDelay>8000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -288,6 +320,38 @@
                                 </Values>
                             </TriggerAction>
                         </Item>
+                        <!-- Intermediate Orient 2.0 Fertilizer -->
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDelayedActions</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDelayedActions>
+                                        <ExecutionDelay>9000</ExecutionDelay>
+                                        <DelayedActions>
+                                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                            <Values>
+                                                <ActionList>
+                                                    <Actions>
+                                                        <Item>
+                                                            <Action>
+                                                                <Template>ActionRegisterTrigger</Template>
+                                                                <Values>
+                                                                    <Action />
+                                                                    <ActionRegisterTrigger>
+                                                                        <TriggerAsset>1404001681</TriggerAsset>
+                                                                    </ActionRegisterTrigger>
+                                                                </Values>
+                                                            </Action>
+                                                        </Item>
+                                                    </Actions>
+                                                </ActionList>
+                                            </Values>
+                                        </DelayedActions>
+                                    </ActionDelayedActions>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
                         <!-- Intermediate Orient 2.1 -->
                         <Item>
                             <TriggerAction>
@@ -295,7 +359,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>8000</ExecutionDelay>
+                                        <ExecutionDelay>10000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -327,7 +391,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>9000</ExecutionDelay>
+                                        <ExecutionDelay>11000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -352,6 +416,38 @@
                                 </Values>
                             </TriggerAction>
                         </Item>
+                        <!-- Intermediate Orient 2.1 Bright Harvest -->
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDelayedActions</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDelayedActions>
+                                        <ExecutionDelay>12000</ExecutionDelay>
+                                        <DelayedActions>
+                                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                            <Values>
+                                                <ActionList>
+                                                    <Actions>
+                                                        <Item>
+                                                            <Action>
+                                                                <Template>ActionRegisterTrigger</Template>
+                                                                <Values>
+                                                                    <Action />
+                                                                    <ActionRegisterTrigger>
+                                                                        <TriggerAsset>1404001682</TriggerAsset>
+                                                                    </ActionRegisterTrigger>
+                                                                </Values>
+                                                            </Action>
+                                                        </Item>
+                                                    </Actions>
+                                                </ActionList>
+                                            </Values>
+                                        </DelayedActions>
+                                    </ActionDelayedActions>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
                         <!-- Intermediate Orient 2.2 -->
                         <Item>
                             <TriggerAction>
@@ -359,7 +455,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>10000</ExecutionDelay>
+                                        <ExecutionDelay>13000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -384,6 +480,38 @@
                                 </Values>
                             </TriggerAction>
                         </Item>
+                        <!-- Intermediate Orient 2.2 Airship Platform -->
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDelayedActions</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDelayedActions>
+                                        <ExecutionDelay>14000</ExecutionDelay>
+                                        <DelayedActions>
+                                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                            <Values>
+                                                <ActionList>
+                                                    <Actions>
+                                                        <Item>
+                                                            <Action>
+                                                                <Template>ActionRegisterTrigger</Template>
+                                                                <Values>
+                                                                    <Action />
+                                                                    <ActionRegisterTrigger>
+                                                                        <TriggerAsset>1404001683</TriggerAsset>
+                                                                    </ActionRegisterTrigger>
+                                                                </Values>
+                                                            </Action>
+                                                        </Item>
+                                                    </Actions>
+                                                </ActionList>
+                                            </Values>
+                                        </DelayedActions>
+                                    </ActionDelayedActions>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
                         <!-- Intermediate Orient 2.2 Lighthouse -->
                         <Item>
                             <TriggerAction>
@@ -391,7 +519,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>11000</ExecutionDelay>
+                                        <ExecutionDelay>15000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -423,7 +551,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>12000</ExecutionDelay>
+                                        <ExecutionDelay>16000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -455,7 +583,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>13000</ExecutionDelay>
+                                        <ExecutionDelay>17000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -487,7 +615,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>14000</ExecutionDelay>
+                                        <ExecutionDelay>18000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -519,7 +647,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>15000</ExecutionDelay>
+                                        <ExecutionDelay>19000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -551,7 +679,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>16000</ExecutionDelay>
+                                        <ExecutionDelay>20000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -583,7 +711,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>17000</ExecutionDelay>
+                                        <ExecutionDelay>21000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -615,7 +743,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>18000</ExecutionDelay>
+                                        <ExecutionDelay>22000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -647,7 +775,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>19000</ExecutionDelay>
+                                        <ExecutionDelay>23000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -679,7 +807,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>20000</ExecutionDelay>
+                                        <ExecutionDelay>24000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -711,7 +839,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>21000</ExecutionDelay>
+                                        <ExecutionDelay>25000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -743,7 +871,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>22000</ExecutionDelay>
+                                        <ExecutionDelay>26000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -775,7 +903,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>23000</ExecutionDelay>
+                                        <ExecutionDelay>27000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -807,7 +935,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>24000</ExecutionDelay>
+                                        <ExecutionDelay>28000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -839,7 +967,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>25000</ExecutionDelay>
+                                        <ExecutionDelay>29000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -871,7 +999,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>26000</ExecutionDelay>
+                                        <ExecutionDelay>30000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -903,7 +1031,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>27000</ExecutionDelay>
+                                        <ExecutionDelay>31000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -935,7 +1063,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>28000</ExecutionDelay>
+                                        <ExecutionDelay>32000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -967,7 +1095,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>29000</ExecutionDelay>
+                                        <ExecutionDelay>33000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -999,7 +1127,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>30000</ExecutionDelay>
+                                        <ExecutionDelay>34000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -1031,7 +1159,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>31000</ExecutionDelay>
+                                        <ExecutionDelay>35000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -1063,7 +1191,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>32000</ExecutionDelay>
+                                        <ExecutionDelay>36000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -1095,7 +1223,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>33000</ExecutionDelay>
+                                        <ExecutionDelay>37000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -1127,7 +1255,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>34000</ExecutionDelay>
+                                        <ExecutionDelay>38000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -1159,7 +1287,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>35000</ExecutionDelay>
+                                        <ExecutionDelay>39000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -1191,7 +1319,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>40000</ExecutionDelay>
+                                        <ExecutionDelay>44000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -1223,7 +1351,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>42000</ExecutionDelay>
+                                        <ExecutionDelay>46000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -1255,7 +1383,7 @@
                                 <Values>
                                     <Action />
                                     <ActionDelayedActions>
-                                        <ExecutionDelay>43000</ExecutionDelay>
+                                        <ExecutionDelay>47000</ExecutionDelay>
                                         <DelayedActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -1268,6 +1396,102 @@
                                                                     <Action />
                                                                     <ActionRegisterTrigger>
                                                                         <TriggerAsset>1404004877</TriggerAsset>
+                                                                    </ActionRegisterTrigger>
+                                                                </Values>
+                                                            </Action>
+                                                        </Item>
+                                                    </Actions>
+                                                </ActionList>
+                                            </Values>
+                                        </DelayedActions>
+                                    </ActionDelayedActions>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <!-- InitCreativeMode-Orient Empire of the Skies -->
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDelayedActions</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDelayedActions>
+                                        <ExecutionDelay>48000</ExecutionDelay>
+                                        <DelayedActions>
+                                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                            <Values>
+                                                <ActionList>
+                                                    <Actions>
+                                                        <Item>
+                                                            <Action>
+                                                                <Template>ActionRegisterTrigger</Template>
+                                                                <Values>
+                                                                    <Action />
+                                                                    <ActionRegisterTrigger>
+                                                                        <TriggerAsset>1404001684</TriggerAsset>
+                                                                    </ActionRegisterTrigger>
+                                                                </Values>
+                                                            </Action>
+                                                        </Item>
+                                                    </Actions>
+                                                </ActionList>
+                                            </Values>
+                                        </DelayedActions>
+                                    </ActionDelayedActions>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <!-- InitCreativeMode-Orient Bright Harvest -->
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDelayedActions</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDelayedActions>
+                                        <ExecutionDelay>49000</ExecutionDelay>
+                                        <DelayedActions>
+                                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                            <Values>
+                                                <ActionList>
+                                                    <Actions>
+                                                        <Item>
+                                                            <Action>
+                                                                <Template>ActionRegisterTrigger</Template>
+                                                                <Values>
+                                                                    <Action />
+                                                                    <ActionRegisterTrigger>
+                                                                        <TriggerAsset>1404001685</TriggerAsset>
+                                                                    </ActionRegisterTrigger>
+                                                                </Values>
+                                                            </Action>
+                                                        </Item>
+                                                    </Actions>
+                                                </ActionList>
+                                            </Values>
+                                        </DelayedActions>
+                                    </ActionDelayedActions>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                        <!-- InitCreativeMode-Orient Seeds of Change -->
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionDelayedActions</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionDelayedActions>
+                                        <ExecutionDelay>50000</ExecutionDelay>
+                                        <DelayedActions>
+                                            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                            <Values>
+                                                <ActionList>
+                                                    <Actions>
+                                                        <Item>
+                                                            <Action>
+                                                                <Template>ActionRegisterTrigger</Template>
+                                                                <Values>
+                                                                    <Action />
+                                                                    <ActionRegisterTrigger>
+                                                                        <TriggerAsset>1404001686</TriggerAsset>
                                                                     </ActionRegisterTrigger>
                                                                 </Values>
                                                             </Action>
@@ -1299,7 +1523,7 @@
                 <Values>
                     <Action />
                     <ActionDelayedActions>
-                        <ExecutionDelay>36000</ExecutionDelay>
+                        <ExecutionDelay>40000</ExecutionDelay>
                         <DelayedActions>
                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                             <Values>
@@ -1331,7 +1555,7 @@
                 <Values>
                     <Action />
                     <ActionDelayedActions>
-                        <ExecutionDelay>37000</ExecutionDelay>
+                        <ExecutionDelay>41000</ExecutionDelay>
                         <DelayedActions>
                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                             <Values>
@@ -1363,7 +1587,7 @@
                 <Values>
                     <Action />
                     <ActionDelayedActions>
-                        <ExecutionDelay>38000</ExecutionDelay>
+                        <ExecutionDelay>42000</ExecutionDelay>
                         <DelayedActions>
                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                             <Values>
@@ -1395,7 +1619,7 @@
                 <Values>
                     <Action />
                     <ActionDelayedActions>
-                        <ExecutionDelay>39000</ExecutionDelay>
+                        <ExecutionDelay>43000</ExecutionDelay>
                         <DelayedActions>
                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                             <Values>
@@ -1427,7 +1651,7 @@
                 <Values>
                     <Action />
                     <ActionDelayedActions>
-                        <ExecutionDelay>41000</ExecutionDelay>
+                        <ExecutionDelay>45000</ExecutionDelay>
                         <DelayedActions>
                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                             <Values>

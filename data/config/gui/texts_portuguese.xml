@@ -5807,6 +5807,16 @@
       <Text>Água fresca tirada dos canais.</Text>
     </Text>
     <Text>
+      <GUID>1404004894</GUID>
+      <!-- Text | Sand and gravel from the riverbed. | Sand and gravel from the riverbed. -->
+      <Text>Areia e cascalho do leito do rio.</Text>
+    </Text>
+    <Text>
+      <GUID>1404004895</GUID>
+      <!-- Text | Filled to the rafters, and the caravans keep coming. | Filled to the rafters, and the caravans keep coming. -->
+      <Text>Cheia até ao teto, e as caravanas continuam a chegar.</Text>
+    </Text>
+    <Text>
       <GUID>1404004900</GUID>
       <!-- Fertility | Olive Fertility | Olive Fertility -->
       <Text>Fertilidade de azeitonas</Text>
@@ -6042,16 +6052,6 @@
       <Text>Só pode ser construído em Wadi Al Zahir</Text>
     </Text>
     <Text>
-      <GUID>1404005039</GUID>
-      <!-- Product | Sulfuric Acid | Sulfuric Acid -->
-      <Text>Ácido sulfúrico</Text>
-    </Text>
-    <Text>
-      <GUID>1404005040</GUID>
-      <!-- Text | Perhaps best not touched with bare hands. Also known as oil of vitriol. | Perhaps best not touched with bare hands. Also known as oil of vitriol. -->
-      <Text>Talvez seja melhor não tocá-lo com as mãos desprotegidas. Também conhecido como óleo de vitríolo.</Text>
-    </Text>
-    <Text>
       <GUID>1404005043</GUID>
       <!-- Text | Module | Module -->
       <Text>Módulo</Text>
@@ -6258,8 +6258,8 @@
     </Text>
     <Text>
       <GUID>1404007010</GUID>
-      <!-- Text | Where the dunes meet the sea, masons lay a broad foundation of mud brick and palm timber. One day a fire will burn here that guides every sail safely home. | Where the dunes meet the sea, masons lay a broad foundation of mud brick and palm timber. One day a fire will burn here that guides every sail safely home. -->
-      <Text>Onde as dunas encontram o mar, os pedreiros assentam uma ampla fundação de tijolos de barro e madeira de palmeira. Um dia arderá aqui um fogo que guiará cada vela em segurança de volta a casa.</Text>
+      <!-- Text | Where the dunes meet the sea, masons lay a broad foundation of rammed earth and palm timber. One day a fire will burn here that guides every sail safely home. | Where the dunes meet the sea, masons lay a broad foundation of rammed earth and palm timber. One day a fire will burn here that guides every sail safely home. -->
+      <Text>Onde as dunas encontram o mar, os pedreiros assentam uma ampla fundação de taipa e madeira de palmeira. Um dia arderá aqui um fogo que guiará cada vela em segurança de volta a casa.</Text>
     </Text>
     <Text>
       <GUID>1404007011</GUID>
@@ -7183,8 +7183,8 @@
     </Text>
     <Text>
       <GUID>1404005138</GUID>
-      <!-- Text | <Key> | Sultan licenses required -->
-      <Text>As licenças do Sultão são exigidas</Text>
+      <!-- Text | <Key> | Sultan's Seals required -->
+      <Text>Selos do Sultão necessários</Text>
     </Text>
     <Text>
       <GUID>1404005142</GUID>
@@ -7218,7 +7218,7 @@
     </Text>
     <Text>
       <GUID>1404005147</GUID>
-      <!-- Text | <Key> | Must be provided through a channel. -->
+      <!-- Text | <Key> | Must be provided through a canal. -->
       <Text>Deve ser fornecido através de um canal.</Text>
     </Text>
     <Text>
@@ -7653,8 +7653,8 @@
     </Text>
     <Text>
       <GUID>1404005167</GUID>
-      <!-- TradeShip | Oriental Trading Ship | Oriental Trading Ship -->
-      <Text>Navio Mercante Oriental</Text>
+      <!-- TradeShip | Dhow | Dhow -->
+      <Text>Dhow</Text>
     </Text>
   </ModOp>
 </ModOps>

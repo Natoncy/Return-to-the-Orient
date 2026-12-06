@@ -22,6 +22,14 @@
                         <Item>
                             <Building>1404004104</Building>
                         </Item>
+                        <!-- Rammed earth and agate chains for the AI, same pattern: locked and in no pool
+                             (assets_ai_orient_material_producers.xml) -->
+                        <Item>
+                            <Building>1404004108</Building>
+                        </Item>
+                        <Item>
+                            <Building>1404004116</Building>
+                        </Item>
                         <Item>
                             <Building>1404009002</Building>
                         </Item>
