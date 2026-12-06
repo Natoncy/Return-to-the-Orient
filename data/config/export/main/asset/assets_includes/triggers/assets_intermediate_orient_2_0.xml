@@ -158,15 +158,9 @@
                                                 <Asset>1404009146</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>1404000884</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1404005001</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>1404005000</Asset>
                                             </Item>
-                                            <!-- asset pool orient Oil (1404000871) without its build-menu sub-folder entries -->
+                                            <!-- asset pool orient Oil (1404000871) without Oil Harbor I, Oil Storage and the oil chain: the chain is one of the first Export tab entries (2.1), which are not previewed -->
                                             <Item>
                                                 <Asset>1404000868</Asset>
                                             </Item>
@@ -177,9 +171,6 @@
                                                 <Asset>1404000870</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>1404000872</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>119035</Asset>
                                             </Item>
                                             <Item>
@@ -187,12 +178,6 @@
                                             </Item>
                                             <Item>
                                                 <Asset>1404000875</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1404005078</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1404005104</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>1404000586</Asset>
@@ -351,6 +336,90 @@
                                                 <Asset>1404005007</Asset>
                                             </Item>
                                         </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue/>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup/>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Fuel chain, Fuel Station, tractor and silo preview (unlock: 1404001682 at 2.1), same DLC gate -->
+    <ModOp Type="addNextSibling" GUID="10138">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404001691</GUID>
+                    <Name>Intermediate Orient 2.0 Bright Harvest (unhide)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionPlayerCounter</Template>
+                        <Values>
+                            <Condition/>
+                            <ConditionPlayerCounter>
+                                <PlayerCounter>PopulationByLevel</PlayerCounter>
+                                <Context>1404000011</Context>
+                                <CounterAmount>1</CounterAmount>
+                            </ConditionPlayerCounter>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition/>
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>410070</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable/>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action/>
+                                    <ActionUnlockAsset>
+                                        <UnhideAssets>
+                                            <Item>
+                                                <Asset>1404005010</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404005011</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404005008</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404003400</Asset>
+                                            </Item>
+                                        </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>
                             </TriggerAction>

@@ -115,6 +115,10 @@
                                             <Item>
                                                 <Asset>1404009700</Asset>
                                             </Item>
+                                            <!-- Honey Import Dock (2.6), the trading company sub-folder is open since 2.1 -->
+                                            <Item>
+                                                <Asset>1404003203</Asset>
+                                            </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>

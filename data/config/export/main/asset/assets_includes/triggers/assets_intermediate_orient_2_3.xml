@@ -69,6 +69,10 @@
                                             <Item>
                                                 <Asset>1404004115</Asset>
                                             </Item>
+                                            <!-- Armor Pierce Tower (2.4), Harbour 2 is open since 2.1 -->
+                                            <Item>
+                                                <Asset>1404004113</Asset>
+                                            </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>

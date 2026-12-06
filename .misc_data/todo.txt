@@ -29,16 +29,12 @@ Optional Mods: New Horizons
 
 TODO:
 
-v0.7.0
-- Add ships
-    - balance Speed
-    - AudioTexts Barking
-    - second ship (caravel)
+v0.7.1
+- Add oriental warship as Baghlah
 - Rebalance income
 
 Before v1.0.0
 - Check shared mods
-- Check river slots
 - Check all used guid exist
 - Check localizations
 - Fix mod loader errors/warnings

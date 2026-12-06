@@ -41,6 +41,12 @@
                                                 <Asset>1404004300</Asset>
                                             </Item>
                                         </UnlockAssets>
+                                        <UnhideAssets>
+                                            <!-- Rose Water pool incl. its export dock: unlocked by Skyscraper 1.1 (1404004027), the next trigger after 2.8 -->
+                                            <Item>
+                                                <Asset>1404000786</Asset>
+                                            </Item>
+                                        </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>
                             </TriggerAction>

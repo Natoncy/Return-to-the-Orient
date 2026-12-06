@@ -8,17 +8,18 @@ const path = require('path');
 const STEP = 1000; // ms between two re-registrations
 const tiers = [
   ['1404000792', '1.0'],
-  ['1404000814', '1.1'], ['1404000815', '1.2'], ['1404000816', '1.3'], ['1404001680', '1.3 FlaK'], ['1404000817', '1.4'],
-  ['1404000818', '2.0'], ['1404004876', '2.0 Palm Trees'], ['1404001681', '2.0 Fertilizer'],
+  ['1404000814', '1.1'], ['1404000815', '1.2'], ['1404001690', '1.2 FlaK (unhide)'], ['1404000816', '1.3'], ['1404001680', '1.3 FlaK'], ['1404000817', '1.4'],
+  ['1404000818', '2.0'], ['1404004876', '2.0 Palm Trees'], ['1404001681', '2.0 Fertilizer'], ['1404001691', '2.0 Bright Harvest (unhide)'],
   ['1404000819', '2.1'], ['1404001260', '2.1 Biscuits'], ['1404001682', '2.1 Bright Harvest'],
-  ['1404001016', '2.2'], ['1404001683', '2.2 Airship Platform'],
+  ['1404001016', '2.2'], ['1404001683', '2.2 Airship Platform'], ['1404001692', '2.2 Ice Cream (unhide)'],
   ['1404007020', '2.2 Lighthouse'],
   ['1404000820', '2.3'], ['1404001270', '2.3 Ice Cream'],
   ['1404000821', '2.4'],
   ['1404004022', '2.4 Incense'],
+  ['1404001693', '2.4 Typewriters (unhide)'], ['1404001694', '2.4 Typewriters Engineers (unhide)'], ['1404001695', '2.4 Fans (unhide)'],
   ['1404000822', '2.5'], ['1404001263', '2.5 Typewriters'], ['1404004024', '2.5 Typewriters Engineers'], ['1404001264', '2.5 Fans'],
   ['1404004023', '2.5 Incense'],
-  ['1404000823', '2.6'],
+  ['1404000823', '2.6'], ['1404001696', '2.6 Steam Carriages (unhide)'], ['1404001697', '2.6 Scooters (unhide)'],
   ['1404000824', '2.7'], ['1404001267', '2.7 Steam Carriages'], ['1404001268', '2.7 Scooters'],
   ['1404000825', '2.8'],
   ['1404004027', 'Skyscraper 1.1'], ['1404004028', 'Skyscraper 1.2'], ['1404004029', 'Skyscraper 2.1'], ['1404004030', 'Skyscraper 2.2'],
@@ -35,6 +36,9 @@ const creative = [
   ['1404001684', 'InitCreativeMode-Orient Empire of the Skies'],
   ['1404001685', 'InitCreativeMode-Orient Bright Harvest'],
   ['1404001686', 'InitCreativeMode-Orient Seeds of Change'],
+  ['1404001687', 'InitCreativeMode-Orient High Life'],
+  ['1404001688', 'InitCreativeMode-Orient The Palace'],
+  ['1404001689', 'InitCreativeMode-Orient Docklands'],
 ];
 
 const pad = (n) => ' '.repeat(n);

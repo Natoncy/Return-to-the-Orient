@@ -4,8 +4,11 @@
          full copies (like every vanilla creative ornament; BaseAssetGUID clones did not show in game)
          changing only category + menu label (1404000793 "Oriental Ornaments"), name source, Mod3 and the New World quay
          on the Docklands ones. Orient copies of the 4 Enbesa creative groups list them; the Orient creative menu
-         1404000614 uses those. Pool 1404004500 (copies) and the groups are unlocked by 1404000791.
-         Generator gen_creative_copies.js. GUIDs 1404004500 pool, 501-504 groups, 510-574 copies. -->
+         1404000614 uses those. The copies are unlocked through one pool per DLC of their vanilla original, like vanilla creative mode does it:
+         1404004500 no optional DLC (Beach = New World Rising, ruins = Land of Lions; both required by the mod) by 1404000791,
+         1404004505 The Palace, 1404004506 Seeds of Change (Hacienda), 1404004507 Bright Harvest and 1404004508 Docklands
+         by the creative DLC triggers in triggers/assets_creative_mode.xml, each together with its group.
+         Generator gen_creative_copies.js. GUIDs 1404004500 + 505-508 pools, 501-504 groups, 510-574 copies. -->
 
     <ModOp Type="addNextSibling" GUID="12779">
         <Asset>
@@ -9881,7 +9884,47 @@
             <Values>
                 <Standard>
                     <GUID>1404004500</GUID>
-                    <Name>orient creative ornaments (Oriental Ornaments copies)</Name>
+                    <Name>orient creative ornaments - no optional DLC (Oriental Ornaments copies)</Name>
+                </Standard>
+                <AssetPool>
+                    <AssetList>
+                        <Item>
+                            <Asset>1404004529</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404004530</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404004531</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404004532</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404004533</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404004534</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404004535</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404004536</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1404004574</Asset>
+                        </Item>
+                    </AssetList>
+                </AssetPool>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>AssetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004505</GUID>
+                    <Name>orient creative ornaments - The Palace (Oriental Ornaments copies)</Name>
                 </Standard>
                 <AssetPool>
                     <AssetList>
@@ -9909,6 +9952,19 @@
                         <Item>
                             <Asset>1404004517</Asset>
                         </Item>
+                    </AssetList>
+                </AssetPool>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>AssetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004506</GUID>
+                    <Name>orient creative ornaments - Seeds of Change (Oriental Ornaments copies)</Name>
+                </Standard>
+                <AssetPool>
+                    <AssetList>
                         <Item>
                             <Asset>1404004518</Asset>
                         </Item>
@@ -9942,30 +9998,19 @@
                         <Item>
                             <Asset>1404004528</Asset>
                         </Item>
-                        <Item>
-                            <Asset>1404004529</Asset>
-                        </Item>
-                        <Item>
-                            <Asset>1404004530</Asset>
-                        </Item>
-                        <Item>
-                            <Asset>1404004531</Asset>
-                        </Item>
-                        <Item>
-                            <Asset>1404004532</Asset>
-                        </Item>
-                        <Item>
-                            <Asset>1404004533</Asset>
-                        </Item>
-                        <Item>
-                            <Asset>1404004534</Asset>
-                        </Item>
-                        <Item>
-                            <Asset>1404004535</Asset>
-                        </Item>
-                        <Item>
-                            <Asset>1404004536</Asset>
-                        </Item>
+                    </AssetList>
+                </AssetPool>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>AssetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004507</GUID>
+                    <Name>orient creative ornaments - Bright Harvest (Oriental Ornaments copies)</Name>
+                </Standard>
+                <AssetPool>
+                    <AssetList>
                         <Item>
                             <Asset>1404004537</Asset>
                         </Item>
@@ -10002,6 +10047,19 @@
                         <Item>
                             <Asset>1404004548</Asset>
                         </Item>
+                    </AssetList>
+                </AssetPool>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>AssetPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004508</GUID>
+                    <Name>orient creative ornaments - Docklands (Oriental Ornaments copies)</Name>
+                </Standard>
+                <AssetPool>
+                    <AssetList>
                         <Item>
                             <Asset>1404004549</Asset>
                         </Item>
@@ -10076,9 +10134,6 @@
                         </Item>
                         <Item>
                             <Asset>1404004573</Asset>
-                        </Item>
-                        <Item>
-                            <Asset>1404004574</Asset>
                         </Item>
                     </AssetList>
                 </AssetPool>

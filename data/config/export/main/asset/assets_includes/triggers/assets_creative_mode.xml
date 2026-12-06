@@ -172,9 +172,6 @@
                                                 <Asset>1404000777</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>1404000773</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>1404001112</Asset>
                                             </Item>
                                             <Item>
@@ -317,9 +314,6 @@
                                             </Item>
                                             <Item>
                                                 <Asset>1404000786</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1404000780</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>1404000774</Asset>
@@ -490,9 +484,6 @@
                                                 <Asset>1404004246</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>1404004220</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>1404004221</Asset>
                                             </Item>
                                             <Item>
@@ -517,16 +508,7 @@
                                                 <Asset>1404004500</Asset>
                                             </Item>
                                             <Item>
-                                                <Asset>1404004501</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1404004502</Asset>
-                                            </Item>
-                                            <Item>
                                                 <Asset>1404004503</Asset>
-                                            </Item>
-                                            <Item>
-                                                <Asset>1404004504</Asset>
                                             </Item>
                                             <Item>
                                                 <Asset>1404005078</Asset>
@@ -766,7 +748,8 @@
         </Asset>
     </ModOp>
 
-    <!-- Tractor, Fuel Station + fuel chain and the camel farm silo in creative games, only with Bright Harvest -->
+    <!-- Tractor, Fuel Station + fuel chain, the camel farm silo and the Bright Harvest creative ornaments (Orient copies,
+         vanilla 12051 / 14793) in creative games, only with Bright Harvest -->
     <ModOp Type="addNextSibling" GUID="10138">
         <Asset>
             <Template>Trigger</Template>
@@ -831,6 +814,12 @@
                                             <Item>
                                                 <Asset>270042</Asset>
                                             </Item>
+                                            <Item>
+                                                <Asset>1404004507</Asset><!-- Bright Harvest creative ornaments (Orient copies) -->
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404004504</Asset><!-- their group in the creative menu -->
+                                            </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>
                                 </Values>
@@ -851,7 +840,8 @@
         </Asset>
     </ModOp>
 
-    <!-- Fertilizer module in creative games, only with Seeds of Change -->
+    <!-- Fertilizer module and the Hacienda creative ornaments (Orient copies, vanilla 12389 / 15309) in creative games,
+         only with Seeds of Change -->
     <ModOp Type="addNextSibling" GUID="10138">
         <Asset>
             <Template>Trigger</Template>
@@ -903,6 +893,241 @@
                                         <UnlockAssets>
                                             <Item>
                                                 <Asset>1404005007</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404004506</Asset><!-- Hacienda creative ornaments (Orient copies) -->
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404004502</Asset><!-- their group in the creative menu -->
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue/>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Biscuits and Typewriters market stalls in creative games, only with High Life, like the regular triggers
+         1404001260 / 1404001263 / 1404004024 -->
+    <ModOp Type="addNextSibling" GUID="10138">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404001687</GUID>
+                    <Name>InitCreativeMode-Orient High Life</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition/>
+                            <ConditionIsCreativeMode/>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition/>
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>410085</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable/>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action/>
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>1404000773</Asset><!-- Marketstall: Biscuits pool -->
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404000780</Asset><!-- Marketstall: Typewriters pool -->
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue/>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Palace creative ornaments (Orient copies) in creative games, only with The Palace (Seat of Power), like vanilla 12780 -->
+    <ModOp Type="addNextSibling" GUID="10138">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404001688</GUID>
+                    <Name>InitCreativeMode-Orient The Palace</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition/>
+                            <ConditionIsCreativeMode/>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition/>
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>410059</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable/>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action/>
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>1404004505</Asset><!-- Palace creative ornaments (Orient copies) -->
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404004501</Asset><!-- their group in the creative menu -->
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue/>
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Docklands creative ornaments (Orient copies) in creative games, only with Docklands, like vanilla 12953 / 15217 -->
+    <ModOp Type="addNextSibling" GUID="10138">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404001689</GUID>
+                    <Name>InitCreativeMode-Orient Docklands</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition/>
+                            <ConditionIsCreativeMode/>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition/>
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>410083</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable/>
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action/>
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>1404004508</Asset><!-- Docklands creative ornaments (Orient copies) -->
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404004220</Asset><!-- their group in the creative menu -->
                                             </Item>
                                         </UnlockAssets>
                                     </ActionUnlockAsset>

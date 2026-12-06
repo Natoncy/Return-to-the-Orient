@@ -226,6 +226,13 @@
 											<Item>
 												<Asset>1404004882</Asset>
 											</Item>
+										    <!-- Rose Water and Chandeliers Export Docks (3.5 via the coffee house and chandeliers pools) -->
+										    <Item>
+										        <Asset>1404003207</Asset>
+										    </Item>
+										    <Item>
+										        <Asset>1404003211</Asset>
+										    </Item>
 										</UnhideAssets>
 									</ActionUnlockAsset>
 								</Values>

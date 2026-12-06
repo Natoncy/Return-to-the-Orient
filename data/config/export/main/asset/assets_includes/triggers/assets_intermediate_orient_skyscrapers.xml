@@ -136,6 +136,10 @@
                                             <Item>
                                                 <Asset>1404005148</Asset>
                                             </Item>
+                                            <!-- Chandeliers Export Dock -->
+                                            <Item>
+                                                <Asset>1404003211</Asset>
+                                            </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>
@@ -297,6 +301,10 @@
                                             </Item>
                                             <Item>
                                                 <Asset>1404005117</Asset>
+                                            </Item>
+                                            <!-- Rose Water Export Dock (lokum pool contains the rose water pool) -->
+                                            <Item>
+                                                <Asset>1404003207</Asset>
                                             </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>

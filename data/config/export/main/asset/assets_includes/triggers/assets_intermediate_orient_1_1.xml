@@ -42,6 +42,13 @@
                                             <Item>
                                                 <Asset>1404000764</Asset>
                                             </Item>
+                                            <!-- Harbour 1 entries of 1.2: Depot, Harbour Office. The sub-folder is already open: the Quay (101339) is unlocked by New World progress -->
+                                            <Item>
+                                                <Asset>1404000217</Asset>
+                                            </Item>
+                                            <Item>
+                                                <Asset>1404001259</Asset>
+                                            </Item>
                                         </UnhideAssets>
                                     </ActionUnlockAsset>
                                 </Values>

@@ -67,6 +67,436 @@
         </Asset>
     </ModOp>
 
+    <!-- TEST ONLY: regular games unlock every Orient building, item and ship right at the start.
+         The lists are not written out here. When the mods are loaded, the "Content" ModOps below copy every
+         UnlockAssets entry of the mod's own progression triggers into the test triggers: all Trigger assets with a
+         1404 GUID whose main condition is not ConditionIsCreativeMode. A pool or building that is added to an
+         Intermediate Orient trigger is therefore unlocked here as well, with nothing to keep in step.
+         - Not copied: Enter Orient Session 1404001001 (its unlock belongs to the music), the creative-only content
+           (so the Creative tab stays hidden) and the unhide lists (an unlocked asset is visible anyway).
+         - Content behind an optional DLC goes into a twin with the same ConditionIsDLCActive sub-trigger, one per DLC.
+           New World Rising 24963 is required by the mod and counts as always active. A trigger gated on any other
+           DLC than the five below is skipped until it gets a twin here.
+         - New GUIDs instead of more entries in 1404004130: a trigger that is new to a savegame registers when the
+           save is loaded, so running regular saves get everything too, not only new games.
+         - UsedBySecondParties 0: the AIs keep their normal progression. -->
+    <ModOp Type="addNextSibling" GUID="1404004130">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004131</GUID>
+                    <Name>TEST Orient Unlock Everything (regular game)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                            <ConditionPropsNegatable>
+                                <NegateCondition>1</NegateCondition>
+                            </ConditionPropsNegatable>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets />
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004132</GUID>
+                    <Name>TEST Orient Unlock Everything - High Life (regular game)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                            <ConditionPropsNegatable>
+                                <NegateCondition>1</NegateCondition>
+                            </ConditionPropsNegatable>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>410085</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets />
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004133</GUID>
+                    <Name>TEST Orient Unlock Everything - Empire of the Skies (regular game)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                            <ConditionPropsNegatable>
+                                <NegateCondition>1</NegateCondition>
+                            </ConditionPropsNegatable>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>24962</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets />
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004134</GUID>
+                    <Name>TEST Orient Unlock Everything - Bright Harvest (regular game)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                            <ConditionPropsNegatable>
+                                <NegateCondition>1</NegateCondition>
+                            </ConditionPropsNegatable>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>410070</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets />
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004135</GUID>
+                    <Name>TEST Orient Unlock Everything - Seeds of Change (regular game)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                            <ConditionPropsNegatable>
+                                <NegateCondition>1</NegateCondition>
+                            </ConditionPropsNegatable>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>24961</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets />
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004136</GUID>
+                    <Name>TEST Orient Unlock Everything - Tourist Season (regular game)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                            <ConditionPropsNegatable>
+                                <NegateCondition>1</NegateCondition>
+                            </ConditionPropsNegatable>
+                        </Values>
+                    </TriggerCondition>
+                    <SubTriggers>
+                        <Item>
+                            <SubTrigger>
+                                <Template>AutoCreateTrigger</Template>
+                                <Values>
+                                    <Trigger>
+                                        <TriggerCondition>
+                                            <Template>ConditionIsDLCActive</Template>
+                                            <Values>
+                                                <Condition />
+                                                <ConditionIsDLCActive>
+                                                    <DLCAssetList>
+                                                        <Item>
+                                                            <DLCAsset>410084</DLCAsset>
+                                                        </Item>
+                                                    </DLCAssetList>
+                                                </ConditionIsDLCActive>
+                                                <ConditionPropsNegatable />
+                                            </Values>
+                                        </TriggerCondition>
+                                    </Trigger>
+                                </Values>
+                            </SubTrigger>
+                        </Item>
+                    </SubTriggers>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets />
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- no optional DLC in the sub-triggers -->
+    <ModOp Type="add" GUID="1404004131" Path="/Values/Trigger/TriggerActions/Item/TriggerAction/Values/ActionUnlockAsset/UnlockAssets"
+           Content="//Asset[Template='Trigger'][starts-with(Values/Standard/GUID,'1404')][not(Values/Trigger/TriggerCondition/Template='ConditionIsCreativeMode')][Values/Standard/GUID!='1404001001'][not(Values/Trigger/SubTriggers//DLCAsset[.!='24963'])]/Values/Trigger/TriggerActions//UnlockAssets/Item">
+        <ModOpContent />
+    </ModOp>
+    <!-- High Life -->
+    <ModOp Type="add" GUID="1404004132" Path="/Values/Trigger/TriggerActions/Item/TriggerAction/Values/ActionUnlockAsset/UnlockAssets"
+           Content="//Asset[Template='Trigger'][starts-with(Values/Standard/GUID,'1404')][not(Values/Trigger/TriggerCondition/Template='ConditionIsCreativeMode')][Values/Standard/GUID!='1404001001'][Values/Trigger/SubTriggers//DLCAsset='410085']/Values/Trigger/TriggerActions//UnlockAssets/Item">
+        <ModOpContent />
+    </ModOp>
+    <!-- Empire of the Skies -->
+    <ModOp Type="add" GUID="1404004133" Path="/Values/Trigger/TriggerActions/Item/TriggerAction/Values/ActionUnlockAsset/UnlockAssets"
+           Content="//Asset[Template='Trigger'][starts-with(Values/Standard/GUID,'1404')][not(Values/Trigger/TriggerCondition/Template='ConditionIsCreativeMode')][Values/Standard/GUID!='1404001001'][Values/Trigger/SubTriggers//DLCAsset='24962']/Values/Trigger/TriggerActions//UnlockAssets/Item">
+        <ModOpContent />
+    </ModOp>
+    <!-- Bright Harvest -->
+    <ModOp Type="add" GUID="1404004134" Path="/Values/Trigger/TriggerActions/Item/TriggerAction/Values/ActionUnlockAsset/UnlockAssets"
+           Content="//Asset[Template='Trigger'][starts-with(Values/Standard/GUID,'1404')][not(Values/Trigger/TriggerCondition/Template='ConditionIsCreativeMode')][Values/Standard/GUID!='1404001001'][Values/Trigger/SubTriggers//DLCAsset='410070']/Values/Trigger/TriggerActions//UnlockAssets/Item">
+        <ModOpContent />
+    </ModOp>
+    <!-- Seeds of Change -->
+    <ModOp Type="add" GUID="1404004135" Path="/Values/Trigger/TriggerActions/Item/TriggerAction/Values/ActionUnlockAsset/UnlockAssets"
+           Content="//Asset[Template='Trigger'][starts-with(Values/Standard/GUID,'1404')][not(Values/Trigger/TriggerCondition/Template='ConditionIsCreativeMode')][Values/Standard/GUID!='1404001001'][Values/Trigger/SubTriggers//DLCAsset='24961']/Values/Trigger/TriggerActions//UnlockAssets/Item">
+        <ModOpContent />
+    </ModOp>
+    <!-- Tourist Season -->
+    <ModOp Type="add" GUID="1404004136" Path="/Values/Trigger/TriggerActions/Item/TriggerAction/Values/ActionUnlockAsset/UnlockAssets"
+           Content="//Asset[Template='Trigger'][starts-with(Values/Standard/GUID,'1404')][not(Values/Trigger/TriggerCondition/Template='ConditionIsCreativeMode')][Values/Standard/GUID!='1404001001'][Values/Trigger/SubTriggers//DLCAsset='410084']/Values/Trigger/TriggerActions//UnlockAssets/Item">
+        <ModOpContent />
+    </ModOp>
+
     <!-- TEST ONLY: Envoy residence right after the Nomad residence in the Nomad tier menu and the City type menu,
          so Envoys can be built directly instead of upgrading Nomads. -->
     <ModOp Type="addNextSibling" GUID="1404000014" Path="/Values/ConstructionCategory/BuildingList/Item[Building='1404000016']">

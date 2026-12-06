@@ -8,7 +8,7 @@
     "English": "Return to the Orient Test Unlock (do not ship)"
   },
   "Description": {
-    "English": "TEST ONLY: regular games unlock the Orient session right at the start, as creative mode does, so AI settling can be checked without the Q01 expedition. AIs don't get the session; they are forced to follow you (SecondPartyForceFollowPlayer 1) once you found a Kontor in the Orient."
+    "English": "TEST ONLY: regular games unlock the Orient session and every Orient building, item and ship right at the start (also in running saves, when they are loaded), so nothing has to be played up to its population threshold. Content of an optional DLC still needs that DLC. AIs get none of this; they keep their normal progression, may settle the Orient from the start and are forced to follow you there (SecondPartyForceFollowPlayer 1)."
   },
   "LoadAfterIds": [
     "natoncy_return_to_the_orient"
