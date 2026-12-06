@@ -820,7 +820,7 @@
                                     </Entry>
                                 </InheritanceMapV2>
                             </VectorElement>
-                            <Amount>1000</Amount>
+                            <Amount>2000</Amount>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -833,7 +833,6 @@
                                 </InheritanceMapV2>
                             </VectorElement>
                             <Ingredient>1400201040</Ingredient>
-                            <Amount>20</Amount>
                         </Item>
                         <Item>
                             <VectorElement>
@@ -846,7 +845,7 @@
                                 </InheritanceMapV2>
                             </VectorElement>
                             <Ingredient>1404009000</Ingredient>
-                            <Amount>10</Amount>
+                            <Amount>20</Amount>
                         </Item>
                         <Item>
                             <VectorElement>

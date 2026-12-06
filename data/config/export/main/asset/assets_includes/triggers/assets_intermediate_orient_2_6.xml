@@ -49,6 +49,10 @@
                                             <Item>
                                                 <Asset>1404009701</Asset>
                                             </Item>
+                                            <!-- Dhow, unlocked directly like vanilla ships (Clipper trigger 141005), together with the Oriental Shipyard pool -->
+                                            <Item>
+                                                <Asset>1404005167</Asset>
+                                            </Item>
                                         </UnlockAssets>
                                         <UnhideAssets>
                                             <Item>
