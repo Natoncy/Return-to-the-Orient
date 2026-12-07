@@ -15,6 +15,14 @@ const SHIPS = {
     icon: 'data/graphics/icons/ships/icon_ship_orient_cargo.png',
     opts: { az: 325, el: 26, stretchY: 1.7, stretchFrom: 1.3, exposure: 0.38, saturation: 1.45, look: { skyColor: [1.02, 0.97, 0.88] } },
   },
+  // Baghlah 1404009702, the Orient warship (Anno 1404 s_cannon_warship). Same angle and palette as the Dhow; its rig is
+  // already tall (two 5 m masts on a 7 m hull), so it needs less stretch.
+  orient_baghlah: {
+    cfg: 'data/graphics/vehicle/orient/orient_baghlah/orient_baghlah.cfg',
+    icon: 'data/graphics/icons/ships/icon_ship_orient_baghlah.png',
+    // red pennants like the vanilla warship icons (the trade ships have blue ones); the sinking model is skipped
+    opts: { az: 325, el: 26, stretchY: 1.15, stretchFrom: 1.5, exposure: 0.5, saturation: 1.45, flagColor: [215, 50, 40], skipModel: 'death', look: { skyColor: [1.02, 0.97, 0.88] } },
+  },
 };
 
 const args = process.argv.slice(2);

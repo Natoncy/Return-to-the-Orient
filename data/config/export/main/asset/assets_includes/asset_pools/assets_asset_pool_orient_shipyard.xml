@@ -1,7 +1,8 @@
 <ModOps>
 
-    <!-- Oriental Shipyard 1404009700 and the ship it builds, the Dhow (1404005167).
-         The ship is locked by default, so it has to be in this pool. -->
+    <!-- Oriental Shipyard 1404009700 and the Dhow (1404005167) it builds.
+         Ships are locked by default, so the Dhow has to be in this pool. The Baghlah (1404009702), the second
+         ship of the yard, is unhidden from game start (2.5 in older games) and unlocked at 2.8 by its own trigger entries. -->
     <ModOp Type="addNextSibling" GUID="118226">
         <Asset>
             <Template>AssetPool</Template>

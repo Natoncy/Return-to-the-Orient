@@ -45,6 +45,7 @@
 
     <!-- Ships -->
     <Include File="assets_ship_orient_cargo_ship.xml" />
+    <Include File="assets_ship_orient_war_ship.xml" />
 
     <!-- animal units -->
     <Include File="assets_unit_camel.xml" />

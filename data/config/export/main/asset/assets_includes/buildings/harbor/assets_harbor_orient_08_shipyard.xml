@@ -1,7 +1,7 @@
 <ModOps>
 
     <!-- Oriental Shipyard: copy of the New World Sailing Shipyard (101277) on the Orient reskin shipyard_orient
-         (cream plaster, terracotta roof, red star frieze; no teal). Builds the Dhow (1404005167).
+         (cream plaster, terracotta roof, red star frieze; no teal). Builds the Dhow (1404005167) and the Baghlah warship (1404009702).
          Building and ship are unlocked with pool 1404009701 at 3250 Envoys (2.6) and in creative mode. -->
     <ModOp Type="addNextSibling" GUID="101277">
         <Asset>
@@ -40,6 +40,9 @@
                     <AssemblyOptions>
                         <Item>
                             <Vehicle>1404005167</Vehicle>
+                        </Item>
+                        <Item>
+                            <Vehicle>1404009702</Vehicle>
                         </Item>
                     </AssemblyOptions>
                 </Shipyard>

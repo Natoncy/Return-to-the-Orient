@@ -129,8 +129,8 @@
         <Cost>
           <Costs>
             <Item>
-              <Ingredient>1010196</Ingredient>
-              <!--timber-->
+              <Ingredient>1400201040</Ingredient>
+              <!--palm planks-->
               <Amount>40</Amount>
             </Item>
             <Item>
@@ -243,7 +243,14 @@
     </Item>
   </ModOp>
 
-
+  <!-- Unhidden from the start of a game like every vanilla ship: vanilla trigger 5329 "UnhideAll Ships" (always true) shows
+       all ships greyed out in the shipyard, and each ship is unlocked later by its own trigger. The Dhow is unlocked at Intermediate Orient 2.6
+       (it stays in the 2.5 unhide list for games that were started before this entry existed). -->
+  <ModOp Type="add" GUID='5329' Path="/Values/Trigger/TriggerActions/Item/TriggerAction/Values/ActionUnlockAsset/UnhideAssets">
+    <Item>
+      <Asset>1404005167</Asset>
+    </Item>
+  </ModOp>
 
 </ModOps>
 

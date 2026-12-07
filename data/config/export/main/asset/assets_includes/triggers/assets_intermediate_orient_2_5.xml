@@ -115,9 +115,13 @@
                                             <Item>
                                                 <Asset>1404009700</Asset>
                                             </Item>
-                                            <!-- Dhow, previewed together with the Oriental Shipyard -->
+                                            <!-- Dhow: unhidden from game start by vanilla trigger 5329 (see its asset file); kept here for games started before that -->
                                             <Item>
                                                 <Asset>1404005167</Asset>
+                                            </Item>
+                                            <!-- Baghlah: same as the Dhow; it unlocks at 2.8 -->
+                                            <Item>
+                                                <Asset>1404009702</Asset>
                                             </Item>
                                             <!-- Honey Import Dock (2.6), the trading company sub-folder is open since 2.1 -->
                                             <Item>

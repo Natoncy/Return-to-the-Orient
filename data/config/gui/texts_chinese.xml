@@ -7656,5 +7656,10 @@
       <!-- TradeShip | Dhow | Dhow -->
       <Text>阿拉伯帆船</Text>
     </Text>
+    <Text>
+      <GUID>1404009702</GUID>
+      <!-- WarShip | Baghlah | Baghlah -->
+      <Text>巴格拉战船</Text>
+    </Text>
   </ModOp>
 </ModOps>

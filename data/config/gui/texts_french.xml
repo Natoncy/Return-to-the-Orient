@@ -7656,5 +7656,10 @@
       <!-- TradeShip | Dhow | Dhow -->
       <Text>Boutre</Text>
     </Text>
+    <Text>
+      <GUID>1404009702</GUID>
+      <!-- WarShip | Baghlah | Baghlah -->
+      <Text>Baghla</Text>
+    </Text>
   </ModOp>
 </ModOps>
