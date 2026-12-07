@@ -10,13 +10,13 @@
          Add new progression triggers here too. -->
     <ModOp Type="addNextSibling" GUID="10138">
 
-        <!-- Fires once per save for main mod version 0.7.0 -->
+        <!-- Fires once per save for main mod version 0.7.1 -->
         <Asset>
             <Template>Trigger</Template>
             <Values>
                 <Standard>
-                    <GUID>1404006070</GUID>
-                    <Name>Orient trigger reset run 0.7.0</Name>
+                    <GUID>1404006071</GUID>
+                    <Name>Orient trigger reset run 0.7.1</Name>
                 </Standard>
                 <Trigger>
                     <TriggerCondition>
