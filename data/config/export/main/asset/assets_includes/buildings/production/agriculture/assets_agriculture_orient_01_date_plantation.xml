@@ -155,7 +155,7 @@
 				<ModuleOwner>
 					<ModuleLimits>
 						<Main>
-							<Limit>128</Limit>
+							<Limit>100</Limit>
 						</Main>
 					</ModuleLimits>
 					<ConstructionOptions>
