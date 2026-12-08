@@ -1,0 +1,14 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+     <!-- START Palm Leaves-->   
+    <Text>
+      <GUID>1888999915</GUID>
+      <Text>Folhas de palmeira</Text>
+    </Text>
+    <!-- END Orchard Palm Leaves-->
+    <Text>
+      <GUID>1888999916</GUID>
+      <Text>Plantação de palmeiras</Text>
+    </Text>
+  </ModOp>
+</ModOps>

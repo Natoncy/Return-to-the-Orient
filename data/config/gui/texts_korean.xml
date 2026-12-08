@@ -399,7 +399,7 @@
     <Text>
       <GUID>1404000110</GUID>
       <!-- Text | Souk el-Shamir | Souk el-Shamir -->
-      <Text>수크 엘 샤미르</Text>
+      <Text>Souk el-Shamir</Text>
     </Text>
     <Text>
       <GUID>1404000111</GUID>
@@ -504,7 +504,7 @@
     <Text>
       <GUID>1404000131</GUID>
       <!-- Text | Awlad Salmahi | Awlad Salmahi -->
-      <Text>아울라드 살마히</Text>
+      <Text>Awlad Salmahi</Text>
     </Text>
     <Text>
       <GUID>1404000132</GUID>
@@ -3149,7 +3149,7 @@
     <Text>
       <GUID>1404001100</GUID>
       <!-- ExpeditionDecision | <b>The Sultan speaks of a vision for the future,</b> of opening his realm to the world and embracing progress. He tells you of <b>Wadi Al Zahir</b>, a remote desert region at the borders of his domain. There, nomadic tribes dwell, and he wishes for a new settlement to foster exchange between his people and the industrial powers of the west.<br><br>In return, you are granted exclusive rights to develop the region, to gather its resources, and to share in its prosperity. Madame Kahina, ever resourceful, is awarded an island to serve as a trading outpost to support your endeavors.<br><br><b>With a final gesture, the Sultan presents you with a map and his blessing.</b> Your next destination is clear: Wadi Al Zahir. | <b>The Sultan speaks of a vision for the future,</b> of opening his realm to the world and embracing progress. He tells you of <b>Wadi Al Zahir</b>, a remote desert region at the borders of his domain. There, nomadic tribes dwell, and he wishes for a new settlement to foster exchange between his people and the industrial powers of the west.<br><br>In return, you are granted exclusive rights to develop the region, to gather its resources, and to share in its prosperity. Madame Kahina, ever resourceful, is awarded an island to serve as a trading outpost to support your endeavors.<br><br><b>With a final gesture, the Sultan presents you with a map and his blessing.</b> Your next destination is clear: Wadi Al Zahir. -->
-      <Text>&lt;b&gt;술탄은 미래에 대한 구상을 이야기합니다.&lt;/b&gt; 그의 왕국을 세상에 열고 진보를 받아들이는 것입니다. 그는 자신의 영토 경계에 있는 외딴 사막 지역, &lt;b&gt;와디 알 자히르&lt;/b&gt;에 대해 들려줍니다. 그곳에는 유목 부족들이 살고 있으며, 그는 자신의 백성과 서양 산업 강국 사이의 교류를 키울 새로운 정착지를 원합니다.&lt;br&gt;&lt;br&gt;그 대가로 당신은 이 지역을 개발하고, 자원을 모으고, 그 번영을 함께 누릴 독점적 권리를 얻습니다. 언제나 수완 좋은 마담 카히나는 당신의 사업을 지원할 무역 전초기지로 쓰일 섬을 받습니다.&lt;br&gt;&lt;br&gt;&lt;b&gt;마지막 손짓과 함께, 술탄은 당신에게 지도와 축복을 건넵니다.&lt;/b&gt; 다음 목적지는 분명합니다. 와디 알 자히르입니다.</Text>
+      <Text>&lt;b&gt;술탄은 미래에 대한 구상을 이야기합니다.&lt;/b&gt; 그의 왕국을 세상에 열고 진보를 받아들이는 것입니다. 그는 자신의 영토 경계에 있는 외딴 사막 지역, &lt;b&gt;Wadi Al Zahir&lt;/b&gt;에 대해 들려줍니다. 그곳에는 유목 부족들이 살고 있으며, 그는 자신의 백성과 서양 산업 강국 사이의 교류를 키울 새로운 정착지를 원합니다.&lt;br&gt;&lt;br&gt;그 대가로 당신은 이 지역을 개발하고, 자원을 모으고, 그 번영을 함께 누릴 독점적 권리를 얻습니다. 언제나 수완 좋은 마담 카히나는 당신의 사업을 지원할 무역 전초기지로 쓰일 섬을 받습니다.&lt;br&gt;&lt;br&gt;&lt;b&gt;마지막 손짓과 함께, 술탄은 당신에게 지도와 축복을 건넵니다.&lt;/b&gt; 다음 목적지는 분명합니다. Wadi Al Zahir입니다.</Text>
     </Text>
     <Text>
       <GUID>1404001101</GUID>
@@ -3779,7 +3779,7 @@
     <Text>
       <GUID>1404001325</GUID>
       <!-- Text | RQ_Farmers_Wedding_HintText | What a beautiful day for a wedding! Take one of them photographs for the happy couple at the church, will ye? -->
-      <Text>What a beautiful day for a wedding! Take one of them photographs for the happy couple at the church, will ye?</Text>
+      <Text>결혼하기 딱 좋은 날이네요! 아름다운 날이에요! 행복한 커플을 위해 교회에서 사진 한 장 찍어주시겠어요?</Text>
     </Text>
     <Text>
       <GUID>1404001326</GUID>
@@ -5274,7 +5274,7 @@
     <Text>
       <GUID>1404001639</GUID>
       <!-- Text | SmuggleQuest_Bente_TheArtOfHistory_HintText | Princess Qing tells me that some heirlooms belonging to her forefathers remain locked away at High Clarence Hall, and the Emperor has written to the Queen several times to ask for them back. I know it's naughty, but if you could somehow get them to the Princess, the world will be a better place for it. -->
-      <Text>Princess Qing tells me that some heirlooms belonging to her forefathers remain locked away at High Clarence Hall, and the Emperor has written to the Queen several times to ask for them back. I know it's naughty, but if you could somehow get them to the Princess, the world will be a better place for it.</Text>
+      <Text>진여평 공주는 황제가 하이 클래런스 홀에 보관되어있는 조상들의 가보를 되돌려달라고 여왕에게 수차례 서신을 보내왔다고 말해주었어요. 떳떳한 일은 아니지만 그 물건을 공주에게 가져다준다면 가보가 제자리를 찾아갈 것 같군요.</Text>
     </Text>
     <Text>
       <GUID>1404001640</GUID>
