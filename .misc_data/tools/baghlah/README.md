@@ -16,9 +16,9 @@ Needs Node, `C:\tools\evegr2toobj.exe`, `rdm4-bin.exe`, `texconv.exe`. A rebuild
 | `lib.js` | obj reader, 1404 → Anno 1800 coordinates: `(x, y, z) → (−z, y, x) · 1.3`. The bow is +x, as on the Dhow. |
 | `build_hull.js` | `s_cannon_warship_lod2` (the 1404 high LOD) → triangles with three materials: 0 deck and superstructure (water cutout), 1 outer hull, keel, rudder (no cutout), 2 rig. Adds the extra guns, see below. Writes `hull_tris.json` with the muzzle positions. |
 | `gltfw.js` | triangles → glTF, one primitive per material; `rdm4-bin` turns that into one rdm with one MeshInstance each. |
-| `build_death.js` | the sinking model: the same mesh cut into five rigid pieces (stern, mid, bow, mizzen, main mast), one bone each, and a generated 10.4 s break-and-sink animation (`MOVE`). |
+| `fit_death.js` | the sinking model is Intetsch's (2026-12-07, 1404 wreck pieces, 15 bones, 8.3 s animation), not built by `build.sh`. This script fits a skinned rdm + animation to the hull and installs both: scale and z-mirror on mesh, bind matrices and keys, bounding box, vanilla tangent frame, and it prints the mean distance to the hull (about 0.01 m = fits). His first export was at 1404 scale and mirrored: `node fit_death.js death.rdm anim.rdm --scale 1.3 --mirror-z` (`--check-only` to measure without installing). Until 2026-12-08 a generated five-piece model (`build_death.js`, in git history) was used. |
 | `build_sails.js` | the three cloth sails. The Dhow's sail rdms are the templates (7×7 grid, UVs, pinned edges, indices); only positions, normals and tangents are rewritten to the corners of the 1404 sail cloths, so the sails hang on this ship's yards and forestay. Writes the cfg transforms to `out/sails.json`. |
-| `gen_cfg.js` | Dhow cfg/ifo → Baghlah cfg/ifo: meshes, materials, sails, two mast collision cylinders, two flags, lanterns, `shootLeft_n` / `shootRight_n` dummies, hitbox. The Dhow's deck cargo props are dropped. |
+| `gen_cfg.js` | Dhow cfg/ifo → Baghlah cfg/ifo: meshes, materials, sails, two mast collision cylinders, two flags, lanterns, the vanilla Frigate's shoot dummies (see Guns), hitbox. The Dhow's deck cargo props are dropped. |
 | `mktex.js` | texture grade; `build.sh` encodes BC7 `_0.._2` with `-sepalpha`. |
 | `install.js` | copies the stage into the mod and writes the real bounding boxes into the two model rdms. |
 
@@ -27,8 +27,14 @@ Needs Node, `C:\tools\evegr2toobj.exe`, `rdm4-bin.exe`, `texconv.exe`. A rebuild
 The 1404 mesh has three small deck guns per side amidships. `build_hull.js` copies that gun four more times per side
 (`GUNS` default: two with carriage over the shields under the fore roof, two barrels through the aft castle wall), so the
 ship has 7 guns per side. Each entry is `[x, y, withCarriage, yProbe, out]`: the barrel is pushed `out` metres past the
-hull skin found at `(x, yProbe)`. The `.ifo` gets one `shootLeft_n` (+z) / `shootRight_n` (−z) dummy per muzzle; the game
-fires the Attacker's muzzle effects from those.
+hull skin found at `(x, yProbe)`.
+
+The `.ifo` does **not** get dummies at those muzzles. With one `shootLeft_n` / `shootRight_n` per muzzle the Baghlah
+attacked bow-on, like a gunboat, while the Frigate turns its broadside to the target, although the asset, `ShootingTracking`
+(Side) and the dummy rotations were all the Frigate's. `Anno1800.exe` reads only the dummy *positions* (rotation is
+ignored). So `gen_cfg.js` copies the vanilla Frigate's 20 + 20 shoot dummies verbatim, which gives the right broadside
+(checked in game 2026-12-08). The cost: some flashes start inside the hull or near the stern, not at our guns. Which
+property of the layout matters (count, aft bias, height) was not narrowed down.
 
 ## Sails and the player logo
 

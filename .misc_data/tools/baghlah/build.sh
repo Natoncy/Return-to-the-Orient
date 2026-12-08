@@ -9,7 +9,7 @@ SRC='D:\anno_data\1404\data\graphics\units\ships\south\cannon_warship'
 D=stage/data/graphics/vehicle/orient/orient_baghlah
 mkdir -p "$HERE/work" && cd "$HERE/work"
 W="$(pwd -W)"
-mkdir -p obj tex out/death $D/rdm $D/anims $D/maps
+mkdir -p obj tex out $D/rdm $D/anims $D/maps
 rdm4() { C:/tools/rdm4-bin.exe -i "$(cygpath -w "$1")" -o "$(cygpath -w "$2")" "${@:3}" --no_transform --force 2>&1 | grep -E "Vertex count|EndTime|ERROR|panick" || true; }
 
 echo "== 1404 sources -> obj / png"
@@ -29,17 +29,14 @@ enc() { # BC7 with a real mip chain per tier; -sepalpha or the normal maps' mips
 }
 for n in baghlah_diff baghlah_norm baghlah_rig_diff baghlah_rig_norm; do enc $n; done
 
-echo "== hull (+ extra guns), sinking model, sails, cfg/ifo"
+echo "== hull (+ extra guns), sails, cfg/ifo  (sinking model: Intetsch's, installed with fit_death.js, not rebuilt here)"
 node "$HERE/build_hull.js" | tail -2
 node -e "const {writeGltf}=require('$HERE/gltfw.js');const d=JSON.parse(require('fs').readFileSync('hull_tris.json','utf8'));writeGltf('out/baghlah_lod0.gltf',d.tris,3,{matNames:['baghlah_deck','baghlah_hull_water','baghlah_rig']});"
 rdm4 "$W/out/baghlah_lod0.gltf" "$W/out/baghlah_lod0.rdm" -g P4h_N4b_G4b_B4b_T2h
-node "$HERE/build_death.js"
-rdm4 "$W/out/baghlah_death_lod0.gltf" "$W/out/death" -g P4h_N4b_G4b_B4b_T2h_I4b -s -a
 node "$HERE/build_sails.js" | grep -v "world corners"
 node "$HERE/gen_cfg.js"
 cp out/baghlah_lod0.rdm out/baghlah_sail_main.rdm out/baghlah_sail_back.rdm out/baghlah_sail_front.rdm $D/rdm/
-cp out/death/out.rdm $D/rdm/baghlah_death_lod0.rdm
-cp out/death/anim_0.rdm $D/anims/baghlah_death_01.rdm
+rm -f $D/rdm/baghlah_death_lod0.rdm $D/anims/baghlah_death_01.rdm
 cp tex/dds/*.dds $D/maps/
 node "$MOD/.misc_data/tools/stonewall/fixtbn.js" $D/rdm/baghlah_lod0.rdm
 

@@ -1,6 +1,6 @@
-// Copies work/stage/data/graphics/vehicle/orient/orient_baghlah into the mod (cwd = work/) and finishes the two model rdms:
-// real bounding box in the Meta entry (rdm4-bin writes garbage there) and, for the sinking model, the vanilla tangent
-// frame (bitangent negated, z-sign flags), which fixtbn.js already did for the hull in build.sh.
+// Copies work/stage/data/graphics/vehicle/orient/orient_baghlah into the mod (cwd = work/) and writes the hull rdm's
+// real bounding box into its Meta entry (rdm4-bin writes garbage there). The sinking model (baghlah_death_*) is
+// Intetsch's and is never copied from the stage: fit_death.js installs it.
 // The XML side (asset, pools, shipyard, triggers, texts) lives in the mod and is not touched.
 const fs = require('fs'), path = require('path');
 const MOD = path.resolve(__dirname, '../../..').replace(/\\/g, '/') + '/';
@@ -24,10 +24,10 @@ function fixModelRdm(file, tbn) {
 function copyTree(rel) {
   for (const e of fs.readdirSync(STAGE + rel, { withFileTypes: true })) {
     if (e.isDirectory()) copyTree(rel + e.name + '/');
+    else if (/^baghlah_death_/.test(e.name)) continue; // Intetsch's sinking model; fit_death.js installs it
     else { fs.mkdirSync(MOD + rel, { recursive: true }); fs.copyFileSync(STAGE + rel + e.name, MOD + rel + e.name); }
   }
 }
 copyTree(G);
 console.log('hull bbox ', fixModelRdm(MOD + G + 'rdm/baghlah_lod0.rdm', false));
-console.log('death bbox', fixModelRdm(MOD + G + 'rdm/baghlah_death_lod0.rdm', true));
 console.log('installed ' + G + '  (icon: node ../../ornament_icons/render_ships.js --only orient_baghlah --install)');

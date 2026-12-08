@@ -63,8 +63,13 @@ D.push(dummy('DamageImpact10675',[0.1,1.05,-0.6],I,[0.61,0.5,0.73]),dummy('Damag
 D.push(dummy('FireDummy_0',[1.35,1.35,0.0],I,[0.4,0.33,0.4]),dummy('FireDummy_1',[-1.9,2.15,0.0],I,[0.6,0.6,0.6]),dummy('FireDummy_2',[0.1,0.8,0.0],I,[0.8,0.8,0.8]));
 D.push(dummy('hit_wood_0',[-2.6,1.4,0.75],I,[0.1,0.1,0.1]),dummy('hit_wood_1',[-0.1,0.5,0.95],I,[0.13,0.1,0.1]),dummy('hit_wood_2',[1.9,0.7,-0.75],I,[0.13,0.1,0.1]));
 const mz=s=>hull.muzzles.filter(m=>m.side===s).sort((x,y)=>y.p[0]-x.p[0]);
-mz(1).forEach((m,i)=>D.push(dummy('shootLeft_'+i,m.p,[0,S7,0,-S7],[0.1,0.1,0.1])));
-mz(-1).forEach((m,i)=>D.push(dummy('shootRight_'+i,m.p,[0,-S7,0,-S7],[0.1,0.1,0.1])));
+// Shoot dummies: the vanilla Frigate's 40, copied verbatim. The engine reads only their positions (no rotation), and
+// with our own 7+7 dummies at the gun muzzles the Baghlah attacked bow-on instead of turning its broadside like the
+// Frigate; with the Frigate's layout it turns correctly (user, in game 2026-12-08). Our muzzle list is kept for the
+// log only. Some flashes now start inside the hull / at the stern, not at our guns.
+const FRIGATE_IFO='D:/anno_data/1800/data/graphics/vehicle/frigate/frigate.ifo';
+for(const m of fs.readFileSync(FRIGATE_IFO,'utf8').match(/[ \t]*<Dummy>\s*<Name>shoot[^<]*<\/Name>[\s\S]*?<\/Dummy>\r?\n/g))
+  D.push(m.replace(/\r?\n/g,NL).replace(/^[ \t]+/gm,s=>'\t'.repeat(Math.round(s.replace(/\t/g,'  ').length/2))));
 f=f.slice(0,f.lastIndexOf('\n',a)+1)+D.join('')+lead+f.slice(z);
 // hitbox + mesh bounding box
 const setBox=(tag,p,e)=>{const i=f.indexOf('<'+tag+'>'),j=f.indexOf('</'+tag+'>',i);let b=f.slice(i,j);const v=[...p,0,0,0,1,...e];let n=0;b=b.replace(/<(xf|yf|zf|wf)>[^<]*</g,(m,k)=>'<'+k+'>'+f6(v[n++])+'<');f=f.slice(0,i)+b+f.slice(j);};
