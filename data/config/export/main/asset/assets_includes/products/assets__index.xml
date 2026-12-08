@@ -152,6 +152,12 @@
             <Product>1404000283</Product>
         </Item>
     </ModOp>
+    <!-- sulfuric acid (shared_goods_sulfuric_acid) -->
+    <ModOp Type="addNextSibling" GUID="120055" Condition="!~/Values/ProductStorageList/ProductList/Item[Product='2143505885']" Path="/Values/ProductStorageList/ProductList/Item[Product = '1010200']">
+        <Item>
+            <Product>2143505885</Product>
+        </Item>
+    </ModOp>
 
     <!-- Mod3 AssociatedRegion/ProductionRegions of the shared products are added in Natoncy_orient_after_other_mods,
          because the shared product submods load after this mod -->
