@@ -1,0 +1,174 @@
+<ModOps>
+
+  <ModOp Type="addNextSibling" GUID="204954">
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005181</GUID>
+          <Name>AudioText Play_trade_ship_6005300: Ahoi Captain!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005168</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005182</GUID>
+          <Name>AudioText Play_trade_ship_6005301: Aye Aye Sir!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005169</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005183</GUID>
+          <Name>AudioText Play_trade_ship_6005302: Alle Mann an Deck!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005170</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005184</GUID>
+          <Name>AudioText Play_trade_ship_6005303: Bereit!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005171</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005185</GUID>
+          <Name>AudioText Play_trade_ship_6005341: Alles hört auf euren Befehl!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005173</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005186</GUID>
+          <Name>AudioText Play_trade_ship_6005343: Ihr habt das Kommando!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005174</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005187</GUID>
+          <Name>AudioText Play_trade_ship_6005344: Wir stechen in See!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005175</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005188</GUID>
+          <Name>AudioText Play_trade_ship_6005353: Segel setzen!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005176</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005189</GUID>
+          <Name>AudioText Play_trade_ship_6005354: Setzt Segel!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005177</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005190</GUID>
+          <Name>AudioText Play_trade_ship_6005355: Kurs setzen!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005178</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005191</GUID>
+          <Name>AudioText Play_trade_ship_6005356: Auf gehts!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005179</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005192</GUID>
+          <Name>AudioText Play_trade_ship_6005395: Auf gehts Matrosen!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005180</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+  </ModOp>
+
+</ModOps>

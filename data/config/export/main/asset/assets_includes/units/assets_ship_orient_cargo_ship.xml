@@ -196,24 +196,19 @@
         <SoundEmitterCommandBarks>
           <BarkMapping>
             <Selection>
-              <AudioPool>700092</AudioPool>
-              <!--Clipper_SelectPool-->
+              <AudioPool>1404005193</AudioPool>
             </Selection>
             <SelectionDamaged>
-              <AudioPool>700122</AudioPool>
-              <!--Clipper_SelectDamagedPool-->
+              <AudioPool>1404005193</AudioPool>
             </SelectionDamaged>
             <MoveCommand>
-              <AudioPool>700093</AudioPool>
-              <!--Clipper_MovePool-->
+              <AudioPool>1404005194</AudioPool>
             </MoveCommand>
             <EscortCommand>
               <AudioPool>700124</AudioPool>
-              <!--Clipper_EscortPool-->
             </EscortCommand>
             <PatrolCommand>
               <AudioPool>700123</AudioPool>
-              <!--Clipper_PatrolPool-->
             </PatrolCommand>
           </BarkMapping>
         </SoundEmitterCommandBarks>

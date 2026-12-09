@@ -2,5 +2,7 @@
     
     <Include File="assets_audio_text_nomad.xml" />
     <Include File="assets_audio_text_envoy.xml" />
+    <Include File="assets_audio_text_trade_ship.xml" />
+    <Include File="assets_audio_text_war_ship.xml" />
 
 </ModOps>

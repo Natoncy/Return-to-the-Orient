@@ -1,0 +1,88 @@
+<ModOps>
+
+  <ModOp Type="addNextSibling" GUID="204954">
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005193</GUID>
+          <Name>Trade_Ship_SelectPool</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404005181</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005183</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005184</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005185</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005186</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005194</GUID>
+          <Name>Trade_Ship_MovePool</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404005182</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005187</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005188</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005189</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005190</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005191</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005192</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+  </ModOp>
+
+</ModOps>
