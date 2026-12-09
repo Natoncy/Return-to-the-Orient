@@ -1,0 +1,137 @@
+<ModOps>
+
+  <ModOp Type="addNextSibling" GUID="204954">
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005221</GUID>
+          <Name>War_Ship_SelectPool</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404005208</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005209</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005210</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005211</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005222</GUID>
+          <Name>War_Ship_MovePool</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404005212</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005213</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005214</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005223</GUID>
+          <Name>War_Ship_AttackPool</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404005216</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005217</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005218</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005220</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005224</GUID>
+          <Name>War_Ship_SpecialPool</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404005215</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404005219</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+  </ModOp>
+
+</ModOps>

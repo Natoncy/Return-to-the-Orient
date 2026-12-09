@@ -288,23 +288,22 @@
         <SoundEmitterCommandBarks>
           <BarkMapping>
             <Selection>
-              <AudioPool>700077</AudioPool>
-              <!--Frigate select-->
+              <AudioPool>1404005221</AudioPool>
             </Selection>
             <SelectionDamaged>
-              <AudioPool>700108</AudioPool>
+              <AudioPool>1404005221</AudioPool>
             </SelectionDamaged>
             <AttackCommand>
-              <AudioPool>700076</AudioPool>
+              <AudioPool>1404005223</AudioPool>
             </AttackCommand>
             <MoveCommand>
-              <AudioPool>700075</AudioPool>
+              <AudioPool>1404005222</AudioPool>
             </MoveCommand>
             <EscortCommand>
-              <AudioPool>700104</AudioPool>
+              <AudioPool>1404005224</AudioPool>
             </EscortCommand>
             <PatrolCommand>
-              <AudioPool>700105</AudioPool>
+              <AudioPool>1404005224</AudioPool>
             </PatrolCommand>
           </BarkMapping>
         </SoundEmitterCommandBarks>

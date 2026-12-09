@@ -1,0 +1,188 @@
+<ModOps>
+
+  <ModOp Type="addNextSibling" GUID="204954">
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005208</GUID>
+          <Name>AudioText Play_war_ship_6005308: Kapitän auf der Brücke!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005195</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005209</GUID>
+          <Name>AudioText Play_war_ship_6005309: Warte auf Anweisung</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005196</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005210</GUID>
+          <Name>AudioText Play_war_ship_6005310: Es kann sofort losgehen!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005197</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005211</GUID>
+          <Name>AudioText Play_war_ship_6005311: Ahoy!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005198</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005212</GUID>
+          <Name>AudioText Play_war_ship_6005362: Fahrt aufnehmen!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005199</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005213</GUID>
+          <Name>AudioText Play_war_ship_6005363: Hisst die Segel!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005200</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005214</GUID>
+          <Name>AudioText Play_war_ship_6005364: In die Wanten Männer!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005201</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005215</GUID>
+          <Name>AudioText Play_war_ship_6005365: Wird ausgeführt!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005202</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005216</GUID>
+          <Name>AudioText Play_war_ship_6005366: Kurs aufnehmen!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005203</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005217</GUID>
+          <Name>AudioText Play_war_ship_6005418: Besetzt die Kanonen!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005204</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005218</GUID>
+          <Name>AudioText Play_war_ship_6005419: Bereit machen zum Feuern!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005205</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005219</GUID>
+          <Name>AudioText Play_war_ship_6005420: Auf Leben und Tod!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005206</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005220</GUID>
+          <Name>AudioText Play_war_ship_6005421: Bereit machen zum Angriff!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404005207</AudioAsset>
+          <SpeechAudioType>Murmur</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+  </ModOp>
+
+</ModOps>
