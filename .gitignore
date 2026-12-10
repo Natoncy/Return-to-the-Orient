@@ -6,3 +6,4 @@ _original_*.xml
 /.modcache/
 /data/graphics/**/maps/*_0.png
 /data/graphics/**/rdm/*.glb
+.misc_data/tools/mod_audit/xt/

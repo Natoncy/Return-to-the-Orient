@@ -24,6 +24,7 @@
         </Building>
         <Blocking/>
         <Mesh/>
+        <Factory7/>
         <FactoryBase>
           <FactoryInputs>
             <Item>
@@ -128,7 +129,6 @@
             </Item>
           </Costs>
         </Cost>
-        <BuildingModule/>
         <Infolayer/>
         <UpgradeList/>
         <Watered>
