@@ -391,7 +391,17 @@ const channel = makeChannel();
 const under = { min: found.min.map((v, k) => Math.min(v, rocks.min[k], channel.min[k])), max: found.max.map((v, k) => Math.max(v, rocks.max[k], channel.max[k])) };
 
 // ---- cfg
-const src = fs.readFileSync(SRC_CFG, 'latin1');
+// The Noria's own water outlet (stone basin on the house wall, wooden spout and canal trough: ../noria_basin) hangs
+// on its connector in front of the house. The River Noria's connector is a fixed point of the slot (0/1), in front of
+// the pool, where there is no wall for it: it keeps the two DLC10 basin pipes the Noria had until 2026-12-10
+// (dlc10_pipes.cfgpart = those two MODEL blocks in the Noria's frame), which the pipe step below moves onto the connector.
+const src = (() => {
+  const { relist, OUTLET } = require('../noria_basin/cfglist.js');
+  const pipes = fs.readFileSync(path.join(__dirname, 'dlc10_pipes.cfgpart'), 'latin1').replace(/\r?\n/g, '\r\n');
+  let t = fs.readFileSync(SRC_CFG, 'latin1');
+  t = relist(t, 'Models', b => OUTLET.test(b), [pipes], '\r\n\r\n\t\t').text;
+  return relist(t, 'Particles', b => OUTLET.test(b), [], '').text;
+})();
 // the building MODEL block, cloned before the transform pass for the foundation
 const modelBlock = (() => {
   const at = src.indexOf('<FileName>data/graphics/buildings/orient/noria2/rdm/s_noria_lod0.rdm</FileName>');
