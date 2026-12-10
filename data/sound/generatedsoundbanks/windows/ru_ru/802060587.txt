@@ -1,0 +1,58 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1760311242	Play_war_ship_6005362			\Default Work Unit\Play_war_ship_6005362	
+	1760311243	Play_war_ship_6005363			\Default Work Unit\Play_war_ship_6005363	
+	1760311244	Play_war_ship_6005364			\Default Work Unit\Play_war_ship_6005364	
+	1760311245	Play_war_ship_6005365			\Default Work Unit\Play_war_ship_6005365	
+	1760311246	Play_war_ship_6005366			\Default Work Unit\Play_war_ship_6005366	
+	1860976978	Play_war_ship_6005308			\Default Work Unit\Play_war_ship_6005308	
+	1860976979	Play_war_ship_6005309			\Default Work Unit\Play_war_ship_6005309	
+	1877754572	Play_war_ship_6005311			\Default Work Unit\Play_war_ship_6005311	
+	1877754573	Play_war_ship_6005310			\Default Work Unit\Play_war_ship_6005310	
+	3110998421	Play_trade_ship_6005343			\Default Work Unit\Play_trade_ship_6005343	
+	3110998423	Play_trade_ship_6005341			\Default Work Unit\Play_trade_ship_6005341	
+	3127776010	Play_trade_ship_6005353			\Default Work Unit\Play_trade_ship_6005353	
+	3127776011	Play_trade_ship_6005352			\Default Work Unit\Play_trade_ship_6005352	
+	3127776012	Play_trade_ship_6005355			\Default Work Unit\Play_trade_ship_6005355	
+	3127776013	Play_trade_ship_6005354			\Default Work Unit\Play_trade_ship_6005354	
+	3127776015	Play_trade_ship_6005356			\Default Work Unit\Play_trade_ship_6005356	
+	3178108864	Play_trade_ship_6005302			\Default Work Unit\Play_trade_ship_6005302	
+	3178108865	Play_trade_ship_6005303			\Default Work Unit\Play_trade_ship_6005303	
+	3178108866	Play_trade_ship_6005300			\Default Work Unit\Play_trade_ship_6005300	
+	3178108867	Play_trade_ship_6005301			\Default Work Unit\Play_trade_ship_6005301	
+	3329107496	Play_trade_ship_6005395			\Default Work Unit\Play_trade_ship_6005395	
+	3740511566	Play_war_ship_6005421			\Default Work Unit\Play_war_ship_6005421	
+	3740511567	Play_war_ship_6005420			\Default Work Unit\Play_war_ship_6005420	
+	3757289258	Play_war_ship_6005418			\Default Work Unit\Play_war_ship_6005418	
+	3757289259	Play_war_ship_6005419			\Default Work Unit\Play_war_ship_6005419	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1322396954	Menu_Volume_Master			\Default Work Unit\Menu_Volume_Master	
+	3305957125	Menu_Volume_VO			\Default Work Unit\Menu_Volume_VO	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	16137277	war_ship_6005309	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005309_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005309		13291
+	17726809	war_ship_6005362	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005362_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005362		10839
+	81487194	trade_ship_6005353	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005353_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005353		14814
+	102697751	war_ship_6005363	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005363_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005363		15978
+	113591615	trade_ship_6005343	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005343_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005343		15505
+	138464470	trade_ship_6005395	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005395_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005395		10637
+	175165481	war_ship_6005310	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005310_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005310		11987
+	214792422	trade_ship_6005300	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005300_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005300		17035
+	267122274	war_ship_6005308	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005308_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005308		15266
+	293383125	trade_ship_6005355	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005355_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005355		17679
+	294886585	trade_ship_6005341	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005341_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005341		17462
+	392367262	trade_ship_6005301	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005301_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005301		15630
+	416977210	war_ship_6005420	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005420_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005420		11244
+	420630056	trade_ship_6005302	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005302_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005302		18944
+	436228620	war_ship_6005418	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005418_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005418		19249
+	450829224	war_ship_6005419	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005419_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005419		14210
+	617792530	war_ship_6005364	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005364_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005364		20716
+	678200543	war_ship_6005366	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005366_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005366		16732
+	701909716	war_ship_6005421	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005421_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005421		20076
+	711417089	trade_ship_6005303	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005303_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005303		15940
+	711911274	trade_ship_6005354	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005354_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005354		23879
+	734274348	trade_ship_6005356	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005356_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005356		18772
+	821555171	war_ship_6005311	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005311_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005311		10376
+	823753865	trade_ship_6005352	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\trade_ship_6005352_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\trade_ship_6005352		20382
+	869314265	war_ship_6005365	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_3ships\.cache\Windows\Voices\ru_ru\war_ship_6005365_D8C07C79.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\war_ship_6005365		17095
+

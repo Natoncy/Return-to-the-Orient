@@ -2,5 +2,6 @@
     
     <Include File="assets_soundbank_nomad.xml" />
     <Include File="assets_soundbank_envoy.xml" />
+    <Include File="assets_soundbank_ships.xml" />
 
 </ModOps>

@@ -1,0 +1,1428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}" SchemaVersion="97">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}" PersistMode="Standalone">
+			<ChildrenList>
+				<ActorMixer Name="Voice Mixxer" ID="{96D73763-23BD-4EC5-9A9E-289946B54210}" ShortID="639631737">
+					<PropertyList>
+						<Property Name="EnableAttenuation" Type="bool" Value="False"/>
+						<Property Name="OutputBusVolume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{FFAA02B0-D59D-45B6-B449-75BB216495DC}" ShortID="646887032">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_Master" ID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{4B4AEE8E-284B-43C9-8B60-B6F9ABA5A54A}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+						<Property Name="Volume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{7A102659-C395-4A2E-BAEC-DD427E1C3762}" ShortID="684913457">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_Master" ID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{CEDEC4F2-F146-4521-9E23-440D09E2359B}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+								<RTPC Name="" ID="{49B0E6B1-B3DE-4281-9C70-24A0C4E214FA}" ShortID="608879331">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_VO" ID="{964F2AAE-50A9-48DB-AD20-50838773A2C5}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{AB335EB1-6B5E-449B-926F-9782C1FC490E}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="VoiceRange" ID="{F9DA0BA0-FDCB-482D-AD93-A0E3BDA43EC9}" WorkUnitID="{3E32AB57-2097-45A9-9E7E-34F52C6A42AE}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="trade_ship_6005300" ID="{3AB3D24B-BDE8-41C3-90D7-D1208CCCD321}" ShortID="539753881">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005300" ID="{9150B622-92DB-40F6-A5A4-A0EF22C69415}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005300.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="347826738"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005300" ID="{6CA5DEF0-5E13-482F-891C-4CCA425BB33F}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005300.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="678190651"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005300" ID="{1D79F971-6C0C-4E2F-8281-3FBA509BC7C6}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005300.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="979248095"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005300" ID="{1CDDCEE3-00B0-46D5-BD2B-50BEED114F39}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005300.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="214792422"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005300" ID="{9150B622-92DB-40F6-A5A4-A0EF22C69415}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005300" ID="{1D79F971-6C0C-4E2F-8281-3FBA509BC7C6}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005300" ID="{1CDDCEE3-00B0-46D5-BD2B-50BEED114F39}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005300" ID="{6CA5DEF0-5E13-482F-891C-4CCA425BB33F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005301" ID="{9BCC2B89-A372-4E7A-9637-604D25FAEB72}" ShortID="353320792">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005301" ID="{0D47FE89-A15C-43B1-9980-94CF7193B446}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005301.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="301857598"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005301" ID="{D9E37B8A-5AC8-4273-9745-EE28F366A420}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005301.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="953687800"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005301" ID="{81DFEB14-9B8E-404E-9FDB-6E14AD8D2824}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005301.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="751533288"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005301" ID="{F78CFBA6-BA4E-4A6B-A39B-3C33737094B6}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005301.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="392367262"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005301" ID="{81DFEB14-9B8E-404E-9FDB-6E14AD8D2824}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005301" ID="{0D47FE89-A15C-43B1-9980-94CF7193B446}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005301" ID="{D9E37B8A-5AC8-4273-9745-EE28F366A420}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005301" ID="{F78CFBA6-BA4E-4A6B-A39B-3C33737094B6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005302" ID="{C2EE5C49-E896-4148-A106-631FD007265F}" ShortID="964143837">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005302" ID="{C3FD67B5-0D35-4E10-B748-87D5FF532A7A}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005302.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="683332110"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005302" ID="{05040778-1097-4EEE-AFC9-5C821F14B069}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005302.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="495159475"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005302" ID="{2F8E0202-7C89-44AA-947B-087F43B3CEE2}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005302.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="378190618"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005302" ID="{FC88EBD5-0500-40B2-A98C-45D74605DF0D}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005302.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="420630056"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005302" ID="{2F8E0202-7C89-44AA-947B-087F43B3CEE2}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005302" ID="{05040778-1097-4EEE-AFC9-5C821F14B069}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005302" ID="{C3FD67B5-0D35-4E10-B748-87D5FF532A7A}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005302" ID="{FC88EBD5-0500-40B2-A98C-45D74605DF0D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005303" ID="{5E462FFC-3A9A-4DC5-A21D-8A98147FF4CC}" ShortID="241576107">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005303" ID="{2532BFD8-1921-4915-BCBC-07802397A64F}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005303.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="705746351"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005303" ID="{CD023CE8-0BF0-444C-B482-69AE143359FF}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005303.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="989911274"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005303" ID="{98B870E9-350E-447C-8522-E06165377705}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005303.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="456998473"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005303" ID="{03382131-F682-435B-9ED7-A4C57F861B29}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005303.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="711417089"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005303" ID="{03382131-F682-435B-9ED7-A4C57F861B29}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005303" ID="{2532BFD8-1921-4915-BCBC-07802397A64F}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005303" ID="{CD023CE8-0BF0-444C-B482-69AE143359FF}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005303" ID="{98B870E9-350E-447C-8522-E06165377705}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005341" ID="{82E787F5-8551-4705-AC46-BB45275D2C8C}" ShortID="101457128">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005341" ID="{3DEBD748-BA5C-44C9-B741-C520E1CAF69D}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005341.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="976404119"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005341" ID="{CF789C7A-66D2-4320-BB9D-B069FD3EE759}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005341.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="225343216"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005341" ID="{07514C9F-1D8D-4926-A61E-CE623DD64378}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005341.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1066816026"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005341" ID="{024D7D41-33FA-4277-A27B-00DBDCE2B16C}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005341.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="294886585"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005341" ID="{024D7D41-33FA-4277-A27B-00DBDCE2B16C}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005341" ID="{3DEBD748-BA5C-44C9-B741-C520E1CAF69D}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005341" ID="{CF789C7A-66D2-4320-BB9D-B069FD3EE759}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005341" ID="{07514C9F-1D8D-4926-A61E-CE623DD64378}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005343" ID="{34A22A32-9BD8-4EB0-9C0D-75F8FBD24468}" ShortID="212043292">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005343" ID="{532C4C78-CB9A-4306-B33C-69EC5B1A3FE7}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005343.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="937252471"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005343" ID="{3F733675-3A86-4386-8A38-15AF7221DF72}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005343.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="602058328"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005343" ID="{CAB4261B-F1C3-4690-A12A-CA3F280C2DF5}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005343.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="449388857"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005343" ID="{74508719-F3B0-4D50-BDB1-9CC71E56CD63}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005343.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="113591615"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005343" ID="{74508719-F3B0-4D50-BDB1-9CC71E56CD63}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005343" ID="{CAB4261B-F1C3-4690-A12A-CA3F280C2DF5}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005343" ID="{3F733675-3A86-4386-8A38-15AF7221DF72}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005343" ID="{532C4C78-CB9A-4306-B33C-69EC5B1A3FE7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005352" ID="{B7682EE4-A89D-429F-8A8C-25003F8C5BCD}" ShortID="723914577">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005352" ID="{EBC1D62F-3273-4401-885F-9F7F3B2E949F}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005352.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="481013571"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005352" ID="{2A7C76CE-4452-471E-9ACB-93BAF5B31853}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005352.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="308527713"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005352" ID="{4C5A004B-D076-4810-B215-3ACE4FF66824}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005352.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="207112000"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005352" ID="{B0D99C4A-A33B-4044-8580-B385C182E240}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005352.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="823753865"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005352" ID="{EBC1D62F-3273-4401-885F-9F7F3B2E949F}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005352" ID="{B0D99C4A-A33B-4044-8580-B385C182E240}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005352" ID="{4C5A004B-D076-4810-B215-3ACE4FF66824}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005352" ID="{2A7C76CE-4452-471E-9ACB-93BAF5B31853}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005353" ID="{0F4E662B-7540-49D9-B225-4C3134C5E62C}" ShortID="952717089">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005353" ID="{D13B36AA-D154-46CE-8CFE-0FAE80FB7939}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005353.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="274325731"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005353" ID="{D39C0C36-1D9D-4B73-A440-5D0AA058BCB2}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005353.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="920304120"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005353" ID="{E2D7A23B-934E-4A54-A74C-AD730039B1D2}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005353.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="321882017"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005353" ID="{0DA957D6-AAE5-4729-9043-8BA17B7A6786}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005353.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="81487194"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005353" ID="{D39C0C36-1D9D-4B73-A440-5D0AA058BCB2}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005353" ID="{E2D7A23B-934E-4A54-A74C-AD730039B1D2}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005353" ID="{D13B36AA-D154-46CE-8CFE-0FAE80FB7939}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005353" ID="{0DA957D6-AAE5-4729-9043-8BA17B7A6786}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005354" ID="{8AB7054A-F0BD-437A-9423-8AFE1DF28BD3}" ShortID="462865813">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005354" ID="{EF8E37CD-C15F-49B8-AB33-2EB8AD0F1737}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005354.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="197029501"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005354" ID="{C654477E-0BD4-442B-82CE-46866FB986F0}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005354.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="897363164"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005354" ID="{185A1A50-A37A-409A-B779-B88CF3FE0908}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005354.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="949053890"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005354" ID="{59C39857-A64A-49D3-A5D3-0E28D1F1BD4D}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005354.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="711911274"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005354" ID="{185A1A50-A37A-409A-B779-B88CF3FE0908}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005354" ID="{59C39857-A64A-49D3-A5D3-0E28D1F1BD4D}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005354" ID="{C654477E-0BD4-442B-82CE-46866FB986F0}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005354" ID="{EF8E37CD-C15F-49B8-AB33-2EB8AD0F1737}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005355" ID="{E9EF9B01-9390-418E-9200-8A470A1B71CF}" ShortID="1065752514">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005355" ID="{94F9A2AB-AFF0-4DCB-BB17-A96D0B19BD44}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005355.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="187257716"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005355" ID="{72EAAED5-735F-4BB9-9C90-9D797D606DF3}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005355.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="831320410"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005355" ID="{8F39168C-72BC-40F0-AA26-3DB086DECCC3}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005355.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="111087136"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005355" ID="{C9A1A7A7-0907-4167-AE0A-62A29A87EBD3}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005355.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="293383125"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005355" ID="{8F39168C-72BC-40F0-AA26-3DB086DECCC3}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005355" ID="{C9A1A7A7-0907-4167-AE0A-62A29A87EBD3}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005355" ID="{94F9A2AB-AFF0-4DCB-BB17-A96D0B19BD44}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005355" ID="{72EAAED5-735F-4BB9-9C90-9D797D606DF3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005356" ID="{FC9BE4C2-8F24-4197-AAD3-1AF2311581B3}" ShortID="274842489">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005356" ID="{C2B0A750-F263-4CD7-B86A-5CF130939448}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005356.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="703790500"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005356" ID="{CC9D2BD4-DD20-49C8-AD62-5B2E1CE09406}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005356.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="419958571"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005356" ID="{5AC80E45-BEDE-4B66-824D-290AB20540C2}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005356.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="366361806"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005356" ID="{F15BB5D0-DF71-4740-95EE-9C2B9CB5F823}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005356.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="734274348"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005356" ID="{5AC80E45-BEDE-4B66-824D-290AB20540C2}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005356" ID="{C2B0A750-F263-4CD7-B86A-5CF130939448}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005356" ID="{F15BB5D0-DF71-4740-95EE-9C2B9CB5F823}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005356" ID="{CC9D2BD4-DD20-49C8-AD62-5B2E1CE09406}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="trade_ship_6005395" ID="{CB349179-0CB4-43EF-A6DE-6EED92DB36AF}" ShortID="180135239">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="trade_ship_6005395" ID="{C531BCE7-EAA9-484B-A743-5501F43058C8}">
+									<Language>en_us</Language>
+									<AudioFile>trade_ship_6005395.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="409885739"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005395" ID="{1161A19A-B80C-4AD3-9D54-9E8A84859831}">
+									<Language>de_de</Language>
+									<AudioFile>trade_ship_6005395.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="276057125"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005395" ID="{4EE95100-1CEB-4875-BCF0-545CAE0F320D}">
+									<Language>fr_fr</Language>
+									<AudioFile>trade_ship_6005395.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="10940397"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="trade_ship_6005395" ID="{6C523B10-C796-4203-84A8-82D46E3718FF}">
+									<Language>ru_ru</Language>
+									<AudioFile>trade_ship_6005395.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="138464470"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="trade_ship_6005395" ID="{4EE95100-1CEB-4875-BCF0-545CAE0F320D}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005395" ID="{6C523B10-C796-4203-84A8-82D46E3718FF}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005395" ID="{1161A19A-B80C-4AD3-9D54-9E8A84859831}" Platform="Linked"/>
+								<ActiveSource Name="trade_ship_6005395" ID="{C531BCE7-EAA9-484B-A743-5501F43058C8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005308" ID="{F257076B-C653-4E3E-8DD2-DC9F47EE531A}" ShortID="511364287">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005308" ID="{CF6CF00E-86B9-42EC-9A88-CA4DF32E2DB2}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005308.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="649012879"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005308" ID="{DD86A580-680B-4BD5-B1B1-27144309CA66}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005308.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="513766514"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005308" ID="{9A7C47F1-C657-4734-9FB8-5FA9D78BAE1F}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005308.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1059308712"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005308" ID="{64B644D4-22BF-4480-8E8E-1B1B4367CC2B}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005308.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="267122274"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005308" ID="{CF6CF00E-86B9-42EC-9A88-CA4DF32E2DB2}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005308" ID="{DD86A580-680B-4BD5-B1B1-27144309CA66}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005308" ID="{64B644D4-22BF-4480-8E8E-1B1B4367CC2B}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005308" ID="{9A7C47F1-C657-4734-9FB8-5FA9D78BAE1F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005309" ID="{29F0EF77-8619-4817-9CF8-760856F40C74}" ShortID="121884332">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005309" ID="{6D7019BD-F8CC-4832-942B-B68549D8C3AD}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005309.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="682648550"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005309" ID="{4FD32867-9AF0-4AAC-A034-2EA4EB6BBC04}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005309.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="536603648"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005309" ID="{E4207084-3630-4C71-A74A-1D308AF2E865}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005309.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="353658894"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005309" ID="{B1249763-DE0E-4DD3-AAE2-BC7C5EEA8842}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005309.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="16137277"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005309" ID="{B1249763-DE0E-4DD3-AAE2-BC7C5EEA8842}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005309" ID="{4FD32867-9AF0-4AAC-A034-2EA4EB6BBC04}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005309" ID="{E4207084-3630-4C71-A74A-1D308AF2E865}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005309" ID="{6D7019BD-F8CC-4832-942B-B68549D8C3AD}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005310" ID="{67CD97FF-6EFC-484D-9EDE-EAC48E029857}" ShortID="835092079">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005310" ID="{B34901FB-C2F9-492D-989A-7253C1E24B44}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005310.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="170784180"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005310" ID="{B1BCEC31-0940-48EE-B420-48C3886C3598}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005310.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="828692380"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005310" ID="{65856559-72A3-4757-BE69-52B34027FA77}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005310.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="478640387"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005310" ID="{E1FC9216-FEE1-474E-B6ED-9FC88CC7057C}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005310.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="175165481"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005310" ID="{E1FC9216-FEE1-474E-B6ED-9FC88CC7057C}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005310" ID="{B1BCEC31-0940-48EE-B420-48C3886C3598}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005310" ID="{65856559-72A3-4757-BE69-52B34027FA77}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005310" ID="{B34901FB-C2F9-492D-989A-7253C1E24B44}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005311" ID="{C4E929A1-2365-45D0-9B64-5C8E0EF62EB7}" ShortID="588284674">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005311" ID="{7ACC7791-753A-48CF-A809-8E8E8491F77E}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005311.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="74355890"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005311" ID="{E4C0ED7B-8134-4A3A-98BB-842F2DBDE314}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005311.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="554773980"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005311" ID="{542AB0BC-A6A9-4A91-8E9B-76EB0508B3E9}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005311.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="313195494"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005311" ID="{C290E544-6196-4D5D-9161-D99AE2AEC9F7}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005311.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="821555171"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005311" ID="{C290E544-6196-4D5D-9161-D99AE2AEC9F7}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005311" ID="{E4C0ED7B-8134-4A3A-98BB-842F2DBDE314}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005311" ID="{7ACC7791-753A-48CF-A809-8E8E8491F77E}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005311" ID="{542AB0BC-A6A9-4A91-8E9B-76EB0508B3E9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005362" ID="{DAFF7DF9-5B44-498B-AD7B-2149BCE28E63}" ShortID="916597691">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005362" ID="{DB94E487-BA6B-405F-B664-F68F04935EE1}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005362.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1004333634"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005362" ID="{E81C8CD1-E9A6-46D8-A5A7-B109463287D8}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005362.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="585179445"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005362" ID="{8E8B8FB0-CA0C-4B13-B47B-98345C684FAE}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005362.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="148510714"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005362" ID="{70B27E76-D8BB-4392-9496-450C97B1E7B0}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005362.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="17726809"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005362" ID="{70B27E76-D8BB-4392-9496-450C97B1E7B0}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005362" ID="{DB94E487-BA6B-405F-B664-F68F04935EE1}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005362" ID="{8E8B8FB0-CA0C-4B13-B47B-98345C684FAE}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005362" ID="{E81C8CD1-E9A6-46D8-A5A7-B109463287D8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005363" ID="{76C21971-4AE0-4811-AC00-9F6978BCC6D8}" ShortID="713377083">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005363" ID="{E5E7E6A2-397A-4584-8154-F529CD242CC8}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005363.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="461616833"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005363" ID="{AE333103-AEBD-4A31-A9F5-701803CE1BCA}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005363.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="493536260"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005363" ID="{098F37CF-020D-4A4A-8CDB-497D5A125B90}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005363.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="143666125"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005363" ID="{1B41D409-6EAC-41C4-882C-DE0473F4DB2A}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005363.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="102697751"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005363" ID="{AE333103-AEBD-4A31-A9F5-701803CE1BCA}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005363" ID="{1B41D409-6EAC-41C4-882C-DE0473F4DB2A}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005363" ID="{E5E7E6A2-397A-4584-8154-F529CD242CC8}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005363" ID="{098F37CF-020D-4A4A-8CDB-497D5A125B90}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005364" ID="{295CF29A-912B-456E-ABD8-EC4F7A5664F6}" ShortID="218413838">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005364" ID="{3082FEFF-FE2A-4A7E-9659-1DFA967DE306}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005364.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="951306917"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005364" ID="{7BF367E4-3A26-4606-BCB3-6DD8B447F371}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005364.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="337064107"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005364" ID="{2EB5B546-E6E5-4B73-B018-5F694DB46ABE}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005364.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="824189276"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005364" ID="{51C2B086-5E8E-4318-B6F7-EF18A20E346D}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005364.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="617792530"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005364" ID="{2EB5B546-E6E5-4B73-B018-5F694DB46ABE}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005364" ID="{51C2B086-5E8E-4318-B6F7-EF18A20E346D}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005364" ID="{7BF367E4-3A26-4606-BCB3-6DD8B447F371}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005364" ID="{3082FEFF-FE2A-4A7E-9659-1DFA967DE306}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005365" ID="{4CF32A32-C248-4555-81A2-745E4C43070D}" ShortID="218575753">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005365" ID="{A17DB538-4719-40F2-A085-D98F25671168}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005365.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="546808750"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005365" ID="{654A06F9-7C2C-43AB-B66B-EC189F4C3DE7}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005365.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="292804413"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005365" ID="{D13BA2B4-0067-423D-A40F-A30BBEDD72E4}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005365.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="547142492"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005365" ID="{98C60F97-7643-4829-8BE7-652B02AA44EF}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005365.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="869314265"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005365" ID="{A17DB538-4719-40F2-A085-D98F25671168}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005365" ID="{98C60F97-7643-4829-8BE7-652B02AA44EF}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005365" ID="{D13BA2B4-0067-423D-A40F-A30BBEDD72E4}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005365" ID="{654A06F9-7C2C-43AB-B66B-EC189F4C3DE7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005366" ID="{91932231-E871-46B4-B87A-8DADE0082616}" ShortID="146427529">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005366" ID="{5FC5F8EE-844D-48D5-B5BD-03C0D375E13A}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005366.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="708562609"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005366" ID="{4D927A07-40D6-4EDD-9667-B1CF89DA9C17}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005366.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="627919860"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005366" ID="{B001B889-48B7-4932-8C47-6F0EADA77668}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005366.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="967257394"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005366" ID="{73ECDE59-B26C-4243-87DF-246885263417}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005366.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="678200543"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005366" ID="{4D927A07-40D6-4EDD-9667-B1CF89DA9C17}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005366" ID="{73ECDE59-B26C-4243-87DF-246885263417}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005366" ID="{B001B889-48B7-4932-8C47-6F0EADA77668}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005366" ID="{5FC5F8EE-844D-48D5-B5BD-03C0D375E13A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005418" ID="{5B001A79-FDFF-475A-B0CB-F0B72214DCC8}" ShortID="575741627">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005418" ID="{3DFDB2E8-13B1-402A-A431-B740F5C9681F}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005418.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="278527932"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005418" ID="{8D9F9BC9-8064-42FA-89C5-27B190E65B5D}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005418.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="115850679"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005418" ID="{B632BA77-D624-496C-B77E-E6A16D1A675F}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005418.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="402510350"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005418" ID="{F2B5B70F-3D82-4C51-BDC1-5CE3AC3EE19F}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005418.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="436228620"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005418" ID="{F2B5B70F-3D82-4C51-BDC1-5CE3AC3EE19F}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005418" ID="{B632BA77-D624-496C-B77E-E6A16D1A675F}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005418" ID="{8D9F9BC9-8064-42FA-89C5-27B190E65B5D}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005418" ID="{3DFDB2E8-13B1-402A-A431-B740F5C9681F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005419" ID="{60126319-0723-4C82-A5D8-219872DC66C5}" ShortID="411747124">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005419" ID="{01C3CDEF-E285-4278-9149-8F0558DB9D0B}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005419.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="424594372"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005419" ID="{A7242F6B-8AAF-4E87-9E72-EF58AFD6FD58}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005419.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="123283495"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005419" ID="{5E11D873-5B56-4C49-B104-9A7DA5F07157}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005419.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="288418790"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005419" ID="{DC4E36A7-AAE5-4F19-BC77-55C07B71E00E}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005419.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="450829224"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005419" ID="{A7242F6B-8AAF-4E87-9E72-EF58AFD6FD58}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005419" ID="{5E11D873-5B56-4C49-B104-9A7DA5F07157}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005419" ID="{DC4E36A7-AAE5-4F19-BC77-55C07B71E00E}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005419" ID="{01C3CDEF-E285-4278-9149-8F0558DB9D0B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005420" ID="{E3B4F968-0DF1-46BA-B079-BC951859D6B8}" ShortID="268197403">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005420" ID="{281C0ADB-B0E8-4E2B-861E-E3DDE72B3867}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005420.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="380683261"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005420" ID="{EBF31D0A-7DD5-4E69-8C41-BFAC19A42E7A}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005420.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="170575840"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005420" ID="{4DE4D6ED-2B26-4D9B-91A0-A7461A410197}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005420.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="156537132"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005420" ID="{C2EB24A3-7D35-460C-B825-F856D45C4C35}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005420.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="416977210"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005420" ID="{EBF31D0A-7DD5-4E69-8C41-BFAC19A42E7A}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005420" ID="{C2EB24A3-7D35-460C-B825-F856D45C4C35}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005420" ID="{281C0ADB-B0E8-4E2B-861E-E3DDE72B3867}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005420" ID="{4DE4D6ED-2B26-4D9B-91A0-A7461A410197}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="war_ship_6005421" ID="{73E2B11D-9C60-44C3-AB73-F0ED0CA8CF4B}" ShortID="661292393">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="war_ship_6005421" ID="{DF1B2273-1AC9-4903-8E6F-A7A1E206A15A}">
+									<Language>en_us</Language>
+									<AudioFile>war_ship_6005421.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="123152042"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005421" ID="{9BE0236F-FB94-49A5-BD38-135AFACFBF39}">
+									<Language>de_de</Language>
+									<AudioFile>war_ship_6005421.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="969704463"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005421" ID="{7A027EEC-B1C0-4FAD-95EF-82497A802D62}">
+									<Language>fr_fr</Language>
+									<AudioFile>war_ship_6005421.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="561233150"/>
+									</MediaIDList>
+								</AudioFileSource>
+								<AudioFileSource Name="war_ship_6005421" ID="{A26C62DB-2E0B-4E64-BBED-2F89A8D1AFF6}">
+									<Language>ru_ru</Language>
+									<AudioFile>war_ship_6005421.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="701909716"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="war_ship_6005421" ID="{9BE0236F-FB94-49A5-BD38-135AFACFBF39}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005421" ID="{DF1B2273-1AC9-4903-8E6F-A7A1E206A15A}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005421" ID="{A26C62DB-2E0B-4E64-BBED-2F89A8D1AFF6}" Platform="Linked"/>
+								<ActiveSource Name="war_ship_6005421" ID="{7A027EEC-B1C0-4FAD-95EF-82497A802D62}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</ActorMixer>
+				<ActorMixer Name="SFX Mixxer" ID="{AF237777-714F-4F02-9D80-790D42D933DB}" ShortID="1033186179">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="OutputBusVolume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{09245949-A235-4997-BC5B-FE6FB1A83124}" ShortID="353552761">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_Master" ID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{53DFCC56-9488-4278-98ED-43484B8D91DC}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+						<Property Name="Volume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{41F7C469-70BC-46D3-9011-8CF9A9489569}" ShortID="894712243">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_SFX" ID="{A5E9CB08-F3B1-479D-9E3C-AA6213631F27}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{50A36623-0858-4D64-9496-E557EB51CC54}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+								<RTPC Name="" ID="{F4B6499C-A626-4DA9-BA88-07C431A2688E}" ShortID="473435470">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_Master" ID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{12ED02C8-D2FC-441F-B314-AB65F15477DE}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="SFX_Positioning" ID="{5CE64387-5C67-49B2-8074-691ED7D5C785}" WorkUnitID="{3E32AB57-2097-45A9-9E7E-34F52C6A42AE}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+						</Reference>
+					</ReferenceList>
+				</ActorMixer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

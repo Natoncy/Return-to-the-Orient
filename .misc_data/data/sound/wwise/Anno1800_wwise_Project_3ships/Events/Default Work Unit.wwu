@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" SchemaVersion="97">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_trade_ship_6005300" ID="{8D7478C1-920B-4BA8-A9BD-A0C9EDF7101F}">
+					<ChildrenList>
+						<Action Name="" ID="{67D432C3-561F-4888-90E4-16EEEC72B104}" ShortID="834009975">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005300" ID="{3AB3D24B-BDE8-41C3-90D7-D1208CCCD321}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005301" ID="{AEE8B769-E1A7-4077-9FF2-7236109FF274}">
+					<ChildrenList>
+						<Action Name="" ID="{E9D928BA-196F-44FA-BD64-A4038CB6AF7F}" ShortID="807558491">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005301" ID="{9BCC2B89-A372-4E7A-9637-604D25FAEB72}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005302" ID="{6CC2D0C7-BA37-4CAC-94F7-1F5AEDF8119E}">
+					<ChildrenList>
+						<Action Name="" ID="{83C01159-4A96-4C18-B98C-EDA1FBC5E104}" ShortID="683382642">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005302" ID="{C2EE5C49-E896-4148-A106-631FD007265F}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005303" ID="{99804FEF-3244-4BEA-8A3F-9DDE0188EFAB}">
+					<ChildrenList>
+						<Action Name="" ID="{314B074A-66D3-494A-A96E-7F1B21820186}" ShortID="267694926">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005303" ID="{5E462FFC-3A9A-4DC5-A21D-8A98147FF4CC}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005341" ID="{AD28F3BC-D8D8-469F-A01F-52891EC9F509}">
+					<ChildrenList>
+						<Action Name="" ID="{453D3D69-0FC3-469B-86B9-59C0C35E99C9}" ShortID="645017102">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005341" ID="{82E787F5-8551-4705-AC46-BB45275D2C8C}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005343" ID="{0FEE4C2E-FDBA-4FA3-9558-6E980FAD1581}">
+					<ChildrenList>
+						<Action Name="" ID="{D6694DE0-C8D6-45D1-A9A4-707F3B59F443}" ShortID="1016680511">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005343" ID="{34A22A32-9BD8-4EB0-9C0D-75F8FBD24468}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005352" ID="{DAEB384B-83F0-48A0-8CF8-BA78CB4D9DE5}">
+					<ChildrenList>
+						<Action Name="" ID="{CC73F576-235D-43BF-BB52-B91FCEB6A4AD}" ShortID="341305301">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005352" ID="{B7682EE4-A89D-429F-8A8C-25003F8C5BCD}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005353" ID="{4C502A7A-8C62-4252-AB94-BA8A4BFF3741}">
+					<ChildrenList>
+						<Action Name="" ID="{7FF13C14-ADE6-4F3D-BE9B-D9AE05EF770D}" ShortID="1022600230">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005353" ID="{0F4E662B-7540-49D9-B225-4C3134C5E62C}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005354" ID="{342B3768-B7F1-4EC6-A4BC-EBF49CA8B473}">
+					<ChildrenList>
+						<Action Name="" ID="{0CC647D1-28D5-45B0-ABA9-19FA06EE1876}" ShortID="920270153">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005354" ID="{8AB7054A-F0BD-437A-9423-8AFE1DF28BD3}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005355" ID="{143AE26A-901A-42DB-B9CC-4A7479A260F4}">
+					<ChildrenList>
+						<Action Name="" ID="{FBC91575-9362-4409-B40D-2EFB3EBAA25D}" ShortID="437225938">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005355" ID="{E9EF9B01-9390-418E-9200-8A470A1B71CF}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005356" ID="{9F54178B-3B4E-445E-B4CC-28CA354BA1B7}">
+					<ChildrenList>
+						<Action Name="" ID="{1F98A816-E090-4A42-9ECD-BE0A50FD7EAC}" ShortID="244876120">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005356" ID="{FC9BE4C2-8F24-4197-AAD3-1AF2311581B3}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_trade_ship_6005395" ID="{8054DF20-E946-4D86-AF49-4C094199779C}">
+					<ChildrenList>
+						<Action Name="" ID="{CF1C7E23-D376-4B1E-8A42-88BBCB7CAC9D}" ShortID="1046627711">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="trade_ship_6005395" ID="{CB349179-0CB4-43EF-A6DE-6EED92DB36AF}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005308" ID="{1281BA26-8974-4182-9D0D-ACD669CCD714}">
+					<ChildrenList>
+						<Action Name="" ID="{81114585-4F2B-4962-8DA5-6E909B664C85}" ShortID="183250352">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005308" ID="{F257076B-C653-4E3E-8DD2-DC9F47EE531A}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005309" ID="{0B3F9F9E-80E8-44A7-A686-143215E2F946}">
+					<ChildrenList>
+						<Action Name="" ID="{F03D6505-C213-43B2-BB8E-194C7B8F95DC}" ShortID="658659270">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005309" ID="{29F0EF77-8619-4817-9CF8-760856F40C74}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005310" ID="{7B3138EB-D610-4CB2-B3B0-71A16519DB40}">
+					<ChildrenList>
+						<Action Name="" ID="{EE8AABC8-BE9A-4E42-8CCC-B55066517996}" ShortID="814937491">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005310" ID="{67CD97FF-6EFC-484D-9EDE-EAC48E029857}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005311" ID="{E513585E-E27C-493B-87B4-63BA1B57E3F3}">
+					<ChildrenList>
+						<Action Name="" ID="{EB7AABA4-604E-4D94-A0C6-DF6A2DC94D2E}" ShortID="387867423">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005311" ID="{C4E929A1-2365-45D0-9B64-5C8E0EF62EB7}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005362" ID="{BD7C54C1-1A14-415E-B855-FF447EC695B9}">
+					<ChildrenList>
+						<Action Name="" ID="{98778D66-53FD-4B95-B20E-B0510E4D0C40}" ShortID="56754154">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005362" ID="{DAFF7DF9-5B44-498B-AD7B-2149BCE28E63}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005363" ID="{2B5317FE-078F-4AE6-8097-86CF24A4EFCE}">
+					<ChildrenList>
+						<Action Name="" ID="{86F6DB77-56B5-4DB3-A498-BBD39C547A94}" ShortID="1024995249">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005363" ID="{76C21971-4AE0-4811-AC00-9F6978BCC6D8}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005364" ID="{97239BAC-837D-461E-9BA9-537A43782F12}">
+					<ChildrenList>
+						<Action Name="" ID="{6FCB0249-171F-4BED-AF20-6E558F6413E3}" ShortID="815649904">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005364" ID="{295CF29A-912B-456E-ABD8-EC4F7A5664F6}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005365" ID="{E3F06595-7146-43BB-B62D-BAEACB9380A2}">
+					<ChildrenList>
+						<Action Name="" ID="{4DD38003-A40A-4092-A68C-1B2C65F80D28}" ShortID="439876937">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005365" ID="{4CF32A32-C248-4555-81A2-745E4C43070D}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005366" ID="{2A33A382-EDD8-4D4F-AE28-D55F03E2436B}">
+					<ChildrenList>
+						<Action Name="" ID="{652814E5-357B-4133-876D-2C8FFDCEE377}" ShortID="1046316033">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005366" ID="{91932231-E871-46B4-B87A-8DADE0082616}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005418" ID="{1DB85B8E-3A14-45B7-B235-DB69B0B655FA}">
+					<ChildrenList>
+						<Action Name="" ID="{8C80AEF2-9F79-42E6-B6B7-E804962F6353}" ShortID="919455192">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005418" ID="{5B001A79-FDFF-475A-B0CB-F0B72214DCC8}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005419" ID="{612342DA-71BD-4482-BF34-A66198DEAC42}">
+					<ChildrenList>
+						<Action Name="" ID="{E1A71D94-ACDF-4F49-99C3-D4E6F2BD0CC0}" ShortID="462680685">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005419" ID="{60126319-0723-4C82-A5D8-219872DC66C5}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005420" ID="{FE293086-D6D4-45EF-BBB9-83FDECE37DDA}">
+					<ChildrenList>
+						<Action Name="" ID="{63352E62-54A0-4489-B59E-9BB40A54E03D}" ShortID="45701335">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005420" ID="{E3B4F968-0DF1-46BA-B079-BC951859D6B8}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_war_ship_6005421" ID="{22206944-B2D3-4A2F-85E5-9C3DEEF464AB}">
+					<ChildrenList>
+						<Action Name="" ID="{B518C3C3-A0EB-404A-9EC5-8AABEDE04697}" ShortID="862913403">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="war_ship_6005421" ID="{73E2B11D-9C60-44C3-AB73-F0ED0CA8CF4B}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

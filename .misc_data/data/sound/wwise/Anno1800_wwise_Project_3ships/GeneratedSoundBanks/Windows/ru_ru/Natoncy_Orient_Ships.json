@@ -1,0 +1,467 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "12",
+  "SoundbankVersion": "135",
+  "RootPaths": {
+   "ProjectRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_3ships\\",
+   "SourceFilesRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_3ships\\.cache\\Windows\\",
+   "SoundBanksRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_3ships\\GeneratedSoundBanks\\Windows\\ru_ru\\",
+   "ExternalSourcesInputFile": "",
+   "ExternalSourcesOutputRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_3ships\\GeneratedSoundBanks\\Windows"
+  },
+  "SoundBanks": [
+   {
+    "Id": "802060587",
+    "GUID": "{92437EE0-557B-4A60-8F62-0DDC0EEBC077}",
+    "Language": "ru_ru",
+    "Hash": "4086779498",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Natoncy_Orient_Ships",
+    "ShortName": "Natoncy_Orient_Ships",
+    "Path": "ru_ru\\Natoncy_Orient_Ships.bnk",
+    "IncludedEvents": [
+     {
+      "Id": "3178108866",
+      "Name": "Play_trade_ship_6005300",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005300",
+      "GUID": "{8D7478C1-920B-4BA8-A9BD-A0C9EDF7101F}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.17907",
+      "DurationMax": "1.17907",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "214792422",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005300.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005300_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3178108867",
+      "Name": "Play_trade_ship_6005301",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005301",
+      "GUID": "{AEE8B769-E1A7-4077-9FF2-7236109FF274}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.139864",
+      "DurationMax": "1.139864",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "392367262",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005301.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005301_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3178108864",
+      "Name": "Play_trade_ship_6005302",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005302",
+      "GUID": "{6CC2D0C7-BA37-4CAC-94F7-1F5AEDF8119E}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.357166",
+      "DurationMax": "1.357166",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "420630056",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005302.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005302_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3178108865",
+      "Name": "Play_trade_ship_6005303",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005303",
+      "GUID": "{99804FEF-3244-4BEA-8A3F-9DDE0188EFAB}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.228617",
+      "DurationMax": "1.228617",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "711417089",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005303.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005303_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3110998423",
+      "Name": "Play_trade_ship_6005341",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005341",
+      "GUID": "{AD28F3BC-D8D8-469F-A01F-52891EC9F509}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.283038",
+      "DurationMax": "1.283038",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "294886585",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005341.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005341_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3110998421",
+      "Name": "Play_trade_ship_6005343",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005343",
+      "GUID": "{0FEE4C2E-FDBA-4FA3-9558-6E980FAD1581}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.154898",
+      "DurationMax": "1.154898",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "113591615",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005343.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005343_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3127776011",
+      "Name": "Play_trade_ship_6005352",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005352",
+      "GUID": "{DAEB384B-83F0-48A0-8CF8-BA78CB4D9DE5}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.535261",
+      "DurationMax": "1.535261",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "823753865",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005352.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005352_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3127776010",
+      "Name": "Play_trade_ship_6005353",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005353",
+      "GUID": "{4C502A7A-8C62-4252-AB94-BA8A4BFF3741}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.07932",
+      "DurationMax": "1.07932",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "81487194",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005353.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005353_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3127776013",
+      "Name": "Play_trade_ship_6005354",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005354",
+      "GUID": "{342B3768-B7F1-4EC6-A4BC-EBF49CA8B473}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.453333",
+      "DurationMax": "1.453333",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "711911274",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005354.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005354_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3127776012",
+      "Name": "Play_trade_ship_6005355",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005355",
+      "GUID": "{143AE26A-901A-42DB-B9CC-4A7479A260F4}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.403469",
+      "DurationMax": "1.403469",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "293383125",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005355.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005355_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3127776015",
+      "Name": "Play_trade_ship_6005356",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005356",
+      "GUID": "{9F54178B-3B4E-445E-B4CC-28CA354BA1B7}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.382517",
+      "DurationMax": "1.382517",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "734274348",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005356.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005356_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3329107496",
+      "Name": "Play_trade_ship_6005395",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_trade_ship_6005395",
+      "GUID": "{8054DF20-E946-4D86-AF49-4C094199779C}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.836599",
+      "DurationMax": "0.836599",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "138464470",
+        "Language": "ru_ru",
+        "ShortName": "trade_ship_6005395.wav",
+        "Path": "Voices\\ru_ru\\trade_ship_6005395_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "1860976978",
+      "Name": "Play_war_ship_6005308",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005308",
+      "GUID": "{1281BA26-8974-4182-9D0D-ACD669CCD714}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.041746",
+      "DurationMax": "1.041746",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "267122274",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005308.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005308_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "1860976979",
+      "Name": "Play_war_ship_6005309",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005309",
+      "GUID": "{0B3F9F9E-80E8-44A7-A686-143215E2F946}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.855011",
+      "DurationMax": "0.855011",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "16137277",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005309.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005309_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "1877754573",
+      "Name": "Play_war_ship_6005310",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005310",
+      "GUID": "{7B3138EB-D610-4CB2-B3B0-71A16519DB40}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.852222",
+      "DurationMax": "0.852222",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "175165481",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005310.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005310_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "1877754572",
+      "Name": "Play_war_ship_6005311",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005311",
+      "GUID": "{E513585E-E27C-493B-87B4-63BA1B57E3F3}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.805873",
+      "DurationMax": "0.805873",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "821555171",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005311.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005311_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "1760311242",
+      "Name": "Play_war_ship_6005362",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005362",
+      "GUID": "{BD7C54C1-1A14-415E-B855-FF447EC695B9}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.776395",
+      "DurationMax": "0.776395",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "17726809",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005362.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005362_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "1760311243",
+      "Name": "Play_war_ship_6005363",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005363",
+      "GUID": "{2B5317FE-078F-4AE6-8097-86CF24A4EFCE}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.165352",
+      "DurationMax": "1.165352",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "102697751",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005363.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005363_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "1760311244",
+      "Name": "Play_war_ship_6005364",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005364",
+      "GUID": "{97239BAC-837D-461E-9BA9-537A43782F12}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.5",
+      "DurationMax": "1.5",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "617792530",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005364.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005364_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "1760311245",
+      "Name": "Play_war_ship_6005365",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005365",
+      "GUID": "{E3F06595-7146-43BB-B62D-BAEACB9380A2}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.248141",
+      "DurationMax": "1.248141",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "869314265",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005365.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005365_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "1760311246",
+      "Name": "Play_war_ship_6005366",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005366",
+      "GUID": "{2A33A382-EDD8-4D4F-AE28-D55F03E2436B}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.218639",
+      "DurationMax": "1.218639",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "678200543",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005366.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005366_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3757289258",
+      "Name": "Play_war_ship_6005418",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005418",
+      "GUID": "{1DB85B8E-3A14-45B7-B235-DB69B0B655FA}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.401066",
+      "DurationMax": "1.401066",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "436228620",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005418.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005418_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3757289259",
+      "Name": "Play_war_ship_6005419",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005419",
+      "GUID": "{612342DA-71BD-4482-BF34-A66198DEAC42}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.992608",
+      "DurationMax": "0.992608",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "450829224",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005419.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005419_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3740511567",
+      "Name": "Play_war_ship_6005420",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005420",
+      "GUID": "{FE293086-D6D4-45EF-BBB9-83FDECE37DDA}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.805896",
+      "DurationMax": "0.805896",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "416977210",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005420.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005420_D8C07C79.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3740511566",
+      "Name": "Play_war_ship_6005421",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_war_ship_6005421",
+      "GUID": "{22206944-B2D3-4A2F-85E5-9C3DEEF464AB}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.483991",
+      "DurationMax": "1.483991",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "701909716",
+        "Language": "ru_ru",
+        "ShortName": "war_ship_6005421.wav",
+        "Path": "Voices\\ru_ru\\war_ship_6005421_D8C07C79.wem"
+       }
+      ]
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "1322396954",
+      "Name": "Menu_Volume_Master",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_Master",
+      "GUID": "{75985DEF-F0E6-45E1-8B90-BF008EE66803}"
+     },
+     {
+      "Id": "3305957125",
+      "Name": "Menu_Volume_VO",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_VO",
+      "GUID": "{964F2AAE-50A9-48DB-AD20-50838773A2C5}"
+     }
+    ]
+   }
+  ]
+ }
+}

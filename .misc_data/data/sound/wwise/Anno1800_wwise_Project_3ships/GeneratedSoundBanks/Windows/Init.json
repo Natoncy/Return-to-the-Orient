@@ -1,0 +1,34 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "12",
+  "SoundbankVersion": "135",
+  "RootPaths": {
+   "ProjectRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_3ships\\",
+   "SourceFilesRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_3ships\\.cache\\Windows\\",
+   "SoundBanksRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_3ships\\GeneratedSoundBanks\\Windows\\",
+   "ExternalSourcesInputFile": "",
+   "ExternalSourcesOutputRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_3ships\\GeneratedSoundBanks\\Windows"
+  },
+  "SoundBanks": [
+   {
+    "Id": "1355168291",
+    "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
+    "Language": "SFX",
+    "Hash": "1034224485",
+    "ObjectPath": "Init",
+    "ShortName": "Init",
+    "Path": "Init.bnk",
+    "GameParameters": [
+     {
+      "Id": "1322396954",
+      "Name": "Menu_Volume_Master",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_Master",
+      "GUID": "{75985DEF-F0E6-45E1-8B90-BF008EE66803}"
+     }
+    ]
+   }
+  ]
+ }
+}
