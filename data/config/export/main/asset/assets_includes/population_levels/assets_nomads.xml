@@ -58,9 +58,9 @@
                         <!-- Bedouin Tents: hummus instead of dates, from the hummus unlock (300 Envoys) -->
                         <Item>
                             <Product>1404005087</Product>
-                            <Amount>0.0003125</Amount>
+                            <Amount>0.00015625</Amount>
                             <SupplyWeight>4</SupplyWeight>
-                            <MoneyValue>12</MoneyValue>
+                            <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>100</FullWeightPopulationCount>
                             <NoWeightPopulationCount>49</NoWeightPopulationCount>
                             <AdditionalGlobalUnlockRequirement>
@@ -90,9 +90,9 @@
                         <!-- Bedouin Tents: spiced tea instead of pomegranate juice, from the spiced tea unlock (1000 Envoys) -->
                         <Item>
                             <Product>1400201044</Product>
-                            <Amount>0.00048</Amount>
+                            <Amount>0.00024</Amount>
                             <SupplyWeight>6</SupplyWeight>
-                            <MoneyValue>12</MoneyValue>
+                            <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
                             <NoWeightPopulationCount>199</NoWeightPopulationCount>
                             <AdditionalGlobalUnlockRequirement>
@@ -127,8 +127,8 @@
                         <Item>
                             <Product>114404</Product>
                             <Amount>0.0002</Amount>
-                            <HappinessValue>8</HappinessValue>
-                            <MoneyValue>12</MoneyValue>
+                            <HappinessValue>12</HappinessValue>
+                            <MoneyValue>25</MoneyValue>
                             <FullWeightPopulationCount>350</FullWeightPopulationCount>
                             <NoWeightPopulationCount>299</NoWeightPopulationCount>
                             <IsConsideredByAI>1</IsConsideredByAI>
@@ -142,7 +142,7 @@
                         <Item>
                             <Product>1400201065</Product>
                             <Amount>0.0002</Amount>
-                            <HappinessValue>16</HappinessValue>
+                            <HappinessValue>12</HappinessValue>
                             <MoneyValue>24</MoneyValue>
                             <FullWeightPopulationCount>350</FullWeightPopulationCount>
                             <NoWeightPopulationCount>299</NoWeightPopulationCount>
