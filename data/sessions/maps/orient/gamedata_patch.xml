@@ -1,0 +1,35 @@
+<ModOps>
+    <ModOp Type="replace" Path="//CameraSequenceManager">
+        <CameraSequenceManager>
+            <SequenceCount>1</SequenceCount>
+            <Sequence>
+                <Name>Intro</Name>
+                <SequenceID>52</SequenceID>
+                <Length>5400</Length>
+                <CamerasAtTime>
+                    <None>0</None>
+                    <None>6</None>
+                </CamerasAtTime>
+                <CamCount>1</CamCount>
+                <Cam>
+                    <ID>6</ID>
+                    <Length>5400</Length>
+                    <AllKeyframes />
+                    <BreakableFirstLastTangents>1 1 1 1 1 1 1</BreakableFirstLastTangents>
+                    <SameWeightFirstLastTangents>0 0 0 0 0 0 0</SameWeightFirstLastTangents>
+                    <KeyframeTypeVisibility>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                    </KeyframeTypeVisibility>
+                </Cam>
+            </Sequence>
+        </CameraSequenceManager>
+    </ModOp>
+
+    <Include File = "./autokeyframes_12.include.xml"></Include>
+</ModOps>
