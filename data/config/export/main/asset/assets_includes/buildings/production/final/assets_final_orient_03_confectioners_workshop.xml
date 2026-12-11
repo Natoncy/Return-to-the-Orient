@@ -26,7 +26,7 @@
 									</Entry>
 								</InheritanceMapV2>
 							</VectorElement>
-							<Amount>120000</Amount>
+							<Amount>12000</Amount>
 						</Item>
 						<Item>
 							<VectorElement>
@@ -163,7 +163,7 @@
 							<StorageAmount>3</StorageAmount>
 						</Item>
 					</FactoryOutputs>
-					<CycleTime>120</CycleTime>
+					<CycleTime>60</CycleTime>
 					<IsMainFactory>0</IsMainFactory>
 				</FactoryBase>
 				<LogisticNode/>

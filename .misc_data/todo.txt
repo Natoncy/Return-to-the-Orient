@@ -29,12 +29,11 @@ Optional Mods: New Horizons
 
 TODO:
 
-v0.7.1
-- Check balancing cost and income
+- Reskin Shipyard
+- Merge translations
 - Camera sequence when entering region for the first time
-
-Before v1.0.0
 - Check shared mods
+- Remove test submods like Natoncy_orient_test_no_vanilla_barks
 - Check all used guid exist
 - Check localizations
 - Fix mod loader errors/warnings
@@ -43,7 +42,6 @@ Before v1.0.0
 
 
 
-Backlog:
 
 
 
