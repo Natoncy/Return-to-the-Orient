@@ -7,3 +7,4 @@ _original_*.xml
 /data/graphics/**/maps/*_0.png
 /data/graphics/**/rdm/*.glb
 /.misc_data/patch_a7t.sh
+.misc_data/tools/mod_audit/xt/
