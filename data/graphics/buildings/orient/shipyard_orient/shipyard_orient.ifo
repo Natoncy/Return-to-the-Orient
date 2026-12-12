@@ -76,6 +76,25 @@
       <zf>1.294955</zf>
     </Extents>
   </IntersectBox>
+  <IntersectBox>
+    <Name>Hitbox_orient_houses</Name>
+    <Position>
+      <xf>-0.4</xf>
+      <yf>0.9</yf>
+      <zf>0</zf>
+    </Position>
+    <Rotation>
+      <xf>0</xf>
+      <yf>0</yf>
+      <zf>0</zf>
+      <wf>1</wf>
+    </Rotation>
+    <Extents>
+      <xf>1.3</xf>
+      <yf>0.9</yf>
+      <zf>2.3</zf>
+    </Extents>
+  </IntersectBox>
   <Dummy>
     <Name>harbourblock01</Name>
     <Position>
