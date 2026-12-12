@@ -276,6 +276,13 @@
         </Item>
     </ModOp>
 
+    <!-- Creative mode games load the session from the start. The game starts in the LAST map of this list (vanilla ends with the Old World), so insert before the Old World, not at the end. -->
+    <ModOp Type="addPrevSibling" GUID="9470" Path="/Values/GameSetup/Maps/Item[Asset='180023']">
+        <Item>
+            <Asset>1404000000</Asset>
+        </Item>
+    </ModOp>
+
     <ModOp Type="addNextSibling" GUID="110933">
         <Asset>
             <Template>MapTemplate</Template>
