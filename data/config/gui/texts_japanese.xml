@@ -7657,6 +7657,131 @@
       <Text>ダウ船</Text>
     </Text>
     <Text>
+      <GUID>1404005181</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005300: Ahoi Captain! | Ahoy, Captain! -->
+      <Text>おーい、船長！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005182</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005301: Aye Aye Sir! | Aye aye, sir! -->
+      <Text>アイアイサー！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005183</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005302: Alle Mann an Deck! | All hands on deck! -->
+      <Text>総員、甲板へ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005184</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005303: Bereit! | Ready! -->
+      <Text>準備完了！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005185</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005341: Alles hört auf euren Befehl! | All hands await your orders! -->
+      <Text>全員、ご命令をお待ちしています！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005186</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005343: Ihr habt das Kommando! | You have the command! -->
+      <Text>指揮はあなたに！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005187</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005344: Wir stechen in See! | We're putting to sea! -->
+      <Text>出航だ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005188</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005353: Segel setzen! | Make sail! -->
+      <Text>帆を張れ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005189</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005354: Setzt Segel! | Set sail! -->
+      <Text>帆を広げろ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005190</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005355: Kurs setzen! | Set course! -->
+      <Text>針路を定めよ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005191</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005356: Auf gehts! | Off we go! -->
+      <Text>さあ、行くぞ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005192</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005395: Auf gehts Matrosen! | Off we go, sailors! -->
+      <Text>行くぞ、野郎ども！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005208</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005308: Kapitän auf der Brücke! | Captain on the bridge! -->
+      <Text>艦長、艦橋へ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005209</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005309: Warte auf Anweisung | Awaiting orders. -->
+      <Text>指示を待っています。</Text>
+    </Text>
+    <Text>
+      <GUID>1404005210</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005310: Es kann sofort losgehen! | Ready to go at once! -->
+      <Text>いつでも出られます！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005211</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005311: Ahoy! | Ahoy! -->
+      <Text>おーい！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005212</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005362: Fahrt aufnehmen! | Get under way! -->
+      <Text>前進せよ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005213</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005363: Hisst die Segel! | Hoist the sails! -->
+      <Text>帆を揚げろ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005214</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005364: In die Wanten Männer! | Into the shrouds, men! -->
+      <Text>索具につけ、野郎ども！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005215</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005365: Wird ausgeführt! | It shall be done! -->
+      <Text>了解！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005216</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005366: Kurs aufnehmen! | Coming onto course! -->
+      <Text>針路を取ります！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005217</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005418: Besetzt die Kanonen! | Man the guns! -->
+      <Text>大砲につけ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005218</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005419: Bereit machen zum Feuern! | Prepare to fire! -->
+      <Text>射撃用意！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005219</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005420: Auf Leben und Tod! | To the death! -->
+      <Text>命を懸けて戦え！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005220</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005421: Bereit machen zum Angriff! | Prepare to attack! -->
+      <Text>攻撃用意！</Text>
+    </Text>
+    <Text>
       <GUID>1404009702</GUID>
       <!-- WarShip | Baghlah | Baghlah -->
       <Text>バグラ船</Text>

@@ -7657,6 +7657,131 @@
       <Text>Dau</Text>
     </Text>
     <Text>
+      <GUID>1404005181</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005300: Ahoi Captain! | Ahoy, Captain! -->
+      <Text>Ahoj, kapitanie!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005182</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005301: Aye Aye Sir! | Aye aye, sir! -->
+      <Text>Tak jest!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005183</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005302: Alle Mann an Deck! | All hands on deck! -->
+      <Text>Wszyscy na pokład!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005184</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005303: Bereit! | Ready! -->
+      <Text>Gotowi!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005185</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005341: Alles hört auf euren Befehl! | All hands await your orders! -->
+      <Text>Wszyscy czekają na rozkazy!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005186</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005343: Ihr habt das Kommando! | You have the command! -->
+      <Text>Masz dowództwo!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005187</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005344: Wir stechen in See! | We're putting to sea! -->
+      <Text>Wypływamy w morze!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005188</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005353: Segel setzen! | Make sail! -->
+      <Text>Postawić żagle!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005189</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005354: Setzt Segel! | Set sail! -->
+      <Text>Stawiać żagle!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005190</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005355: Kurs setzen! | Set course! -->
+      <Text>Ustalić kurs!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005191</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005356: Auf gehts! | Off we go! -->
+      <Text>Ruszamy!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005192</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005395: Auf gehts Matrosen! | Off we go, sailors! -->
+      <Text>Ruszamy, marynarze!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005208</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005308: Kapitän auf der Brücke! | Captain on the bridge! -->
+      <Text>Kapitan na mostku!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005209</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005309: Warte auf Anweisung | Awaiting orders. -->
+      <Text>Czekam na rozkazy.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005210</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005310: Es kann sofort losgehen! | Ready to go at once! -->
+      <Text>Możemy ruszać od razu!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005211</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005311: Ahoy! | Ahoy! -->
+      <Text>Ahoj!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005212</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005362: Fahrt aufnehmen! | Get under way! -->
+      <Text>Cała naprzód!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005213</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005363: Hisst die Segel! | Hoist the sails! -->
+      <Text>Podnieść żagle!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005214</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005364: In die Wanten Männer! | Into the shrouds, men! -->
+      <Text>Na wanty, ludzie!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005215</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005365: Wird ausgeführt! | It shall be done! -->
+      <Text>Wykonuję!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005216</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005366: Kurs aufnehmen! | Coming onto course! -->
+      <Text>Obieramy kurs!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005217</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005418: Besetzt die Kanonen! | Man the guns! -->
+      <Text>Do dział!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005218</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005419: Bereit machen zum Feuern! | Prepare to fire! -->
+      <Text>Gotowi do ognia!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005219</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005420: Auf Leben und Tod! | To the death! -->
+      <Text>Na śmierć i życie!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005220</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005421: Bereit machen zum Angriff! | Prepare to attack! -->
+      <Text>Przygotować się do ataku!</Text>
+    </Text>
+    <Text>
       <GUID>1404009702</GUID>
       <!-- WarShip | Baghlah | Baghlah -->
       <Text>Baghla</Text>

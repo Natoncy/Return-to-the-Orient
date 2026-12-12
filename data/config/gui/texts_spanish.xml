@@ -7657,6 +7657,131 @@
       <Text>Dhow</Text>
     </Text>
     <Text>
+      <GUID>1404005181</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005300: Ahoi Captain! | Ahoy, Captain! -->
+      <Text>¡Saludos, capitán!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005182</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005301: Aye Aye Sir! | Aye aye, sir! -->
+      <Text>¡A sus órdenes, señor!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005183</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005302: Alle Mann an Deck! | All hands on deck! -->
+      <Text>¡Todos a cubierta!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005184</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005303: Bereit! | Ready! -->
+      <Text>¡Listos!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005185</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005341: Alles hört auf euren Befehl! | All hands await your orders! -->
+      <Text>¡Todos esperan sus órdenes!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005186</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005343: Ihr habt das Kommando! | You have the command! -->
+      <Text>¡Usted tiene el mando!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005187</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005344: Wir stechen in See! | We're putting to sea! -->
+      <Text>¡Nos hacemos a la mar!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005188</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005353: Segel setzen! | Make sail! -->
+      <Text>¡Desplegad velas!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005189</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005354: Setzt Segel! | Set sail! -->
+      <Text>¡A toda vela!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005190</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005355: Kurs setzen! | Set course! -->
+      <Text>¡Fijad el rumbo!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005191</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005356: Auf gehts! | Off we go! -->
+      <Text>¡En marcha!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005192</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005395: Auf gehts Matrosen! | Off we go, sailors! -->
+      <Text>¡En marcha, marineros!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005208</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005308: Kapitän auf der Brücke! | Captain on the bridge! -->
+      <Text>¡Capitán en el puente!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005209</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005309: Warte auf Anweisung | Awaiting orders. -->
+      <Text>Esperando órdenes.</Text>
+    </Text>
+    <Text>
+      <GUID>1404005210</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005310: Es kann sofort losgehen! | Ready to go at once! -->
+      <Text>¡Listos para zarpar ya!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005211</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005311: Ahoy! | Ahoy! -->
+      <Text>¡Ah del barco!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005212</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005362: Fahrt aufnehmen! | Get under way! -->
+      <Text>¡Avante!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005213</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005363: Hisst die Segel! | Hoist the sails! -->
+      <Text>¡Izad las velas!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005214</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005364: In die Wanten Männer! | Into the shrouds, men! -->
+      <Text>¡A los obenques, hombres!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005215</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005365: Wird ausgeführt! | It shall be done! -->
+      <Text>¡Entendido!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005216</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005366: Kurs aufnehmen! | Coming onto course! -->
+      <Text>¡Tomando rumbo!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005217</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005418: Besetzt die Kanonen! | Man the guns! -->
+      <Text>¡A los cañones!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005218</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005419: Bereit machen zum Feuern! | Prepare to fire! -->
+      <Text>¡Preparados para disparar!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005219</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005420: Auf Leben und Tod! | To the death! -->
+      <Text>¡A vida o muerte!</Text>
+    </Text>
+    <Text>
+      <GUID>1404005220</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005421: Bereit machen zum Angriff! | Prepare to attack! -->
+      <Text>¡Preparados para atacar!</Text>
+    </Text>
+    <Text>
       <GUID>1404009702</GUID>
       <!-- WarShip | Baghlah | Baghlah -->
       <Text>Baghlah</Text>
