@@ -7803,13 +7803,23 @@
     </Text>
     <Text>
       <GUID>1404009611</GUID>
-      <!-- Text | Portrait name: Governor Al-Zahir the 12th | Governor Al-Zahir the 12th -->
-      <Text>Governatore Al-Zahir XII</Text>
+      <!-- Text | Portrait name: Governor Al-Zahir IX | Governor Al-Zahir IX -->
+      <Text>Governatore Al-Zahir IX</Text>
     </Text>
     <Text>
       <GUID>1404009702</GUID>
       <!-- WarShip | Baghlah | Baghlah -->
       <Text>Baghla</Text>
+    </Text>
+    <Text>
+      <GUID>1404005230</GUID>
+      <!-- Text | Notif1 Text | A Closed Realm -->
+      <Text>Un regno chiuso</Text>
+    </Text>
+    <Text>
+      <GUID>1404005231</GUID>
+      <!-- Text | Notif2 Text | The Orient -->
+      <Text>L'Oriente</Text>
     </Text>
   </ModOp>
 </ModOps>

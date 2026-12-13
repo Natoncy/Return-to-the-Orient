@@ -7803,13 +7803,58 @@
     </Text>
     <Text>
       <GUID>1404009611</GUID>
-      <!-- Text | Portrait name: Governor Al-Zahir the 12th | Governor Al-Zahir the 12th -->
-      <Text>Governador Al-Zahir XII</Text>
+      <!-- Text | Portrait name: Governor Al-Zahir IX | Governor Al-Zahir IX -->
+      <Text>Governador Al-Zahir IX</Text>
     </Text>
     <Text>
       <GUID>1404009702</GUID>
       <!-- WarShip | Baghlah | Baghlah -->
       <Text>Baghlah</Text>
+    </Text>
+    <Text>
+      <GUID>1404005230</GUID>
+      <!-- Text | Notif1 Text | A Closed Realm -->
+      <Text>Um reino fechado</Text>
+    </Text>
+    <Text>
+      <GUID>1404005231</GUID>
+      <!-- Text | Notif2 Text | The Orient -->
+      <Text>O Oriente</Text>
+    </Text>
+    <Text>
+      <GUID>1742200042</GUID>
+      <!-- Text | Silver Smelter ([Shared] Silver) | Silver Smelter -->
+      <Text>Fundição de prata</Text>
+    </Text>
+    <Text>
+      <GUID>1957006102</GUID>
+      <!-- Text | Silver Ore Mine ([Shared] Silver) | Silver Ore Mine -->
+      <Text>Mina de minério de prata</Text>
+    </Text>
+    <Text>
+      <GUID>1999005384</GUID>
+      <!-- Text | Foreign Trading Company Warehouse (Taludas) | Foreign Trading Company Warehouse -->
+      <Text>Armazém da Companhia de Comércio Exterior</Text>
+    </Text>
+    <Text>
+      <GUID>1999005385</GUID>
+      <!-- Text | Foreign Trading Company (Taludas) | Foreign Trading Company -->
+      <Text>Companhia de Comércio Exterior</Text>
+    </Text>
+    <Text>
+      <GUID>1999005406</GUID>
+      <!-- Text | Import Dock: Ebony (Taludas) | Import Dock: Ebony -->
+      <Text>Doca de Importação: Ébano</Text>
+    </Text>
+    <Text>
+      <GUID>1999005414</GUID>
+      <!-- Text | Trade Infrastructure (Taludas) | Trade Infrastructure -->
+      <Text>Infraestrutura comercial</Text>
+    </Text>
+    <Text>
+      <GUID>1999005648</GUID>
+      <!-- Text | Foreign Trading Company menu (Taludas) | Foreign Trading Company -->
+      <Text>Companhia de Comércio Exterior</Text>
     </Text>
   </ModOp>
 </ModOps>

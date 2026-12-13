@@ -7803,13 +7803,33 @@
     </Text>
     <Text>
       <GUID>1404009611</GUID>
-      <!-- Text | Portrait name: Governor Al-Zahir the 12th | Governor Al-Zahir the 12th -->
-      <Text>總督阿爾-扎希爾十二世</Text>
+      <!-- Text | Portrait name: Governor Al-Zahir IX | Governor Al-Zahir IX -->
+      <Text>總督阿爾-扎希爾九世</Text>
     </Text>
     <Text>
       <GUID>1404009702</GUID>
       <!-- WarShip | Baghlah | Baghlah -->
       <Text>巴格拉戰船</Text>
+    </Text>
+    <Text>
+      <GUID>1404005230</GUID>
+      <!-- Text | Notif1 Text | A Closed Realm -->
+      <Text>封閉的國度</Text>
+    </Text>
+    <Text>
+      <GUID>1404005231</GUID>
+      <!-- Text | Notif2 Text | The Orient -->
+      <Text>東方</Text>
+    </Text>
+    <Text>
+      <GUID>1742200042</GUID>
+      <!-- Text | Silver Smelter ([Shared] Silver) | Silver Smelter -->
+      <Text>銀冶煉廠</Text>
+    </Text>
+    <Text>
+      <GUID>1957006102</GUID>
+      <!-- Text | Silver Ore Mine ([Shared] Silver) | Silver Ore Mine -->
+      <Text>銀礦</Text>
     </Text>
   </ModOp>
 </ModOps>

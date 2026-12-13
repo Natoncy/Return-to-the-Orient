@@ -7803,13 +7803,23 @@
     </Text>
     <Text>
       <GUID>1404009611</GUID>
-      <!-- Text | Portrait name: Governor Al-Zahir the 12th | Governor Al-Zahir the 12th -->
-      <Text>总督阿尔-扎希尔十二世</Text>
+      <!-- Text | Portrait name: Governor Al-Zahir IX | Governor Al-Zahir IX -->
+      <Text>总督阿尔-扎希尔九世</Text>
     </Text>
     <Text>
       <GUID>1404009702</GUID>
       <!-- WarShip | Baghlah | Baghlah -->
       <Text>巴格拉战船</Text>
+    </Text>
+    <Text>
+      <GUID>1404005230</GUID>
+      <!-- Text | Notif1 Text | A Closed Realm -->
+      <Text>封闭的国度</Text>
+    </Text>
+    <Text>
+      <GUID>1404005231</GUID>
+      <!-- Text | Notif2 Text | The Orient -->
+      <Text>东方</Text>
     </Text>
   </ModOp>
 </ModOps>
