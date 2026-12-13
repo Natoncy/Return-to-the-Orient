@@ -399,7 +399,7 @@
     <Text>
       <GUID>1404000110</GUID>
       <!-- Text | Souk el-Shamir | Souk el-Shamir -->
-      <Text>スーク エル シャミール</Text>
+      <Text>Souk el-Shamir</Text>
     </Text>
     <Text>
       <GUID>1404000111</GUID>
@@ -504,7 +504,7 @@
     <Text>
       <GUID>1404000131</GUID>
       <!-- Text | Awlad Salmahi | Awlad Salmahi -->
-      <Text>アウラド・サルマヒ</Text>
+      <Text>Awlad Salmahi</Text>
     </Text>
     <Text>
       <GUID>1404000132</GUID>
@@ -3149,7 +3149,7 @@
     <Text>
       <GUID>1404001100</GUID>
       <!-- ExpeditionDecision | <b>The Sultan speaks of a vision for the future,</b> of opening his realm to the world and embracing progress. He tells you of <b>Wadi Al Zahir</b>, a remote desert region at the borders of his domain. There, nomadic tribes dwell, and he wishes for a new settlement to foster exchange between his people and the industrial powers of the west.<br><br>In return, you are granted exclusive rights to develop the region, to gather its resources, and to share in its prosperity. Madame Kahina, ever resourceful, is awarded an island to serve as a trading outpost to support your endeavors.<br><br><b>With a final gesture, the Sultan presents you with a map and his blessing.</b> Your next destination is clear: Wadi Al Zahir. | <b>The Sultan speaks of a vision for the future,</b> of opening his realm to the world and embracing progress. He tells you of <b>Wadi Al Zahir</b>, a remote desert region at the borders of his domain. There, nomadic tribes dwell, and he wishes for a new settlement to foster exchange between his people and the industrial powers of the west.<br><br>In return, you are granted exclusive rights to develop the region, to gather its resources, and to share in its prosperity. Madame Kahina, ever resourceful, is awarded an island to serve as a trading outpost to support your endeavors.<br><br><b>With a final gesture, the Sultan presents you with a map and his blessing.</b> Your next destination is clear: Wadi Al Zahir. -->
-      <Text>&lt;b&gt;スルタンは未来への展望を語ります。&lt;/b&gt;王国を世界に開き、進歩を受け入れるという展望です。彼は領土の果てにある辺境の砂漠地帯、&lt;b&gt;ワディ・アル・ザーヒル&lt;/b&gt;について話します。そこには遊牧の部族が暮らしており、スルタンは自国の民と西洋の工業国との交流を育む新たな入植地を望んでいます。&lt;br&gt;&lt;br&gt;その見返りとして、あなたにはこの地方を開発し、資源を集め、その繁栄を分かち合う独占的な権利が与えられます。いつも機転の利くマダム・カヒーナには、あなたの事業を支える交易拠点となる島が授けられます。&lt;br&gt;&lt;br&gt;&lt;b&gt;最後の身振りとともに、スルタンはあなたに地図と祝福を授けます。&lt;/b&gt;次の目的地は明らかです。ワディ・アル・ザーヒルです。</Text>
+      <Text>&lt;b&gt;スルタンは未来への展望を語ります。&lt;/b&gt;王国を世界に開き、進歩を受け入れるという展望です。彼は領土の果てにある辺境の砂漠地帯、&lt;b&gt;Wadi Al Zahir&lt;/b&gt;について話します。そこには遊牧の部族が暮らしており、スルタンは自国の民と西洋の工業国との交流を育む新たな入植地を望んでいます。&lt;br&gt;&lt;br&gt;その見返りとして、あなたにはこの地方を開発し、資源を集め、その繁栄を分かち合う独占的な権利が与えられます。いつも機転の利くマダム・カヒーナには、あなたの事業を支える交易拠点となる島が授けられます。&lt;br&gt;&lt;br&gt;&lt;b&gt;最後の身振りとともに、スルタンはあなたに地図と祝福を授けます。&lt;/b&gt;次の目的地は明らかです。Wadi Al Zahirです。</Text>
     </Text>
     <Text>
       <GUID>1404001101</GUID>
@@ -3779,7 +3779,7 @@
     <Text>
       <GUID>1404001325</GUID>
       <!-- Text | RQ_Farmers_Wedding_HintText | What a beautiful day for a wedding! Take one of them photographs for the happy couple at the church, will ye? -->
-      <Text>What a beautiful day for a wedding! Take one of them photographs for the happy couple at the church, will ye?</Text>
+      <Text>結婚式には最高の日だ！ 教会で幸せそうな2人の写真を撮っていただけませんか？</Text>
     </Text>
     <Text>
       <GUID>1404001326</GUID>
@@ -5274,7 +5274,7 @@
     <Text>
       <GUID>1404001639</GUID>
       <!-- Text | SmuggleQuest_Bente_TheArtOfHistory_HintText | Princess Qing tells me that some heirlooms belonging to her forefathers remain locked away at High Clarence Hall, and the Emperor has written to the Queen several times to ask for them back. I know it's naughty, but if you could somehow get them to the Princess, the world will be a better place for it. -->
-      <Text>Princess Qing tells me that some heirlooms belonging to her forefathers remain locked away at High Clarence Hall, and the Emperor has written to the Queen several times to ask for them back. I know it's naughty, but if you could somehow get them to the Princess, the world will be a better place for it.</Text>
+      <Text>プリンセス・チンの話だと、彼女の先祖伝来の家財が今もハイクラレンスホールにしまわれているらしくて、皇帝陛下は女王に何度か返還を求める手紙を出したそうよ。手荒いことだとは分かってるけど、あなたがそれを何とかしてプリンセスに届けてくれれば、世界はもっと良くなると思うの。</Text>
     </Text>
     <Text>
       <GUID>1404001640</GUID>
@@ -7655,6 +7655,131 @@
       <GUID>1404005167</GUID>
       <!-- TradeShip | Dhow | Dhow -->
       <Text>ダウ船</Text>
+    </Text>
+    <Text>
+      <GUID>1404005181</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005300: Ahoi Captain! | Ahoy, Captain! -->
+      <Text>おーい、船長！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005182</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005301: Aye Aye Sir! | Aye aye, sir! -->
+      <Text>アイアイサー！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005183</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005302: Alle Mann an Deck! | All hands on deck! -->
+      <Text>総員、甲板へ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005184</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005303: Bereit! | Ready! -->
+      <Text>準備完了！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005185</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005341: Alles hört auf euren Befehl! | All hands await your orders! -->
+      <Text>全員、ご命令をお待ちしています！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005186</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005343: Ihr habt das Kommando! | You have the command! -->
+      <Text>指揮はあなたに！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005187</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005344: Wir stechen in See! | We're putting to sea! -->
+      <Text>出航だ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005188</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005353: Segel setzen! | Make sail! -->
+      <Text>帆を張れ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005189</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005354: Setzt Segel! | Set sail! -->
+      <Text>帆を広げろ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005190</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005355: Kurs setzen! | Set course! -->
+      <Text>針路を定めよ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005191</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005356: Auf gehts! | Off we go! -->
+      <Text>さあ、行くぞ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005192</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005395: Auf gehts Matrosen! | Off we go, sailors! -->
+      <Text>行くぞ、野郎ども！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005208</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005308: Kapitän auf der Brücke! | Captain on the bridge! -->
+      <Text>艦長、艦橋へ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005209</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005309: Warte auf Anweisung | Awaiting orders. -->
+      <Text>指示を待っています。</Text>
+    </Text>
+    <Text>
+      <GUID>1404005210</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005310: Es kann sofort losgehen! | Ready to go at once! -->
+      <Text>いつでも出られます！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005211</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005311: Ahoy! | Ahoy! -->
+      <Text>おーい！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005212</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005362: Fahrt aufnehmen! | Get under way! -->
+      <Text>前進せよ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005213</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005363: Hisst die Segel! | Hoist the sails! -->
+      <Text>帆を揚げろ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005214</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005364: In die Wanten Männer! | Into the shrouds, men! -->
+      <Text>索具につけ、野郎ども！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005215</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005365: Wird ausgeführt! | It shall be done! -->
+      <Text>了解！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005216</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005366: Kurs aufnehmen! | Coming onto course! -->
+      <Text>針路を取ります！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005217</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005418: Besetzt die Kanonen! | Man the guns! -->
+      <Text>大砲につけ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005218</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005419: Bereit machen zum Feuern! | Prepare to fire! -->
+      <Text>射撃用意！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005219</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005420: Auf Leben und Tod! | To the death! -->
+      <Text>命を懸けて戦え！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005220</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005421: Bereit machen zum Angriff! | Prepare to attack! -->
+      <Text>攻撃用意！</Text>
     </Text>
     <Text>
       <GUID>1404009702</GUID>

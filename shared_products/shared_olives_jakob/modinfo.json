@@ -2,11 +2,44 @@
   "Version": "1.0.3",
   "ModID": "olives-jakob",
   "Category": {
-    "English": "Product"
+    "English": "Product",
+    "Chinese": "Product",
+    "French": "Product",
+    "German": "Product",
+    "Italian": "Product",
+    "Japanese": "Product",
+    "Korean": "Product",
+    "Polish": "Product",
+    "Russian": "Product",
+    "Spanish": "Product",
+    "Taiwanese": "Product"
   },
   "ModName": {
-    "English": "Olives (Jakob)"
+    "English": "Olives (Jakob)",
+    "Chinese": "Olives (Jakob)",
+    "French": "Olives (Jakob)",
+    "German": "Olives (Jakob)",
+    "Italian": "Olives (Jakob)",
+    "Japanese": "Olives (Jakob)",
+    "Korean": "Olives (Jakob)",
+    "Polish": "Olives (Jakob)",
+    "Russian": "Olives (Jakob)",
+    "Spanish": "Olives (Jakob)",
+    "Taiwanese": "Olives (Jakob)"
   },
   "CreatorName": "Jakob",
-  "CreatorContact": "https://github.com/jakobharder/anno1800-shared-mods"
+  "CreatorContact": "https://github.com/jakobharder/anno1800-shared-mods",
+  "Description": {
+    "English": "file::README.md",
+    "Chinese": "file::README.md",
+    "French": "file::README.md",
+    "German": "file::README.md",
+    "Italian": "file::README.md",
+    "Japanese": "file::README.md",
+    "Korean": "file::README.md",
+    "Polish": "file::README.md",
+    "Russian": "file::README.md",
+    "Spanish": "file::README.md",
+    "Taiwanese": "file::README.md"
+  }
 }

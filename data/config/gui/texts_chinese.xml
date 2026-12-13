@@ -399,7 +399,7 @@
     <Text>
       <GUID>1404000110</GUID>
       <!-- Text | Souk el-Shamir | Souk el-Shamir -->
-      <Text>苏克沙米尔</Text>
+      <Text>Souk el-Shamir</Text>
     </Text>
     <Text>
       <GUID>1404000111</GUID>
@@ -504,7 +504,7 @@
     <Text>
       <GUID>1404000131</GUID>
       <!-- Text | Awlad Salmahi | Awlad Salmahi -->
-      <Text>奥拉德·萨尔马希</Text>
+      <Text>Awlad Salmahi</Text>
     </Text>
     <Text>
       <GUID>1404000132</GUID>
@@ -3149,7 +3149,7 @@
     <Text>
       <GUID>1404001100</GUID>
       <!-- ExpeditionDecision | <b>The Sultan speaks of a vision for the future,</b> of opening his realm to the world and embracing progress. He tells you of <b>Wadi Al Zahir</b>, a remote desert region at the borders of his domain. There, nomadic tribes dwell, and he wishes for a new settlement to foster exchange between his people and the industrial powers of the west.<br><br>In return, you are granted exclusive rights to develop the region, to gather its resources, and to share in its prosperity. Madame Kahina, ever resourceful, is awarded an island to serve as a trading outpost to support your endeavors.<br><br><b>With a final gesture, the Sultan presents you with a map and his blessing.</b> Your next destination is clear: Wadi Al Zahir. | <b>The Sultan speaks of a vision for the future,</b> of opening his realm to the world and embracing progress. He tells you of <b>Wadi Al Zahir</b>, a remote desert region at the borders of his domain. There, nomadic tribes dwell, and he wishes for a new settlement to foster exchange between his people and the industrial powers of the west.<br><br>In return, you are granted exclusive rights to develop the region, to gather its resources, and to share in its prosperity. Madame Kahina, ever resourceful, is awarded an island to serve as a trading outpost to support your endeavors.<br><br><b>With a final gesture, the Sultan presents you with a map and his blessing.</b> Your next destination is clear: Wadi Al Zahir. -->
-      <Text>&lt;b&gt;苏丹谈起他对未来的愿景，&lt;/b&gt;要让他的国度向世界敞开、拥抱进步。他向您讲述了&lt;b&gt;瓦迪·扎希尔&lt;/b&gt;——一处位于他疆域边陲的偏远沙漠地区。那里居住着游牧部落，他希望建立一个新的定居点，以促进他的子民与西方工业强国之间的交流。&lt;br&gt;&lt;br&gt;作为回报，您获得了开发该地区、采集其资源并分享其繁荣的专属权利。一向足智多谋的卡希娜夫人则获赐一座岛屿，作为支持您事业的贸易前哨。&lt;br&gt;&lt;br&gt;&lt;b&gt;苏丹最后一挥手，将一张地图和他的祝福交给了您。&lt;/b&gt;您的下一个目的地已经明确：瓦迪·扎希尔。</Text>
+      <Text>&lt;b&gt;苏丹谈起他对未来的愿景，&lt;/b&gt;要让他的国度向世界敞开、拥抱进步。他向您讲述了&lt;b&gt;Wadi Al Zahir&lt;/b&gt;——一处位于他疆域边陲的偏远沙漠地区。那里居住着游牧部落，他希望建立一个新的定居点，以促进他的子民与西方工业强国之间的交流。&lt;br&gt;&lt;br&gt;作为回报，您获得了开发该地区、采集其资源并分享其繁荣的专属权利。一向足智多谋的卡希娜夫人则获赐一座岛屿，作为支持您事业的贸易前哨。&lt;br&gt;&lt;br&gt;&lt;b&gt;苏丹最后一挥手，将一张地图和他的祝福交给了您。&lt;/b&gt;您的下一个目的地已经明确：Wadi Al Zahir。</Text>
     </Text>
     <Text>
       <GUID>1404001101</GUID>
@@ -3779,7 +3779,7 @@
     <Text>
       <GUID>1404001325</GUID>
       <!-- Text | RQ_Farmers_Wedding_HintText | What a beautiful day for a wedding! Take one of them photographs for the happy couple at the church, will ye? -->
-      <Text>What a beautiful day for a wedding! Take one of them photographs for the happy couple at the church, will ye?</Text>
+      <Text>这真是适合婚礼的美丽日子！为这对幸福的夫妻在教堂前拍张照，好吗？</Text>
     </Text>
     <Text>
       <GUID>1404001326</GUID>
@@ -5274,7 +5274,7 @@
     <Text>
       <GUID>1404001639</GUID>
       <!-- Text | SmuggleQuest_Bente_TheArtOfHistory_HintText | Princess Qing tells me that some heirlooms belonging to her forefathers remain locked away at High Clarence Hall, and the Emperor has written to the Queen several times to ask for them back. I know it's naughty, but if you could somehow get them to the Princess, the world will be a better place for it. -->
-      <Text>Princess Qing tells me that some heirlooms belonging to her forefathers remain locked away at High Clarence Hall, and the Emperor has written to the Queen several times to ask for them back. I know it's naughty, but if you could somehow get them to the Princess, the world will be a better place for it.</Text>
+      <Text>清公主告诉我有些属于她祖先的传家宝还被锁在海克伦斯霍里面，皇帝曾经多次致信女王，要求送还它们。我知道这么做不太合规矩，但如果你能想办法把它们还给公主，世界会因此变得更好。</Text>
     </Text>
     <Text>
       <GUID>1404001640</GUID>
@@ -7655,6 +7655,131 @@
       <GUID>1404005167</GUID>
       <!-- TradeShip | Dhow | Dhow -->
       <Text>阿拉伯帆船</Text>
+    </Text>
+    <Text>
+      <GUID>1404005181</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005300: Ahoi Captain! | Ahoy, Captain! -->
+      <Text>船长，你好！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005182</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005301: Aye Aye Sir! | Aye aye, sir! -->
+      <Text>遵命，长官！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005183</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005302: Alle Mann an Deck! | All hands on deck! -->
+      <Text>全体上甲板！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005184</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005303: Bereit! | Ready! -->
+      <Text>准备就绪！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005185</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005341: Alles hört auf euren Befehl! | All hands await your orders! -->
+      <Text>全员听候您的命令！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005186</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005343: Ihr habt das Kommando! | You have the command! -->
+      <Text>由您指挥！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005187</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005344: Wir stechen in See! | We're putting to sea! -->
+      <Text>我们出海了！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005188</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005353: Segel setzen! | Make sail! -->
+      <Text>扬帆！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005189</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005354: Setzt Segel! | Set sail! -->
+      <Text>升起风帆！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005190</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005355: Kurs setzen! | Set course! -->
+      <Text>设定航线！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005191</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005356: Auf gehts! | Off we go! -->
+      <Text>出发！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005192</GUID>
+      <!-- AudioText | AudioText Play_trade_ship_6005395: Auf gehts Matrosen! | Off we go, sailors! -->
+      <Text>出发吧，水手们！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005208</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005308: Kapitän auf der Brücke! | Captain on the bridge! -->
+      <Text>船长登上舰桥！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005209</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005309: Warte auf Anweisung | Awaiting orders. -->
+      <Text>等待指示。</Text>
+    </Text>
+    <Text>
+      <GUID>1404005210</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005310: Es kann sofort losgehen! | Ready to go at once! -->
+      <Text>随时可以出发！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005211</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005311: Ahoy! | Ahoy! -->
+      <Text>嘿！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005212</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005362: Fahrt aufnehmen! | Get under way! -->
+      <Text>全速前进！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005213</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005363: Hisst die Segel! | Hoist the sails! -->
+      <Text>升帆！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005214</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005364: In die Wanten Männer! | Into the shrouds, men! -->
+      <Text>爬上桅索，伙计们！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005215</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005365: Wird ausgeführt! | It shall be done! -->
+      <Text>立即执行！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005216</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005366: Kurs aufnehmen! | Coming onto course! -->
+      <Text>进入航线！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005217</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005418: Besetzt die Kanonen! | Man the guns! -->
+      <Text>各就炮位！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005218</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005419: Bereit machen zum Feuern! | Prepare to fire! -->
+      <Text>准备开火！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005219</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005420: Auf Leben und Tod! | To the death! -->
+      <Text>决一死战！</Text>
+    </Text>
+    <Text>
+      <GUID>1404005220</GUID>
+      <!-- AudioText | AudioText Play_war_ship_6005421: Bereit machen zum Angriff! | Prepare to attack! -->
+      <Text>准备进攻！</Text>
     </Text>
     <Text>
       <GUID>1404009702</GUID>

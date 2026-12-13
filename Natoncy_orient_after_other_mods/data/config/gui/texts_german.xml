@@ -1,0 +1,6 @@
+<ModOps>
+  <!-- Sulfuric acid (shared_goods_sulfuric_acid, Kaapriss) ships English text in its German file -->
+  <ModOp Type="replace" Path="/TextExport/Texts/Text[GUID='2143505885']/Text">
+    <Text>Schwefelsäure</Text>
+  </ModOp>
+</ModOps>

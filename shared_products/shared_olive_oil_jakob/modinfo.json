@@ -2,11 +2,44 @@
   "Version": "1.0.6",
   "ModID": "olive-oil-jakob",
   "Category": {
-    "English": "Product"
+    "English": "Product",
+    "Chinese": "Product",
+    "French": "Product",
+    "German": "Product",
+    "Italian": "Product",
+    "Japanese": "Product",
+    "Korean": "Product",
+    "Polish": "Product",
+    "Russian": "Product",
+    "Spanish": "Product",
+    "Taiwanese": "Product"
   },
   "ModName": {
-    "English": "Olive Oil (Jakob)"
+    "English": "Olive Oil (Jakob)",
+    "Chinese": "Olive Oil (Jakob)",
+    "French": "Olive Oil (Jakob)",
+    "German": "Olive Oil (Jakob)",
+    "Italian": "Olive Oil (Jakob)",
+    "Japanese": "Olive Oil (Jakob)",
+    "Korean": "Olive Oil (Jakob)",
+    "Polish": "Olive Oil (Jakob)",
+    "Russian": "Olive Oil (Jakob)",
+    "Spanish": "Olive Oil (Jakob)",
+    "Taiwanese": "Olive Oil (Jakob)"
   },
   "CreatorName": "Jakob",
-  "CreatorContact": "https://github.com/jakobharder/anno1800-shared-mods"
+  "CreatorContact": "https://github.com/jakobharder/anno1800-shared-mods",
+  "Description": {
+    "English": "file::README.md",
+    "Chinese": "file::README.md",
+    "French": "file::README.md",
+    "German": "file::README.md",
+    "Italian": "file::README.md",
+    "Japanese": "file::README.md",
+    "Korean": "file::README.md",
+    "Polish": "file::README.md",
+    "Russian": "file::README.md",
+    "Spanish": "file::README.md",
+    "Taiwanese": "file::README.md"
+  }
 }
