@@ -35,11 +35,11 @@
 
     <!-- add missing paths -->
 
-    <ModOp GUID = '85' Path = "/Values/ConstructionAI" Type = "add">
+    <ModOp GUID = '47,79,11,80,81,82,83,220,84,85' Path = "/Values/ConstructionAI" Type = "merge" Condition="!/Values/ConstructionAI/BuildingReplacements">
         <BuildingReplacements />
     </ModOp>
 
-    <ModOp GUID = '79' Type = "add" Path = "/Values/ConstructionAI/" Condition="!/Values/ConstructionAI/EconomyRules/ConstructionMaterials/SupplementSessionAdditions/PerRegion">
+    <ModOp GUID = '47,79,11,80,81,82,83,220,84,85' Type = "merge" Path = "/Values/ConstructionAI/" Condition="!/Values/ConstructionAI/EconomyRules/ConstructionMaterials/SupplementSessionAdditions/PerRegion">
         <EconomyRules>
             <ConstructionMaterials>
                 <SupplementSessionAdditions>
@@ -49,14 +49,20 @@
         </EconomyRules>
     </ModOp>
 
-    <ModOp GUID = '47,79,11,80,81,82,83,84,85' Type = "add" Path = "/Values/ConstructionAI/EconomyRules/" Condition="!/Values/ConstructionAI/EconomyRules/ConsumptionConfiguration">
+    <ModOp GUID = '47,79,11,80,81,82,83,220,84,85' Type = "merge" Path = "/Values/ConstructionAI/EconomyRules/" Condition="!/Values/ConstructionAI/EconomyRules/ConsumptionConfiguration">
         <ConsumptionConfiguration/>
     </ModOp>
 
-    <ModOp GUID="81" Path="/Values/ConstructionAI/LookAndFeel/" Type="add" Condition="!/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion">
+    <ModOp GUID="47,79,11,80,81,82,83,220,84,85" Path="/Values/ConstructionAI/LookAndFeel/" Type="merge" Condition="!/Values/ConstructionAI/LookAndFeel/Ornaments/PerRegion">
         <Ornaments>
             <PerRegion/>
         </Ornaments>
+    </ModOp>
+
+    <ModOp GUID="47,79,80,11,81,82,83,220,48,84,85" Path="/Values/ConstructionAI" Type="merge" Condition="!/Values/ConstructionAI/TradeRules/TradeShipRatio">
+        <TradeRules>
+            <TradeShipRatio/>
+        </TradeRules>
     </ModOp>
 
     <!-- CONFIG -->
@@ -364,4 +370,22 @@
             </Item>
         </AvenueOrnamentals1x1Middle>
     </ModOp>
+
+    <!-- TRADESHIPS -->
+    <ModOp Type="add" GUID="47,79,80,11,81,82,83,220,48,84,85" Path="/Values/ConstructionAI/TradeRules/TradeShipRatio">
+        <Item>
+            <Ship>1404005167</Ship>
+            <Weight>1</Weight>
+        </Item>
+    </ModOp>
+
+    <!-- WARSHIPS -->
+    <ModOp Type="add" GUID="47,79,80,11,81,82,83,220,48,84,85" Path="/Values/MilitaryAI/WarFleet/ShipList">
+        <Item>
+            <Type>1404009702</Type>
+            <Weight>1</Weight>
+        </Item>
+    </ModOp>
+
+
 </ModOps>

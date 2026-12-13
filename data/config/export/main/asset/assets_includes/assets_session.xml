@@ -179,9 +179,6 @@
         </Asset>
     </ModOp>
 
-    <!-- Al Zahir for the intro movie: copy of the shared portrait 1404004601, moved down and right so the blurry
-         lower body stays out of frame. Own cfg/ifo only; mesh, animations and textures are the shared portrait's files.
-         Full asset, not a BaseAssetGUID clone: the shared portraits load after main. -->
     <ModOp Type="addNextSibling" GUID="114620">
         <Asset>
             <Template>Portrait</Template>
@@ -278,6 +275,9 @@
                             </PortraitType>
                             <Timing>TimeCode</Timing>
                             <Time>22500</Time>
+                        </Item>
+                        <Item>
+                            <Timing>Pause</Timing>
                         </Item>
                     </AudioScenes>
                 </VideoSubtitle>

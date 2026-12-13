@@ -21,6 +21,17 @@
 					<TriggerActions>
 						<Item>
 							<TriggerAction>
+								<Template>ActionPlayMovie</Template>
+								<Values>
+									<Action/>
+									<ActionPlayMovie>
+										<Movie>1404005227</Movie>
+									</ActionPlayMovie>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
 								<Template>ActionSetIslandName</Template>
 								<Values>
 									<Action />
@@ -29,89 +40,6 @@
 										<IslandAsset>1404000973</IslandAsset>
 										<NewIslandName>1404001002</NewIslandName>
 									</ActionSetIslandName>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-							<TriggerAction>
-								<Template>ActionDiscoverParticipant</Template>
-								<Values>
-									<Action />
-									<ActionDiscoverParticipant>
-										<UseProcessingSourceParticipant>1</UseProcessingSourceParticipant>
-										<DiscoverTargetParticipant>Mod12</DiscoverTargetParticipant>
-                                        <DiscoverParticipantOmitWelcomeMessage>1</DiscoverParticipantOmitWelcomeMessage>
-									</ActionDiscoverParticipant>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-							<TriggerAction>
-								<Template>ActionDiscoverParticipant</Template>
-								<Values>
-									<Action />
-									<ActionDiscoverParticipant>
-										<UseProcessingSourceParticipant>1</UseProcessingSourceParticipant>
-										<DiscoverTargetParticipant>Mod12</DiscoverTargetParticipant>
-                                        <DiscoverParticipantOmitWelcomeMessage>1</DiscoverParticipantOmitWelcomeMessage>
-									</ActionDiscoverParticipant>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-							<TriggerAction>
-								<Template>ActionDelayedActions</Template>
-								<Values>
-									<Action/>
-									<ActionDelayedActions>
-										<ExecutionDelay>2500</ExecutionDelay>
-										<DelayedActions>
-											<IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-											<Values>
-												<ActionList>
-													<Actions>
-														<Item>
-															<Action>
-															<Template>ActionPlaySound</Template>
-																<Values>
-																	<Action />
-																	<ActionPlaySound>
-																	<Sound>1404000854</Sound>
-																	</ActionPlaySound>
-																</Values>
-															</Action>
-														</Item>
-													</Actions>
-												</ActionList>
-											</Values>
-										</DelayedActions>
-									</ActionDelayedActions>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-							<TriggerAction>
-								<Template>ActionUnlockAsset</Template>
-								<Values>
-									<Action />
-									<ActionUnlockAsset>
-										<UnlockAssets>
-											<Item>
-												<Asset>1404000859</Asset>
-											</Item>
-										</UnlockAssets>
-									</ActionUnlockAsset>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>	
-							<TriggerAction>
-								<Template>ActionDiscoverIsland</Template>
-								<Values>
-									<Action />
-									<ActionDiscoverIsland>
-									<TargetIsland>1404000973</TargetIsland>
-									</ActionDiscoverIsland>
 								</Values>
 							</TriggerAction>
 						</Item>
