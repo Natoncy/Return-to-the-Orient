@@ -5,7 +5,11 @@
         <Asset>
             <Template>Portrait</Template>
             <Values>
-                <Portrait />
+                <Portrait>
+                    <PortraitName>1404005228</PortraitName>
+                    <PortraitColor>-2402260</PortraitColor>
+                    <IsFemale>0</IsFemale>
+                </Portrait>
                 <Standard>
                     <GUID>1404004601</GUID>
                     <Name>portrait_1404_al_zahir</Name>

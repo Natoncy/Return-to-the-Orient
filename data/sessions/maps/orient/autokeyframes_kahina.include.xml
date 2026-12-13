@@ -2301,104 +2301,304 @@
                 <None>
                     <Time>1438</Time>
                     <Value>2274.81</Value>
-                    <TangentIn>-0.0267 -0.0948</TangentIn>
-                    <TangentOut>0.0267 0.0948</TangentOut>
+                    <TangentIn>-0.0267 -0.0938</TangentIn>
+                    <TangentOut>0.0267 0.0938</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1442</Time>
-                    <Value>2275.24</Value>
-                    <TangentIn>-0.0267 -0.0955</TangentIn>
-                    <TangentOut>0.0267 0.0955</TangentOut>
+                    <Value>2275.23</Value>
+                    <TangentIn>-0.0267 -0.0916</TangentIn>
+                    <TangentOut>0.0267 0.0916</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1448</Time>
-                    <Value>2275.67</Value>
-                    <TangentIn>-0.0267 -0.0962</TangentIn>
-                    <TangentOut>0.0267 0.0962</TangentOut>
+                    <Value>2275.63</Value>
+                    <TangentIn>-0.0267 -0.0885</TangentIn>
+                    <TangentOut>0.0267 0.0885</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1452</Time>
-                    <Value>2276.10</Value>
-                    <TangentIn>-0.0267 -0.0960</TangentIn>
-                    <TangentOut>0.0267 0.0960</TangentOut>
+                    <Value>2276.02</Value>
+                    <TangentIn>-0.0267 -0.0846</TangentIn>
+                    <TangentOut>0.0267 0.0846</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1458</Time>
-                    <Value>2276.53</Value>
-                    <TangentIn>-0.0267 -0.0958</TangentIn>
-                    <TangentOut>0.0267 0.0958</TangentOut>
+                    <Value>2276.39</Value>
+                    <TangentIn>-0.0267 -0.0805</TangentIn>
+                    <TangentOut>0.0267 0.0805</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1462</Time>
-                    <Value>2276.96</Value>
-                    <TangentIn>-0.0267 -0.0951</TangentIn>
-                    <TangentOut>0.0267 0.0951</TangentOut>
+                    <Value>2276.75</Value>
+                    <TangentIn>-0.0267 -0.0766</TangentIn>
+                    <TangentOut>0.0267 0.0766</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1468</Time>
-                    <Value>2277.39</Value>
-                    <TangentIn>-0.0267 -0.0941</TangentIn>
-                    <TangentOut>0.0267 0.0941</TangentOut>
+                    <Value>2277.08</Value>
+                    <TangentIn>-0.0267 -0.0721</TangentIn>
+                    <TangentOut>0.0267 0.0721</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1472</Time>
-                    <Value>2277.81</Value>
-                    <TangentIn>-0.0267 -0.0930</TangentIn>
-                    <TangentOut>0.0267 0.0930</TangentOut>
+                    <Value>2277.40</Value>
+                    <TangentIn>-0.0267 -0.0675</TangentIn>
+                    <TangentOut>0.0267 0.0675</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1478</Time>
-                    <Value>2278.23</Value>
-                    <TangentIn>-0.0267 -0.0913</TangentIn>
-                    <TangentOut>0.0267 0.0913</TangentOut>
+                    <Value>2277.69</Value>
+                    <TangentIn>-0.0267 -0.0638</TangentIn>
+                    <TangentOut>0.0267 0.0638</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1482</Time>
-                    <Value>2278.63</Value>
-                    <TangentIn>-0.0267 -0.0902</TangentIn>
-                    <TangentOut>0.0267 0.0902</TangentOut>
+                    <Value>2277.97</Value>
+                    <TangentIn>-0.0267 -0.0593</TangentIn>
+                    <TangentOut>0.0267 0.0593</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1488</Time>
-                    <Value>2279.04</Value>
-                    <TangentIn>-0.0267 -0.0878</TangentIn>
-                    <TangentOut>0.0267 0.0878</TangentOut>
+                    <Value>2278.23</Value>
+                    <TangentIn>-0.0267 -0.0545</TangentIn>
+                    <TangentOut>0.0267 0.0545</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1492</Time>
-                    <Value>2279.42</Value>
-                    <TangentIn>-0.0267 -0.0856</TangentIn>
-                    <TangentOut>0.0267 0.0856</TangentOut>
+                    <Value>2278.46</Value>
+                    <TangentIn>-0.0267 -0.0505</TangentIn>
+                    <TangentOut>0.0267 0.0505</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1498</Time>
+                    <Value>2278.68</Value>
+                    <TangentIn>-0.0267 -0.0470</TangentIn>
+                    <TangentOut>0.0267 0.0470</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1502</Time>
+                    <Value>2278.88</Value>
+                    <TangentIn>-0.0267 -0.0431</TangentIn>
+                    <TangentOut>0.0267 0.0431</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1508</Time>
+                    <Value>2279.07</Value>
+                    <TangentIn>-0.0267 -0.0385</TangentIn>
+                    <TangentOut>0.0267 0.0385</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1512</Time>
+                    <Value>2279.23</Value>
+                    <TangentIn>-0.0267 -0.0342</TangentIn>
+                    <TangentOut>0.0267 0.0342</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1518</Time>
+                    <Value>2279.38</Value>
+                    <TangentIn>-0.0267 -0.0308</TangentIn>
+                    <TangentOut>0.0267 0.0308</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1522</Time>
+                    <Value>2279.51</Value>
+                    <TangentIn>-0.0267 -0.0274</TangentIn>
+                    <TangentOut>0.0267 0.0274</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1528</Time>
+                    <Value>2279.62</Value>
+                    <TangentIn>-0.0267 -0.0240</TangentIn>
+                    <TangentOut>0.0267 0.0240</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1532</Time>
+                    <Value>2279.72</Value>
+                    <TangentIn>-0.0267 -0.0205</TangentIn>
+                    <TangentOut>0.0267 0.0205</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1538</Time>
                     <Value>2279.81</Value>
-                    <TangentIn>-0.0267 -0.0856</TangentIn>
-                    <TangentOut>0.0267 0.0856</TangentOut>
+                    <TangentIn>-0.0267 -0.0171</TangentIn>
+                    <TangentOut>0.0267 0.0171</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1542</Time>
+                    <Value>2279.88</Value>
+                    <TangentIn>-0.0267 -0.0137</TangentIn>
+                    <TangentOut>0.0267 0.0137</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1548</Time>
+                    <Value>2279.93</Value>
+                    <TangentIn>-0.0267 -0.0103</TangentIn>
+                    <TangentOut>0.0267 0.0103</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1552</Time>
+                    <Value>2279.97</Value>
+                    <TangentIn>-0.0267 -0.0077</TangentIn>
+                    <TangentOut>0.0267 0.0077</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1558</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 -0.0034</TangentIn>
+                    <TangentOut>0.0267 0.0034</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1562</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1568</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1572</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1578</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1582</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1588</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1592</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1598</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1602</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1608</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1612</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1618</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1622</Time>
+                    <Value>2280.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
@@ -4703,104 +4903,304 @@
                 <None>
                     <Time>1438</Time>
                     <Value>23.00</Value>
-                    <TangentIn>-0.0267 -0.0905</TangentIn>
-                    <TangentOut>0.0267 0.0905</TangentOut>
+                    <TangentIn>-0.0267 -0.0896</TangentIn>
+                    <TangentOut>0.0267 0.0896</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1442</Time>
-                    <Value>23.41</Value>
-                    <TangentIn>-0.0267 -0.0909</TangentIn>
-                    <TangentOut>0.0267 0.0909</TangentOut>
+                    <Value>23.40</Value>
+                    <TangentIn>-0.0267 -0.0872</TangentIn>
+                    <TangentOut>0.0267 0.0872</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1448</Time>
-                    <Value>23.82</Value>
-                    <TangentIn>-0.0267 -0.0914</TangentIn>
-                    <TangentOut>0.0267 0.0914</TangentOut>
+                    <Value>23.78</Value>
+                    <TangentIn>-0.0267 -0.0840</TangentIn>
+                    <TangentOut>0.0267 0.0840</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1452</Time>
-                    <Value>24.23</Value>
-                    <TangentIn>-0.0267 -0.0913</TangentIn>
-                    <TangentOut>0.0267 0.0913</TangentOut>
+                    <Value>24.15</Value>
+                    <TangentIn>-0.0267 -0.0803</TangentIn>
+                    <TangentOut>0.0267 0.0803</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1458</Time>
-                    <Value>24.64</Value>
-                    <TangentIn>-0.0267 -0.0911</TangentIn>
-                    <TangentOut>0.0267 0.0911</TangentOut>
+                    <Value>24.51</Value>
+                    <TangentIn>-0.0267 -0.0766</TangentIn>
+                    <TangentOut>0.0267 0.0766</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1462</Time>
-                    <Value>25.05</Value>
-                    <TangentIn>-0.0267 -0.0907</TangentIn>
-                    <TangentOut>0.0267 0.0907</TangentOut>
+                    <Value>24.84</Value>
+                    <TangentIn>-0.0267 -0.0729</TangentIn>
+                    <TangentOut>0.0267 0.0729</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1468</Time>
-                    <Value>25.45</Value>
-                    <TangentIn>-0.0267 -0.0901</TangentIn>
-                    <TangentOut>0.0267 0.0901</TangentOut>
+                    <Value>25.16</Value>
+                    <TangentIn>-0.0267 -0.0688</TangentIn>
+                    <TangentOut>0.0267 0.0688</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1472</Time>
-                    <Value>25.86</Value>
-                    <TangentIn>-0.0267 -0.0894</TangentIn>
-                    <TangentOut>0.0267 0.0894</TangentOut>
+                    <Value>25.46</Value>
+                    <TangentIn>-0.0267 -0.0647</TangentIn>
+                    <TangentOut>0.0267 0.0647</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1478</Time>
-                    <Value>26.26</Value>
-                    <TangentIn>-0.0267 -0.0883</TangentIn>
-                    <TangentOut>0.0267 0.0883</TangentOut>
+                    <Value>25.75</Value>
+                    <TangentIn>-0.0267 -0.0611</TangentIn>
+                    <TangentOut>0.0267 0.0611</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1482</Time>
-                    <Value>26.65</Value>
-                    <TangentIn>-0.0267 -0.0876</TangentIn>
-                    <TangentOut>0.0267 0.0876</TangentOut>
+                    <Value>26.01</Value>
+                    <TangentIn>-0.0267 -0.0570</TangentIn>
+                    <TangentOut>0.0267 0.0570</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1488</Time>
-                    <Value>27.05</Value>
-                    <TangentIn>-0.0267 -0.0861</TangentIn>
-                    <TangentOut>0.0267 0.0861</TangentOut>
+                    <Value>26.26</Value>
+                    <TangentIn>-0.0267 -0.0528</TangentIn>
+                    <TangentOut>0.0267 0.0528</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1492</Time>
-                    <Value>27.43</Value>
-                    <TangentIn>-0.0267 -0.0846</TangentIn>
-                    <TangentOut>0.0267 0.0846</TangentOut>
+                    <Value>26.49</Value>
+                    <TangentIn>-0.0267 -0.0491</TangentIn>
+                    <TangentOut>0.0267 0.0491</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1498</Time>
+                    <Value>26.70</Value>
+                    <TangentIn>-0.0267 -0.0456</TangentIn>
+                    <TangentOut>0.0267 0.0456</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1502</Time>
+                    <Value>26.90</Value>
+                    <TangentIn>-0.0267 -0.0419</TangentIn>
+                    <TangentOut>0.0267 0.0419</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1508</Time>
+                    <Value>27.08</Value>
+                    <TangentIn>-0.0267 -0.0378</TangentIn>
+                    <TangentOut>0.0267 0.0378</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1512</Time>
+                    <Value>27.24</Value>
+                    <TangentIn>-0.0267 -0.0339</TangentIn>
+                    <TangentOut>0.0267 0.0339</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1518</Time>
+                    <Value>27.38</Value>
+                    <TangentIn>-0.0267 -0.0305</TangentIn>
+                    <TangentOut>0.0267 0.0305</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1522</Time>
+                    <Value>27.51</Value>
+                    <TangentIn>-0.0267 -0.0271</TangentIn>
+                    <TangentOut>0.0267 0.0271</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1528</Time>
+                    <Value>27.63</Value>
+                    <TangentIn>-0.0267 -0.0237</TangentIn>
+                    <TangentOut>0.0267 0.0237</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1532</Time>
+                    <Value>27.73</Value>
+                    <TangentIn>-0.0267 -0.0203</TangentIn>
+                    <TangentOut>0.0267 0.0203</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1538</Time>
                     <Value>27.81</Value>
-                    <TangentIn>-0.0267 -0.0846</TangentIn>
-                    <TangentOut>0.0267 0.0846</TangentOut>
+                    <TangentIn>-0.0267 -0.0169</TangentIn>
+                    <TangentOut>0.0267 0.0169</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1542</Time>
+                    <Value>27.88</Value>
+                    <TangentIn>-0.0267 -0.0135</TangentIn>
+                    <TangentOut>0.0267 0.0135</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1548</Time>
+                    <Value>27.93</Value>
+                    <TangentIn>-0.0267 -0.0102</TangentIn>
+                    <TangentOut>0.0267 0.0102</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1552</Time>
+                    <Value>27.97</Value>
+                    <TangentIn>-0.0267 -0.0076</TangentIn>
+                    <TangentOut>0.0267 0.0076</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1558</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0034</TangentIn>
+                    <TangentOut>0.0267 0.0034</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1562</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1568</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1572</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1578</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1582</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1588</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1592</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1598</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1602</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1608</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1612</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1618</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1622</Time>
+                    <Value>28.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
@@ -7105,104 +7505,304 @@
                 <None>
                     <Time>1438</Time>
                     <Value>2189.14</Value>
-                    <TangentIn>-0.0267 -0.1553</TangentIn>
-                    <TangentOut>0.0267 0.1553</TangentOut>
+                    <TangentIn>-0.0267 -0.1537</TangentIn>
+                    <TangentOut>0.0267 0.1537</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1442</Time>
-                    <Value>2189.84</Value>
-                    <TangentIn>-0.0267 -0.1546</TangentIn>
-                    <TangentOut>0.0267 0.1546</TangentOut>
+                    <Value>2189.82</Value>
+                    <TangentIn>-0.0267 -0.1484</TangentIn>
+                    <TangentOut>0.0267 0.1484</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1448</Time>
-                    <Value>2190.53</Value>
-                    <TangentIn>-0.0267 -0.1539</TangentIn>
-                    <TangentOut>0.0267 0.1539</TangentOut>
+                    <Value>2190.48</Value>
+                    <TangentIn>-0.0267 -0.1416</TangentIn>
+                    <TangentOut>0.0267 0.1416</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1452</Time>
-                    <Value>2191.22</Value>
-                    <TangentIn>-0.0267 -0.1540</TangentIn>
-                    <TangentOut>0.0267 0.1540</TangentOut>
+                    <Value>2191.10</Value>
+                    <TangentIn>-0.0267 -0.1355</TangentIn>
+                    <TangentOut>0.0267 0.1355</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1458</Time>
-                    <Value>2191.92</Value>
-                    <TangentIn>-0.0267 -0.1542</TangentIn>
-                    <TangentOut>0.0267 0.1542</TangentOut>
+                    <Value>2191.69</Value>
+                    <TangentIn>-0.0267 -0.1295</TangentIn>
+                    <TangentOut>0.0267 0.1295</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1462</Time>
-                    <Value>2192.61</Value>
-                    <TangentIn>-0.0267 -0.1549</TangentIn>
-                    <TangentOut>0.0267 0.1549</TangentOut>
+                    <Value>2192.26</Value>
+                    <TangentIn>-0.0267 -0.1234</TangentIn>
+                    <TangentOut>0.0267 0.1234</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1468</Time>
-                    <Value>2193.31</Value>
-                    <TangentIn>-0.0267 -0.1559</TangentIn>
-                    <TangentOut>0.0267 0.1559</TangentOut>
+                    <Value>2192.81</Value>
+                    <TangentIn>-0.0267 -0.1179</TangentIn>
+                    <TangentOut>0.0267 0.1179</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1472</Time>
-                    <Value>2194.01</Value>
-                    <TangentIn>-0.0267 -0.1569</TangentIn>
-                    <TangentOut>0.0267 0.1569</TangentOut>
+                    <Value>2193.33</Value>
+                    <TangentIn>-0.0267 -0.1124</TangentIn>
+                    <TangentOut>0.0267 0.1124</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1478</Time>
-                    <Value>2194.72</Value>
-                    <TangentIn>-0.0267 -0.1585</TangentIn>
-                    <TangentOut>0.0267 0.1585</TangentOut>
+                    <Value>2193.82</Value>
+                    <TangentIn>-0.0267 -0.1062</TangentIn>
+                    <TangentOut>0.0267 0.1062</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1482</Time>
-                    <Value>2195.44</Value>
-                    <TangentIn>-0.0267 -0.1595</TangentIn>
-                    <TangentOut>0.0267 0.1595</TangentOut>
+                    <Value>2194.28</Value>
+                    <TangentIn>-0.0267 -0.1007</TangentIn>
+                    <TangentOut>0.0267 0.1007</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1488</Time>
-                    <Value>2196.16</Value>
-                    <TangentIn>-0.0267 -0.1616</TangentIn>
-                    <TangentOut>0.0267 0.1616</TangentOut>
+                    <Value>2194.72</Value>
+                    <TangentIn>-0.0267 -0.0954</TangentIn>
+                    <TangentOut>0.0267 0.0954</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1492</Time>
-                    <Value>2196.90</Value>
-                    <TangentIn>-0.0267 -0.1637</TangentIn>
-                    <TangentOut>0.0267 0.1637</TangentOut>
+                    <Value>2195.14</Value>
+                    <TangentIn>-0.0267 -0.0893</TangentIn>
+                    <TangentOut>0.0267 0.0893</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1498</Time>
+                    <Value>2195.53</Value>
+                    <TangentIn>-0.0267 -0.0829</TangentIn>
+                    <TangentOut>0.0267 0.0829</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1502</Time>
+                    <Value>2195.89</Value>
+                    <TangentIn>-0.0267 -0.0768</TangentIn>
+                    <TangentOut>0.0267 0.0768</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1508</Time>
+                    <Value>2196.22</Value>
+                    <TangentIn>-0.0267 -0.0713</TangentIn>
+                    <TangentOut>0.0267 0.0713</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1512</Time>
+                    <Value>2196.53</Value>
+                    <TangentIn>-0.0267 -0.0655</TangentIn>
+                    <TangentOut>0.0267 0.0655</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1518</Time>
+                    <Value>2196.81</Value>
+                    <TangentIn>-0.0267 -0.0589</TangentIn>
+                    <TangentOut>0.0267 0.0589</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1522</Time>
+                    <Value>2197.06</Value>
+                    <TangentIn>-0.0267 -0.0524</TangentIn>
+                    <TangentOut>0.0267 0.0524</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1528</Time>
+                    <Value>2197.28</Value>
+                    <TangentIn>-0.0267 -0.0458</TangentIn>
+                    <TangentOut>0.0267 0.0458</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1532</Time>
+                    <Value>2197.47</Value>
+                    <TangentIn>-0.0267 -0.0393</TangentIn>
+                    <TangentOut>0.0267 0.0393</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1538</Time>
                     <Value>2197.63</Value>
-                    <TangentIn>-0.0267 -0.1636</TangentIn>
-                    <TangentOut>0.0267 0.1636</TangentOut>
+                    <TangentIn>-0.0267 -0.0327</TangentIn>
+                    <TangentOut>0.0267 0.0327</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1542</Time>
+                    <Value>2197.76</Value>
+                    <TangentIn>-0.0267 -0.0262</TangentIn>
+                    <TangentOut>0.0267 0.0262</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1548</Time>
+                    <Value>2197.87</Value>
+                    <TangentIn>-0.0267 -0.0196</TangentIn>
+                    <TangentOut>0.0267 0.0196</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1552</Time>
+                    <Value>2197.94</Value>
+                    <TangentIn>-0.0267 -0.0147</TangentIn>
+                    <TangentOut>0.0267 0.0147</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1558</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 -0.0065</TangentIn>
+                    <TangentOut>0.0267 0.0065</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1562</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1568</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1572</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1578</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1582</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1588</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1592</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1598</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1602</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1608</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1612</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1618</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1622</Time>
+                    <Value>2198.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
@@ -9516,104 +10116,304 @@
                 <None>
                     <Time>1438</Time>
                     <Value>218.73</Value>
-                    <TangentIn>-0.0267 0.0379</TangentIn>
-                    <TangentOut>0.0267 -0.0379</TangentOut>
+                    <TangentIn>-0.0267 0.0375</TangentIn>
+                    <TangentOut>0.0267 -0.0375</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1442</Time>
                     <Value>218.56</Value>
-                    <TangentIn>-0.0267 0.0366</TangentIn>
-                    <TangentOut>0.0267 -0.0366</TangentOut>
+                    <TangentIn>-0.0267 0.0350</TangentIn>
+                    <TangentOut>0.0267 -0.0350</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1448</Time>
-                    <Value>218.40</Value>
-                    <TangentIn>-0.0267 0.0352</TangentIn>
-                    <TangentOut>0.0267 -0.0352</TangentOut>
+                    <Value>218.41</Value>
+                    <TangentIn>-0.0267 0.0322</TangentIn>
+                    <TangentOut>0.0267 -0.0322</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1452</Time>
-                    <Value>218.24</Value>
-                    <TangentIn>-0.0267 0.0356</TangentIn>
-                    <TangentOut>0.0267 -0.0356</TangentOut>
+                    <Value>218.27</Value>
+                    <TangentIn>-0.0267 0.0309</TangentIn>
+                    <TangentOut>0.0267 -0.0309</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1458</Time>
-                    <Value>218.08</Value>
-                    <TangentIn>-0.0267 0.0359</TangentIn>
-                    <TangentOut>0.0267 -0.0359</TangentOut>
+                    <Value>218.14</Value>
+                    <TangentIn>-0.0267 0.0297</TangentIn>
+                    <TangentOut>0.0267 -0.0297</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1462</Time>
-                    <Value>217.92</Value>
-                    <TangentIn>-0.0267 0.0369</TangentIn>
-                    <TangentOut>0.0267 -0.0369</TangentOut>
+                    <Value>218.01</Value>
+                    <TangentIn>-0.0267 0.0281</TangentIn>
+                    <TangentOut>0.0267 -0.0281</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1468</Time>
-                    <Value>217.75</Value>
-                    <TangentIn>-0.0267 0.0384</TangentIn>
-                    <TangentOut>0.0267 -0.0384</TangentOut>
+                    <Value>217.88</Value>
+                    <TangentIn>-0.0267 0.0278</TangentIn>
+                    <TangentOut>0.0267 -0.0278</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1472</Time>
-                    <Value>217.57</Value>
-                    <TangentIn>-0.0267 0.0398</TangentIn>
-                    <TangentOut>0.0267 -0.0398</TangentOut>
+                    <Value>217.76</Value>
+                    <TangentIn>-0.0267 0.0275</TangentIn>
+                    <TangentOut>0.0267 -0.0275</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1478</Time>
-                    <Value>217.39</Value>
-                    <TangentIn>-0.0267 0.0420</TangentIn>
-                    <TangentOut>0.0267 -0.0420</TangentOut>
+                    <Value>217.64</Value>
+                    <TangentIn>-0.0267 0.0257</TangentIn>
+                    <TangentOut>0.0267 -0.0257</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1482</Time>
-                    <Value>217.19</Value>
-                    <TangentIn>-0.0267 0.0430</TangentIn>
-                    <TangentOut>0.0267 -0.0430</TangentOut>
+                    <Value>217.52</Value>
+                    <TangentIn>-0.0267 0.0252</TangentIn>
+                    <TangentOut>0.0267 -0.0252</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1488</Time>
-                    <Value>217.00</Value>
-                    <TangentIn>-0.0267 0.0456</TangentIn>
-                    <TangentOut>0.0267 -0.0456</TangentOut>
+                    <Value>217.41</Value>
+                    <TangentIn>-0.0267 0.0250</TangentIn>
+                    <TangentOut>0.0267 -0.0250</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1492</Time>
-                    <Value>216.78</Value>
-                    <TangentIn>-0.0267 0.0479</TangentIn>
-                    <TangentOut>0.0267 -0.0479</TangentOut>
+                    <Value>217.30</Value>
+                    <TangentIn>-0.0267 0.0236</TangentIn>
+                    <TangentOut>0.0267 -0.0236</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1498</Time>
-                    <Value>216.57</Value>
-                    <TangentIn>-0.0267 0.0473</TangentIn>
-                    <TangentOut>0.0267 -0.0473</TangentOut>
+                    <Value>217.20</Value>
+                    <TangentIn>-0.0267 0.0221</TangentIn>
+                    <TangentOut>0.0267 -0.0221</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1502</Time>
+                    <Value>217.10</Value>
+                    <TangentIn>-0.0267 0.0213</TangentIn>
+                    <TangentOut>0.0267 -0.0213</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1508</Time>
+                    <Value>217.01</Value>
+                    <TangentIn>-0.0267 0.0213</TangentIn>
+                    <TangentOut>0.0267 -0.0213</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1512</Time>
+                    <Value>216.91</Value>
+                    <TangentIn>-0.0267 0.0202</TangentIn>
+                    <TangentOut>0.0267 -0.0202</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1518</Time>
+                    <Value>216.82</Value>
+                    <TangentIn>-0.0267 0.0180</TangentIn>
+                    <TangentOut>0.0267 -0.0180</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1522</Time>
+                    <Value>216.75</Value>
+                    <TangentIn>-0.0267 0.0158</TangentIn>
+                    <TangentOut>0.0267 -0.0158</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1528</Time>
+                    <Value>216.68</Value>
+                    <TangentIn>-0.0267 0.0137</TangentIn>
+                    <TangentOut>0.0267 -0.0137</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1532</Time>
+                    <Value>216.62</Value>
+                    <TangentIn>-0.0267 0.0117</TangentIn>
+                    <TangentOut>0.0267 -0.0117</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1538</Time>
+                    <Value>216.58</Value>
+                    <TangentIn>-0.0267 0.0097</TangentIn>
+                    <TangentOut>0.0267 -0.0097</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1542</Time>
+                    <Value>216.54</Value>
+                    <TangentIn>-0.0267 0.0077</TangentIn>
+                    <TangentOut>0.0267 -0.0077</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1548</Time>
+                    <Value>216.51</Value>
+                    <TangentIn>-0.0267 0.0058</TangentIn>
+                    <TangentOut>0.0267 -0.0058</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1552</Time>
+                    <Value>216.48</Value>
+                    <TangentIn>-0.0267 0.0043</TangentIn>
+                    <TangentOut>0.0267 -0.0043</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1558</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0019</TangentIn>
+                    <TangentOut>0.0267 -0.0019</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1562</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1568</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1572</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1578</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1582</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1588</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1592</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1598</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1602</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1608</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1612</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1618</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1622</Time>
+                    <Value>216.47</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
@@ -11918,104 +12718,304 @@
                 <None>
                     <Time>1438</Time>
                     <Value>4.63</Value>
-                    <TangentIn>-0.0267 0.2203</TangentIn>
-                    <TangentOut>0.0267 -0.2203</TangentOut>
+                    <TangentIn>-0.0267 0.2179</TangentIn>
+                    <TangentOut>0.0267 -0.2179</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1442</Time>
-                    <Value>3.67</Value>
-                    <TangentIn>-0.0267 0.2109</TangentIn>
-                    <TangentOut>0.0267 -0.2109</TangentOut>
+                    <Value>3.69</Value>
+                    <TangentIn>-0.0267 0.2012</TangentIn>
+                    <TangentOut>0.0267 -0.2012</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1448</Time>
-                    <Value>2.73</Value>
-                    <TangentIn>-0.0267 0.2022</TangentIn>
-                    <TangentOut>0.0267 -0.2022</TangentOut>
+                    <Value>2.82</Value>
+                    <TangentIn>-0.0267 0.1840</TangentIn>
+                    <TangentOut>0.0267 -0.1840</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1452</Time>
-                    <Value>1.85</Value>
-                    <TangentIn>-0.0267 0.1926</TangentIn>
-                    <TangentOut>0.0267 -0.1926</TangentOut>
+                    <Value>2.03</Value>
+                    <TangentIn>-0.0267 0.1672</TangentIn>
+                    <TangentOut>0.0267 -0.1672</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1458</Time>
-                    <Value>1.00</Value>
-                    <TangentIn>-0.0267 0.1835</TangentIn>
-                    <TangentOut>0.0267 -0.1835</TangentOut>
+                    <Value>1.32</Value>
+                    <TangentIn>-0.0267 0.1516</TangentIn>
+                    <TangentOut>0.0267 -0.1516</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1462</Time>
-                    <Value>0.20</Value>
-                    <TangentIn>-0.0267 0.1742</TangentIn>
-                    <TangentOut>0.0267 -0.1742</TangentOut>
+                    <Value>0.67</Value>
+                    <TangentIn>-0.0267 0.1380</TangentIn>
+                    <TangentOut>0.0267 -0.1380</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1468</Time>
-                    <Value>-0.57</Value>
-                    <TangentIn>-0.0267 0.1650</TangentIn>
-                    <TangentOut>0.0267 -0.1650</TangentOut>
+                    <Value>0.07</Value>
+                    <TangentIn>-0.0267 0.1246</TangentIn>
+                    <TangentOut>0.0267 -0.1246</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1472</Time>
-                    <Value>-1.29</Value>
-                    <TangentIn>-0.0267 0.1563</TangentIn>
-                    <TangentOut>0.0267 -0.1563</TangentOut>
+                    <Value>-0.45</Value>
+                    <TangentIn>-0.0267 0.1120</TangentIn>
+                    <TangentOut>0.0267 -0.1120</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1478</Time>
-                    <Value>-1.97</Value>
-                    <TangentIn>-0.0267 0.1468</TangentIn>
-                    <TangentOut>0.0267 -0.1468</TangentOut>
+                    <Value>-0.93</Value>
+                    <TangentIn>-0.0267 0.1022</TangentIn>
+                    <TangentOut>0.0267 -0.1022</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1482</Time>
-                    <Value>-2.61</Value>
-                    <TangentIn>-0.0267 0.1391</TangentIn>
-                    <TangentOut>0.0267 -0.1391</TangentOut>
+                    <Value>-1.37</Value>
+                    <TangentIn>-0.0267 0.0918</TangentIn>
+                    <TangentOut>0.0267 -0.0918</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1488</Time>
-                    <Value>-3.23</Value>
-                    <TangentIn>-0.0267 0.1295</TangentIn>
-                    <TangentOut>0.0267 -0.1295</TangentOut>
+                    <Value>-1.76</Value>
+                    <TangentIn>-0.0267 0.0814</TangentIn>
+                    <TangentOut>0.0267 -0.0814</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1492</Time>
-                    <Value>-3.78</Value>
-                    <TangentIn>-0.0267 0.1206</TangentIn>
-                    <TangentOut>0.0267 -0.1206</TangentOut>
+                    <Value>-2.11</Value>
+                    <TangentIn>-0.0267 0.0735</TangentIn>
+                    <TangentOut>0.0267 -0.0735</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1498</Time>
-                    <Value>-4.31</Value>
-                    <TangentIn>-0.0267 0.1186</TangentIn>
-                    <TangentOut>0.0267 -0.1186</TangentOut>
+                    <Value>-2.42</Value>
+                    <TangentIn>-0.0267 0.0711</TangentIn>
+                    <TangentOut>0.0267 -0.0711</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1502</Time>
+                    <Value>-2.75</Value>
+                    <TangentIn>-0.0267 0.0718</TangentIn>
+                    <TangentOut>0.0267 -0.0718</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1508</Time>
+                    <Value>-3.07</Value>
+                    <TangentIn>-0.0267 0.0662</TangentIn>
+                    <TangentOut>0.0267 -0.0662</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1512</Time>
+                    <Value>-3.34</Value>
+                    <TangentIn>-0.0267 0.0575</TangentIn>
+                    <TangentOut>0.0267 -0.0575</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1518</Time>
+                    <Value>-3.58</Value>
+                    <TangentIn>-0.0267 0.0508</TangentIn>
+                    <TangentOut>0.0267 -0.0508</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1522</Time>
+                    <Value>-3.80</Value>
+                    <TangentIn>-0.0267 0.0443</TangentIn>
+                    <TangentOut>0.0267 -0.0443</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1528</Time>
+                    <Value>-3.98</Value>
+                    <TangentIn>-0.0267 0.0382</TangentIn>
+                    <TangentOut>0.0267 -0.0382</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1532</Time>
+                    <Value>-4.14</Value>
+                    <TangentIn>-0.0267 0.0324</TangentIn>
+                    <TangentOut>0.0267 -0.0324</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1538</Time>
+                    <Value>-4.27</Value>
+                    <TangentIn>-0.0267 0.0267</TangentIn>
+                    <TangentOut>0.0267 -0.0267</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1542</Time>
+                    <Value>-4.38</Value>
+                    <TangentIn>-0.0267 0.0212</TangentIn>
+                    <TangentOut>0.0267 -0.0212</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1548</Time>
+                    <Value>-4.47</Value>
+                    <TangentIn>-0.0267 0.0158</TangentIn>
+                    <TangentOut>0.0267 -0.0158</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1552</Time>
+                    <Value>-4.52</Value>
+                    <TangentIn>-0.0267 0.0118</TangentIn>
+                    <TangentOut>0.0267 -0.0118</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1558</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 0.0052</TangentIn>
+                    <TangentOut>0.0267 -0.0052</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1562</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1568</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1572</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1578</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1582</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1588</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1592</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1598</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1602</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1608</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1612</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1618</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1622</Time>
+                    <Value>-4.57</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
@@ -14328,22 +15328,22 @@
                 <None>
                     <Time>1442</Time>
                     <Value>0.00</Value>
-                    <TangentIn>-0.0267 -0.0000</TangentIn>
-                    <TangentOut>0.0267 0.0000</TangentOut>
-                    <ManualTangentMode>False</ManualTangentMode>
-                    <Interpolation>2</Interpolation>
-                </None>
-                <None>
-                    <Time>1448</Time>
-                    <Value>0.00</Value>
                     <TangentIn>-0.0267 0.0000</TangentIn>
                     <TangentOut>0.0267 -0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
-                    <Time>1452</Time>
+                    <Time>1448</Time>
                     <Value>-0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1452</Time>
+                    <Value>0.00</Value>
                     <TangentIn>-0.0267 -0.0000</TangentIn>
                     <TangentOut>0.0267 0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
@@ -14359,15 +15359,15 @@
                 </None>
                 <None>
                     <Time>1462</Time>
-                    <Value>-0.00</Value>
-                    <TangentIn>-0.0267 -0.0000</TangentIn>
-                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
                     <Time>1468</Time>
-                    <Value>0.00</Value>
+                    <Value>-0.00</Value>
                     <TangentIn>-0.0267 -0.0000</TangentIn>
                     <TangentOut>0.0267 0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
@@ -14376,22 +15376,22 @@
                 <None>
                     <Time>1472</Time>
                     <Value>0.00</Value>
-                    <TangentIn>-0.0267 0.0000</TangentIn>
-                    <TangentOut>0.0267 -0.0000</TangentOut>
-                    <ManualTangentMode>False</ManualTangentMode>
-                    <Interpolation>2</Interpolation>
-                </None>
-                <None>
-                    <Time>1478</Time>
-                    <Value>0.00</Value>
                     <TangentIn>-0.0267 -0.0000</TangentIn>
                     <TangentOut>0.0267 0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
                 <None>
-                    <Time>1482</Time>
+                    <Time>1478</Time>
                     <Value>0.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1482</Time>
+                    <Value>-0.00</Value>
                     <TangentIn>-0.0267 -0.0000</TangentIn>
                     <TangentOut>0.0267 0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
@@ -14400,8 +15400,8 @@
                 <None>
                     <Time>1488</Time>
                     <Value>0.00</Value>
-                    <TangentIn>-0.0267 0.0000</TangentIn>
-                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
                     <ManualTangentMode>False</ManualTangentMode>
                     <Interpolation>2</Interpolation>
                 </None>
@@ -14415,6 +15415,206 @@
                 </None>
                 <None>
                     <Time>1498</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1502</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1508</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1512</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1518</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1522</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1528</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1532</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1538</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1542</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1548</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 0.0000</TangentIn>
+                    <TangentOut>0.0267 -0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1552</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1558</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1562</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1568</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1572</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1578</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1582</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1588</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1592</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1598</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1602</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1608</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1612</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1618</Time>
+                    <Value>0.00</Value>
+                    <TangentIn>-0.0267 -0.0000</TangentIn>
+                    <TangentOut>0.0267 0.0000</TangentOut>
+                    <ManualTangentMode>False</ManualTangentMode>
+                    <Interpolation>2</Interpolation>
+                </None>
+                <None>
+                    <Time>1622</Time>
                     <Value>0.00</Value>
                     <TangentIn>-0.0267 -0.0000</TangentIn>
                     <TangentOut>0.0267 0.0000</TangentOut>

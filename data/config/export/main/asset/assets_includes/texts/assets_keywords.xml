@@ -51,6 +51,22 @@
 				</Text>
 			</Values>
 		</Asset>
+		<Asset>
+			<Template>Text</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005228</GUID>
+					<Name>Sultan Al-Zahir Text</Name>
+				</Standard>
+				<Text>
+					<LocaText>
+						<English>
+							<Text>Can only be built in Wadi Al Zahir</Text>
+						</English>
+					</LocaText>
+				</Text>
+			</Values>
+		</Asset>
     </ModOp>
 
 </ModOps>
