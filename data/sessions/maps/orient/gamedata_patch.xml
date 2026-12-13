@@ -1,11 +1,11 @@
 <ModOps>
     <ModOp Type="replace" Path="//CameraSequenceManager">
         <CameraSequenceManager>
-            <SequenceCount>1</SequenceCount>
+            <SequenceCount>2</SequenceCount>
             <Sequence>
                 <Name>Intro</Name>
                 <SequenceID>52</SequenceID>
-                <Length>5400</Length>
+                <Length>1622</Length>
                 <CamerasAtTime>
                     <None>0</None>
                     <None>6</None>
@@ -13,6 +13,32 @@
                 <CamCount>1</CamCount>
                 <Cam>
                     <ID>6</ID>
+                    <Length>1622</Length>
+                    <AllKeyframes />
+                    <BreakableFirstLastTangents>1 1 1 1 1 1 1</BreakableFirstLastTangents>
+                    <SameWeightFirstLastTangents>0 0 0 0 0 0 0</SameWeightFirstLastTangents>
+                    <KeyframeTypeVisibility>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                        <None>True</None>
+                    </KeyframeTypeVisibility>
+                </Cam>
+            </Sequence>
+            <Sequence>
+                <Name>MidIntro</Name>
+                <SequenceID>53</SequenceID>
+                <Length>5400</Length>
+                <CamerasAtTime>
+                    <None>0</None>
+                    <None>7</None>
+                </CamerasAtTime>
+                <CamCount>1</CamCount>
+                <Cam>
+                    <ID>7</ID>
                     <Length>5400</Length>
                     <AllKeyframes />
                     <BreakableFirstLastTangents>1 1 1 1 1 1 1</BreakableFirstLastTangents>
@@ -31,5 +57,6 @@
         </CameraSequenceManager>
     </ModOp>
 
-    <Include File = "./autokeyframes_12.include.xml"></Include>
+    <Include File = "./autokeyframes_kahina.include.xml"></Include>
+    <Include File = "./autokeyframes_islands.include.xml"></Include>
 </ModOps>

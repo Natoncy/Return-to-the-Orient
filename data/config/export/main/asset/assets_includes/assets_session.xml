@@ -179,6 +179,72 @@
         </Asset>
     </ModOp>
 
+    <ModOp Type="addNextSibling" GUID="112132">
+        <Asset>
+            <Template>Video</Template>
+            <Values>
+                <Video>
+                    <VideoPath>data/ui/video/expedition/intro.bk2</VideoPath>
+                </Video>
+                <Standard>
+                    <GUID>1404005227</GUID>
+                    <Name>Movie_Orient_Intro</Name>
+                </Standard>
+                <VideoSubtitle>
+                    <AudioScenes>
+                        <Item>
+                            <PortraitType>
+                                <Right>
+                                    <Portrait>1404004601</Portrait>
+                                    <!-- 8100050 Willkommen im Orient! -->
+                                    <Audio>256857</Audio>
+                                </Right>
+                            </PortraitType>
+                            <Timing>TimeCode</Timing>
+                            <Time>190</Time>
+                        </Item>
+                        <Item>
+                            <PortraitType>
+                                <Right>
+                                    <Portrait>1404004601</Portrait>
+                                    <!-- 8100051 Ich empfange nicht oft Besucher aus dem Abendland... -->
+                                    <Audio>256857</Audio>
+                                </Right>
+                            </PortraitType>
+                            <Timing>TimeCode</Timing>
+                            <Time>8500</Time>
+                        </Item>
+                        <Item>
+                            <PortraitType>
+                                <Right>
+                                    <Portrait>1404004601</Portrait>
+                                    <!-- 8101401 Ich hoffe wir werden viel voneinander lernen, Inschallah -->
+                                    <Audio>256857</Audio>
+                                </Right>
+                            </PortraitType>
+                            <Timing>TimeCode</Timing>
+                            <Time>12766</Time>
+                        </Item>
+                        <Item>
+                            <Timing>Pause</Timing>
+                        </Item>
+                        <Item>
+                            <PortraitType>
+                                <Right>
+                                    <Portrait>1404004601</Portrait>
+                                    <!-- 206473 Wir sind hier weit im Süden [...] -->
+                                    <Audio>256857</Audio>
+                                </Right>
+                            </PortraitType>
+                            <Timing>TimeCode</Timing>
+                            <Time>22500</Time>
+                        </Item>
+                    </AudioScenes>
+                </VideoSubtitle>
+            </Values>
+        </Asset>
+    </ModOp>
+
     <!-- Icon for region -->
     <ModOp Type="add" GUID="500927" Path="Values/SideNotificationsArchive/CoopSessionIcons">
         <Item>
