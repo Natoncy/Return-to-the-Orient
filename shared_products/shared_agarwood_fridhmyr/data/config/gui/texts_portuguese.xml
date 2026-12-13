@@ -1,0 +1,13 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <!-- START Agarwood -->
+    <Text>
+      <GUID>1900100180</GUID>
+      <Text>Madeira de agar</Text>
+    </Text>
+    <Text>
+      <GUID>1900100181</GUID>
+      <Text>Apreciada pela sua fragrância intensa e pelo seu uso em incensos e perfumaria.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

@@ -1,0 +1,22 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+  <!-- Roses -->
+    <Text>
+      <GUID>1900100099</GUID>
+      <Text>Rosas</Text>
+    </Text>
+  <!-- Roses -->
+  <!-- Rose farm -->
+    <Text>
+      <GUID>1900100082</GUID>
+      <Text>Fazenda de rosas</Text>
+    </Text>
+  <!-- Roses farm -->
+  <!-- Rose Farm Field -->
+    <Text>
+      <GUID>1900100141</GUID>
+      <Text>Campo de rosas</Text>
+    </Text>
+  <!-- Rose Farm Field -->
+  </ModOp>
+</ModOps>
