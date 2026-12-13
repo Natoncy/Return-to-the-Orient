@@ -1,0 +1,81 @@
+<ModOps>
+
+    <!-- TEST ONLY - do not ship. Rename the folder to "-Natoncy_orient_test_expedition" or delete it to switch it off.
+         The Orient quest pool 1404000798 offers Q01 (the expedition) once FeatureUnlock 1404000799 is unlocked.
+         Normally that takes 3000 Investors + 1500 Obreros + 1000 Elders and then a 10 minute timer. This trigger
+         unlocks 1404000799 at once (vanilla unlocks FeatureUnlocks with ActionUnlockAsset too). It is new to every
+         savegame, so it also fires in running saves when they are loaded. The pool's own checks stay: Land of Lions
+         410071 active, single player. UsedBySecondParties 0: the AIs don't take part in the expedition. -->
+    <ModOp Type="addNextSibling" GUID="1404000799">
+        <Asset>
+            <Template>Trigger</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404004170</GUID>
+                    <Name>TEST Orient Expedition Unlock (regular game)</Name>
+                </Standard>
+                <Trigger>
+                    <TriggerCondition>
+                        <Template>ConditionIsCreativeMode</Template>
+                        <Values>
+                            <Condition />
+                            <ConditionIsCreativeMode />
+                            <ConditionPropsNegatable>
+                                <NegateCondition>1</NegateCondition>
+                            </ConditionPropsNegatable>
+                        </Values>
+                    </TriggerCondition>
+                    <TriggerActions>
+                        <Item>
+                            <TriggerAction>
+                                <Template>ActionUnlockAsset</Template>
+                                <Values>
+                                    <Action />
+                                    <ActionUnlockAsset>
+                                        <UnlockAssets>
+                                            <Item>
+                                                <Asset>1404000799</Asset>
+                                            </Item>
+                                        </UnlockAssets>
+                                    </ActionUnlockAsset>
+                                </Values>
+                            </TriggerAction>
+                        </Item>
+                    </TriggerActions>
+                    <ResetTrigger>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <EmptyAutoCreateValue />
+                        </Values>
+                    </ResetTrigger>
+                </Trigger>
+                <TriggerSetup>
+                    <UsedBySecondParties>0</UsedBySecondParties>
+                </TriggerSetup>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- TEST: the expedition has only its first event, "Crossing the Border", and it comes 10 s after departure
+         instead of after 3-6 minutes. -->
+    <ModOp Type="replace" GUID="1404000844" Path="/Values/Expedition/EventList">
+        <EventList>
+            <Item>
+                <EventOrEventPool>1404001045</EventOrEventPool>
+            </Item>
+        </EventList>
+    </ModOp>
+    <ModOp Type="replace" GUID="1404000844" Path="/Values/Expedition/MinPauseBetweenEvents">
+        <MinPauseBetweenEvents>10000</MinPauseBetweenEvents>
+    </ModOp>
+    <ModOp Type="replace" GUID="1404000844" Path="/Values/Expedition/MaxPauseBetweenEvents">
+        <MaxPauseBetweenEvents>10000</MaxPauseBetweenEvents>
+    </ModOp>
+
+    <!-- TEST: no decisions. The event starts on one of its endings (1404001058, "The caravan has delivered you safely
+         to your destination"), a decision without options, instead of the border decision 1404001048. -->
+    <ModOp Type="replace" GUID="1404001045" Path="/Values/ExpeditionEvent/StartDecision">
+        <StartDecision>1404001058</StartDecision>
+    </ModOp>
+
+</ModOps>
