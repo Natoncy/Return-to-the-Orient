@@ -1,3 +1,5 @@
-data/config/export/main/asset/assets_includes/asset_pools/assets_asset_pool_orient_ivory.xml
-data/config/export/main/asset/assets_includes/buildings/production/export/assets_export_orient_05_elephant_hunting_cabin_africa.xml
 data/config/export/main/asset/assets_includes/production_chains/assets_orient_alembics_chain.xml
+data/infotips/infotips_lighthouse.xml
+data/sessions/maps/orient/autokeyframes_islands.include.xml
+data/sessions/maps/orient/autokeyframes_kahina.include.xml
+data/sessions/maps/orient/gamedata_patch.xml

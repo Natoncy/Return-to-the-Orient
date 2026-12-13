@@ -1,6 +1,6 @@
 # Unused files in `data/`
 
-Generated 2026-10-27 on `develop` (8f2cca28). 3 of 20,719 files (0.0 MB of 4.3 GB) are never loaded by the game.
+Generated 2026-10-27 on `develop` (8f2cca28). 5 of 20,719 files (0.8 MB of 4.3 GB) are never loaded by the game.
 
 ## How it was checked
 
@@ -14,7 +14,7 @@ Generated 2026-10-27 on `develop` (8f2cca28). 3 of 20,719 files (0.0 MB of 4.3 G
 
 | type | files | size |
 |---|---:|---:|
-| .xml | 3 | 0.0 MB |
+| .xml | 5 | 0.8 MB |
 
 ## Never-loaded working files
 
@@ -27,7 +27,6 @@ Generated 2026-10-27 on `develop` (8f2cca28). 3 of 20,719 files (0.0 MB of 4.3 G
 ## Unused XML includes
 
 - `assets_includes/production_chains/assets_orient_alembics_chain.xml`: its `<Include>` is commented out.
-- `assets_includes/buildings/production/export/assets_export_orient_05_elephant_hunting_cabin_africa.xml`: its `<Include>` is commented out.
 
 ## Folders where nothing is used (0, 0.0 MB)
 
@@ -36,13 +35,13 @@ Mostly `1404_import` originals whose meshes/textures were later copied into a `b
 | size | files | folder |
 |---:|---:|---|
 
-## Folders with unused leftovers (3, 0.0 MB)
+## Folders with unused leftovers (3, 0.8 MB)
 
 | unused size | unused / all | folder |
 |---:|---:|---|
-| 0.0 MB | 1 / 11 | `data/config/export/main/asset/assets_includes/buildings/production/export` |
+| 0.8 MB | 3 / 6 | `data/sessions/maps/orient` |
 | 0.0 MB | 1 / 31 | `data/config/export/main/asset/assets_includes/production_chains` |
-| 0.0 MB | 1 / 51 | `data/config/export/main/asset/assets_includes/asset_pools` |
+| 0.0 MB | 1 / 14 | `data/infotips` |
 
 ## Asset GUIDs nobody references
 
@@ -53,7 +52,7 @@ Defined in the main mod and not mentioned by any other loaded file (texts exclud
 <details><summary>Full list</summary>
 
 ```
-95 Text  (self-starting / UI, usually fine)
+101 Text  (self-starting / UI, usually fine)
     1404000622 Fluff General Very Low  [data/config/export/main/asset/assets_includes/monument_events/assets_fluff_text.xml]
     1404000623 Fluff General Very Low  [data/config/export/main/asset/assets_includes/monument_events/assets_fluff_text.xml]
     1404000624 Fluff General Very Low  [data/config/export/main/asset/assets_includes/monument_events/assets_fluff_text.xml]
@@ -149,6 +148,12 @@ Defined in the main mod and not mentioned by any other loaded file (texts exclud
     1404000745 Fluff Large High  [data/config/export/main/asset/assets_includes/monument_events/assets_fluff_text.xml]
     1404000748 Fluff Large Very High  [data/config/export/main/asset/assets_includes/monument_events/assets_fluff_text.xml]
     1404000749 Fluff Large Very High  [data/config/export/main/asset/assets_includes/monument_events/assets_fluff_text.xml]
+    1404005144 InfoTip Beacons Header 2  [data/config/export/main/asset/assets_includes/texts/assets_infotips.xml]
+    1404005151 InfoTip Lighthouse Header  [data/config/export/main/asset/assets_includes/texts/assets_infotips.xml]
+    1404005152 InfoTip Lighthouse Fluff  [data/config/export/main/asset/assets_includes/texts/assets_infotips.xml]
+    1404001017 OrientStory_BuildMosque_Objective2  [data/config/export/main/asset/assets_includes/texts/assets_monument_fluff.xml]
+    1404001018 OrientStory_BuildMosque_Objective2  [data/config/export/main/asset/assets_includes/texts/assets_monument_fluff.xml]
+    1404001019 OrientStory_BuildMosque_Objective3  [data/config/export/main/asset/assets_includes/texts/assets_monument_fluff.xml]
 24 FertilitySet
     1404009509 Set Orient High 1  [data/config/export/main/asset/assets_includes/fertilities/sets/assets_set_orient_high.xml]
     1404009510 Set Orient High 2  [data/config/export/main/asset/assets_includes/fertilities/sets/assets_set_orient_high.xml]
@@ -255,9 +260,10 @@ Defined in the main mod and not mentioned by any other loaded file (texts exclud
     1404009518 Orient Starter Set 02 (Balanced Clay Focus)  [data/config/export/main/asset/assets_includes/fertilities/mine_sets/assets_mine_set_orient_starter.xml]
     1404009519 Orient Starter Set 03 (Balanced Silver Focus)  [data/config/export/main/asset/assets_includes/fertilities/mine_sets/assets_mine_set_orient_starter.xml]
     1404009520 Orient Starter Set 04 (Balanced Oil Focus)  [data/config/export/main/asset/assets_includes/fertilities/mine_sets/assets_mine_set_orient_starter.xml]
-5 Trigger  (self-starting / UI, usually fine)
+6 Trigger  (self-starting / UI, usually fine)
+    1404005229 Enter Orient Session  [data/config/export/main/asset/assets_includes/triggers/assets_cutscene_end.xml]
     1404001001 Enter Orient Session  [data/config/export/main/asset/assets_includes/triggers/assets_enter_session.xml]
-    1404004104 Intermediate Orient Base  [data/config/export/main/asset/assets_includes/triggers/assets_intermediate_orient_base.xml]
+    1404004106 Intermediate Orient 1.0 - AI base  [data/config/export/main/asset/assets_includes/triggers/assets_intermediate_orient_1_0.xml]
     1404007025 orient lighthouse retire island lock triggers  [data/config/export/main/asset/assets_includes/triggers/assets_lighthouse_unique.xml]
     1404000855 SessionExit Music  [data/config/export/main/asset/assets_includes/triggers/assets_music_triggers.xml]
     1404000860 Exit to Menu Register  [data/config/export/main/asset/assets_includes/triggers/assets_music_triggers.xml]
@@ -277,12 +283,14 @@ Defined in the main mod and not mentioned by any other loaded file (texts exclud
 
 Also as a plain list in `unused_files.txt`.
 
-<details><summary>3 paths</summary>
+<details><summary>5 paths</summary>
 
 ```
-data/config/export/main/asset/assets_includes/asset_pools/assets_asset_pool_orient_ivory.xml
-data/config/export/main/asset/assets_includes/buildings/production/export/assets_export_orient_05_elephant_hunting_cabin_africa.xml
 data/config/export/main/asset/assets_includes/production_chains/assets_orient_alembics_chain.xml
+data/infotips/infotips_lighthouse.xml
+data/sessions/maps/orient/autokeyframes_islands.include.xml
+data/sessions/maps/orient/autokeyframes_kahina.include.xml
+data/sessions/maps/orient/gamedata_patch.xml
 ```
 
 </details>
