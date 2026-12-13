@@ -18,6 +18,28 @@
 							</ConditionActiveSession>
 						</Values>
 					</TriggerCondition>
+					<!-- regular games only: creative games get 1404005232 instead -->
+					<SubTriggers>
+						<Item>
+							<SubTrigger>
+								<Template>AutoCreateTrigger</Template>
+								<Values>
+									<Trigger>
+										<TriggerCondition>
+											<Template>ConditionIsCreativeMode</Template>
+											<Values>
+												<Condition />
+												<ConditionIsCreativeMode />
+												<ConditionPropsNegatable>
+													<NegateCondition>1</NegateCondition>
+												</ConditionPropsNegatable>
+											</Values>
+										</TriggerCondition>
+									</Trigger>
+								</Values>
+							</SubTrigger>
+						</Item>
+					</SubTriggers>
 					<TriggerActions>
 						<Item>
 							<TriggerAction>
@@ -40,6 +62,143 @@
 										<IslandAsset>1404000973</IslandAsset>
 										<NewIslandName>1404001002</NewIslandName>
 									</ActionSetIslandName>
+								</Values>
+							</TriggerAction>
+						</Item>
+					</TriggerActions>
+				</Trigger>
+				<TriggerSetup />
+			</Values>
+		</Asset>
+    </ModOp>
+
+	<!-- creative twin of 1404001001: no intro movie, runs the actions of the movie-end trigger 1404005229 right away -->
+	<ModOp Type="addNextSibling" GUID="1404001001">
+        <Asset>
+			<Template>Trigger</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005232</GUID>
+					<Name>Enter Orient Session Creative</Name>
+				</Standard>
+				<Trigger>
+					<TriggerCondition>
+						<Template>ConditionActiveSession</Template>
+						<Values>
+							<Condition />
+							<ConditionActiveSession>
+								<ActiveSession>1404000000</ActiveSession>
+							</ConditionActiveSession>
+						</Values>
+					</TriggerCondition>
+					<SubTriggers>
+						<Item>
+							<SubTrigger>
+								<Template>AutoCreateTrigger</Template>
+								<Values>
+									<Trigger>
+										<TriggerCondition>
+											<Template>ConditionIsCreativeMode</Template>
+											<Values>
+												<Condition />
+												<ConditionIsCreativeMode />
+											</Values>
+										</TriggerCondition>
+									</Trigger>
+								</Values>
+							</SubTrigger>
+						</Item>
+					</SubTriggers>
+					<TriggerActions>
+						<Item>
+							<TriggerAction>
+								<Template>ActionSetIslandName</Template>
+								<Values>
+									<Action />
+									<ActionSetIslandName>
+										<SessionIsland>1404000000</SessionIsland>
+										<IslandAsset>1404000973</IslandAsset>
+										<NewIslandName>1404001002</NewIslandName>
+									</ActionSetIslandName>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionNotification</Template>
+								<Values>
+									<Action />
+									<ActionNotification>
+										<Notification>
+											<Template>CampaignNotification</Template>
+											<Values>
+												<BaseNotification>
+													<NotificationText>1404005230</NotificationText>
+													<NotificationAudioAsset>201239</NotificationAudioAsset>
+												</BaseNotification>
+												<CampaignNotification>
+													<CampaignNotificationTitle>1404005231</CampaignNotificationTitle>
+												</CampaignNotification>
+											</Values>
+										</Notification>
+									</ActionNotification>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionDelayedActions</Template>
+								<Values>
+									<Action/>
+									<ActionDelayedActions>
+										<ExecutionDelay>5000</ExecutionDelay>
+										<DelayedActions>
+											<IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+											<Values>
+												<ActionList>
+													<Actions>
+														<Item>
+															<Action>
+																<Template>ActionPlaySound</Template>
+																<Values>
+																	<Action />
+																	<ActionPlaySound>
+																		<Sound>1404000854</Sound>
+																	</ActionPlaySound>
+																</Values>
+															</Action>
+														</Item>
+													</Actions>
+												</ActionList>
+											</Values>
+										</DelayedActions>
+									</ActionDelayedActions>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionUnlockAsset</Template>
+								<Values>
+									<Action />
+									<ActionUnlockAsset>
+										<UnlockAssets>
+											<Item>
+												<Asset>1404000859</Asset>
+											</Item>
+										</UnlockAssets>
+									</ActionUnlockAsset>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionDiscoverIsland</Template>
+								<Values>
+									<Action />
+									<ActionDiscoverIsland>
+										<TargetIsland>1404000973</TargetIsland>
+									</ActionDiscoverIsland>
 								</Values>
 							</TriggerAction>
 						</Item>
