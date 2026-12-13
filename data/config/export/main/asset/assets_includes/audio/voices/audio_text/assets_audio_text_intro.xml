@@ -1,0 +1,63 @@
+<ModOps>
+
+  <!-- subtitles of the Orient intro movie 1404005227; texts in data/config/gui/texts_*.xml -->
+  <ModOp Type="addNextSibling" GUID="204954">
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404009605</GUID>
+          <Name>AudioText Play_alzahir_intro_8100050: Welcome to the Orient!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404009601</AudioAsset>
+          <SpeechAudioType>Movie</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404009606</GUID>
+          <Name>AudioText Play_alzahir_intro_8100051: I don't often receive visitors from the Occident.</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404009602</AudioAsset>
+          <SpeechAudioType>Movie</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404009607</GUID>
+          <Name>AudioText Play_alzahir_intro_8101401: I hope we shall learn much from one another. Inshallah!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404009603</AudioAsset>
+          <SpeechAudioType>Movie</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404009608</GUID>
+          <Name>AudioText Play_alzahir_intro_206473: We are very far South here! [...]</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404009604</AudioAsset>
+          <SpeechAudioType>Movie</SpeechAudioType>
+        </AudioText>
+      </Values>
+    </Asset>
+  </ModOp>
+
+</ModOps>

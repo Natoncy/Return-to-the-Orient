@@ -1,0 +1,963 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}" SchemaVersion="97">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}" PersistMode="Standalone">
+			<ChildrenList>
+				<ActorMixer Name="Voice Mixxer" ID="{96D73763-23BD-4EC5-9A9E-289946B54210}" ShortID="639631737">
+					<PropertyList>
+						<Property Name="EnableAttenuation" Type="bool" Value="False"/>
+						<Property Name="OutputBusVolume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{FFAA02B0-D59D-45B6-B449-75BB216495DC}" ShortID="646887032">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_Master" ID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{4B4AEE8E-284B-43C9-8B60-B6F9ABA5A54A}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+						<Property Name="Volume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{7A102659-C395-4A2E-BAEC-DD427E1C3762}" ShortID="684913457">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_Master" ID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{CEDEC4F2-F146-4521-9E23-440D09E2359B}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+								<RTPC Name="" ID="{49B0E6B1-B3DE-4281-9C70-24A0C4E214FA}" ShortID="608879331">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_VO" ID="{964F2AAE-50A9-48DB-AD20-50838773A2C5}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{AB335EB1-6B5E-449B-926F-9782C1FC490E}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="VoiceRange" ID="{F9DA0BA0-FDCB-482D-AD93-A0E3BDA43EC9}" WorkUnitID="{3E32AB57-2097-45A9-9E7E-34F52C6A42AE}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="alzahir_intro_206473" ID="{2628EDC3-97CD-42B1-9646-A951B3C3D6D1}" ShortID="173026575">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="alzahir_intro_206473" ID="{EA6EC0AE-81EC-480A-A85C-8DE267ED2FA4}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>6.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>en_us</Language>
+									<AudioFile>alzahir_intro_206473.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="974921407"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{4EDDC8A2-6FF5-46E0-B870-39AF129E291F}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.08"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{C0F52589-86E3-4463-8F0D-43365AB09F56}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="1.66"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{75EADDFC-4E69-4778-B2C2-DCC3502D1666}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="2.34"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{A9A3EFFC-A4DA-455F-8818-0D6944CCA704}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="6.02"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{CBC2ED0C-69EF-467F-854A-0B92D1D1463F}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="6.34"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{C5468510-B2E3-4E90-8712-C7A04403B534}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="7.32"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_206473" ID="{4D46686F-5A66-4B55-A1F2-E98938C295CC}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>7</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>de_de</Language>
+									<AudioFile>alzahir_intro_206473.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="872839557"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{05EDA1CE-0838-4916-A253-BBDD2FF1A484}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{0ABCB6CB-24DC-46CA-A0A7-6766A46BD622}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="8.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_206473" ID="{08BDB786-4751-4B15-8092-A054D7F3FBEF}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>2</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>fr_fr</Language>
+									<AudioFile>alzahir_intro_206473.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="259092705"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{97964B9E-9928-468B-8BF0-65961CEC81DE}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.16"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{1910930A-EFD0-4C1B-A978-650AE183625A}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="2.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{F9759FD8-E5A0-4AB7-852A-83AB7AF9C933}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="2.66"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{03E94556-68CC-4ABC-B266-A8E4BF093C5A}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="7.36"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{434E8111-0A6D-449B-B842-A5F288C44EF3}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="7.66"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{53E8C59F-21F3-4D4D-93BF-B941F856073D}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="8.68"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_206473" ID="{B134FD31-C813-4EA7-8513-801ECA9EE2CE}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>ru_ru</Language>
+									<AudioFile>alzahir_intro_206473.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="535874690"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{8F448B64-8B69-4B1F-8DCA-205DFEBA15AA}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{CA58E2BD-D28E-4E02-AC0E-581109228A29}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="1.38"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{AD329BB3-FD83-40E5-905A-9B5EC9DF243F}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="2.48"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{0404A35E-71D7-4DDD-9161-CB41E9B555EE}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="4.42"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{44D4A66D-C33A-4B54-9847-A11423990B01}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="5.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{5B1679CC-A39E-40FC-ABF9-088442E24957}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="7.38"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{B04AB5A7-1DC2-4051-9EFB-1588ED825674}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="8.14"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{BD8562AA-C7FE-4E1A-B56F-EFE179E443A7}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="9.16"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="alzahir_intro_206473" ID="{B134FD31-C813-4EA7-8513-801ECA9EE2CE}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_206473" ID="{4D46686F-5A66-4B55-A1F2-E98938C295CC}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_206473" ID="{08BDB786-4751-4B15-8092-A054D7F3FBEF}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_206473" ID="{EA6EC0AE-81EC-480A-A85C-8DE267ED2FA4}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="alzahir_intro_8100050" ID="{C4097FA8-9333-4A71-9EF6-15A69B260F0E}" ShortID="777721577">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="alzahir_intro_8100050" ID="{073BC40C-43C5-429C-8BC9-7D2FF1D7637F}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>4.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>en_us</Language>
+									<AudioFile>alzahir_intro_8100050.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1003072169"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{CCCF94AF-A89E-407D-8C3A-3E77F69B3051}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.14"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{4EE3DBBF-E2DC-41C5-B870-51CABEAB9627}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="0.92"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{CB3E7E81-8C50-41A8-B741-C12B227B6B9C}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="1.44"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{CA77007A-810E-4780-ABCD-C421A608F0F4}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="2.4"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_8100050" ID="{DDC9BFA8-3F75-4C90-9775-60E6B02A9E29}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>7</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>de_de</Language>
+									<AudioFile>alzahir_intro_8100050.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="164072891"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{083BD3A9-7245-4BCC-8165-AE01C758CA01}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.06"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{C0FEB747-B5A2-4DC6-9910-62899052C0F2}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="1.88"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_8100050" ID="{0B40B5E6-998C-4A3A-9F6C-DC95F21FA668}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>4.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>fr_fr</Language>
+									<AudioFile>alzahir_intro_8100050.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="440972153"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{0085CF90-7265-45BF-B8D2-F1139A1E983A}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{9666C034-2271-4200-ADA3-7A4FAA4D1E4A}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="1.18"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{CD76A991-14ED-46EB-ACD9-510F106B939B}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="1.82"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{B6E98E89-D601-412B-9E50-EDDA4B7697B1}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="2.96"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_8100050" ID="{A70C5DC8-8090-44B1-8C9F-702B5C07E15F}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>1.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>ru_ru</Language>
+									<AudioFile>alzahir_intro_8100050.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1021399441"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{B7BACFD9-A4AA-4640-A061-320E8D0C71A6}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{E0A791DB-F9D3-4BF9-9DDC-8F57DA1C2C17}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="2.34"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="alzahir_intro_8100050" ID="{073BC40C-43C5-429C-8BC9-7D2FF1D7637F}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_8100050" ID="{DDC9BFA8-3F75-4C90-9775-60E6B02A9E29}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_8100050" ID="{A70C5DC8-8090-44B1-8C9F-702B5C07E15F}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_8100050" ID="{0B40B5E6-998C-4A3A-9F6C-DC95F21FA668}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="alzahir_intro_8100051" ID="{CBB6F3D8-E5FB-4439-8706-BF0854F1510A}" ShortID="907544853">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="alzahir_intro_8100051" ID="{13CE476C-AB79-4256-9313-93FA29BA3AC1}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>3.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>en_us</Language>
+									<AudioFile>alzahir_intro_8100051.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="512469963"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{C6D657DE-54FF-4207-99AD-EA1FB9F59628}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{A89593AB-607C-4902-AE3C-E691DF2DC950}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="4.5"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_8100051" ID="{05DBDAC6-D8CB-490A-B404-9B603F360A3D}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>7</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>de_de</Language>
+									<AudioFile>alzahir_intro_8100051.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="774454212"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{57786581-5CA3-48A8-822E-72A1C77BAE8D}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.08"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{E5855C78-013F-496D-B3C0-66645B88C600}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="3.28"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_8100051" ID="{445D72D1-5DDF-4184-B9D1-128D123C1388}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>fr_fr</Language>
+									<AudioFile>alzahir_intro_8100051.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="373573947"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{67D12235-25B1-4CAE-9F24-8EC3BC5A3132}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{1826E2F6-27F5-4F1B-8D7A-CCED6B789C35}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="4.24"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_8100051" ID="{2F118A63-D24C-4819-A165-B7E580E1E613}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>ru_ru</Language>
+									<AudioFile>alzahir_intro_8100051.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="500879414"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{20C55872-0B5F-4415-B9F9-DACC5994533F}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{51E3F648-2BBA-44B7-8DA7-455A644EC6FE}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="1.86"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{9D078E65-0A39-451A-BE3D-5BF4821DD6ED}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="2.12"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{7CEE0423-6D94-4DCE-90AA-242A5DF45962}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="3.36"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="alzahir_intro_8100051" ID="{2F118A63-D24C-4819-A165-B7E580E1E613}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_8100051" ID="{13CE476C-AB79-4256-9313-93FA29BA3AC1}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_8100051" ID="{05DBDAC6-D8CB-490A-B404-9B603F360A3D}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_8100051" ID="{445D72D1-5DDF-4184-B9D1-128D123C1388}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="alzahir_intro_8101401" ID="{9839C1D0-AE16-4B5F-8722-40A6B033D86C}" ShortID="830539898">
+							<PropertyList>
+								<Property Name="IsVoice" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="alzahir_intro_8101401" ID="{22E97C74-8A34-4C61-B528-D52D82F296FD}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>6</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>en_us</Language>
+									<AudioFile>alzahir_intro_8101401.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="213939938"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{D1FDECDF-12B9-46FF-A65D-4F8C2DF6396A}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.06"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{1525489B-94F0-42BF-B66C-EB97EC5E4271}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="2.86"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{A5EDE429-239D-4E68-8CF1-733C9C29EF8F}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="3.5"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{BCBC7BA8-41F6-4518-8391-4767F87F73A2}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="4.18"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_8101401" ID="{7DDEF0A0-739D-456D-8A0A-AF5FA6492315}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>6.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>de_de</Language>
+									<AudioFile>alzahir_intro_8101401.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="896756864"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{95AC572E-7A0D-4FA1-9D6D-7138F3F29B04}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{76CAE026-F8D0-4E41-852B-8415B1C2DC8C}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="2.66"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{D5C4DE48-DF24-476D-9C15-A71FAE7D4987}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="3.32"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{3898368F-D907-49CA-ADF7-2ED1FEFF91C9}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="4.24"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_8101401" ID="{6CF10674-CD8A-4204-9C24-520F7DA9C90E}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>3.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>fr_fr</Language>
+									<AudioFile>alzahir_intro_8101401.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="548518407"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{FE06D444-3138-4EA6-95FB-9908F446AB42}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{D5D56368-EC92-40B9-87AA-A79FF4A95E71}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="0.88"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{1159C784-B911-4CD2-BC59-311832541C83}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="1.34"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{7E2EC639-FADB-4BE0-A752-287769313897}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="3.72"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{A978D73E-304F-4566-B21E-E3A61EB699BE}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="4.12"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{17D5EA75-FE63-4178-9EB8-5B34408B2615}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="4.86"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+								<AudioFileSource Name="alzahir_intro_8101401" ID="{1D8B5125-4879-4E19-9808-917E3F6B8045}">
+									<PropertyList>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>0</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>ru_ru</Language>
+									<AudioFile>alzahir_intro_8101401.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="408667057"/>
+									</MediaIDList>
+									<PluginInnerObjectList>
+										<List Name="Markers">
+											<PluginInnerObject Name="" ID="{DE821906-5819-43DB-8A87-FA0E1B92E06B}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="0.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{070BB1D3-F660-49C3-9E8D-14B99C87D1AE}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Stop"/>
+													<Property Name="Time" Type="Real64" Value="3.12"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{581C9884-951D-4C33-80C7-C19657FC87C2}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Start"/>
+													<Property Name="Time" Type="Real64" Value="3.42"/>
+												</PropertyList>
+											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{794C3D80-E0A3-42EF-9B60-05082F0B06F6}" PluginName="Marker" CompanyID="0" PluginID="993">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="End"/>
+													<Property Name="Time" Type="Real64" Value="4.04"/>
+												</PropertyList>
+											</PluginInnerObject>
+										</List>
+									</PluginInnerObjectList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="alzahir_intro_8101401" ID="{1D8B5125-4879-4E19-9808-917E3F6B8045}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_8101401" ID="{6CF10674-CD8A-4204-9C24-520F7DA9C90E}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_8101401" ID="{22E97C74-8A34-4C61-B528-D52D82F296FD}" Platform="Linked"/>
+								<ActiveSource Name="alzahir_intro_8101401" ID="{7DDEF0A0-739D-456D-8A0A-AF5FA6492315}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</ActorMixer>
+				<ActorMixer Name="SFX Mixxer" ID="{AF237777-714F-4F02-9D80-790D42D933DB}" ShortID="1033186179">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+						<Property Name="OutputBusVolume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{09245949-A235-4997-BC5B-FE6FB1A83124}" ShortID="353552761">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_Master" ID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{53DFCC56-9488-4278-98ED-43484B8D91DC}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+						<Property Name="Volume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{41F7C469-70BC-46D3-9011-8CF9A9489569}" ShortID="894712243">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_SFX" ID="{A5E9CB08-F3B1-479D-9E3C-AA6213631F27}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{50A36623-0858-4D64-9496-E557EB51CC54}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+								<RTPC Name="" ID="{F4B6499C-A626-4DA9-BA88-07C431A2688E}" ShortID="473435470">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Menu_Volume_Master" ID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}" WorkUnitID="{3F01344F-8411-4DE3-9274-C4BE7546CCE6}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{12ED02C8-D2FC-441F-B314-AB65F15477DE}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-200</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="SFX_Positioning" ID="{5CE64387-5C67-49B2-8074-691ED7D5C785}" WorkUnitID="{3E32AB57-2097-45A9-9E7E-34F52C6A42AE}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{55EA3CD5-C2CB-4C48-A892-5D94C11F6BC7}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{79461AAE-81E3-486D-B23C-05730B9A1A10}"/>
+						</Reference>
+					</ReferenceList>
+				</ActorMixer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

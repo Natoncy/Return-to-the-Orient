@@ -179,6 +179,46 @@
         </Asset>
     </ModOp>
 
+    <!-- Al Zahir for the intro movie: copy of the shared portrait 1404004601, moved down and right so the blurry
+         lower body stays out of frame. Own cfg/ifo only; mesh, animations and textures are the shared portrait's files.
+         Full asset, not a BaseAssetGUID clone: the shared portraits load after main. -->
+    <ModOp Type="addNextSibling" GUID="114620">
+        <Asset>
+            <Template>Portrait</Template>
+            <Values>
+                <Portrait>
+                    <PortraitName>1404009611</PortraitName>
+                    <PortraitColor>-2402260</PortraitColor>
+                    <IsFemale>0</IsFemale>
+                </Portrait>
+                <Standard>
+                    <GUID>1404009610</GUID>
+                    <Name>portrait_1404_al_zahir_intro</Name>
+                    <IconFilename>data/ui/2kimages/main/profiles/portrait_1404_al_zahir.png</IconFilename>
+                </Standard>
+                <Mesh />
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/portraits/1404/al_zahir_intro/al_zahir_intro.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Locked />
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404009611</GUID>
+                    <Name>Portrait name: Governor Al-Zahir the 12th</Name>
+                </Standard>
+                <Text />
+            </Values>
+        </Asset>
+    </ModOp>
+
     <ModOp Type="addNextSibling" GUID="112132">
         <Asset>
             <Template>Video</Template>
@@ -195,9 +235,9 @@
                         <Item>
                             <PortraitType>
                                 <Right>
-                                    <Portrait>1404004601</Portrait>
+                                    <Portrait>1404009610</Portrait>
                                     <!-- 8100050 Willkommen im Orient! -->
-                                    <Audio>256857</Audio>
+                                    <Audio>1404009605</Audio>
                                 </Right>
                             </PortraitType>
                             <Timing>TimeCode</Timing>
@@ -206,9 +246,9 @@
                         <Item>
                             <PortraitType>
                                 <Right>
-                                    <Portrait>1404004601</Portrait>
+                                    <Portrait>1404009610</Portrait>
                                     <!-- 8100051 Ich empfange nicht oft Besucher aus dem Abendland... -->
-                                    <Audio>256857</Audio>
+                                    <Audio>1404009606</Audio>
                                 </Right>
                             </PortraitType>
                             <Timing>TimeCode</Timing>
@@ -217,13 +257,13 @@
                         <Item>
                             <PortraitType>
                                 <Right>
-                                    <Portrait>1404004601</Portrait>
+                                    <Portrait>1404009610</Portrait>
                                     <!-- 8101401 Ich hoffe wir werden viel voneinander lernen, Inschallah -->
-                                    <Audio>256857</Audio>
+                                    <Audio>1404009607</Audio>
                                 </Right>
                             </PortraitType>
                             <Timing>TimeCode</Timing>
-                            <Time>12766</Time>
+                            <Time>13200</Time>
                         </Item>
                         <Item>
                             <Timing>Pause</Timing>
@@ -231,9 +271,9 @@
                         <Item>
                             <PortraitType>
                                 <Right>
-                                    <Portrait>1404004601</Portrait>
+                                    <Portrait>1404009610</Portrait>
                                     <!-- 206473 Wir sind hier weit im Süden [...] -->
-                                    <Audio>256857</Audio>
+                                    <Audio>1404009608</Audio>
                                 </Right>
                             </PortraitType>
                             <Timing>TimeCode</Timing>

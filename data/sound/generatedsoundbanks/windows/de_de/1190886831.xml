@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="12" SoundbankVersion="135">
+	<RootPaths>
+		<ProjectRoot>C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_4intro\</ProjectRoot>
+		<SourceFilesRoot>C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_4intro\.cache\Windows\</SourceFilesRoot>
+		<SoundBanksRoot>C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_4intro\GeneratedSoundBanks\Windows\de_de\</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_4intro\GeneratedSoundBanks\Windows</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<SoundBanks>
+		<SoundBank Id="1190886831" GUID="{A5A3D6AE-F94B-4987-8FD8-3B53675E92FF}" Language="de_de" Hash="1442643660">
+			<ObjectPath>\SoundBanks\Default Work Unit\Natoncy_Orient_Intro_Voice</ObjectPath>
+			<ShortName>Natoncy_Orient_Intro_Voice</ShortName>
+			<Path>de_de\Natoncy_Orient_Intro_Voice.bnk</Path>
+			<IncludedEvents>
+				<Event Id="3755187161" Name="Play_alzahir_intro_206473" ObjectPath="\Events\Default Work Unit\Play_alzahir_intro_206473" GUID="{6FC83145-D475-4195-AFD2-EDAF064CFB83}" DurationType="OneShot" DurationMin="8.176327" DurationMax="8.176327">
+					<IncludedMemoryFiles>
+						<File Id="872839557" Language="de_de">
+							<ShortName>alzahir_intro_206473.wav</ShortName>
+							<Path>Voices\de_de\alzahir_intro_206473_5081CE4E.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2440290989" Name="Play_alzahir_intro_8100050" ObjectPath="\Events\Default Work Unit\Play_alzahir_intro_8100050" GUID="{938F0E87-78E7-45C9-BAC1-5869F02FF332}" DurationType="OneShot" DurationMin="1.959184" DurationMax="1.959184">
+					<IncludedMemoryFiles>
+						<File Id="164072891" Language="de_de">
+							<ShortName>alzahir_intro_8100050.wav</ShortName>
+							<Path>Voices\de_de\alzahir_intro_8100050_21CE4949.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2440290988" Name="Play_alzahir_intro_8100051" ObjectPath="\Events\Default Work Unit\Play_alzahir_intro_8100051" GUID="{3EE86B11-B067-4626-A5C5-73403D84D505}" DurationType="OneShot" DurationMin="3.395918" DurationMax="3.395918">
+					<IncludedMemoryFiles>
+						<File Id="774454212" Language="de_de">
+							<ShortName>alzahir_intro_8100051.wav</ShortName>
+							<Path>Voices\de_de\alzahir_intro_8100051_A9E11A42.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="67323004" Name="Play_alzahir_intro_8101401" ObjectPath="\Events\Default Work Unit\Play_alzahir_intro_8101401" GUID="{0DF74EFB-2863-42E8-9C36-9CEA19FE65DD}" DurationType="OneShot" DurationMin="4.310204" DurationMax="4.310204">
+					<IncludedMemoryFiles>
+						<File Id="896756864" Language="de_de">
+							<ShortName>alzahir_intro_8101401.wav</ShortName>
+							<Path>Voices\de_de\alzahir_intro_8101401_E8AD9BDB.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+			</IncludedEvents>
+			<GameParameters>
+				<GameParameter Id="1322396954" Name="Menu_Volume_Master" ObjectPath="\Game Parameters\Default Work Unit\Menu_Volume_Master" GUID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}"/>
+				<GameParameter Id="3305957125" Name="Menu_Volume_VO" ObjectPath="\Game Parameters\Default Work Unit\Menu_Volume_VO" GUID="{964F2AAE-50A9-48DB-AD20-50838773A2C5}"/>
+			</GameParameters>
+		</SoundBank>
+	</SoundBanks>
+</SoundBanksInfo>

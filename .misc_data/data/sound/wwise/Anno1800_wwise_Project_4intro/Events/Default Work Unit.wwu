@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" SchemaVersion="97">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_alzahir_intro_8100050" ID="{938F0E87-78E7-45C9-BAC1-5869F02FF332}">
+					<ChildrenList>
+						<Action Name="" ID="{20FB679F-4444-49FB-BA35-443D675E1ACF}" ShortID="1047247417">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="alzahir_intro_8100050" ID="{C4097FA8-9333-4A71-9EF6-15A69B260F0E}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_alzahir_intro_8100051" ID="{3EE86B11-B067-4626-A5C5-73403D84D505}">
+					<ChildrenList>
+						<Action Name="" ID="{BC097427-6B4A-4C69-AA7D-69D6393F4AD6}" ShortID="1056590540">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="alzahir_intro_8100051" ID="{CBB6F3D8-E5FB-4439-8706-BF0854F1510A}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_alzahir_intro_8101401" ID="{0DF74EFB-2863-42E8-9C36-9CEA19FE65DD}">
+					<ChildrenList>
+						<Action Name="" ID="{ED10B26B-4100-41F6-AB4A-1190B4E578BD}" ShortID="897346075">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="alzahir_intro_8101401" ID="{9839C1D0-AE16-4B5F-8722-40A6B033D86C}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_alzahir_intro_206473" ID="{6FC83145-D475-4195-AFD2-EDAF064CFB83}">
+					<ChildrenList>
+						<Action Name="" ID="{296FD2EC-1805-4C64-824C-A87371B0052A}" ShortID="780673307">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="alzahir_intro_206473" ID="{2628EDC3-97CD-42B1-9646-A951B3C3D6D1}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>
