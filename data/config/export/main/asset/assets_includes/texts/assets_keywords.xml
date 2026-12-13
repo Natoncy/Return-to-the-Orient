@@ -67,6 +67,38 @@
 				</Text>
 			</Values>
 		</Asset>
+		<Asset>
+			<Template>Text</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005230</GUID>
+					<Name>Notif1 Text</Name>
+				</Standard>
+				<Text>
+					<LocaText>
+						<English>
+							<Text>Can only be built in Wadi Al Zahir</Text>
+						</English>
+					</LocaText>
+				</Text>
+			</Values>
+		</Asset>
+		<Asset>
+			<Template>Text</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005231</GUID>
+					<Name>Notif2 Text</Name>
+				</Standard>
+				<Text>
+					<LocaText>
+						<English>
+							<Text>Can only be built in Wadi Al Zahir</Text>
+						</English>
+					</LocaText>
+				</Text>
+			</Values>
+		</Asset>
     </ModOp>
 
 </ModOps>

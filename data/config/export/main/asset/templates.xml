@@ -283,4 +283,13 @@
         <BuildingUnique />
     </ModOp>
 
+	<ModOp Type = "add" Path = "//CrafterConstruction">
+        <Item>
+            <CrafterBuilding>1404009700</CrafterBuilding>
+            <Region>Mod3</Region>
+            <SessionType>MainForRegion</SessionType>
+            <RequiredUnlock>1404009700</RequiredUnlock>
+        </Item>
+    </ModOp>
+
 </ModOps>
