@@ -1,0 +1,16 @@
+Event	ID	Name			Wwise Object Path	Notes
+	67323004	Play_alzahir_intro_8101401			\Default Work Unit\Play_alzahir_intro_8101401	
+	2440290988	Play_alzahir_intro_8100051			\Default Work Unit\Play_alzahir_intro_8100051	
+	2440290989	Play_alzahir_intro_8100050			\Default Work Unit\Play_alzahir_intro_8100050	
+	3755187161	Play_alzahir_intro_206473			\Default Work Unit\Play_alzahir_intro_206473	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1322396954	Menu_Volume_Master			\Default Work Unit\Menu_Volume_Master	
+	3305957125	Menu_Volume_VO			\Default Work Unit\Menu_Volume_VO	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	213939938	alzahir_intro_8101401	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_4intro\.cache\Windows\Voices\en_us\alzahir_intro_8101401_420C10D3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\alzahir_intro_8101401		74589
+	512469963	alzahir_intro_8100051	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_4intro\.cache\Windows\Voices\en_us\alzahir_intro_8100051_005CBEE4.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\alzahir_intro_8100051		80099
+	974921407	alzahir_intro_206473	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_4intro\.cache\Windows\Voices\en_us\alzahir_intro_206473_8FAD73B1.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\alzahir_intro_206473		92499
+	1003072169	alzahir_intro_8100050	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_4intro\.cache\Windows\Voices\en_us\alzahir_intro_8100050_24C92C9E.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\alzahir_intro_8100050		45025
+
