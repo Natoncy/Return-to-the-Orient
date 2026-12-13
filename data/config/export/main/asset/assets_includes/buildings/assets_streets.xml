@@ -772,7 +772,7 @@
                     <BridgeAsset>1404005166</BridgeAsset>
                     <InternalID>102</InternalID>
                     <AdaptToNeighbors>
-                        <NeighborsThatMakeUsAdapt>StreetLowQuality;StreetHighQuality;Crossing_Rail_Street;Crossing_Rail_StreetLowQuality;Quay_And_QuayBase_And_HiddenFences;Bridge_StreetLowQuality</NeighborsThatMakeUsAdapt>
+                        <NeighborsThatMakeUsAdapt>StreetHighQuality;Crossing_Rail_Street;Crossing_Rail_StreetHighQuality;Quay_And_QuayBase_And_HiddenFences;Bridge_StreetHighQuality</NeighborsThatMakeUsAdapt>
                     </AdaptToNeighbors>
                     <DowngradeModeTarget>1404000845</DowngradeModeTarget>
                 </Street>
