@@ -2,6 +2,7 @@
 
     <Include File="assets_creative_mode.xml" />
     <Include File="assets_enter_session.xml" />
+    <Include File="assets_cutscene_end.xml" />
 
     <Include File="assets_intermediate_orient_1_0.xml" />
     <Include File="assets_intermediate_orient_1_1.xml" />

@@ -8,7 +8,9 @@
 					<Name>Music Unlock Fallback</Name>
 					<IconFilename>data/ui/2kimages/main/3dicons/recipes/icon_eclair.png</IconFilename>
 				</Standard>
-				<Locked/>
+				<Locked>
+					<DefaultLockedState>1</DefaultLockedState>
+				</Locked>
 			</Values>
 		</Asset>
 	</ModOp>
