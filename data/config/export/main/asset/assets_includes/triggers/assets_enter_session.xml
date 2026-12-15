@@ -72,7 +72,7 @@
 		</Asset>
     </ModOp>
 
-	<!-- creative twin of 1404001001: no intro movie, runs the actions of the movie-end trigger 1404005229 right away -->
+	<!-- creative twin of 1404001001: no intro movie and no title card, runs the other actions of the movie-end trigger 1404005229 right away -->
 	<ModOp Type="addNextSibling" GUID="1404001001">
         <Asset>
 			<Template>Trigger</Template>
@@ -120,28 +120,6 @@
 										<IslandAsset>1404000973</IslandAsset>
 										<NewIslandName>1404001002</NewIslandName>
 									</ActionSetIslandName>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-							<TriggerAction>
-								<Template>ActionNotification</Template>
-								<Values>
-									<Action />
-									<ActionNotification>
-										<Notification>
-											<Template>CampaignNotification</Template>
-											<Values>
-												<BaseNotification>
-													<NotificationText>1404005230</NotificationText>
-													<NotificationAudioAsset>201239</NotificationAudioAsset>
-												</BaseNotification>
-												<CampaignNotification>
-													<CampaignNotificationTitle>1404005231</CampaignNotificationTitle>
-												</CampaignNotification>
-											</Values>
-										</Notification>
-									</ActionNotification>
 								</Values>
 							</TriggerAction>
 						</Item>
