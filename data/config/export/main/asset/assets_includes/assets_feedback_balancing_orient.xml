@@ -443,8 +443,8 @@
                                 <Item>
                                     <SpawnClasses>
                                         <Item>
-                                            <ClassAsset>2001014</ClassAsset>
-                                            <!--Residence1Persons-->
+                                            <ClassAsset>1404002101</ClassAsset>
+                                            <!--Orient | Residence1Persons (was Old World 2001014)-->
                                         </Item>
                                     </SpawnClasses>
                                     <AutoSpawnsPerBuilding>0.2</AutoSpawnsPerBuilding>
@@ -468,17 +468,6 @@
                                     </SpawnClasses>
                                     <AutoSpawnsPerBuilding>0.7</AutoSpawnsPerBuilding>
                                     <MemoryLimitGroup>Inhabitants</MemoryLimitGroup>
-                                </Item>
-                                <Item>
-                                    <VectorElement>
-                                        <InheritedIndex>2</InheritedIndex>
-                                        <InheritanceMapV2>
-                                            <Entry>
-                                                <TemplateName>FeedbackSessionDescriptionOverwritable</TemplateName>
-                                                <Index>2</Index>
-                                            </Entry>
-                                        </InheritanceMapV2>
-                                    </VectorElement>
                                 </Item>
                             </Classes>
                         </Item>

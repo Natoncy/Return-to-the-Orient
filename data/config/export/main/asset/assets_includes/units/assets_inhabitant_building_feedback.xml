@@ -202,6 +202,54 @@
         </Asset>
     </ModOp>
 
+    <!-- Bath house guests: the Anno 1404 bath guests (n_bath_house_guest02/03) on the T1 normal-male rig.
+         Their 1404 bath clips sit on standard sequences: 1000 stand01, 3000 wash01, 3001 wash02, 3002 wash03. -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002056</GUID>
+                    <Name>Orient | Bath Guest</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bath_guest/bath_guest02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bath_guest/bath_guest03.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Bazaar traders: the Anno 1404 bazaar traders (s_trader01 stout, s_trader02) with their own 1404 clips on the
+         T1 normal-male rig: 1000 stand, 1001-1003 idle01-03 (trader.csl / traderfeedback.csl). -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002057</GUID>
+                    <Name>Orient | Bazaar Trader</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bazaar_trader/bazaar_trader_trader01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bazaar_trader/bazaar_trader_trader02.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+
     <!-- AF | Resident Tier 01 - Muscular Male  (vanilla 117777) -->
     <ModOp Type="addNextSibling" GUID="117777">
         <Asset>
