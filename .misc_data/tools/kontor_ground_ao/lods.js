@@ -1,0 +1,2 @@
+const png=require('./png.js');let s=png.decode(process.argv[2]);const base=process.argv[3];png.encode(base+'_0.png',s.w,s.h,s.data);
+for(let l=1;l<=4;l++){const w=s.w>>1,h=s.h>>1,o=Buffer.alloc(w*h*4);for(let y=0;y<h;y++)for(let x=0;x<w;x++)for(let c=0;c<4;c++){let a=0;for(let dy=0;dy<2;dy++)for(let dx=0;dx<2;dx++)a+=s.data[((2*y+dy)*s.w+2*x+dx)*4+c];o[(y*w+x)*4+c]=Math.round(a/4);}s={w,h,data:o};png.encode(base+'_'+l+'.png',w,h,o);}
