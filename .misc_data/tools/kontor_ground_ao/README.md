@@ -59,3 +59,23 @@ node holes.js sand_diff_0.png
 node lods.js sand_diff_0.png out/kontor_01_ground_plane_diff
 node lods.js sand_norm_0.png out/kontor_01_ground_plane_norm
 ```
+
+## Lighter roof deck on the warehouse wing (2026-12-18)
+
+`lighten.js` brightens the plank deck with the trapdoor on the side wing of
+`s_oriental_warehouse_lod0` (upward faces at y 1.08, local x < -0.5; UV about
+689..797 x 798..1007 of 1024). It lifts the deck's low-frequency brightness to
+the other wing's planks (uv .905-.995 x .09-.31) and adds 35 %
+(`GAIN=0.35`), mean 66 -> 108. Applied to the kontor copies
+`1404_import/props/.../s_oriental_warehouse_0{1,2,3}_diff_{0,1,2}.dds` only;
+the logistic warehouses use their own copies under `1404_import/buildings/`.
+
+**Revised:** the roof deck change was reverted (git). Instead the ground plank
+floor was brightened to match the roof deck as seen in game (screen ~82,61,46
+vs ~197,145,91):
+```
+node brighten.js flat_diff_0.png bright_diff_0.png      # G=2.40,2.38,2.0
+node even.js bright_diff_0.png even_diff_0.png          # P=0.5 plank evening
+SAND=192,163,120 AMP=1.15 FALL=50 CUT=190 DIFF=even_diff_0.png node sand.js
+node holes.js sand_diff_0.png
+```
