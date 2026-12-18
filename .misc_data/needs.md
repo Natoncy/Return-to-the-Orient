@@ -5,7 +5,7 @@ The need already shows (hidden/preview) one trigger stage earlier.
 
 - Nomads
   - Basic
-    - Marketplace (Public service) [unlock: Orient session reached]
+    - Bazaar (Public service) [unlock: Orient session reached]
     - Dates (Orient) [unlock: 50 Nomads]
     - Pomegranate Juice (Orient) [unlock: 200 Nomads]
     - Mosque (Public service) [unlock: 300 Nomads]
@@ -15,7 +15,7 @@ The need already shows (hidden/preview) one trigger stage earlier.
       - Silk Fabric (Taludas; Horai or Orient)
       - Indigo (Enbesa)
   - Bedouin Tents (replace a Nomad need)
-    - Bedouin Camp radius instead of Marketplace
+    - Bedouin Camp radius instead of Bazaar
     - Hummus instead of Dates [unlock: hummus pool, 300 Envoys (2.1)]
     - Spiced Tea instead of Pomegranate Juice [unlock: spiced tea pool, 1000 Envoys (2.3)]
     - Roasted Chickpeas instead of Rugs [unlock: roasted chickpeas pool, 300 Envoys (2.1)]
@@ -97,7 +97,7 @@ The need already shows (hidden/preview) one trigger stage earlier.
 
   - Palace Envoys (Palace Envoy Quarters 1404004212 = the palace's residence module, palace shown 3.0 / unlocked 3.1):
     regular Envoy needs with Palace radius / Incense / Turbans / Coffee House in place of
-    Marketplace / Ceremonial Sabers / Kaftans / Bath House (those four have RequiredBuildings = regular Envoy residence
+    Bazaar / Ceremonial Sabers / Kaftans / Bath House (those four have RequiredBuildings = regular Envoy residence
     1404000017 + levels 1404004300/4301; the replacements have RequiredBuildings = 1404004212). The Consulate is shared.
     - Palace radius (Public service, product 1404004247) [unlock: 3.1 with the palace]
     - Incense (Orient) [pool: 3.0 unhide / 3.1 unlock with the palace, or the export trigger 2.4/2.5]

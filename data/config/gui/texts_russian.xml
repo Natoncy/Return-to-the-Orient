@@ -583,8 +583,8 @@
     </Text>
     <Text>
       <GUID>1404000147</GUID>
-      <!--  | service_orient_01 (Bazaar) | Marketplace -->
-      <Text>Торговая площадка</Text>
+      <!--  | service_orient_01 (Bazaar) | Bazaar -->
+      <Text>Базар</Text>
     </Text>
     <Text>
       <GUID>1404000148</GUID>
@@ -3988,8 +3988,8 @@
     </Text>
     <Text>
       <GUID>1404001370</GUID>
-      <!-- Text | RQ_Envoy_Select_RuinAReputation_QuestBookHint | Tariq Bey arrives at the harbour every morning, calls at the Town Hall and then strolls over to the Marketplace. -->
-      <Text>Каждое утро Тарик-бей прибывает в порт, заходит в ратушу, а затем прогуливается до торговой площадки.</Text>
+      <!-- Text | RQ_Envoy_Select_RuinAReputation_QuestBookHint | Tariq Bey arrives at the harbour every morning, calls at the Town Hall and then strolls over to the Bazaar. -->
+      <Text>Каждое утро Тарик-бей прибывает в порт, заходит в ратушу, а затем прогуливается до базара.</Text>
     </Text>
     <Text>
       <GUID>1404001371</GUID>
@@ -4013,8 +4013,8 @@
     </Text>
     <Text>
       <GUID>1404001375</GUID>
-      <!-- Text | RQ_Envoy_Select_RuinAReputation_ReachMarketSummary | At the Marketplace, Tariq Bey stops at a fruit stall. Kemal Bey holds his breath. -->
-      <Text>На торговой площадке Тарик-бей останавливается у фруктового лотка. Кемаль-бей затаил дыхание.</Text>
+      <!-- Text | RQ_Envoy_Select_RuinAReputation_ReachMarketSummary | At the Bazaar, Tariq Bey stops at a fruit stall. Kemal Bey holds his breath. -->
+      <Text>На базаре Тарик-бей останавливается у фруктового лотка. Кемаль-бей затаил дыхание.</Text>
     </Text>
     <Text>
       <GUID>1404001376</GUID>

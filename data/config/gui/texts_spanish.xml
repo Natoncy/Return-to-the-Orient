@@ -583,8 +583,8 @@
     </Text>
     <Text>
       <GUID>1404000147</GUID>
-      <!--  | service_orient_01 (Bazaar) | Marketplace -->
-      <Text>Mercado</Text>
+      <!--  | service_orient_01 (Bazaar) | Bazaar -->
+      <Text>Bazar</Text>
     </Text>
     <Text>
       <GUID>1404000148</GUID>
@@ -3988,8 +3988,8 @@
     </Text>
     <Text>
       <GUID>1404001370</GUID>
-      <!-- Text | RQ_Envoy_Select_RuinAReputation_QuestBookHint | Tariq Bey arrives at the harbour every morning, calls at the Town Hall and then strolls over to the Marketplace. -->
-      <Text>Cada mañana, Tariq Bey llega al puerto, pasa por el ayuntamiento y luego va paseando hasta el mercado.</Text>
+      <!-- Text | RQ_Envoy_Select_RuinAReputation_QuestBookHint | Tariq Bey arrives at the harbour every morning, calls at the Town Hall and then strolls over to the Bazaar. -->
+      <Text>Cada mañana, Tariq Bey llega al puerto, pasa por el ayuntamiento y luego va paseando hasta el bazar.</Text>
     </Text>
     <Text>
       <GUID>1404001371</GUID>
@@ -4013,8 +4013,8 @@
     </Text>
     <Text>
       <GUID>1404001375</GUID>
-      <!-- Text | RQ_Envoy_Select_RuinAReputation_ReachMarketSummary | At the Marketplace, Tariq Bey stops at a fruit stall. Kemal Bey holds his breath. -->
-      <Text>En el mercado, Tariq Bey se detiene en un puesto de fruta. Kemal Bey contiene la respiración.</Text>
+      <!-- Text | RQ_Envoy_Select_RuinAReputation_ReachMarketSummary | At the Bazaar, Tariq Bey stops at a fruit stall. Kemal Bey holds his breath. -->
+      <Text>En el bazar, Tariq Bey se detiene en un puesto de fruta. Kemal Bey contiene la respiración.</Text>
     </Text>
     <Text>
       <GUID>1404001376</GUID>

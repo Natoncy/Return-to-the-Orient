@@ -249,6 +249,139 @@
             </Values>
         </Asset>
     </ModOp>
+    <!-- 1404 Date Gatherer with its own 1404 clips (stand/idle, walk, work), building feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002058</GUID>
+                    <Name>Orient | Date Gatherer</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/date_gatherer/date_gatherer_gatherer.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- 1404 Coffee Plantation Worker with its own 1404 clips (stand/idle, walk, work), building feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002059</GUID>
+                    <Name>Orient | Coffee Plantation Worker</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/coffee_worker/coffee_worker_worker.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- 1404 Silk Farmer with its own 1404 clips (stand/idle, walk, work), building feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002060</GUID>
+                    <Name>Orient | Silk Farmer</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/silk_farmer/silk_farmer_farmer.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- 1404 Sugarcane Worker with its own 1404 clips (stand/idle, walk, work), building feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002061</GUID>
+                    <Name>Orient | Sugarcane Worker</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/sugarcane_worker/sugarcane_worker_worker.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- 1404 Carpet Knotter with its own 1404 clips (stand/idle, walk, work), building feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002062</GUID>
+                    <Name>Orient | Carpet Knotter</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/carpet_knotter/carpet_knotter_knotter.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- 1404 Indigo Farmer with its own 1404 clips (stand/idle, walk, work), building feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002063</GUID>
+                    <Name>Orient | Indigo Farmer</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/indigo_farmer/indigo_farmer_farmer.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- 1404 Spice Farmer with its own 1404 clips (stand/idle, walk, work), building feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002064</GUID>
+                    <Name>Orient | Spice Farmer</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/spice_farmer/spice_farmer_farmer.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
 
     <!-- AF | Resident Tier 01 - Muscular Male  (vanilla 117777) -->
     <ModOp Type="addNextSibling" GUID="117777">

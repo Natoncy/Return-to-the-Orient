@@ -29,7 +29,7 @@ using the unlock editor's parser (.misc_data/tools/unlock_editor). It is a snaps
   - Items: Khalil al-Najjar, The Woodcutter of the Oases; Frame Saw
 - Imperial Kontor I; Desert Road; Wooden Bridge
 - Bazaar (pool)
-  - Buildings: Marketplace
+  - Buildings: Bazaar
   - Goods: Market
   - Items: Regulations for Souks and Supply; Vizier Decree on Urban Jurisdiction
 - Nomad house

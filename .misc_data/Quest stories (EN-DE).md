@@ -149,7 +149,7 @@ Generated review sheet for the second-pass rewrite (2026-10-05). Edit the texts 
 
 ### Diwan Intrigues — The Shadow  <sub>(1404001358)</sub>
 
-*Goal:* Select Tariq Bey, follow him to Town Hall and Marketplace
+*Goal:* Select Tariq Bey, follow him to Town Hall and Bazaar
 
 | | English | Deutsch |
 |---|---|---|
@@ -162,12 +162,12 @@ Generated review sheet for the second-pass rewrite (2026-10-05). Edit the texts 
 | Notification | Envoy Kemal Bey suspects his rival Tariq Bey of secret dealings and asks you to follow him. | Gesandter Kemal Bey verdächtigt seinen Rivalen Tariq Bey geheimer Machenschaften und bittet Sie, ihm zu folgen. |
 | Notification | Tariq Bey turns out to be disappointingly honest. Kemal Bey refuses to believe it. | Tariq Bey erweist sich als enttäuschend ehrlich. Kemal Bey weigert sich, das zu glauben. |
 | Quest book | <b>Tariq Bey has opposed every proposal Kemal Bey has made,</b> and Kemal Bey is convinced that nobody is that principled without a reason. He suspects bribes from the foreign merchants at the harbour, or perhaps secret letters to the Grand Vizier. Either would be the end of Tariq Bey's career — if only someone could prove it. | <b>Tariq Bey hat sich jedem Antrag von Kemal Bey widersetzt,</b> und Kemal Bey ist überzeugt, dass niemand ohne Grund so prinzipientreu ist. Er vermutet Bestechungsgelder der ausländischen Händler am Hafen oder vielleicht geheime Briefe an den Großwesir. Beides wäre das Ende von Tariq Beys Laufbahn – wenn es nur jemand beweisen könnte. |
-| Hint | Tariq Bey arrives at the harbour every morning, calls at the Town Hall and then strolls over to the Marketplace. | Tariq Bey kommt jeden Morgen am Hafen an, macht einen Abstecher ins Rathaus und schlendert dann zum Marktplatz. |
+| Hint | Tariq Bey arrives at the harbour every morning, calls at the Town Hall and then strolls over to the Bazaar. | Tariq Bey kommt jeden Morgen am Hafen an, macht einen Abstecher ins Rathaus und schlendert dann zum Basar. |
 | Objective | Select Tariq Bey to start following him | Wählen Sie Tariq Bey aus, um ihm zu folgen |
 | Notification | Kemal Bey is certain that Tariq Bey will soon show his true colours. | Kemal Bey ist sicher, dass Tariq Bey bald sein wahres Gesicht zeigen wird. |
 | Notification | Tariq Bey spends a long time with the clerks at the Town Hall. Kemal Bey smells bribery. | Tariq Bey verbringt lange Zeit bei den Schreibern im Rathaus. Kemal Bey wittert Bestechung. |
 | Objective | Follow Tariq Bey through the city without being noticed | Folgen Sie Tariq Bey unbemerkt durch die Stadt |
-| Notification | At the Marketplace, Tariq Bey stops at a fruit stall. Kemal Bey holds his breath. | Auf dem Marktplatz bleibt Tariq Bey an einem Obststand stehen. Kemal Bey hält den Atem an. |
+| Notification | At the Bazaar, Tariq Bey stops at a fruit stall. Kemal Bey holds his breath. | Auf dem Basar bleibt Tariq Bey an einem Obststand stehen. Kemal Bey hält den Atem an. |
 | Object | Envoy Tariq Bey | Gesandter Tariq Bey |
 
 ### Diwan Intrigues — Stern Decrees  <sub>(1404001376)</sub>

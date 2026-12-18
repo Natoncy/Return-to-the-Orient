@@ -117,7 +117,7 @@ to be started standalone): 1404001359, 1404001360, 1404001361.
 | 1662 Lessons of the Realm | 1304 Trinkets from the West + Carpet Workshop, Date Plantation, Camel Farm in the area |
 | 1321 The Forged Seal | 1662 Lessons of the Realm + a Mosque in the area |
 | 1351 White Pebbles | 1330 The Speech + Town Hall in the area |
-| 1358 The Shadow | 1351 White Pebbles + Town Hall in the area + a Marketplace in the session |
+| 1358 The Shadow | 1351 White Pebbles + Town Hall in the area + a Bazaar in the session |
 | 1376 Stern Decrees | 1358 The Shadow |
 | 1412 Penance | 1405 Festive Splendour + 3 Nomad houses in the area |
 | 1426 The Fast | 1412 Penance + Rose Water and Marzipan unlocked |
