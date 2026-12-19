@@ -124,6 +124,25 @@
 			<zf>0.099853515625</zf>
 		</Extents>
 	</Dummy>
+	<Dummy>
+		<Name>transporter_spawn</Name>
+		<Position>
+			<xf>-1.25</xf>
+			<yf>0</yf>
+			<zf>-0.5</zf>
+		</Position>
+		<Rotation>
+			<xf>0</xf>
+			<yf>-1</yf>
+			<zf>0</zf>
+			<wf>0</wf>
+		</Rotation>
+		<Extents>
+			<xf>0.1</xf>
+			<yf>0.1</yf>
+			<zf>0.1</zf>
+		</Extents>
+	</Dummy>
 
 	<IntersectBox>
 		<Name>Hitbox_0</Name>

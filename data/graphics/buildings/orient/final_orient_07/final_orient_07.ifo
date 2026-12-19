@@ -128,9 +128,9 @@
 	<Dummy>
 		<Name>transporter_spawn</Name>
 		<Position>
-			<xf>-1.25</xf>
+			<xf>1.250000</xf>
 			<yf>0</yf>
-			<zf>-1.25</zf>
+			<zf>-1.000000</zf>
 		</Position>
 		<Rotation>
 			<xf>0.000000</xf>

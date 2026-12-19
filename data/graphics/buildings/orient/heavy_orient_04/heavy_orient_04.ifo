@@ -132,6 +132,25 @@
 			<zf>0.1</zf>
 		</Extents>
 	</Dummy>
+	<Dummy>
+		<Name>transporter_spawn</Name>
+		<Position>
+			<xf>1.5</xf>
+			<yf>0</yf>
+			<zf>-1.25</zf>
+		</Position>
+		<Rotation>
+			<xf>0</xf>
+			<yf>0.707107</yf>
+			<zf>0</zf>
+			<wf>0.707107</wf>
+		</Rotation>
+		<Extents>
+			<xf>0.1</xf>
+			<yf>0.1</yf>
+			<zf>0.1</zf>
+		</Extents>
+	</Dummy>
 	<FeedbackBlocker>
 		<Position>
 			<xf>-2.000000</xf>

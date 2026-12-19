@@ -1,0 +1,1738 @@
+[
+ {
+  "cfg": "data/graphics/buildings/orient/oriental_embassy/oriental_embassy.cfg",
+  "root": "",
+  "template": "BuffFactory",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404009400",
+    "name": "Oriental Embassy",
+    "text": "Oriental Embassy",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_03/heavy_orient_03_01.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000878",
+    "name": "heavy_orient_03 (elmore module ORIENT)",
+    "text": "Ore Drum Module",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_03/heavy_orient_03_02.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000878",
+    "name": "heavy_orient_03 (elmore module ORIENT)",
+    "text": "Ore Drum Module",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_03/heavy_orient_03_03.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000878",
+    "name": "heavy_orient_03 (elmore module ORIENT)",
+    "text": "Ore Drum Module",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_06/heavy_orient_06_01.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005004",
+    "name": "heavy_orient_06 (elmore module MODERATE)",
+    "text": "Ore Drum Module",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_06/heavy_orient_06_02.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005004",
+    "name": "heavy_orient_06 (elmore module MODERATE)",
+    "text": "Ore Drum Module",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_06/heavy_orient_06_03.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005004",
+    "name": "heavy_orient_06 (elmore module MODERATE)",
+    "text": "Ore Drum Module",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/rammed_earth_farm/rammed_earth_pool_field_01.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404009003",
+    "name": "rammed earth sand pit",
+    "text": "Sand Pit",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/rammed_earth_farm/rammed_earth_pool_field_02.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404009003",
+    "name": "rammed earth sand pit",
+    "text": "Sand Pit",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/rammed_earth_farm/rammed_earth_pool_field_03.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404009003",
+    "name": "rammed earth sand pit",
+    "text": "Sand Pit",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/silo_module_orient/silo_module_orient.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005007",
+    "name": "agriculture_orient_fertilizer_module",
+    "text": "",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/silo_regular_orient/silo_regular_orient.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404003400",
+    "name": "agriculture_orient_silo_module (Silo, camel farm feed)",
+    "text": "",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/tractor_module_orient/tractor_module_orient.cfg",
+  "root": "",
+  "template": "BuffFactoryModule",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005010",
+    "name": "orient_agriculture_tractor_module (Tractor)",
+    "text": "",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/factory/south/carpet_workshop/s_carpet_workshop.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000171",
+    "name": "final_orient_05 (Carpet Workshop)",
+    "text": "Carpet Workshop",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/factory/south/confectioner/s_confectioner.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000162",
+    "name": "final_orient_03 (Confectioners Workshop)",
+    "text": "Confectioner's Workshop",
+    "ins": 3,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/factory/south/mosaic_workshop/s_mosaic_workshop.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000157",
+    "name": "final_orient_01 (Mosaic Workshop)",
+    "text": "Mosaic Workshop",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/factory/south/perfumery/s_perfumery.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000294",
+    "name": "final_orient_06 (perfumery)",
+    "text": "Perfumery",
+    "ins": 3,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/farm/north/spice_farm/n_spice_farm.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000170",
+    "name": "final_orient_04 (Spice Mill)",
+    "text": "Spice Mill",
+    "ins": 3,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/coastal_orient_01/coastal_orient_01.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1404000861",
+    "name": "coastal_orient_01 (pearl diver)",
+    "text": "Pearl Diver",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/export_orient_01/export_orient_01.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005020",
+    "name": "export_orient_01 (Tea Brewery)",
+    "text": "Tea Brewery",
+    "ins": 4,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/export_orient_02/export_orient_02.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005023",
+    "name": "export_orient_02 (Lokum Baker)",
+    "text": "Lokum Baker",
+    "ins": 4,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/export_orient_04/export_orient_04.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005086",
+    "name": "export_orient_10 (Cold Press)",
+    "text": "Cold Press",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/final_orient_07/final_orient_07.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000308",
+    "name": "final_orient_07 (kaftan tailor)",
+    "text": "Kaftan Tailor",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/final_orient_08/final_orient_08.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000309",
+    "name": "final_orient_08 (turban weaver)",
+    "text": "Turban Weaver",
+    "ins": 4,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/goldsmith/s_goldsmith_ceremonial_sabers.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000161",
+    "name": "pearl_necklace_workshop_orient",
+    "text": "Pearl Necklace Workshop",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_04/heavy_orient_04.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000883",
+    "name": "heavy_orient_04 (acid plant)",
+    "text": "Acid Plant",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_05/heavy_orient_05.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000886",
+    "name": "heavy_orient_05 (elmore mixer)",
+    "text": "Flotation Plant",
+    "ins": 3,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_07/heavy_orient_07.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005011",
+    "name": "heavy_orient_07 (FuelStation)",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/rammed_earth_farm/rammed_earth_farm.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404004107",
+    "name": "production_orient_12_ai (Rammed Earth Works, AI only)",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404009002",
+    "name": "production_orient_12 (Rammed Earth Works)",
+    "text": "Rammed Earth Works",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/gvdb/orient/goldschmelze/s_goldschmelze_arak.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005121",
+    "name": "export_orient_11 (Arak Distillery)",
+    "text": "Arak Distillery",
+    "ins": 3,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/baecker/s_bakery_hummus.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005084",
+    "name": "export_orient_09 (Hummus Kitchen)",
+    "text": "Hummus Kitchen",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/baecker/s_bakery.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005035",
+    "name": "export_orient_04 (Fruit Manufactury)",
+    "text": "Fruit Manufactory",
+    "ins": 4,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/schmied/s_toolmakers_workshop.cfg",
+  "root": "",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005044",
+    "name": "export_orient_06_incense_workshop (Incense Workshop)",
+    "text": "Incense Workshop",
+    "ins": 3,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_products/shared_sulfur_production_lion053/data/graphics/mod_buildings/sulfur_module_colony01/mining_sulfur_module_01.cfg",
+  "root": "shared_products/shared_sulfur_production_lion053",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1500302351",
+    "name": "Sulfur Module Colony01",
+    "text": "",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "shared_products/shared_sulfur_production_lion053/data/graphics/mod_buildings/sulfur_module/mining_sulfur_module_01.cfg",
+  "root": "shared_products/shared_sulfur_production_lion053",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "2100115090",
+    "name": "Sulfur Module",
+    "text": "",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "shared_products/shared_sulfur_production_lion053/data/graphics/mod_buildings/sulfur_pit/sulfur_pit.cfg",
+  "root": "shared_products/shared_sulfur_production_lion053",
+  "template": "FactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1500302570",
+    "name": "Sulfur_Pit",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_misc/shared_ow_tools_jakob/data/jakob/tools/tools_workshop/building0.cfg",
+  "root": "shared_misc/shared_ow_tools_jakob",
+  "template": "FactoryBuilding7Variable",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1500010154",
+    "name": "tools_workshop",
+    "text": "",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_misc/shared_ow_tools_jakob/data/jakob/tools/tools_workshop/building10.cfg",
+  "root": "shared_misc/shared_ow_tools_jakob",
+  "template": "FactoryBuilding7Variable",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1500010154",
+    "name": "tools_workshop",
+    "text": "",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_misc/shared_ow_tools_jakob/data/jakob/tools/tools_workshop/building12.cfg",
+  "root": "shared_misc/shared_ow_tools_jakob",
+  "template": "FactoryBuilding7Variable",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1500010154",
+    "name": "tools_workshop",
+    "text": "",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_misc/shared_ow_tools_jakob/data/jakob/tools/tools_workshop/building13.cfg",
+  "root": "shared_misc/shared_ow_tools_jakob",
+  "template": "FactoryBuilding7Variable",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1500010154",
+    "name": "tools_workshop",
+    "text": "",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_misc/shared_ow_tools_jakob/data/jakob/tools/tools_workshop/building15.cfg",
+  "root": "shared_misc/shared_ow_tools_jakob",
+  "template": "FactoryBuilding7Variable",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1500010154",
+    "name": "tools_workshop",
+    "text": "",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_misc/shared_ow_tools_jakob/data/jakob/tools/tools_workshop/building2.cfg",
+  "root": "shared_misc/shared_ow_tools_jakob",
+  "template": "FactoryBuilding7Variable",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1500010154",
+    "name": "tools_workshop",
+    "text": "",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_misc/shared_ow_tools_jakob/data/jakob/tools/tools_workshop/building8.cfg",
+  "root": "shared_misc/shared_ow_tools_jakob",
+  "template": "FactoryBuilding7Variable",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1500010154",
+    "name": "tools_workshop",
+    "text": "",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_02/heavy_orient_02.cfg",
+  "root": "",
+  "template": "FactoryBuildingWithModules",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404001302",
+    "name": "heavy_orient_02 (Silver Smelter)",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/heavy_orient_08/heavy_orient_08.cfg",
+  "root": "",
+  "template": "FactoryBuildingWithModules",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005112",
+    "name": "heavy_orient_08 (Copper Smelter)",
+    "text": "Copper Smelter",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/farm/south/almond_grove/s_almond_grove.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000160",
+    "name": "agriculture_orient_02 (Almond Plantation)",
+    "text": "Almond Farm",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/farm/south/coffee_plantation/s_coffee_plantation.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000300",
+    "name": "agriculture_orient_05 (Pomegranate Farm)",
+    "text": "Pomegranate Farm",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/farm/south/date_grove/s_date_grove.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000159",
+    "name": "agriculture_orient_01 (Date Plantation)",
+    "text": "Date Farm",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/farm/south/goat_farm/s_goatfarm.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000303",
+    "name": "animal_orient_02 (Camel Farm)",
+    "text": "Camel Farm",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/farm/south/rose_nursery/s_rose_nursery.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000292",
+    "name": "agriculture_orient_04 (Rose Nursery)",
+    "text": "Rose Nursery",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/farm/south/silk_plantation/s_silk_plantation.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000169",
+    "name": "agriculture_orient_03 (Silk Plantation)",
+    "text": "Silk Plantation",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/agriculture_orient_07/agriculture_orient_07.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005025",
+    "name": "agriculture_orient_07 (Pistachio Farm)",
+    "text": "Pistachio Farm",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/agriculture_orient_09/agriculture_orient_09.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005076",
+    "name": "agriculture_orient_09 (Olive Plantation)",
+    "text": "Olive Plantation",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/agriculture_orient_10/agriculture_orient_10.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005082",
+    "name": "agriculture_orient_10 (Chickpea farm)",
+    "text": "Chickpea Farm",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/agriculture_orient_11/agriculture_orient_11.cfg",
+  "root": "",
+  "template": "FarmBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005090",
+    "name": "agriculture_orient_11 (Aniseed farm)",
+    "text": "Aniseed Farm",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_production_silver_bars/data/graphics/buildings/production/coastal_colony01_cyanide_leacher/coastal_colony01_cyanide_leacher.cfg",
+  "root": "shared_production_silver_bars",
+  "template": "FarmBuilding",
+  "terrain": "Coast",
+  "assets": [
+   {
+    "guid": "1957006132",
+    "name": "Cyanide Leacher",
+    "text": "",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/lumberjack/lumberjack.cfg",
+  "root": "",
+  "template": "FreeAreaBuilding",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000865",
+    "name": "agriculture_orient_06 (Palm Lumberjack)",
+    "text": "",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/kontor/kontor_01.cfg",
+  "root": "",
+  "template": "HarborWarehouse7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000218",
+    "name": "kontor_main_orient_01",
+    "text": "",
+    "ins": 0,
+    "outs": 0
+   },
+   {
+    "guid": "1404000862",
+    "name": "kontor_imperial_orient_01",
+    "text": "",
+    "ins": 0,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/kontor/kontor_02.cfg",
+  "root": "",
+  "template": "HarborWarehouse7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000863",
+    "name": "kontor_imperial_orient_02",
+    "text": "",
+    "ins": 0,
+    "outs": 0
+   },
+   {
+    "guid": "1404001108",
+    "name": "kontor_main_orient_02",
+    "text": "",
+    "ins": 0,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/kontor/kontor_03.cfg",
+  "root": "",
+  "template": "HarborWarehouse7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000864",
+    "name": "kontor_imperial_orient_03",
+    "text": "",
+    "ins": 0,
+    "outs": 0
+   },
+   {
+    "guid": "1404001109",
+    "name": "kontor_main_orient_03",
+    "text": "",
+    "ins": 0,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/factory/south/roast_house/s_roast_house.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000291",
+    "name": "Coffee House",
+    "text": "Coffee House",
+    "ins": 1,
+    "outs": 0
+   },
+   {
+    "guid": "1404003320",
+    "name": "Coffee House Black Coffee",
+    "text": "Coffee House: Black Coffee",
+    "ins": 1,
+    "outs": 0
+   },
+   {
+    "guid": "1404003321",
+    "name": "Coffee House Milk Coffee",
+    "text": "Coffee House: Milk Coffee",
+    "ins": 2,
+    "outs": 0
+   },
+   {
+    "guid": "1404003322",
+    "name": "Coffee House Cardamom Coffee",
+    "text": "Coffee House: Cardamom Coffee",
+    "ins": 2,
+    "outs": 0
+   },
+   {
+    "guid": "1404003323",
+    "name": "Coffee House Date Coffee",
+    "text": "Coffee House: Date Coffee",
+    "ins": 2,
+    "outs": 0
+   },
+   {
+    "guid": "1404003324",
+    "name": "Coffee House Rose Coffee",
+    "text": "Coffee House: Rose Coffee",
+    "ins": 2,
+    "outs": 0
+   },
+   {
+    "guid": "1404003325",
+    "name": "Coffee House Honey Coffee",
+    "text": "Coffee House: Honey Coffee",
+    "ins": 2,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/market_stand_05/market_stand_05_props.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000367",
+    "name": "Marketstall_IceCream",
+    "text": "Marketstall: Ice Cream",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/market_stand_05/market_stand_05.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000367",
+    "name": "Marketstall_IceCream",
+    "text": "Marketstall: Ice Cream",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/market_stand_06/market_stand_06_props.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000370",
+    "name": "Marketstall_SteamCarriages",
+    "text": "Marketstall: Steam Carriages",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/market_stand_06/market_stand_06.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000370",
+    "name": "Marketstall_SteamCarriages",
+    "text": "Marketstall: Steam Carriages",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/market_stand_07/market_stand_07_props.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000369",
+    "name": "Marketstall_Scooter",
+    "text": "Marketstall: Scooter",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/market_stand_07/market_stand_07.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000369",
+    "name": "Marketstall_Scooter",
+    "text": "Marketstall: Scooter",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/market_stand_08/market_stand_08.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000366",
+    "name": "Marketstall_Gramophones",
+    "text": "Marketstall: Gramophones",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/n_market_stand01/n_market_stand01.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000373",
+    "name": "Marketstall_Biscuits",
+    "text": "Marketstall: Biscuits",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/n_market_stand02/n_market_stand02_props.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000365",
+    "name": "Marketstall_Fans",
+    "text": "Marketstall: Fans",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/n_market_stand02/n_market_stand02.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000365",
+    "name": "Marketstall_Fans",
+    "text": "Marketstall: Fans",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/s_market_stand01/s_market_stand_01.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000356",
+    "name": "Marketstall_PocketWatches",
+    "text": "Marketstall: Pocket Watches",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/market_stalls/s_market_stand02/s_market_stand_02.cfg",
+  "root": "",
+  "template": "Mall",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000371",
+    "name": "Marketstall_Typewriters",
+    "text": "Marketstall: Typewriters",
+    "ins": 1,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/public/south/sultan_mosque/s_sultan_mosque_unfinished_00.cfg",
+  "root": "",
+  "template": "MonumentColony",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000323",
+    "name": "grand_mosque_0",
+    "text": "Grand Mosque: Foundations",
+    "ins": 4,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/public/south/sultan_mosque/s_sultan_mosque_unfinished_01.cfg",
+  "root": "",
+  "template": "MonumentColony",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000324",
+    "name": "grand_mosque_1",
+    "text": "Grand Mosque: Prayer Hall",
+    "ins": 5,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/public/south/sultan_mosque/s_sultan_mosque_unfinished_02.cfg",
+  "root": "",
+  "template": "MonumentColony",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000325",
+    "name": "grand_mosque_2",
+    "text": "Grand Mosque: Towers",
+    "ins": 6,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/lighthouse/iaam/orient/005kustengebaude/leuchtturm/stufe01/leuchtturm01.cfg",
+  "root": "",
+  "template": "MonumentColony_ItemSocket",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1404004800",
+    "name": "orient_lighthouse_0",
+    "text": "Oriental Lighthouse: Foundations",
+    "ins": 4,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/lighthouse/iaam/orient/005kustengebaude/leuchtturm/stufe02/leuchtturm02.cfg",
+  "root": "",
+  "template": "MonumentColony_ItemSocket",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1404007000",
+    "name": "orient_lighthouse_1",
+    "text": "Oriental Lighthouse: Tower",
+    "ins": 5,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/lighthouse/iaam/orient/005kustengebaude/leuchtturm/stufe03/leuchtturm03.cfg",
+  "root": "",
+  "template": "MonumentColony_ItemSocket",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1404007001",
+    "name": "orient_lighthouse_2",
+    "text": "Oriental Lighthouse: Lantern Room",
+    "ins": 6,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/erzschmelze/s_ore_smelter_blue.cfg",
+  "root": "",
+  "template": "Multifactory",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000312",
+    "name": "smith_orient_01 (ceremonial sabers)",
+    "text": "Oriental Smith: Ceremonial Sabers",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/erzschmelze/s_ore_smelter_mirror.cfg",
+  "root": "",
+  "template": "Multifactory",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005113",
+    "name": "smith_orient_02 (alembics)",
+    "text": "Oriental Smith: Alembics",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/erzschmelze/s_ore_smelter.cfg",
+  "root": "",
+  "template": "Multifactory",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404008000",
+    "name": "smith_orient_00 (base)",
+    "text": "Oriental Smith",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/kupferschmelze/s_copper_smelter.cfg",
+  "root": "",
+  "template": "Multifactory",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000315",
+    "name": "manufacturer_orient_02 (chandeliers)",
+    "text": "Oriental Workshop: Chandeliers",
+    "ins": 4,
+    "outs": 1
+   },
+   {
+    "guid": "1404000316",
+    "name": "manufacturer_orient_03 (hookahs)",
+    "text": "Oriental Workshop: Hookahs",
+    "ins": 3,
+    "outs": 1
+   },
+   {
+    "guid": "1404000321",
+    "name": "manufacturer_orient_00 (base)",
+    "text": "Oriental Workshop",
+    "ins": 2,
+    "outs": 1
+   },
+   {
+    "guid": "1404005130",
+    "name": "manufacturer_orient_06 (astrolabes)",
+    "text": "Oriental Workshop: Astrolabes",
+    "ins": 3,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/toepfer/s_toepfer_chickpeas.cfg",
+  "root": "",
+  "template": "Multifactory",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005100",
+    "name": "roastery_orient_02 (Chickpea Roaster)",
+    "text": "Roastery: Chickpeas",
+    "ins": 3,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/toepfer/s_toepfer_coffee.cfg",
+  "root": "",
+  "template": "Multifactory",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005124",
+    "name": "roastery_orient_03 (Coffee Roaster)",
+    "text": "Roastery: Coffee",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/sbm/iaam/orient/004handwerk/toepfer/s_toepfer_pistachios.cfg",
+  "root": "",
+  "template": "Multifactory",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404005027",
+    "name": "roastery_orient_01 (Pistachio Roaster)",
+    "text": "Roastery: Pistachios",
+    "ins": 2,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/native/south/sultan_residence/s_sultan_residence.cfg",
+  "root": "",
+  "template": "PostBoxBuildingWithPublicService",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000204",
+    "name": "consulate",
+    "text": "Consulate",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/mining_orient_01/mining_orient_01.cfg",
+  "root": "",
+  "template": "SlotFactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404001300",
+    "name": "mining_orient_01 (Silver Ore Mine)",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/river_orient_01/river_orient_01.cfg",
+  "root": "",
+  "template": "SlotFactoryBuilding7",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404003903",
+    "name": "river_orient_01 (Agate Collector)",
+    "text": "Agate Collector",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404004109",
+    "name": "river_orient_01_ai (Agate Collector, AI only)",
+    "text": "",
+    "ins": 0,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/trading_company_orient/import_pier_orient.cfg",
+  "root": "",
+  "template": "TradeCompany_Module",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1404003202",
+    "name": "trading_company_orient (Ebony Import Dock)",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003203",
+    "name": "trading_company_orient (Honey Import Dock)",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/trading_company_orient/trading_company_foreign_chamber_tcross.cfg",
+  "root": "",
+  "template": "TradeCompany_Module",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1404003206",
+    "name": "trading_company_orient (Mosaic Export Dock)",
+    "text": "Export Dock: Mosaic",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003207",
+    "name": "trading_company_orient (Rose Water Export Dock)",
+    "text": "Export Dock: Rose Water",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003208",
+    "name": "trading_company_orient (Ceremonial Sabers Export Dock)",
+    "text": "Export Dock: Ceremonial Sabers",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003209",
+    "name": "trading_company_orient (Flotation Concentrate Export Dock)",
+    "text": "Export Dock: Flotation Concentrate",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003210",
+    "name": "trading_company_orient (Pearl Necklaces Export Dock)",
+    "text": "Export Dock: Pearl Necklaces",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003211",
+    "name": "trading_company_orient (Chandeliers Export Dock)",
+    "text": "Export Dock: Chandeliers",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/buildings/orient/trading_company_orient/trading_company_packaging_straight.cfg",
+  "root": "",
+  "template": "TradeCompany_Module",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1404003206",
+    "name": "trading_company_orient (Mosaic Export Dock)",
+    "text": "Export Dock: Mosaic",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003207",
+    "name": "trading_company_orient (Rose Water Export Dock)",
+    "text": "Export Dock: Rose Water",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003208",
+    "name": "trading_company_orient (Ceremonial Sabers Export Dock)",
+    "text": "Export Dock: Ceremonial Sabers",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003209",
+    "name": "trading_company_orient (Flotation Concentrate Export Dock)",
+    "text": "Export Dock: Flotation Concentrate",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003210",
+    "name": "trading_company_orient (Pearl Necklaces Export Dock)",
+    "text": "Export Dock: Pearl Necklaces",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1404003211",
+    "name": "trading_company_orient (Chandeliers Export Dock)",
+    "text": "Export Dock: Chandeliers",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_importdock/Natoncy_shared_importdock_honey/data/drakkam/buildings/production/trading_company/import_pier_moderate.cfg",
+  "root": "shared_importdock/Natoncy_shared_importdock_honey",
+  "template": "TradeCompany_Module",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1404000382",
+    "name": "OW Hacienda import dock honey",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005406",
+    "name": "OW Hacienda import dock ebony",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_misc/Taludas_shared_tradingcompany/data/drakkam/buildings/production/trading_company/trading_company_foreign_chamber_tcross.cfg",
+  "root": "shared_misc/Taludas_shared_tradingcompany",
+  "template": "TradeCompany_Module",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1999005376",
+    "name": "OW Hacienda export dock steel",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005377",
+    "name": "OW Hacienda export dock weapons",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005378",
+    "name": "OW Hacienda export dock sewing machines",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005379",
+    "name": "OW Hacienda export dock dynamit",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005380",
+    "name": "OW Hacienda export dock heavy weapons",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005381",
+    "name": "OW Hacienda export dock steammotors",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005382",
+    "name": "OW Hacienda export dock typewriters",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "shared_misc/Taludas_shared_tradingcompany/data/drakkam/buildings/production/trading_company/trading_company_packaging_straight.cfg",
+  "root": "shared_misc/Taludas_shared_tradingcompany",
+  "template": "TradeCompany_Module",
+  "terrain": "Water_Including_Coast",
+  "assets": [
+   {
+    "guid": "1999005376",
+    "name": "OW Hacienda export dock steel",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005377",
+    "name": "OW Hacienda export dock weapons",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005378",
+    "name": "OW Hacienda export dock sewing machines",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005379",
+    "name": "OW Hacienda export dock dynamit",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005380",
+    "name": "OW Hacienda export dock heavy weapons",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005381",
+    "name": "OW Hacienda export dock steammotors",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   },
+   {
+    "guid": "1999005382",
+    "name": "OW Hacienda export dock typewriters",
+    "text": "",
+    "ins": 1,
+    "outs": 1
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/public/south/oriental_market_building/s_oriental_market_building_01.cfg",
+  "root": "",
+  "template": "Warehouse",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404000156",
+    "name": "logistic_orient_01 (Warehouse I)",
+    "text": "",
+    "ins": 0,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/public/south/oriental_market_building/s_oriental_market_building_02.cfg",
+  "root": "",
+  "template": "Warehouse",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404001106",
+    "name": "logistic_orient_02 (Warehouse II)",
+    "text": "",
+    "ins": 0,
+    "outs": 0
+   }
+  ]
+ },
+ {
+  "cfg": "data/graphics/1404_import/buildings/public/south/oriental_market_building/s_oriental_market_building_03.cfg",
+  "root": "",
+  "template": "Warehouse",
+  "terrain": "",
+  "assets": [
+   {
+    "guid": "1404001107",
+    "name": "logistic_orient_03 (Warehouse III)",
+    "text": "",
+    "ins": 0,
+    "outs": 0
+   }
+  ]
+ }
+]

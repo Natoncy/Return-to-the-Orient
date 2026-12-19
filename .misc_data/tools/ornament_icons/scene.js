@@ -56,9 +56,11 @@ function xfOf(n) {
 }
 
 // ---- file resolution ----
-function makeResolver(modRoot) {
+// extra: more data roots searched after modRoot (shared submods)
+function makeResolver(modRoot, extra = []) {
+  const bases = [modRoot, ...extra, VANILLA];
   const norm = r => r.replace(/\\/g, '/').replace(/^\/+/, '');
-  const find = rel => { rel = norm(rel); for (const b of [modRoot, VANILLA]) { const p = path.join(b, rel); if (fs.existsSync(p)) return p; } return null; };
+  const find = rel => { rel = norm(rel); for (const b of bases) { const p = path.join(b, rel); if (fs.existsSync(p)) return p; } return null; };
   const texCache = new Map();
   function texture(rel) {
     if (!rel) return null;
@@ -67,7 +69,7 @@ function makeResolver(modRoot) {
     if (texCache.has(rel)) return texCache.get(rel);
     const base = rel.replace(/\.(psd|png|dds|tga)$/i, '');
     let img = null;
-    for (const b of [modRoot, VANILLA]) {
+    for (const b of bases) {
       const dds = path.join(b, base + '_0.dds');
       if (fs.existsSync(dds)) {
         const out = path.join(CACHE, 'tex_' + H(dds) + '.png');
@@ -151,9 +153,9 @@ function material(m, R) {
 }
 
 // ---- scene collection ----
-// opts.skipModel(name, fileName) -> true to drop a model
+// opts.skipModel(name, fileName, node) -> true to drop a model
 function loadScene(modRoot, cfgRel, rootXf = IDENT, opts = {}) {
-  const R = makeResolver(modRoot);
+  const R = makeResolver(modRoot, opts.extraRoots);
   const tris = [], decals = [], sprites = [];
   const seen = [];
   function addMesh(prims, mats, T, lodMap, src) {
@@ -182,7 +184,7 @@ function loadScene(modRoot, cfgRel, rootXf = IDENT, opts = {}) {
     for (const m of configs(main, 'Models')) {
       const fn = val(m, 'FileName');
       if (!fn) continue;
-      if (opts.skipModel && opts.skipModel(val(m, 'Name', ''), fn)) continue;
+      if (opts.skipModel && opts.skipModel(val(m, 'Name', ''), fn, m)) continue;
       const W = compose(T, xfOf(m));
       const mats = configs(m, 'Materials').map(x => material(x, R));
       // MaterialLODInfos: LOD 0 slot -> material index
