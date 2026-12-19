@@ -56,11 +56,6 @@
 				<Constructable />
 				<Locked />
 				<SoundEmitter>
-					<ActiveSounds>
-						<Item>
-							<Sound>270304</Sound>
-						</Item>
-					</ActiveSounds>
 					<ConstructionSounds>
 						<BuildSuccessful>
 							<Item>

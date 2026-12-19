@@ -63,11 +63,6 @@
 					<SkyDayListener>1</SkyDayListener>
 				</Mesh>
 				<SoundEmitter>
-					<ActiveSounds>
-						<Item>
-							<Sound>270304</Sound>
-						</Item>
-					</ActiveSounds>
 					<DestroySounds>
 						<Item>
 							<Sound>9818756</Sound>

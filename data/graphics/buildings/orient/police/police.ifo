@@ -19,6 +19,12 @@
 			<zf>5.7576</zf>
 		</Extents>
 	</BoundingBox>
+	<Sequence>
+		<Id>0</Id>
+		<Duration>1000</Duration>
+		<Looped>1</Looped>
+		<Speed>1</Speed>
+	</Sequence>
 	<BuildBlocker>
 		<Position>
 			<xf>-3.000000</xf>

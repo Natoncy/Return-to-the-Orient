@@ -120,13 +120,7 @@
                     </Skins>
                     <DefaultParticipant>Mod8</DefaultParticipant>
                 </Object>
-                <SoundEmitter>
-                    <ActiveSounds>
-                        <Item>
-                            <Sound>270304</Sound>
-                        </Item>
-                    </ActiveSounds>
-                </SoundEmitter>
+                <SoundEmitter/>
                 <Cost>
                     <Costs>
                         <Item>
