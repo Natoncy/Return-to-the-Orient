@@ -382,6 +382,44 @@
             </Values>
         </Asset>
     </ModOp>
+    <!-- 1404 Almond Gatherer with its own 1404 clips (stand/idle, walk, work), building feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002065</GUID>
+                    <Name>Orient | Almond Gatherer</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/almond_gatherer/almond_gatherer_gatherer.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- 1404 Rose Grower with its own 1404 clips (stand/idle, walk, work), building feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002066</GUID>
+                    <Name>Orient | Rose Grower</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/rose_grower/rose_grower_grower.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
 
     <!-- AF | Resident Tier 01 - Muscular Male  (vanilla 117777) -->
     <ModOp Type="addNextSibling" GUID="117777">
