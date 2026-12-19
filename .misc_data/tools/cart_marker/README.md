@@ -20,7 +20,9 @@ Plain Node.js plus PowerShell for the captions. Needs the extracted vanilla tree
 ## What it measures
 
 - The cart is the Orient factory transporter (`economy_market_horse_carriage_02`: cart and cargo at ×1.3, camel at
-  ×2.86, no driver), 2.7 long and 0.8 wide, centred on the marker.
+  ×2.86, no driver), drawn at half that size like the engine does: 1.35 long and 0.4 wide, centred on the marker.
+  The half size was measured in an in-game screenshot (2026-12-19). Until then the tool used the full cfg size, so the
+  42 markers applied that day were chosen for a cart twice as big.
 - **Heading:** out of the building through the nearest footprint edge. A turned dummy keeps the edge its +x faces
   (vanilla turns the dummy's +x outward). How the engine turns the cart at the marker is not known, this is an assumption.
 - **clip:** share of the cart's top-down outline where the model or a prop is lower than the cart is tall there

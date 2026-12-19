@@ -82,6 +82,10 @@ function loadCart() {
       add(m, v => [px + s * v[2] * sc, py + v[1] * sc, -s * v[0] * sc]);
     }
   }
+  // The engine draws vehicles at half their cfg size: in the user's in-game screenshot (Kaftan Tailor, 2026-12-19)
+  // cart plus camel measure 1.35 tiles, the cfg rig 2.7.
+  const WORLD = 0.5;
+  for (const t of tris) t.v = t.v.map(v => v.map(c => c * WORLD));
   const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
   for (const t of tris) for (const v of t.v) for (let k = 0; k < 3; k++) { lo[k] = Math.min(lo[k], v[k]); hi[k] = Math.max(hi[k], v[k]); }
   // top-down height profile on a grid (u along the cart, w across): the cart's outline and how tall it is where
