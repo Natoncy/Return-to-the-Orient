@@ -39,6 +39,25 @@
 								</Values>
 							</SubTrigger>
 						</Item>
+						<Item>
+							<SubTrigger>
+								<Template>AutoCreateTrigger</Template>
+								<Values>
+									<Trigger>
+										<TriggerCondition>
+											<Template>ConditionIsMultiplayer</Template>
+											<Values>
+												<Condition />
+												<ConditionIsMultiplayer />
+												<ConditionPropsNegatable>
+													<NegateCondition>1</NegateCondition>
+												</ConditionPropsNegatable>
+											</Values>
+										</TriggerCondition>
+									</Trigger>
+								</Values>
+							</SubTrigger>
+						</Item>
 					</SubTriggers>
 					<TriggerActions>
 						<Item>
@@ -52,6 +71,64 @@
 								</Values>
 							</TriggerAction>
 						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionSetIslandName</Template>
+								<Values>
+									<Action />
+									<ActionSetIslandName>
+										<SessionIsland>1404000000</SessionIsland>
+										<IslandAsset>1404000973</IslandAsset>
+										<NewIslandName>1404001002</NewIslandName>
+									</ActionSetIslandName>
+								</Values>
+							</TriggerAction>
+						</Item>
+					</TriggerActions>
+				</Trigger>
+				<TriggerSetup />
+			</Values>
+		</Asset>
+		<Asset>
+			<Template>Trigger</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005234</GUID>
+					<Name>Enter Orient Session Multiplayer</Name>
+				</Standard>
+				<Trigger>
+					<TriggerCondition>
+						<Template>ConditionActiveSession</Template>
+						<Values>
+							<Condition />
+							<ConditionActiveSession>
+								<ActiveSession>1404000000</ActiveSession>
+							</ConditionActiveSession>
+						</Values>
+					</TriggerCondition>
+					<!-- regular games only: creative games get 1404005232 instead -->
+					<SubTriggers>
+						<Item>
+							<SubTrigger>
+								<Template>AutoCreateTrigger</Template>
+								<Values>
+									<Trigger>
+										<TriggerCondition>
+											<Template>ConditionIsCreativeMode</Template>
+											<Values>
+												<Condition />
+												<ConditionIsCreativeMode />
+												<ConditionPropsNegatable>
+													<NegateCondition>1</NegateCondition>
+												</ConditionPropsNegatable>
+											</Values>
+										</TriggerCondition>
+									</Trigger>
+								</Values>
+							</SubTrigger>
+						</Item>
+					</SubTriggers>
+					<TriggerActions>
 						<Item>
 							<TriggerAction>
 								<Template>ActionSetIslandName</Template>
