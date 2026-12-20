@@ -20,6 +20,27 @@
 							<ConditionPropsNegatable />
 						</Values>
 					</TriggerCondition>
+					<SubTriggers>
+						<Item>
+							<SubTrigger>
+								<Template>AutoCreateTrigger</Template>
+								<Values>
+									<Trigger>
+										<TriggerCondition>
+											<Template>ConditionIsMultiplayer</Template>
+											<Values>
+												<Condition />
+												<ConditionIsMultiplayer />
+												<ConditionPropsNegatable>
+													<NegateCondition>1</NegateCondition>
+												</ConditionPropsNegatable>
+											</Values>
+										</TriggerCondition>
+									</Trigger>
+								</Values>
+							</SubTrigger>
+						</Item>
+					</SubTriggers>
 					<TriggerActions>
                         <Item>
 							<TriggerAction>

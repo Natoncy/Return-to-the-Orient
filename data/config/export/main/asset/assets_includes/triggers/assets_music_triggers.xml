@@ -1,7 +1,66 @@
 <ModOps>
 
 	<ModOp Type="addNextSibling" GUID="130248">
+		<!-- disable music in multiplayer -->
         <Asset>
+			<Template>Trigger</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005233</GUID>
+					<Name>Music Multiplayer Check</Name>
+				</Standard>
+				<Trigger>
+					<TriggerCondition>
+						<Template>ConditionIsMultiplayer</Template>
+						<Values>
+							<Condition />
+							<ConditionIsMultiplayer />
+							<ConditionPropsNegatable>
+								<NegateCondition>1</NegateCondition>
+							</ConditionPropsNegatable>
+						</Values>
+					</TriggerCondition>
+					<TriggerActions>
+						<Item>
+							<TriggerAction>
+								<Template>ActionRegisterTrigger</Template>
+								<Values>
+									<Action/>
+									<ActionRegisterTrigger>
+										<TriggerAsset>1404000856</TriggerAsset>
+									</ActionRegisterTrigger>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionRegisterTrigger</Template>
+								<Values>
+									<Action/>
+									<ActionRegisterTrigger>
+										<TriggerAsset>1404000855</TriggerAsset>
+									</ActionRegisterTrigger>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionRegisterTrigger</Template>
+								<Values>
+									<Action/>
+									<ActionRegisterTrigger>
+										<TriggerAsset>1404000860</TriggerAsset>
+									</ActionRegisterTrigger>
+								</Values>
+							</TriggerAction>
+						</Item>
+					</TriggerActions>
+				</Trigger>
+				<TriggerSetup />
+			</Values>
+		</Asset>
+		<!-- Actual music triggers -->
+		<Asset>
 			<Template>Trigger</Template>
 			<Values>
 				<Standard>
@@ -19,6 +78,27 @@
                             <ConditionPropsNegatable />
                         </Values>
 					</TriggerCondition>
+					<SubTriggers>
+						<Item>
+							<SubTrigger>
+								<Template>AutoCreateTrigger</Template>
+								<Values>
+									<Trigger>
+										<TriggerCondition>
+											<Template>ConditionIsMultiplayer</Template>
+											<Values>
+												<Condition />
+												<ConditionIsMultiplayer />
+												<ConditionPropsNegatable>
+													<NegateCondition>1</NegateCondition>
+												</ConditionPropsNegatable>
+											</Values>
+										</TriggerCondition>
+									</Trigger>
+								</Values>
+							</SubTrigger>
+						</Item>
+					</SubTriggers>
 					<TriggerActions>
 						<Item>
 							<TriggerAction>
@@ -53,7 +133,9 @@
                         </Item>
 					</TriggerActions>
 				</Trigger>
-				<TriggerSetup />
+				<TriggerSetup>
+					<AutoRegisterTrigger>0</AutoRegisterTrigger>
+				</TriggerSetup>
 			</Values>
 		</Asset>
         <Asset>
@@ -74,6 +156,27 @@
 							<ConditionPropsNegatable />
 						</Values>
 					</TriggerCondition>
+					<SubTriggers>
+						<Item>
+							<SubTrigger>
+								<Template>AutoCreateTrigger</Template>
+								<Values>
+									<Trigger>
+										<TriggerCondition>
+											<Template>ConditionIsMultiplayer</Template>
+											<Values>
+												<Condition />
+												<ConditionIsMultiplayer />
+												<ConditionPropsNegatable>
+													<NegateCondition>1</NegateCondition>
+												</ConditionPropsNegatable>
+											</Values>
+										</TriggerCondition>
+									</Trigger>
+								</Values>
+							</SubTrigger>
+						</Item>
+					</SubTriggers>
 					<TriggerActions>
 						<Item>
 							<TriggerAction>
@@ -97,7 +200,9 @@
                         </Item>
 					</TriggerActions>
 				</Trigger>
-				<TriggerSetup />
+				<TriggerSetup>
+					<AutoRegisterTrigger>0</AutoRegisterTrigger>
+				</TriggerSetup>
 			</Values>
 		</Asset>
 		<Asset>
@@ -118,6 +223,27 @@
                             <ConditionPropsNegatable />
                         </Values>
 					</TriggerCondition>
+					<SubTriggers>
+						<Item>
+							<SubTrigger>
+								<Template>AutoCreateTrigger</Template>
+								<Values>
+									<Trigger>
+										<TriggerCondition>
+											<Template>ConditionIsMultiplayer</Template>
+											<Values>
+												<Condition />
+												<ConditionIsMultiplayer />
+												<ConditionPropsNegatable>
+													<NegateCondition>1</NegateCondition>
+												</ConditionPropsNegatable>
+											</Values>
+										</TriggerCondition>
+									</Trigger>
+								</Values>
+							</SubTrigger>
+						</Item>
+					</SubTriggers>
 					<TriggerActions>
 						<Item>
 							<TriggerAction>
@@ -141,7 +267,9 @@
                         </Item>
 					</TriggerActions>
 				</Trigger>
-				<TriggerSetup/>
+				<TriggerSetup>
+					<AutoRegisterTrigger>0</AutoRegisterTrigger>
+				</TriggerSetup>
 			</Values>
 		</Asset>
     </ModOp>

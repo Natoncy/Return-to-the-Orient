@@ -1,0 +1,28 @@
+Host: 1581 Eintraege, Client: 1580 Eintraege
+GT Host [350]..[352]  GT Client [350]..[352]
+
+1 abweichende Bereiche gefunden, zeige 1.
+
+=== DELETE: Host-Eintraege 635-636, Client-Eintraege 635-635 (GT 351)
+   gleich : NextMilitaryCalculation | ExecuteMilitaryCalculation Participant-SID: 21 MilitaryPoints: 8
+   gleich : UpdateLevel | threshold 400, populationcount 0
+   gleich : NextMilitaryCalculation | ExecuteMilitaryCalculation Participant-SID: 22 MilitaryPoints: 8
+   NUR HOST  : conditionmanager.cpp(541) rdgs::CConditionManager::ActivateCondition | Register condition - key: 18393, type: IsMultiplayer, guid: 1404000855
+   --- danach (Host) ---
+    OnGameTick | Owner: Human0 (0)
+    operator () | EconomyChanges: Area: 8578
+    OnGameTick | Owner: Human1 (1)
+    operator () | EconomyChanges: Area: 8642
+    OnGameTick | Owner: Neutral (8)
+    OnGameTick | Owner: General_Enemy (9)
+    OnGameTick | Owner: Advisor_01_Hannah (11)
+    OnGameTick | Owner: Advisor_02_Aahrant (13)
+   --- danach (Client) ---
+    OnGameTick | Owner: Human0 (0)
+    operator () | EconomyChanges: Area: 8578
+    OnGameTick | Owner: Human1 (1)
+    operator () | EconomyChanges: Area: 8642
+    OnGameTick | Owner: Neutral (8)
+    OnGameTick | Owner: General_Enemy (9)
+    OnGameTick | Owner: Advisor_01_Hannah (11)
+    OnGameTick | Owner: Advisor_02_Aahrant (13)
