@@ -166,6 +166,10 @@ MUSIC
 1404000858: Trigger Play Background Music
 1404000859: FeatureUnlock Region Check
 1404000860: Trigger Exit to Menu Register
+(855, 856, 860 and 1404005233 Music Multiplayer Check are retired stubs since the state-driven music, do not reuse)
+1404005235: StateChoice Natoncy_Orient (Wwise ST_region state)
+1404005236: Trigger Music Start (timer, runs music_start.lua)
+1404005237: Trigger Music Legacy Cleanup (unregisters 855/856/860/5233 in old saves)
 
 OTHER
 ----------

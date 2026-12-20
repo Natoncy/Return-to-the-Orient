@@ -1,23 +1,81 @@
 <ModOps>
 
+	<!-- Orient background music, multiplayer safe.
+
+	     Which music a player hears depends on what that player looks at, and that is not part of the synchronised game
+	     state. ConditionEvent SessionEnter / SessionLeave / ProfileLoaded only fire on the PC of the player who switched,
+	     so a trigger built on them runs on one peer only: sync error as soon as somebody opens the world map.
+
+	     Now the switching is done by Wwise itself, the way the vanilla music does it:
+	       - MetaSoundConfig/STRegionConfig/Mod3 (assets_region.xml) names StateChoice 1404005235 "Natoncy_Orient"
+	         (audio/music/assets_state.xml). The engine sets that state locally while the player's session is in the Orient.
+	       - In bank 626769978 the music sits in two switch containers that follow the game's state groups ST_region
+	         (Natoncy_Orient) and ST_screen (game view only: not world map, newspaper, loading screen, menu).
+	         See .misc_data/tools/wwise_audio/music_state_patch.py.
+	     So the Play event only has to be posted once per loaded game, and that is all the trigger below does. A timer
+	     runs on the same game tick for every player; the script it calls only touches the local sound engine. -->
 	<ModOp Type="addNextSibling" GUID="130248">
-		<!-- disable music in multiplayer -->
-        <Asset>
+		<Asset>
 			<Template>Trigger</Template>
 			<Values>
 				<Standard>
-					<GUID>1404005233</GUID>
-					<Name>Music Multiplayer Check</Name>
+					<GUID>1404005236</GUID>
+					<Name>Music Start</Name>
 				</Standard>
 				<Trigger>
 					<TriggerCondition>
-						<Template>ConditionIsMultiplayer</Template>
+						<Template>ConditionTimer</Template>
 						<Values>
 							<Condition />
-							<ConditionIsMultiplayer />
-							<ConditionPropsNegatable>
-								<NegateCondition>1</NegateCondition>
-							</ConditionPropsNegatable>
+							<ConditionTimer>
+								<TimeLimit>2000</TimeLimit>
+							</ConditionTimer>
+						</Values>
+					</TriggerCondition>
+					<TriggerActions>
+						<Item>
+							<TriggerAction>
+								<Template>ActionExecuteScript</Template>
+								<Values>
+									<Action />
+									<ActionExecuteScript>
+										<ScriptFileName>data/script/music/music_start.lua</ScriptFileName>
+									</ActionExecuteScript>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionResetTrigger</Template>
+								<Values>
+									<Action />
+									<ActionResetTrigger />
+								</Values>
+							</TriggerAction>
+						</Item>
+					</TriggerActions>
+				</Trigger>
+				<TriggerSetup>
+					<UsedBySecondParties>0</UsedBySecondParties>
+				</TriggerSetup>
+			</Values>
+		</Asset>
+
+		<!-- Saves from before this change still hold the old event triggers (they re-register themselves after every
+		     run). Remove them once per save, for every participant, before anybody can open the world map. -->
+		<Asset>
+			<Template>Trigger</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005237</GUID>
+					<Name>Music Legacy Cleanup</Name>
+				</Standard>
+				<Trigger>
+					<TriggerCondition>
+						<IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+						<Values>
+							<Condition />
+							<ConditionAlwaysTrue />
 						</Values>
 					</TriggerCondition>
 					<TriggerActions>
@@ -25,20 +83,10 @@
 							<TriggerAction>
 								<Template>ActionRegisterTrigger</Template>
 								<Values>
-									<Action/>
-									<ActionRegisterTrigger>
-										<TriggerAsset>1404000856</TriggerAsset>
-									</ActionRegisterTrigger>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-							<TriggerAction>
-								<Template>ActionRegisterTrigger</Template>
-								<Values>
-									<Action/>
+									<Action />
 									<ActionRegisterTrigger>
 										<TriggerAsset>1404000855</TriggerAsset>
+										<UnregisterTrigger>1</UnregisterTrigger>
 									</ActionRegisterTrigger>
 								</Values>
 							</TriggerAction>
@@ -47,9 +95,34 @@
 							<TriggerAction>
 								<Template>ActionRegisterTrigger</Template>
 								<Values>
-									<Action/>
+									<Action />
+									<ActionRegisterTrigger>
+										<TriggerAsset>1404000856</TriggerAsset>
+										<UnregisterTrigger>1</UnregisterTrigger>
+									</ActionRegisterTrigger>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionRegisterTrigger</Template>
+								<Values>
+									<Action />
 									<ActionRegisterTrigger>
 										<TriggerAsset>1404000860</TriggerAsset>
+										<UnregisterTrigger>1</UnregisterTrigger>
+									</ActionRegisterTrigger>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionRegisterTrigger</Template>
+								<Values>
+									<Action />
+									<ActionRegisterTrigger>
+										<TriggerAsset>1404005233</TriggerAsset>
+										<UnregisterTrigger>1</UnregisterTrigger>
 									</ActionRegisterTrigger>
 								</Values>
 							</TriggerAction>
@@ -59,146 +132,45 @@
 				<TriggerSetup />
 			</Values>
 		</Asset>
-		<!-- Actual music triggers -->
+
+		<!-- Retired triggers. They never register and never fire; the assets stay so that the cleanup above and old
+		     saves still find them. Do not reuse these GUIDs. -->
 		<Asset>
 			<Template>Trigger</Template>
 			<Values>
 				<Standard>
 					<GUID>1404000856</GUID>
-					<Name>SessionEnter Check</Name>
+					<Name>SessionEnter Check (retired)</Name>
 				</Standard>
 				<Trigger>
 					<TriggerCondition>
-						<Template>ConditionEvent</Template>
-                        <Values>
-                            <Condition />
-                            <ConditionEvent>
-                                <ConditionEvent>SessionEnter</ConditionEvent>
-                            </ConditionEvent>
-                            <ConditionPropsNegatable />
-                        </Values>
+						<Template>ConditionAlwaysFalse</Template>
+						<Values>
+							<Condition />
+							<ConditionAlwaysFalse />
+						</Values>
 					</TriggerCondition>
-					<SubTriggers>
-						<Item>
-							<SubTrigger>
-								<Template>AutoCreateTrigger</Template>
-								<Values>
-									<Trigger>
-										<TriggerCondition>
-											<Template>ConditionIsMultiplayer</Template>
-											<Values>
-												<Condition />
-												<ConditionIsMultiplayer />
-												<ConditionPropsNegatable>
-													<NegateCondition>1</NegateCondition>
-												</ConditionPropsNegatable>
-											</Values>
-										</TriggerCondition>
-									</Trigger>
-								</Values>
-							</SubTrigger>
-						</Item>
-					</SubTriggers>
-					<TriggerActions>
-						<Item>
-							<TriggerAction>
-								<Template>ActionExecuteScript</Template>
-								<Values>
-									<Action/>
-									<ActionExecuteScript>
-										<ScriptFileName>data/script/music/region_check.lua</ScriptFileName>
-									</ActionExecuteScript>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-							<TriggerAction>
-								<Template>ActionExecuteScript</Template>
-								<Values>
-									<Action/>
-									<ActionExecuteScript>
-										<ScriptFileName>data/script/music/exit_to_menu.lua</ScriptFileName>
-									</ActionExecuteScript>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-                          <TriggerAction>
-                            <Template>ActionResetTrigger</Template>
-                            <Values>
-                              <Action />
-                              <ActionResetTrigger />
-                            </Values>
-                          </TriggerAction>
-                        </Item>
-					</TriggerActions>
 				</Trigger>
 				<TriggerSetup>
 					<AutoRegisterTrigger>0</AutoRegisterTrigger>
 				</TriggerSetup>
 			</Values>
 		</Asset>
-        <Asset>
+		<Asset>
 			<Template>Trigger</Template>
 			<Values>
 				<Standard>
 					<GUID>1404000855</GUID>
-					<Name>SessionExit Music</Name>
+					<Name>SessionExit Music (retired)</Name>
 				</Standard>
 				<Trigger>
 					<TriggerCondition>
-						<Template>ConditionEvent</Template>
+						<Template>ConditionAlwaysFalse</Template>
 						<Values>
 							<Condition />
-							<ConditionEvent>
-								<ConditionEvent>SessionLeave</ConditionEvent>
-							</ConditionEvent>
-							<ConditionPropsNegatable />
+							<ConditionAlwaysFalse />
 						</Values>
 					</TriggerCondition>
-					<SubTriggers>
-						<Item>
-							<SubTrigger>
-								<Template>AutoCreateTrigger</Template>
-								<Values>
-									<Trigger>
-										<TriggerCondition>
-											<Template>ConditionIsMultiplayer</Template>
-											<Values>
-												<Condition />
-												<ConditionIsMultiplayer />
-												<ConditionPropsNegatable>
-													<NegateCondition>1</NegateCondition>
-												</ConditionPropsNegatable>
-											</Values>
-										</TriggerCondition>
-									</Trigger>
-								</Values>
-							</SubTrigger>
-						</Item>
-					</SubTriggers>
-					<TriggerActions>
-						<Item>
-							<TriggerAction>
-							<Template>ActionPlaySound</Template>
-							<Values>
-								<Action />
-								<ActionPlaySound>
-								<Sound>1404000857</Sound>
-								</ActionPlaySound>
-							</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-                          <TriggerAction>
-                            <Template>ActionResetTrigger</Template>
-                            <Values>
-                              <Action />
-                              <ActionResetTrigger />
-                            </Values>
-                          </TriggerAction>
-                        </Item>
-					</TriggerActions>
 				</Trigger>
 				<TriggerSetup>
 					<AutoRegisterTrigger>0</AutoRegisterTrigger>
@@ -210,70 +182,43 @@
 			<Values>
 				<Standard>
 					<GUID>1404000860</GUID>
-					<Name>Exit to Menu Register</Name>
+					<Name>Exit to Menu Register (retired)</Name>
 				</Standard>
 				<Trigger>
 					<TriggerCondition>
-						<Template>ConditionEvent</Template>
-                        <Values>
-                            <Condition />
-                            <ConditionEvent>
-                                <ConditionEvent>ProfileLoaded</ConditionEvent>
-                            </ConditionEvent>
-                            <ConditionPropsNegatable />
-                        </Values>
+						<Template>ConditionAlwaysFalse</Template>
+						<Values>
+							<Condition />
+							<ConditionAlwaysFalse />
+						</Values>
 					</TriggerCondition>
-					<SubTriggers>
-						<Item>
-							<SubTrigger>
-								<Template>AutoCreateTrigger</Template>
-								<Values>
-									<Trigger>
-										<TriggerCondition>
-											<Template>ConditionIsMultiplayer</Template>
-											<Values>
-												<Condition />
-												<ConditionIsMultiplayer />
-												<ConditionPropsNegatable>
-													<NegateCondition>1</NegateCondition>
-												</ConditionPropsNegatable>
-											</Values>
-										</TriggerCondition>
-									</Trigger>
-								</Values>
-							</SubTrigger>
-						</Item>
-					</SubTriggers>
-					<TriggerActions>
-						<Item>
-							<TriggerAction>
-								<Template>ActionExecuteScript</Template>
-								<Values>
-									<Action/>
-									<ActionExecuteScript>
-										<ScriptFileName>data/script/music/exit_to_menu.lua</ScriptFileName>
-									</ActionExecuteScript>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-                          <TriggerAction>
-                            <Template>ActionResetTrigger</Template>
-                            <Values>
-                              <Action />
-                              <ActionResetTrigger />
-                            </Values>
-                          </TriggerAction>
-                        </Item>
-					</TriggerActions>
 				</Trigger>
 				<TriggerSetup>
 					<AutoRegisterTrigger>0</AutoRegisterTrigger>
 				</TriggerSetup>
 			</Values>
 		</Asset>
-    </ModOp>
+		<Asset>
+			<Template>Trigger</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005233</GUID>
+					<Name>Music Multiplayer Check (retired)</Name>
+				</Standard>
+				<Trigger>
+					<TriggerCondition>
+						<Template>ConditionAlwaysFalse</Template>
+						<Values>
+							<Condition />
+							<ConditionAlwaysFalse />
+						</Values>
+					</TriggerCondition>
+				</Trigger>
+				<TriggerSetup>
+					<AutoRegisterTrigger>0</AutoRegisterTrigger>
+				</TriggerSetup>
+			</Values>
+		</Asset>
+	</ModOp>
 
 </ModOps>
-
-

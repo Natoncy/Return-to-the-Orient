@@ -1,3 +1,5 @@
+-- LEGACY: no longer called by the mod (music_start.lua has its own hook). Only saves made before the state-driven
+-- music can still hold the old ProfileLoaded trigger that runs this file; it is kept so those saves find it.
 local ModID = "ReturntoOrient"
 
 if event.OnLeaveUIState[ModID] == nil then -- only add it once (per anno game start)

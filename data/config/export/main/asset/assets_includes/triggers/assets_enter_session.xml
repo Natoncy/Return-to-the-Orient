@@ -202,37 +202,6 @@
 						</Item>
 						<Item>
 							<TriggerAction>
-								<Template>ActionDelayedActions</Template>
-								<Values>
-									<Action/>
-									<ActionDelayedActions>
-										<ExecutionDelay>5000</ExecutionDelay>
-										<DelayedActions>
-											<IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-											<Values>
-												<ActionList>
-													<Actions>
-														<Item>
-															<Action>
-																<Template>ActionPlaySound</Template>
-																<Values>
-																	<Action />
-																	<ActionPlaySound>
-																		<Sound>1404000854</Sound>
-																	</ActionPlaySound>
-																</Values>
-															</Action>
-														</Item>
-													</Actions>
-												</ActionList>
-											</Values>
-										</DelayedActions>
-									</ActionDelayedActions>
-								</Values>
-							</TriggerAction>
-						</Item>
-						<Item>
-							<TriggerAction>
 								<Template>ActionUnlockAsset</Template>
 								<Values>
 									<Action />

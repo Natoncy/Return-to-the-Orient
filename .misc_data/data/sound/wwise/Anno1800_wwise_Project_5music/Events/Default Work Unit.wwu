@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" SchemaVersion="97">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Background_Music" ID="{F7A613FE-7A23-4428-A995-A4376CE10A9F}">
+					<ChildrenList>
+						<Action Name="Stop" ID="{28B5ADB4-FBA7-493B-86D9-DCEC231639DB}" ShortID="296148755">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Orient_Music_Screen" ID="{F4D4C24E-76CF-4BBA-9524-8701C18BBC8E}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="Play" ID="{69D686FE-E002-4491-8402-EC9C84A70CBB}" ShortID="124528104">
+							<PropertyList>
+								<Property Name="Delay" Type="Real64" Value="0.5"/>
+								<Property Name="FadeTime" Type="Real64" Value="3"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Orient_Music_Screen" ID="{F4D4C24E-76CF-4BBA-9524-8701C18BBC8E}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Background_Music" ID="{8EBF733A-35D2-4539-B042-51F29A24FBE9}">
+					<ChildrenList>
+						<Action Name="" ID="{A910821E-49C8-4EA6-BA21-FD53C2CCC818}" ShortID="643667627">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Orient_Music_Screen" ID="{F4D4C24E-76CF-4BBA-9524-8701C18BBC8E}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

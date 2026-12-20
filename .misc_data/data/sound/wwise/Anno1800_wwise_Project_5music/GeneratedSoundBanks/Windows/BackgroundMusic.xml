@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="12" SoundbankVersion="135">
+	<RootPaths>
+		<ProjectRoot>C:\Users\maxim\AppData\Local\Temp\claude\s\835269362628\scratchpad\wproj\</ProjectRoot>
+		<SourceFilesRoot>C:\Users\maxim\AppData\Local\Temp\claude\s\835269362628\scratchpad\wproj\.cache\Windows\</SourceFilesRoot>
+		<SoundBanksRoot>C:\Users\maxim\AppData\Local\Temp\claude\s\835269362628\scratchpad\wproj\GeneratedSoundBanks\Windows\</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>C:\Users\maxim\AppData\Local\Temp\claude\s\835269362628\scratchpad\wproj\GeneratedSoundBanks\Windows</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<SoundBanks>
+		<SoundBank Id="626769978" GUID="{A5910345-9B24-4F71-8E15-DE7010B651B3}" Language="SFX" Hash="4046787285">
+			<ObjectPath>\SoundBanks\Default Work Unit\BackgroundMusic</ObjectPath>
+			<ShortName>BackgroundMusic</ShortName>
+			<Path>BackgroundMusic.bnk</Path>
+			<IncludedEvents>
+				<Event Id="65769146" Name="Play_Background_Music" ObjectPath="\Events\Default Work Unit\Play_Background_Music" GUID="{F7A613FE-7A23-4428-A995-A4376CE10A9F}" MaxAttenuation="150." DurationType="Infinite">
+					<DefaultSwitchValue>{5CA827F8-6066-41A5-8A27-445ACED5752F}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{680CC484-DCAC-41FB-8DD9-8388529B5FED}">
+							<DefaultSwitchValue>{D3E27D67-6AE5-40E1-BE9F-B50098D46016}</DefaultSwitchValue>
+							<Children/>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{CAA6EA8C-D05D-4BE2-B9F8-94162CCE1AEF}">
+							<DefaultSwitchValue>{D3E27D67-6AE5-40E1-BE9F-B50098D46016}</DefaultSwitchValue>
+							<Children/>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{6F7EA59C-0F50-4C62-B6DC-DAB52FEB33F2}">
+							<DefaultSwitchValue>{D3E27D67-6AE5-40E1-BE9F-B50098D46016}</DefaultSwitchValue>
+							<Children/>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{6D37A9FB-90E1-483E-9B13-604D9C02000C}">
+							<DefaultSwitchValue>{D3E27D67-6AE5-40E1-BE9F-B50098D46016}</DefaultSwitchValue>
+							<Children/>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="467769552" Name="Stop_Background_Music" ObjectPath="\Events\Default Work Unit\Stop_Background_Music" GUID="{8EBF733A-35D2-4539-B042-51F29A24FBE9}" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+			</IncludedEvents>
+			<GameParameters>
+				<GameParameter Id="1322396954" Name="Menu_Volume_Master" ObjectPath="\Game Parameters\Default Work Unit\Menu_Volume_Master" GUID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}"/>
+				<GameParameter Id="1363744781" Name="Menu_Volume_SFX" ObjectPath="\Game Parameters\Default Work Unit\Menu_Volume_SFX" GUID="{A5E9CB08-F3B1-479D-9E3C-AA6213631F27}"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="3349761223" Name="ST_region" ObjectPath="\States\Default Work Unit\ST_region" GUID="{57086FD6-FD49-4B3D-AEC6-BD6AE67504B5}">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\ST_region\None" GUID="{D3E27D67-6AE5-40E1-BE9F-B50098D46016}"/>
+						<State Id="2856010307" Name="Natoncy_Orient" ObjectPath="\States\Default Work Unit\ST_region\Natoncy_Orient" GUID="{68F350B5-1869-4A30-A3CA-06D29B984EA1}"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="3799715075" Name="ST_screen" ObjectPath="\States\Default Work Unit\ST_screen" GUID="{ACE8605F-2A87-4955-98BE-365838BD92E2}">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\ST_screen\None" GUID="{5CA827F8-6066-41A5-8A27-445ACED5752F}"/>
+						<State Id="2967546505" Name="in_game" ObjectPath="\States\Default Work Unit\ST_screen\in_game" GUID="{680CC484-DCAC-41FB-8DD9-8388529B5FED}"/>
+						<State Id="2182592203" Name="in_pause" ObjectPath="\States\Default Work Unit\ST_screen\in_pause" GUID="{6F7EA59C-0F50-4C62-B6DC-DAB52FEB33F2}"/>
+						<State Id="3455696242" Name="in_camera_sequence" ObjectPath="\States\Default Work Unit\ST_screen\in_camera_sequence" GUID="{CAA6EA8C-D05D-4BE2-B9F8-94162CCE1AEF}"/>
+						<State Id="3259835588" Name="in_questbook" ObjectPath="\States\Default Work Unit\ST_screen\in_questbook" GUID="{6D37A9FB-90E1-483E-9B13-604D9C02000C}"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+		</SoundBank>
+	</SoundBanks>
+</SoundBanksInfo>

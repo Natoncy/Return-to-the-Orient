@@ -3,5 +3,6 @@
     <Include File="audio/assets__index.xml" />
     <Include File="soundbanks/assets__index.xml" />
     <Include File="assets_region_unlock.xml" />
+    <Include File="assets_state.xml" />
 
 </ModOps>

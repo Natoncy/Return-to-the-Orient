@@ -1,0 +1,23 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	3349761223	ST_region			\Default Work Unit\ST_region	
+	3799715075	ST_screen			\Default Work Unit\ST_screen	
+
+State	ID	Name	State Group			Notes
+	748895195	None	ST_region			
+	2856010307	Natoncy_Orient	ST_region			
+	748895195	None	ST_screen			
+	2182592203	in_pause	ST_screen			
+	2967546505	in_game	ST_screen			
+	3259835588	in_questbook	ST_screen			
+	3455696242	in_camera_sequence	ST_screen			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1322396954	Menu_Volume_Master			\Default Work Unit\Menu_Volume_Master	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+

@@ -1,0 +1,30 @@
+<ModOps>
+
+	<!-- Wwise state "Natoncy_Orient" in the game's state group ST_region (203339, Wwise 3349761223).
+	     MetaSoundConfig/STRegionConfig/Mod3 (assets_region.xml) points at it, so the engine sets it on the PC of every
+	     player whose active session is in the Orient. Vanilla music has no path for it and stays silent; the switch
+	     container in bank 626769978 plays the Orient music on it.
+	     WwiseID = FNV-1 32 bit of the lowercase state name ("natoncy_orient"), like every Wwise ID. -->
+	<ModOp Type="addNextSibling" GUID="234885">
+		<Asset>
+			<Template>StateChoice</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005235</GUID>
+					<Name>Natoncy_Orient</Name>
+				</Standard>
+				<WwiseStandard>
+					<WwiseID>2856010307</WwiseID>
+				</WwiseStandard>
+				<StateChoice />
+			</Values>
+		</Asset>
+	</ModOp>
+
+	<ModOp Type="add" GUID="203339" Path="/Values/StateGroup/StateChoices">
+		<Item>
+			<Choice>1404005235</Choice>
+		</Item>
+	</ModOp>
+
+</ModOps>

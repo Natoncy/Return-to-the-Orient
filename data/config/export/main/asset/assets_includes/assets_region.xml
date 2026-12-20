@@ -1081,9 +1081,10 @@
     </ModOp>
 
     <ModOp Type="merge" GUID="9899005" Path="Values/MetaSoundConfig/STRegionConfig">
-        <!-- Breaks the default music --> <!-- DO NOT DELETE-->
-        <Mod3> 
-            <State>1404000856</State> 
+        <!-- DO NOT DELETE: Wwise state the engine sets while the local player is in the Orient (audio/music/assets_state.xml).
+             Vanilla music has nothing for it and stays silent; the Orient music bank plays on it. -->
+        <Mod3>
+            <State>1404005235</State>
         </Mod3>
     </ModOp>
 

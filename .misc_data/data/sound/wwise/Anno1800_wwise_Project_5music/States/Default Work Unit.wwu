@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{54F153D4-4C8D-4306-82DA-2F74FC4A5C17}" SchemaVersion="97">
+	<States>
+		<WorkUnit Name="Default Work Unit" ID="{54F153D4-4C8D-4306-82DA-2F74FC4A5C17}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="ST_screen" ID="{ACE8605F-2A87-4955-98BE-365838BD92E2}">
+					<ChildrenList>
+						<State Name="None" ID="{5CA827F8-6066-41A5-8A27-445ACED5752F}"/>
+						<State Name="in_game" ID="{680CC484-DCAC-41FB-8DD9-8388529B5FED}"/>
+						<State Name="in_pause" ID="{6F7EA59C-0F50-4C62-B6DC-DAB52FEB33F2}"/>
+						<State Name="in_camera_sequence" ID="{CAA6EA8C-D05D-4BE2-B9F8-94162CCE1AEF}"/>
+						<State Name="in_questbook" ID="{6D37A9FB-90E1-483E-9B13-604D9C02000C}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="ST_region" ID="{57086FD6-FD49-4B3D-AEC6-BD6AE67504B5}">
+					<ChildrenList>
+						<State Name="None" ID="{D3E27D67-6AE5-40E1-BE9F-B50098D46016}"/>
+						<State Name="Natoncy_Orient" ID="{68F350B5-1869-4A30-A3CA-06D29B984EA1}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>

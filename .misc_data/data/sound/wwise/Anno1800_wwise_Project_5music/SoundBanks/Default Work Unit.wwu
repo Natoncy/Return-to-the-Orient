@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{8A1F575B-D633-4E38-9709-62815F916913}" SchemaVersion="97">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{8A1F575B-D633-4E38-9709-62815F916913}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="BackgroundMusic" ID="{A5910345-9B24-4F71-8E15-DE7010B651B3}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_Background_Music" ID="{F7A613FE-7A23-4428-A995-A4376CE10A9F}" WorkUnitID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Background_Music" ID="{8EBF733A-35D2-4539-B042-51F29A24FBE9}" WorkUnitID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>
