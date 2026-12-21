@@ -2,11 +2,11 @@
   	<ModOp Type="add" Path="/TextExport/Texts">
 		<Text>
 			<GUID>1957006121</GUID>
-			<Text>Цианидное выщелачивание</Text>
+			<Text>Цианид</Text>
 		</Text>
 		<Text>
 			<GUID>1957006221</GUID>
-			<Text>Цианидное выщелачивание необходимо для извлечения серебра из руды.</Text>
+			<Text>Чтобы выделить серебро из руды, нужен цианид.</Text>
 		</Text>
   	</ModOp>
 </ModOps>

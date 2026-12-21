@@ -1,18 +1,18 @@
 <ModOps>
 
 <ModOp Type="add" Path="/TextExport/Texts">
-<Text>
-<GUID>1400201040</GUID>
-<Text>Пальмовая древесина</Text>
-</Text>
-<Text>
-<GUID>1400201041</GUID>
-<Text>Очень гибкая и прочная</Text>
-</Text>
-<Text>
-<GUID>1400201042</GUID>
-<Text>Не очень подходит в качестве материала для судостроения</Text>
-</Text>
+	<Text>
+		<GUID>1400201040</GUID>
+		<Text>Пальмовая древесина</Text>
+	</Text>
+	<Text>
+		<GUID>1400201041</GUID>
+		<Text>Очень гибкая и прочная</Text>
+	</Text>
+	<Text>
+		<GUID>1400201042</GUID>
+		<Text>Не очень подходит в качестве материала для судостроения</Text>
+	</Text>
 </ModOp>
 
 </ModOps>
