@@ -1,7 +1,7 @@
 <ModOps>
 
 	<!-- Sultan's palace (IAAM sultanspalast, copied from sbm_import to buildings/orient/sultanspalace): the main house is a
-			Hacienda with five decrees (items/decrees/assets_orient_sultanspalace_decreeN.xml) and without a build limit (no UniqueType), the wing pieces are its modules.
+			Hacienda with five decrees (items/decrees/assets_orient_sultanspalace_decreeN.xml) limited to one per island (UniqueType Mod16, scope Area, shared with the Old World embassy), the wing pieces are its modules.
 			The wing pieces are one Envoy residence 1404004212 (Palace Envoy Quarters) whose variation follows its neighbours like
 			the Engineer/Investor residences; the gate 1404004214 and the cross wing 1404004215 are OrnamentalBuildings in the palace module panel. Palace radius 1404004247 / Incense /
 			Turbans / Coffee House replace Marketplace / Ceremonial Sabers / Kaftans / Bath House (population_levels/assets_envoys.xml).
@@ -37,8 +37,8 @@
 				</Building>
 				<Cost>
 					<Costs>
-						<!-- Top-tier seat of the Sultan (3.1): half the coins of vanilla's Palace (1,000,000), since any number
-						     may be built; materials above the Grand Mosque foundations' mosaics and near their palm/rammed earth. -->
+						<!-- Top-tier seat of the Sultan (3.1): half the coins of vanilla's Palace (1,000,000), since one may
+						     be built on every island; materials above the Grand Mosque foundations' mosaics and near their palm/rammed earth. -->
 						<Item>
 							<Ingredient>1010017</Ingredient>
 							<Amount>500000</Amount>
@@ -122,7 +122,17 @@
 					<SelfHealPerHealTick>4</SelfHealPerHealTick>
 				</Attackable>
 				<Pausable/>
-				<BuildingUnique/>
+				<!-- once per island. Mod16 is shared with the Oriental Embassy 1404009400 to save an enum: the embassy is
+				     Old World only (Moderate), the palace Orient only (Mod3), so the two never stand on one island. Not Hacienda
+				     (the Bedouin Camp's type, same island) and not Palace (vanilla's game-wide one) -->
+				<BuildingUnique>
+					<Uniques>
+						<Item>
+							<UniqueType>Mod16</UniqueType>
+							<UniqueScope>Area</UniqueScope>
+						</Item>
+					</Uniques>
+				</BuildingUnique>
 				<ModuleOwner>
 					<ModuleLimits>
 						<Main>
