@@ -106,7 +106,6 @@
 							</ConditionActiveSession>
 						</Values>
 					</TriggerCondition>
-					<!-- regular games only: creative games get 1404005232 instead -->
 					<SubTriggers>
 						<Item>
 							<SubTrigger>

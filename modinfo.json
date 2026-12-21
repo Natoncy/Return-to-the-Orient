@@ -71,6 +71,7 @@
   "CreatorName": "Natoncy",
   "LoadAfterIds": [
     "new_horizons_session",
+    "shared_EventOnGameLoaded_Serp",
     "Taludas_shared_tradingcompany",
     "Natoncy_shared_importdock_honey",
     "Taludas_shared_importdock_ebony"
