@@ -60,10 +60,6 @@
                 <ItemEffect>
                     <EffectTargets>
                         <Item>
-                            <GUID>1404000016</GUID>
-                            <!--nomad residence-->
-                        </Item>
-                        <Item>
                             <GUID>1404008101</GUID>
                             <!--bedouin tent-->
                         </Item>
@@ -76,7 +72,7 @@
                 <Buff/>
                 <PopulationUpgrade/>
                 <ResidenceUpgrade>
-                    <WorkforceModifierInPercent>15</WorkforceModifierInPercent>
+                    <WorkforceModifierInPercent>10</WorkforceModifierInPercent>
                 </ResidenceUpgrade>
                 <IncidentInfectableUpgrade/>
                 <CultureUpgrade/>
@@ -100,7 +96,7 @@
                 <Text>
                     <LocaText>
                         <English>
-                            <Text>Increases the workforce of Nomads</Text>
+                            <Text>Increases the workforce of Bedouins</Text>
                         </English>
                     </LocaText>
                 </Text>
