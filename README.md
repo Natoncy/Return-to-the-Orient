@@ -199,7 +199,7 @@ If you have any other issues, feel free to report them in this repo, start a dis
 - Japanese: TBD
 - Korean: TBD
 - Polish: TBD
-- Russian: TBD
+- Russian: Grusin99 on Discord
 - Spanish: Satanoy
 - Simplified Chinese: TBD
 - Traditional Chinese: TBD

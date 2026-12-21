@@ -10,7 +10,7 @@
     "Japanese": "Addon",
     "Korean": "Addon",
     "Polish": "Addon",
-    "Russian": "Addon",
+    "Russian": "Дополнение",
     "Chinese": "Addon",
     "Spanish": "Addon",
     "Taiwanese": "Addon"
@@ -23,7 +23,7 @@
     "Japanese": "Return to the Orient",
     "Korean": "Return to the Orient",
     "Polish": "Return to the Orient",
-    "Russian": "Return to the Orient",
+    "Russian": "Возвращение на Восток",
     "Chinese": "Return to the Orient",
     "Spanish": "Return to the Orient",
     "Taiwanese": "Return to the Orient"
@@ -58,7 +58,8 @@
     "natoncy_return_to_the_orient_shared_products",
     "natoncy_return_to_the_orient_shared_storagelist",
     "natoncy_return_to_the_orient_after_other_mods",
-    "shared_production_silver_bars"
+    "shared_production_silver_bars",
+    "natoncy_return_to_the_orient_trigger_reset"
   ],
   "KnownIssues": [
     {
@@ -71,7 +72,6 @@
   "CreatorName": "Natoncy",
   "LoadAfterIds": [
     "new_horizons_session",
-    "shared_EventOnGameLoaded_Serp",
     "Taludas_shared_tradingcompany",
     "Natoncy_shared_importdock_honey",
     "Taludas_shared_importdock_ebony"

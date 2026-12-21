@@ -2,7 +2,7 @@
     <ModOp Type="add" Path="/TextExport/Texts">
         <Text>
             <GUID>1742200042</GUID>            <!-- Silver Smelter - Building -->
-            <Text>Серебряный плавильный завод</Text>
+            <Text>Плавильня серебра</Text>
         </Text>
         <Text>
             <GUID>1742200043</GUID>            <!-- Ammonia Plant - Building -->
@@ -10,15 +10,15 @@
         </Text>
         <Text>
             <GUID>1957006132</GUID>            <!-- Cyanide Leacher - Building -->
-            <Text>Цианидный выщелачиватель</Text>
+            <Text>Аффинажный завод</Text>
         </Text>
         <Text>
             <GUID>1957006134</GUID>            <!-- Oxidation Pool - Building -->
-            <Text>Окислительный бассейн</Text>
+            <Text>Резервуар для окисления</Text>
         </Text>
         <Text>
             <GUID>1957006102</GUID>            <!-- Silver Mine - Building -->
-            <Text>Шахта по добыче серебряной руды</Text>
+            <Text>Серебряный рудник</Text>
         </Text>
 
         <!-- Change Gold name to more general precious metal -->
