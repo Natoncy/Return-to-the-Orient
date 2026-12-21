@@ -420,6 +420,44 @@
             </Values>
         </Asset>
     </ModOp>
+    <!-- 1404 Belly Dancer with her own 1404 clips (dance, thank), Jugglers Camp feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002067</GUID>
+                    <Name>Orient | Belly Dancer</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/belly_dancer/belly_dancer_dancer.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- 1404 Fire Breather with his own 1404 clips (drink, breath, bow) + flare and bottle, Jugglers Camp feedback only -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002068</GUID>
+                    <Name>Orient | Fire Breather</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/fire_breather/fire_breather_breather.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
 
     <!-- AF | Resident Tier 01 - Muscular Male  (vanilla 117777) -->
     <ModOp Type="addNextSibling" GUID="117777">
