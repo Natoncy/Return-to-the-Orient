@@ -3,5 +3,6 @@
     <Include File="assets_all_farms.xml" />
     <Include File="assets_all_marketstalls_orient.xml" />
     <Include File="assets_all_residences_orient.xml" />
+    <Include File="assets_all_kontors.xml" />
 
 </ModOps>
