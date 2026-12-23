@@ -18,7 +18,7 @@
           <ElementType>
             <ElementType>2</ElementType>
           </ElementType>
-          <ChildCount>2</ChildCount>
+          <ChildCount>3</ChildCount>
           <VisibilityElement>
             <ElementType>
               <ElementType>1</ElementType>
@@ -28,6 +28,17 @@
               <ResultType>1</ResultType>
             </ResultType>
             <ExpectedValueInt>1404001113</ExpectedValueInt>
+            <Condition>[RefGuid]</Condition>
+          </VisibilityElement>
+          <VisibilityElement>
+            <ElementType>
+              <ElementType>1</ElementType>
+            </ElementType>
+            <CompareOperator />
+            <ResultType>
+              <ResultType>1</ResultType>
+            </ResultType>
+            <ExpectedValueInt>1404004800</ExpectedValueInt>
             <Condition>[RefGuid]</Condition>
           </VisibilityElement>
           <VisibilityElement>
