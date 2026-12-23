@@ -1,0 +1,36 @@
+<ModOps>
+
+	<ModOp Type="addNextSibling" GUID="125110">
+		<Asset>
+			<Template>ItemEffectTargetPool</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005238</GUID>
+					<Name>all kontors orient</Name>
+					<IconFilename>data/ui/2kimages/main/icons/icon_session_orient.png</IconFilename>
+				</Standard>
+				<Text>
+					<LocaText>
+						<English>
+							<Text>All Oriental Market Stalls</Text>
+						</English>
+					</LocaText>
+				</Text>
+				<ItemEffectTargetPool>
+					<EffectTargetGUIDs>
+						<Item>
+                            <GUID>1404000218</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>1404001108</GUID>
+                        </Item>
+                        <Item>
+                            <GUID>1404001109</GUID>
+                        </Item>
+					</EffectTargetGUIDs>
+				</ItemEffectTargetPool>
+			</Values>
+		</Asset>
+	</ModOp>
+
+</ModOps>
