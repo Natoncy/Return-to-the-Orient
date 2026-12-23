@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="12" SoundbankVersion="135">
+	<RootPaths>
+		<ProjectRoot>C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\</ProjectRoot>
+		<SourceFilesRoot>C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\</SourceFilesRoot>
+		<SoundBanksRoot>C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\GeneratedSoundBanks\Windows\de_de\</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\GeneratedSoundBanks\Windows</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<SoundBanks>
+		<SoundBank Id="1403272298" GUID="{D60772BF-3384-4DB1-BE90-7318841F7525}" Language="de_de" Hash="3513198133">
+			<ObjectPath>\SoundBanks\Default Work Unit\Natoncy_Orient_Karim</ObjectPath>
+			<ShortName>Natoncy_Orient_Karim</ShortName>
+			<Path>de_de\Natoncy_Orient_Karim.bnk</Path>
+			<IncludedEvents>
+				<Event Id="368480028" Name="Play_karim_203781" ObjectPath="\Events\Default Work Unit\Play_karim_203781" GUID="{B61434E6-51E8-4103-988E-6B31ED260800}" DurationType="OneShot" DurationMin="2.507755" DurationMax="2.507755">
+					<IncludedMemoryFiles>
+						<File Id="988495651" Language="de_de">
+							<ShortName>karim_203781.wav</ShortName>
+							<Path>Voices\de_de\karim_203781_90ED44DB.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3492417910" Name="Play_karim_7026600" ObjectPath="\Events\Default Work Unit\Play_karim_7026600" GUID="{D2CE03EA-99BB-4E55-9CEB-06EBE2B955FB}" DurationType="OneShot" DurationMin="3.996735" DurationMax="3.996735">
+					<IncludedMemoryFiles>
+						<File Id="432368951" Language="de_de">
+							<ShortName>karim_7026600.wav</ShortName>
+							<Path>Voices\de_de\karim_7026600_1731B1AD.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3492417911" Name="Play_karim_7026601" ObjectPath="\Events\Default Work Unit\Play_karim_7026601" GUID="{A7C0D9F6-B9DC-4C72-BD6B-35AC73936C49}" DurationType="OneShot" DurationMin="4.937143" DurationMax="4.937143">
+					<IncludedMemoryFiles>
+						<File Id="883154740" Language="de_de">
+							<ShortName>karim_7026601.wav</ShortName>
+							<Path>Voices\de_de\karim_7026601_E2685993.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3492417908" Name="Play_karim_7026602" ObjectPath="\Events\Default Work Unit\Play_karim_7026602" GUID="{657F4903-49EC-4A99-A3C9-E2561C14262A}" DurationType="OneShot" DurationMin="4.466939" DurationMax="4.466939">
+					<IncludedMemoryFiles>
+						<File Id="506370800" Language="de_de">
+							<ShortName>karim_7026602.wav</ShortName>
+							<Path>Voices\de_de\karim_7026602_535E3E7E.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3475640192" Name="Play_karim_7026633" ObjectPath="\Events\Default Work Unit\Play_karim_7026633" GUID="{3B98F525-E995-4F77-8453-E35E4D094034}" DurationType="OneShot" DurationMin="4.702041" DurationMax="4.702041">
+					<IncludedMemoryFiles>
+						<File Id="510214108" Language="de_de">
+							<ShortName>karim_7026633.wav</ShortName>
+							<Path>Voices\de_de\karim_7026633_9F11AA3F.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3475640199" Name="Play_karim_7026634" ObjectPath="\Events\Default Work Unit\Play_karim_7026634" GUID="{98616772-F57A-486C-B7D3-A94E6455D310}" DurationType="OneShot" DurationMin="3.73551" DurationMax="3.73551">
+					<IncludedMemoryFiles>
+						<File Id="133210119" Language="de_de">
+							<ShortName>karim_7026634.wav</ShortName>
+							<Path>Voices\de_de\karim_7026634_87B9F5AB.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3576305941" Name="Play_karim_7026650" ObjectPath="\Events\Default Work Unit\Play_karim_7026650" GUID="{5EF03498-18E5-4DEE-A39D-A310EA591139}" DurationType="OneShot" DurationMin="2.638367" DurationMax="2.638367">
+					<IncludedMemoryFiles>
+						<File Id="830978554" Language="de_de">
+							<ShortName>karim_7026650.wav</ShortName>
+							<Path>Voices\de_de\karim_7026650_84C70EF9.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3576305940" Name="Play_karim_7026651" ObjectPath="\Events\Default Work Unit\Play_karim_7026651" GUID="{66E218F5-C7EE-4D9E-A5EA-C292AF02BA02}" DurationType="OneShot" DurationMin="2.873469" DurationMax="2.873469">
+					<IncludedMemoryFiles>
+						<File Id="575314005" Language="de_de">
+							<ShortName>karim_7026651.wav</ShortName>
+							<Path>Voices\de_de\karim_7026651_4ACB4FBA.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3576305943" Name="Play_karim_7026652" ObjectPath="\Events\Default Work Unit\Play_karim_7026652" GUID="{051633BE-E0F0-4766-8797-EF187FD48828}" DurationType="OneShot" DurationMin="4.101224" DurationMax="4.101224">
+					<IncludedMemoryFiles>
+						<File Id="992274250" Language="de_de">
+							<ShortName>karim_7026652.wav</ShortName>
+							<Path>Voices\de_de\karim_7026652_27C9188D.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3525973084" Name="Play_karim_7026660" ObjectPath="\Events\Default Work Unit\Play_karim_7026660" GUID="{2DE93DBA-46D1-4AA2-9994-DE960C8A43E6}" DurationType="OneShot" DurationMin="2.638367" DurationMax="2.638367">
+					<IncludedMemoryFiles>
+						<File Id="65046430" Language="de_de">
+							<ShortName>karim_7026660.wav</ShortName>
+							<Path>Voices\de_de\karim_7026660_B9783F08.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3525973085" Name="Play_karim_7026661" ObjectPath="\Events\Default Work Unit\Play_karim_7026661" GUID="{FF934F04-05DA-4476-87BF-96A601BB6A29}" DurationType="OneShot" DurationMin="3.004082" DurationMax="3.004082">
+					<IncludedMemoryFiles>
+						<File Id="988342532" Language="de_de">
+							<ShortName>karim_7026661.wav</ShortName>
+							<Path>Voices\de_de\karim_7026661_1E202767.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3525973087" Name="Play_karim_7026663" ObjectPath="\Events\Default Work Unit\Play_karim_7026663" GUID="{6420E186-F4A1-4F54-89DB-D2F866887ACF}" DurationType="OneShot" DurationMin="3.474286" DurationMax="3.474286">
+					<IncludedMemoryFiles>
+						<File Id="226692961" Language="de_de">
+							<ShortName>karim_7026663.wav</ShortName>
+							<Path>Voices\de_de\karim_7026663_DE8B13B7.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3525973080" Name="Play_karim_7026664" ObjectPath="\Events\Default Work Unit\Play_karim_7026664" GUID="{65D45641-5915-424D-BE0F-864BC8A50F80}" DurationType="OneShot" DurationMin="3.866122" DurationMax="3.866122">
+					<IncludedMemoryFiles>
+						<File Id="47332650" Language="de_de">
+							<ShortName>karim_7026664.wav</ShortName>
+							<Path>Voices\de_de\karim_7026664_579FF004.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3542750667" Name="Play_karim_7026674" ObjectPath="\Events\Default Work Unit\Play_karim_7026674" GUID="{9DF7D276-56EF-4221-A56D-04B66B0187A1}" DurationType="OneShot" DurationMin="3.265306" DurationMax="3.265306">
+					<IncludedMemoryFiles>
+						<File Id="643249385" Language="de_de">
+							<ShortName>karim_7026674.wav</ShortName>
+							<Path>Voices\de_de\karim_7026674_48AB3F04.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3626785861" Name="Play_karim_7026720" ObjectPath="\Events\Default Work Unit\Play_karim_7026720" GUID="{E8BACEBE-BC07-4C86-92E0-B6C4F1FBB64D}" DurationType="OneShot" DurationMin="2.821224" DurationMax="2.821224">
+					<IncludedMemoryFiles>
+						<File Id="289836282" Language="de_de">
+							<ShortName>karim_7026720.wav</ShortName>
+							<Path>Voices\de_de\karim_7026720_F67C4252.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3626785860" Name="Play_karim_7026721" ObjectPath="\Events\Default Work Unit\Play_karim_7026721" GUID="{1809E81D-8089-4A0E-8D00-75D3A0E9DFFF}" DurationType="OneShot" DurationMin="2.56" DurationMax="2.56">
+					<IncludedMemoryFiles>
+						<File Id="434997892" Language="de_de">
+							<ShortName>karim_7026721.wav</ShortName>
+							<Path>Voices\de_de\karim_7026721_CE37731E.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3626785863" Name="Play_karim_7026722" ObjectPath="\Events\Default Work Unit\Play_karim_7026722" GUID="{C2473D3A-AE9E-4B10-B762-65F64A7C4490}" DurationType="OneShot" DurationMin="3.84" DurationMax="3.84">
+					<IncludedMemoryFiles>
+						<File Id="800659934" Language="de_de">
+							<ShortName>karim_7026722.wav</ShortName>
+							<Path>Voices\de_de\karim_7026722_3ABC0BDF.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3610008274" Name="Play_karim_7026730" ObjectPath="\Events\Default Work Unit\Play_karim_7026730" GUID="{113F1245-A913-4D40-8FED-0D893E06BF1B}" DurationType="OneShot" DurationMin="2.977959" DurationMax="2.977959">
+					<IncludedMemoryFiles>
+						<File Id="573620997" Language="de_de">
+							<ShortName>karim_7026730.wav</ShortName>
+							<Path>Voices\de_de\karim_7026730_F4F482A3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3610008275" Name="Play_karim_7026731" ObjectPath="\Events\Default Work Unit\Play_karim_7026731" GUID="{0A9E260F-E82D-472E-B655-5E73E3DFA914}" DurationType="OneShot" DurationMin="3.84" DurationMax="3.84">
+					<IncludedMemoryFiles>
+						<File Id="876375179" Language="de_de">
+							<ShortName>karim_7026731.wav</ShortName>
+							<Path>Voices\de_de\karim_7026731_9CD23F1C.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3610008272" Name="Play_karim_7026732" ObjectPath="\Events\Default Work Unit\Play_karim_7026732" GUID="{ED5C6249-0383-4F2C-B426-2B936F30A365}" DurationType="OneShot" DurationMin="2.507755" DurationMax="2.507755">
+					<IncludedMemoryFiles>
+						<File Id="867995103" Language="de_de">
+							<ShortName>karim_7026732.wav</ShortName>
+							<Path>Voices\de_de\karim_7026732_D4F2269B.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3526120243" Name="Play_karim_7026740" ObjectPath="\Events\Default Work Unit\Play_karim_7026740" GUID="{8FB7D58F-7545-4FC3-9253-5BF5D204BEE7}" DurationType="OneShot" DurationMin="2.168163" DurationMax="2.168163">
+					<IncludedMemoryFiles>
+						<File Id="705263483" Language="de_de">
+							<ShortName>karim_7026740.wav</ShortName>
+							<Path>Voices\de_de\karim_7026740_49FC3285.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3526120242" Name="Play_karim_7026741" ObjectPath="\Events\Default Work Unit\Play_karim_7026741" GUID="{3EEE77E4-9A57-4C91-B5C4-826B9BB48544}" DurationType="OneShot" DurationMin="2.795102" DurationMax="2.795102">
+					<IncludedMemoryFiles>
+						<File Id="671469052" Language="de_de">
+							<ShortName>karim_7026741.wav</ShortName>
+							<Path>Voices\de_de\karim_7026741_3D496AA7.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3509342528" Name="Play_karim_7026750" ObjectPath="\Events\Default Work Unit\Play_karim_7026750" GUID="{E7136F94-2600-4E72-8BB4-5DBC85B9C77D}" DurationType="OneShot" DurationMin="2.194286" DurationMax="2.194286">
+					<IncludedMemoryFiles>
+						<File Id="821657076" Language="de_de">
+							<ShortName>karim_7026750.wav</ShortName>
+							<Path>Voices\de_de\karim_7026750_2B9F603D.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3509342529" Name="Play_karim_7026751" ObjectPath="\Events\Default Work Unit\Play_karim_7026751" GUID="{AE45FFA2-BAF5-4589-A6DA-923E16DAF4BD}" DurationType="OneShot" DurationMin="3.030204" DurationMax="3.030204">
+					<IncludedMemoryFiles>
+						<File Id="727389237" Language="de_de">
+							<ShortName>karim_7026751.wav</ShortName>
+							<Path>Voices\de_de\karim_7026751_206B5B34.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3559675417" Name="Play_karim_7026760" ObjectPath="\Events\Default Work Unit\Play_karim_7026760" GUID="{7C717F5E-FB4F-4C14-838A-5ADABFC56E82}" DurationType="OneShot" DurationMin="2.977959" DurationMax="2.977959">
+					<IncludedMemoryFiles>
+						<File Id="266902526" Language="de_de">
+							<ShortName>karim_7026760.wav</ShortName>
+							<Path>Voices\de_de\karim_7026760_31CE0500.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3559675416" Name="Play_karim_7026761" ObjectPath="\Events\Default Work Unit\Play_karim_7026761" GUID="{240E6E11-6228-4F86-9D8A-9A0A488AD05B}" DurationType="OneShot" DurationMin="1.436735" DurationMax="1.436735">
+					<IncludedMemoryFiles>
+						<File Id="459508062" Language="de_de">
+							<ShortName>karim_7026761.wav</ShortName>
+							<Path>Voices\de_de\karim_7026761_B50FF999.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3559675419" Name="Play_karim_7026762" ObjectPath="\Events\Default Work Unit\Play_karim_7026762" GUID="{017AC1D1-1636-48D8-9FA1-288AFB5E6AFB}" DurationType="OneShot" DurationMin="3.474286" DurationMax="3.474286">
+					<IncludedMemoryFiles>
+						<File Id="666399422" Language="de_de">
+							<ShortName>karim_7026762.wav</ShortName>
+							<Path>Voices\de_de\karim_7026762_DE8B13B7.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3542897830" Name="Play_karim_7026770" ObjectPath="\Events\Default Work Unit\Play_karim_7026770" GUID="{408F4242-0B01-4997-A20A-595BABF9BF6A}" DurationType="OneShot" DurationMin="7.183673" DurationMax="7.183673">
+					<IncludedMemoryFiles>
+						<File Id="193768929" Language="de_de">
+							<ShortName>karim_7026770.wav</ShortName>
+							<Path>Voices\de_de\karim_7026770_C653F0C9.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3542897831" Name="Play_karim_7026771" ObjectPath="\Events\Default Work Unit\Play_karim_7026771" GUID="{003192B4-F259-4F50-AB0E-08695EC0FF0A}" DurationType="OneShot" DurationMin="6.19102" DurationMax="6.19102">
+					<IncludedMemoryFiles>
+						<File Id="11345954" Language="de_de">
+							<ShortName>karim_7026771.wav</ShortName>
+							<Path>Voices\de_de\karim_7026771_332D0F12.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3162825436" Name="Play_karim_7050030" ObjectPath="\Events\Default Work Unit\Play_karim_7050030" GUID="{A359D662-A37D-4677-B6B6-C9003E86E449}" DurationType="OneShot" DurationMin="8.071836" DurationMax="8.071836">
+					<IncludedMemoryFiles>
+						<File Id="586347354" Language="de_de">
+							<ShortName>karim_7050030.wav</ShortName>
+							<Path>Voices\de_de\karim_7050030_C42317A1.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+			</IncludedEvents>
+			<GameParameters>
+				<GameParameter Id="1322396954" Name="Menu_Volume_Master" ObjectPath="\Game Parameters\Default Work Unit\Menu_Volume_Master" GUID="{75985DEF-F0E6-45E1-8B90-BF008EE66803}"/>
+				<GameParameter Id="3305957125" Name="Menu_Volume_VO" ObjectPath="\Game Parameters\Default Work Unit\Menu_Volume_VO" GUID="{964F2AAE-50A9-48DB-AD20-50838773A2C5}"/>
+			</GameParameters>
+		</SoundBank>
+	</SoundBanks>
+</SoundBanksInfo>

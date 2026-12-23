@@ -1,0 +1,24 @@
+<ModOps>
+
+    <!-- Karim's biography in the diplomacy / trader screen (Profile BackgroundText of 1404008202) -->
+    <ModOp Type="addNextSibling" GUID="18115">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404008207</GUID>
+                    <Name>Karim background text</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Karim keeps the largest caravanserai on the desert coast. Every caravan that crosses the dunes waters its camels behind his fortress walls, and no ship leaves his harbour with an empty hold.&lt;br/&gt;He greets each guest as an honoured sahib, swears that his camels are the fastest in the whole Orient, and has never been known to forget a favour - or a debt.</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+</ModOps>

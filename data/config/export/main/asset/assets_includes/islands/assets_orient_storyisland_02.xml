@@ -1,0 +1,20 @@
+<ModOps>
+
+    <!-- Karim's fortress island: Orient copy of vanilla Angereb (colony02_storyisland_02), placed in the east of
+         orient_wadi_al_zahir by the .a7tinfo (label karim_orient_island). -->
+    <ModOp Type="addNextSibling" GUID="140373">
+        <Asset>
+            <Template>Island</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404008200</GUID>
+                    <Name>orient_storyisland_02</Name>
+                </Standard>
+                <Island>
+                    <NameOfIsland>karim_orient_island</NameOfIsland>
+                </Island>
+            </Values>
+        </Asset>
+    </ModOp>
+
+</ModOps>

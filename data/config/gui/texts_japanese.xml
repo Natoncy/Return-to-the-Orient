@@ -6742,6 +6742,176 @@
       <Text>ベドウィンの労働力を増やします。</Text>
     </Text>
     <Text>
+      <GUID>1404008201</GUID>
+      <!-- HarborWarehouse7 | Third_party_Karim_Orient_Kontor | Karim's Caravanserai -->
+      <Text>カリムのキャラバンサライ</Text>
+    </Text>
+    <Text>
+      <GUID>1404008202</GUID>
+      <!-- Profile_3rdParty | Third_party_Karim (Caravanserai Keeper Orient) | Karim -->
+      <Text>カリム</Text>
+    </Text>
+    <Text>
+      <GUID>1404008204</GUID>
+      <!-- QuestLighthouse | Third_party_Karim_Orient_Lighthouse | Karim's Lighthouse -->
+      <Text>カリムの灯台</Text>
+    </Text>
+    <Text>
+      <GUID>1404008207</GUID>
+      <!-- Text | Karim background text | Karim keeps the largest caravanserai on the desert coast. Every caravan that crosses the dunes waters its camels behind his fortress walls, and no ship leaves his harbour with an empty hold.&lt;br/&gt;He greets each guest as an honoured sahib, swears that his camels are the fastest in the whole Orient, and has never been known to forget a favour - or a debt. -->
+      <Text>カリムは砂漠の海岸で最大のキャラバンサライを営んでいます。砂丘を越えるキャラバンはみな彼の要塞の壁の内側でラクダに水を飲ませ、彼の港を空の船倉で出る船は一隻もありません。&lt;br/&gt;彼はどの客も名誉あるサヒブとして迎え、自分のラクダこそオリエントで最も速いと誓い、受けた恩も貸した借りも決して忘れません。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008331</GUID>
+      <!-- AudioText | AudioText Play_karim_7026600: Salam alaikum! Welcome to my humble caravanserai! | Salam alaikum! Welcome to my humble caravanserai! -->
+      <Text>サラーム・アライクム！私のささやかなキャラバンサライへようこそ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008332</GUID>
+      <!-- AudioText | AudioText Play_karim_7026602: It is an honour to welcome you to my caravanserai! | It is an honour to welcome you to my caravanserai! -->
+      <Text>私のキャラバンサライにお迎えできて光栄です！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008333</GUID>
+      <!-- AudioText | AudioText Play_karim_7026660: Please come in, Sahib! Come in! | Please come in, Sahib! Come in! -->
+      <Text>どうぞお入りください、サーヒブ！さあ、どうぞ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008334</GUID>
+      <!-- AudioText | AudioText Play_karim_7026664: Ah! Come, come! By all means, have a look round! | Ah! Come, come! By all means, have a look round! -->
+      <Text>ああ！さあ、さあ！どうぞごゆっくりご覧ください！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008335</GUID>
+      <!-- AudioText | AudioText Play_karim_7026601: Greetings! My camels are among the fastest in the whole of the Orient! | Greetings! My camels are among the fastest in the whole of the Orient! -->
+      <Text>ごきげんよう！私のラクダは東方全土でも指折りの速さですよ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008336</GUID>
+      <!-- AudioText | AudioText Play_karim_7026663: You will find goods from all over the world here! | You will find goods from all over the world here! -->
+      <Text>ここには世界中の品々が揃っておりますよ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008337</GUID>
+      <!-- AudioText | AudioText Play_karim_7026661: One word from you and I'll have the camels loaded up! | One word from you and I'll have the camels loaded up! -->
+      <Text>一言いただければ、すぐにラクダに荷を積ませましょう！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008338</GUID>
+      <!-- AudioText | AudioText Play_karim_7026634: It was a real honour to do business with you! | It was a real honour to do business with you! -->
+      <Text>あなたと取引できて、誠に光栄でした！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008339</GUID>
+      <!-- AudioText | AudioText Play_karim_7026633: You will be satisfied with the quality of these goods. Inshallah! | You will be satisfied with the quality of these goods. Inshallah! -->
+      <Text>この品々の質にはきっとご満足いただけます。インシャラー！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008340</GUID>
+      <!-- AudioText | AudioText Play_karim_7026674: So be it! I shall load up the camels forthwith! | So be it! I shall load up the camels forthwith! -->
+      <Text>承知しました！ただちにラクダに荷を積みましょう！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008341</GUID>
+      <!-- AudioText | AudioText Play_karim_7026730: You have done me an invaluable service! | You have done me an invaluable service! -->
+      <Text>かけがえのないお力添えをいただきました！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008342</GUID>
+      <!-- AudioText | AudioText Play_karim_7026731: Shukran – a million thanks! | Shukran – a million thanks! -->
+      <Text>シュクラン――本当にありがとうございます！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008343</GUID>
+      <!-- AudioText | AudioText Play_karim_7026732: I am forever in your debt! | I am forever in your debt! -->
+      <Text>このご恩は一生忘れません！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008344</GUID>
+      <!-- AudioText | AudioText Play_karim_7026650: My hands are tied just now. | My hands are tied just now. -->
+      <Text>今は手の打ちようがないのです。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008345</GUID>
+      <!-- AudioText | AudioText Play_karim_7026651: I'm afraid I can do nothing for you at the moment. | I'm afraid I can do nothing for you at the moment. -->
+      <Text>あいにく、今はお力になれません。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008346</GUID>
+      <!-- AudioText | AudioText Play_karim_7026652: Regrettably I am unable to grant your request at present. | Regrettably I am unable to grant your request at present. -->
+      <Text>残念ながら、今はご要望にお応えできません。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008347</GUID>
+      <!-- AudioText | AudioText Play_karim_7026770: My camels are particularly noble beasts! More precious than an entire harem of temptresses! | My camels are particularly noble beasts! More precious than an entire harem of temptresses! -->
+      <Text>私のラクダはとりわけ高貴な生き物でしてね！魅惑的な美女ぞろいのハーレムよりも値打ちがありますよ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008348</GUID>
+      <!-- AudioText | AudioText Play_karim_7026771: I built up this caravanserai with my own hands! It's my whole life! | I built up this caravanserai with my own hands! It's my whole life! -->
+      <Text>このキャラバンサライは私がこの手で築き上げたのです！私の人生そのものですよ！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008349</GUID>
+      <!-- AudioText | AudioText Play_karim_7050030: Dates! Delicious dates! Who wants to try, and who wants some more? How about you? No? Very well… | Dates! Delicious dates! Who wants to try, and who wants some more? How about you? No? Very well… -->
+      <Text>ナツメヤシ！おいしいナツメヤシですよ！味見したい方、おかわりしたい方はいませんか？あなたはいかが？いりませんか？まあ、いいでしょう…</Text>
+    </Text>
+    <Text>
+      <GUID>1404008350</GUID>
+      <!-- AudioText | AudioText Play_karim_7026720: Could I rely on you for this matter? | Could I rely on you for this matter? -->
+      <Text>この件、あなたにお任せしてもよろしいでしょうか？</Text>
+    </Text>
+    <Text>
+      <GUID>1404008351</GUID>
+      <!-- AudioText | AudioText Play_karim_7026721: Would you lend me a hand with this? | Would you lend me a hand with this? -->
+      <Text>これに手を貸していただけませんか？</Text>
+    </Text>
+    <Text>
+      <GUID>1404008352</GUID>
+      <!-- AudioText | AudioText Play_karim_7026722: By Allah, I would be extremely grateful for your help! | By Allah, I would be extremely grateful for your help! -->
+      <Text>アッラーにかけて、お力添えいただければ大変ありがたい！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008353</GUID>
+      <!-- AudioText | AudioText Play_karim_7026740: I see you were successful!? | I see you were successful!? -->
+      <Text>うまくいったようですね！？</Text>
+    </Text>
+    <Text>
+      <GUID>1404008354</GUID>
+      <!-- AudioText | AudioText Play_karim_7026741: Oh... Have you completed my quest already? | Oh... Have you completed my quest already? -->
+      <Text>おや…もう私の頼みを果たしてくださったのですか？</Text>
+    </Text>
+    <Text>
+      <GUID>1404008355</GUID>
+      <!-- AudioText | AudioText Play_karim_7026750: I didn't want to rush you in any way... | I didn't want to rush you in any way... -->
+      <Text>決して急かすつもりはなかったのですが…</Text>
+    </Text>
+    <Text>
+      <GUID>1404008356</GUID>
+      <!-- AudioText | AudioText Play_karim_7026751: Asif, asif! Please excuse my haste! | Asif, asif! Please excuse my haste! -->
+      <Text>アーシフ、アーシフ！せっかちをお許しください！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008357</GUID>
+      <!-- AudioText | AudioText Play_karim_7026760: Ah... the matter has resolved itself. | Ah... the matter has resolved itself. -->
+      <Text>ああ…その件はもう片付きました。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008358</GUID>
+      <!-- AudioText | AudioText Play_karim_7026761: Don't trouble yourself any further... | Don't trouble yourself any further... -->
+      <Text>もうお手を煩わせるには及びません…</Text>
+    </Text>
+    <Text>
+      <GUID>1404008359</GUID>
+      <!-- AudioText | AudioText Play_karim_7026762: Forgive me for taking up your time... | Forgive me for taking up your time... -->
+      <Text>お時間を取らせてしまい、申し訳ありません…</Text>
+    </Text>
+    <Text>
+      <GUID>1404008360</GUID>
+      <!-- AudioText | AudioText Play_karim_203781: You scratch my back… you know…? | You scratch my back… you know…? -->
+      <Text>持ちつ持たれつ、でしょう…？</Text>
+    </Text>
+    <Text>
       <GUID>1404009002</GUID>
       <!-- FactoryBuilding7 | Rammed Earth Works | Rammed Earth Works -->
       <Text>版築工房</Text>

@@ -1,0 +1,409 @@
+{
+ "1404008230": [
+  "data/graphics/buildings/orient/angereb/fortress_curved.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_curved_bridge.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_curved_simple.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_ramp.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_ramp_corner.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_bridge.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_straight_wall.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_simple.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_wall_01.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_wall_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_wall_03.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_gate_01.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_gate_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_gate_03.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_gate_04.cfg"
+ ],
+ "1404008231": [
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_curved_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_curved_02_simple.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_curved_02_simple_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_curved_02_bridge.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_curved_02_bridge_simple.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_curved_02_bridge_simple_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_curved_floor.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_bridge_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_bridge_02_simple.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_bridge_03.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_straight_wall_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_02_simple.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_straight_wall_02_simple_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_straight_wall_floor.cfg"
+ ],
+ "1404008232": [
+  "data/graphics/buildings/orient/angereb/fortress_battlements_straight.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_battlements_straight_half.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_battlements_straight_single.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_battlements_straight_simple.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_battlements_straight_simple_half.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_battlements_straight_simple_single.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_battlements_curved.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_battlements_curved_half.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_battlements_curved_simple.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_battlements_curved_simple_half.cfg"
+ ],
+ "1404008233": [
+  "data/graphics/buildings/orient/angereb/fortress_tower_round.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_tower_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_tower_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_tower_03.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_tower_04.cfg"
+ ],
+ "1404008234": [
+  "data/graphics/buildings/orient/angereb/fortress_tower_octagon_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_tower_square_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_modules_01_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_rectangle_01_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_round_01_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_square_01_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_square_02_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_square_03_02.cfg"
+ ],
+ "1404008235": [
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_cannon_platform_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_tower_octagon.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_tower_square.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_modules_01.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_round_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_square_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_square_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_square_03.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_rectangle_01.cfg"
+ ],
+ "1404008236": [
+  "data/graphics/buildings/orient/angereb/fortress_large_platform_01.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_large_platform_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_large_platform_03.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_large_platform_04.cfg"
+ ],
+ "1404008237": [
+  "data/graphics/buildings/orient/angereb/fortress_harbor_platform_01.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_curved_03.cfg"
+ ],
+ "1404008238": [
+  "data/graphics/buildings/orient/angereb/fortress_pillar_01.cfg"
+ ],
+ "1404008239": [
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_round_wall_broken_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_round_wall_broken_01_var.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_round_wall_broken_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_round_wall_broken_02_var.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_round_wall_broken_03.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_broken_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_broken_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_broken_03.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_damaged_01_var.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_damaged_02_var.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_damaged_03_var.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_wall_debris_01.cfg"
+ ],
+ "1404008240": [
+  "data/graphics/buildings/orient/angereb/fortress_round_wall_broken_01_var1.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_round_wall_broken_01_var2.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_straight_wall_damaged_var1.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_damaged_var2.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_straight_wall_damaged_var3.cfg"
+ ],
+ "1404008241": [
+  "data/graphics/buildings/orient/angereb/fortress_floor.cfg"
+ ],
+ "1404008242": [
+  "data/graphics/buildings/orient/angereb/fortress_house_01.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_house_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_house_03.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_house_04.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_house_05.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_house_06.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_house_07.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_house_08.cfg"
+ ],
+ "1404008243": [
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_05.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_05_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_05_battlements.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_06.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_06_battlements.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_07.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_07_battlements.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_08.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_08_no_roof.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_08_no_roof_battlements.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_09.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_09_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_09_battlements.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_10.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_10_battlements.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_11.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_11_battlements.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_12.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_window_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_window_01_dark.cfg"
+ ],
+ "1404008244": [
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_05_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_05_02_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_05_battlements_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_06_pattern.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_06_battlements_pattern.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_07_pattern.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_07_battlements_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_08_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_08_no_roof_pattern.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_08_no_roof_battlements_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_09_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_09_02_pattern.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_09_battlements_pattern.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_10_pattern.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_stone_building_10_battlements_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_11_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_11_battlements_pattern.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_stone_building_12_pattern.cfg"
+ ],
+ "1404008245": [
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_door_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/fortress/fortress_door_02.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_door_03.cfg",
+  "data/graphics/buildings/orient/angereb/fortress_door_04.cfg"
+ ],
+ "1404008246": [
+  "data/graphics/buildings/orient/angereb/temple_kit_wall_01.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_wall_02.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_wall_03.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_wall_04.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_wall_05.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_wall_gate_01.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_wall_gate_02.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_wall_simple_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_wall_simple_window_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_wall_top_trim_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_base_01.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_wall_01_var_01.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_wall_02_var_01.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_wall_03_var_01.cfg"
+ ],
+ "1404008247": [
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_plattform_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_plattform_02.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_plattform_03.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_plattform_04.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_plattform_05.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_plattform_06.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_groundplane_01.cfg"
+ ],
+ "1404008248": [
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_pillar_01.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_pillar_02.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_pillar_03.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_pillar_04.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_pillar_05.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_pillar_06.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_gate_pillar_01.cfg"
+ ],
+ "1404008249": [
+  "data/graphics/buildings/orient/angereb/temple_kit_balustrade_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_balustrade_02.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_balustrade_03.cfg"
+ ],
+ "1404008250": [
+  "data/graphics/buildings/orient/angereb/temple_kit_stairs_01.cfg"
+ ],
+ "1404008251": [
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_big_stone_01.cfg",
+  "data/dlc06/graphics/buildings/storytelling/temple/temple_kit_top_stone_01.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_cube_01.cfg",
+  "data/graphics/buildings/orient/angereb/temple_kit_gate_top_stone_01.cfg"
+ ],
+ "1404008252": [
+  "data/graphics/buildings/orient/angereb/temple_kit_fire_bowl_01.cfg"
+ ],
+ "1404008253": [
+  "data/graphics/buildings/orient/angereb/3rd_party_08_kontor_tent_02.cfg",
+  "data/graphics/buildings/3rd_party/3rd_party_08/3rd_party_08_kontor_tent_02_v2.cfg",
+  "data/graphics/buildings/orient/angereb/3rd_party_08_kontor_tent_02_v3.cfg"
+ ],
+ "1404008254": [
+  "data/graphics/buildings/3rd_party/3rd_party_08/3rd_party_08_hanging_cloth_v3.cfg",
+  "data/graphics/buildings/3rd_party/3rd_party_08/3rd_party_08_hanging_cloth_v2.cfg",
+  "data/graphics/buildings/orient/angereb/3rd_party_08_hanging_cloth_v1.cfg"
+ ],
+ "1404008255": [
+  "data/graphics/buildings/orient/angereb/market_tent2_v2.cfg",
+  "data/graphics/buildings/orient/angereb/market_tent1_v1.cfg",
+  "data/graphics/buildings/orient/angereb/market_tent1_v2.cfg",
+  "data/graphics/buildings/orient/angereb/market_tent2_v1.cfg"
+ ],
+ "1404008260": [
+  "data/graphics/buildings/orient/angereb/market_stalls.cfg"
+ ],
+ "1404008261": [
+  "data/dlc06/graphics/quest/quest_storyislands/storyisland_02/ceramic_stall.cfg"
+ ],
+ "1404008262": [
+  "data/graphics/buildings/orient/angereb/tapestry_workshop.cfg"
+ ],
+ "1404008263": [
+  "data/dlc06/graphics/quest/quest_storyislands/storyisland_02/dyeing_vats.cfg"
+ ],
+ "1404008264": [
+  "data/graphics/buildings/orient/angereb/harbor_stalls.cfg"
+ ],
+ "1404008265": [
+  "data/graphics/buildings/orient/angereb/shipyard.cfg"
+ ],
+ "1404008266": [
+  "data/graphics/buildings/orient/angereb/harbor_militarymaster_building.cfg"
+ ],
+ "1404008267": [
+  "data/graphics/buildings/orient/angereb/heroes_house.cfg"
+ ],
+ "1404008268": [
+  "data/graphics/buildings/orient/angereb/village_well.cfg"
+ ],
+ "1404008269": [
+  "data/graphics/buildings/orient/angereb/market_canopies_01.cfg"
+ ],
+ "1404008270": [
+  "data/graphics/buildings/orient/angereb/market_canopies_02.cfg"
+ ],
+ "1404008271": [
+  "data/graphics/buildings/orient/angereb/market_canopies_03.cfg"
+ ],
+ "1404008272": [
+  "data/graphics/buildings/orient/angereb/market_canopies_04.cfg"
+ ],
+ "1404008273": [
+  "data/graphics/buildings/orient/angereb/market_canopies_05.cfg"
+ ],
+ "1404008274": [
+  "data/graphics/buildings/orient/angereb/market_canopies_06.cfg"
+ ],
+ "1404008275": [
+  "data/dlc06/graphics/quest/quest_storyislands/storyisland_02/ceramics_crate.cfg"
+ ],
+ "1404008276": [
+  "data/dlc06/graphics/quest/quest_storyislands/storyisland_02/tools_crate.cfg"
+ ],
+ "1404008277": [
+  "data/dlc06/graphics/quest/quest_storyislands/storyisland_02/carpets_crate.cfg"
+ ],
+ "1404008278": [
+  "data/dlc06/graphics/quest/quest_storyislands/storyisland_02/artefacts_stall.cfg"
+ ],
+ "1404008279": [
+  "data/graphics/buildings/orient/angereb/main_castle.cfg"
+ ],
+ "1404008280": [
+  "data/graphics/buildings/orient/angereb/palace_restored.cfg"
+ ],
+ "1404008281": [
+  "data/graphics/buildings/orient/angereb/fortress_door_03.cfg"
+ ],
+ "1404008290": [
+  "data/graphics/buildings/orient/angereb/s_nomad_house_01.cfg",
+  "data/graphics/buildings/orient/angereb/s_nomad_house_02.cfg",
+  "data/graphics/buildings/orient/angereb/s_nomad_house_03.cfg",
+  "data/graphics/buildings/orient/angereb/s_nomad_house_04.cfg",
+  "data/graphics/buildings/orient/angereb/s_nomad_house_01.cfg",
+  "data/graphics/buildings/orient/angereb/s_nomad_house_02.cfg",
+  "data/graphics/buildings/orient/angereb/s_nomad_house_03.cfg",
+  "data/graphics/buildings/orient/angereb/s_nomad_house_04.cfg"
+ ],
+ "1404008291": [
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_01.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_02.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_03.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_04.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_01.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_02.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_03.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_04.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_01.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_02.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_03.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_04.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_01.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_02.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_03.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_04.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_01.cfg",
+  "data/graphics/buildings/orient/angereb/s_ambassador_house_02.cfg"
+ ],
+ "1404008292": [
+  "data/graphics/buildings/orient/angereb/s_carpet_workshop.cfg",
+  "data/graphics/buildings/orient/angereb/s_confectioner.cfg",
+  "data/graphics/buildings/orient/angereb/final_orient_07.cfg",
+  "data/graphics/buildings/orient/angereb/s_mosaic_workshop.cfg",
+  "data/graphics/buildings/orient/angereb/s_perfumery.cfg",
+  "data/graphics/buildings/orient/angereb/s_roast_house.cfg",
+  "data/graphics/buildings/orient/angereb/final_orient_08.cfg"
+ ],
+ "1404008293": [
+  "data/graphics/buildings/orient/angereb/n_spice_farm.cfg",
+  "data/graphics/buildings/orient/angereb/n_spice_farm.cfg",
+  "data/graphics/buildings/orient/angereb/n_spice_farm.cfg",
+  "data/graphics/buildings/orient/angereb/n_spice_farm.cfg",
+  "data/graphics/buildings/orient/angereb/n_spice_farm.cfg",
+  "data/graphics/buildings/orient/angereb/n_spice_farm.cfg"
+ ],
+ "1404008294": [
+  "data/graphics/buildings/orient/angereb/s_oriental_market_building_01.cfg",
+  "data/graphics/buildings/orient/angereb/s_oriental_market_building_02.cfg"
+ ],
+ "1404008295": [
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg",
+  "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg"
+ ],
+ "1404008296": [
+  "data/graphics/buildings/orient/angereb/s_tent03.cfg",
+  "data/graphics/buildings/orient/angereb/s_tent04.cfg",
+  "data/graphics/buildings/orient/angereb/s_tent05.cfg"
+ ],
+ "1404008297": [
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg",
+  "data/graphics/vehicle/orient/orient_cargo_ship/orient_cargo_ship.cfg"
+ ],
+ "1404008256": [
+  "data/graphics/buildings/orient/angereb/3rd_party_10_harbor_depot_single.cfg"
+ ],
+ "1404008201": [
+  "data/graphics/buildings/orient/angereb/angereb_kontor.cfg"
+ ],
+ "1404008204": [
+  "data/graphics/buildings/orient/angereb/3rd_party_questobject.cfg"
+ ]
+}

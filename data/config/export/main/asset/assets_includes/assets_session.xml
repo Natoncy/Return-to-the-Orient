@@ -406,6 +406,9 @@
                         <Item>
                             <ParticipantID>Third_party_08_Kahina</ParticipantID>
                         </Item>
+                        <Item>
+                            <ParticipantID>Mod13</ParticipantID>
+                        </Item>
                     </FixedPreplacedParticipants>
                 </MapTemplate>
             </Values>

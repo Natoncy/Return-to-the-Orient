@@ -1,0 +1,380 @@
+{
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/3rd_party_08_tower_01.cfg": {
+  "x0": -0.324462890625,
+  "x1": 0.324462890625,
+  "z0": -0.32421875,
+  "z1": 0.32421875,
+  "y1": 4.09375
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/3rd_party_10_logistic_colony02_01.cfg": {
+  "x0": -2.113301673434782,
+  "x1": 2.103771345695484,
+  "z0": -1.6806649408335144,
+  "z1": 1.9521504761161663,
+  "y1": 1.8291015625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/3rd_party_10_production_colony02_07.cfg": {
+  "x0": -0.91748046875,
+  "x1": 1.2548828125,
+  "z0": -0.52587890625,
+  "z1": 1.328125,
+  "y1": 1.0961655625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/3rd_party_10_production_colony02_09.cfg": {
+  "x0": -1.5952073143776793,
+  "x1": 1.6929319255989062,
+  "z0": -1.7220032725472187,
+  "z1": 1.4542362329788379,
+  "y1": 1.2890625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/3rd_party_10_production_colony02_10.cfg": {
+  "x0": -0.461071890625,
+  "x1": 1.675891,
+  "z0": -1.013671875,
+  "z1": 1.2451171875,
+  "y1": 1.384765625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/3rd_party_10_production_colony02_11.cfg": {
+  "x0": -1.4493164062500001,
+  "x1": 1.6289941336400584,
+  "z0": -1.7217773437500001,
+  "z1": 1.54072265625,
+  "y1": 1.473046875
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/3rd_party_10_production_colony02_14.cfg": {
+  "x0": -2.0598694374999997,
+  "x1": 2.3236754843750003,
+  "z0": -1.96696265625,
+  "z1": 1.8003225,
+  "y1": 1.55244140625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/3rd_party_10_production_colony02_22.cfg": {
+  "x0": -2.587890625,
+  "x1": 2.76953125,
+  "z0": -2.712890625,
+  "z1": 1.865234375,
+  "y1": 1.8681640625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier01_hut01.cfg": {
+  "x0": -1.0927734375,
+  "x1": 0.421630859375,
+  "z0": -0.69580078125,
+  "z1": 0.6015625,
+  "y1": 1.03125
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier01_hut02.cfg": {
+  "x0": -0.9033203125,
+  "x1": 0.82470703125,
+  "z0": -1.134765625,
+  "z1": 0.70751953125,
+  "y1": 1.1611328125
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier01_hut03.cfg": {
+  "x0": -0.362548828125,
+  "x1": 0.305908203125,
+  "z0": -0.408203125,
+  "z1": 0.2939453125,
+  "y1": 0.93603515625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier01_hut04.cfg": {
+  "x0": -0.4599609375,
+  "x1": 0.469970703125,
+  "z0": -0.446533203125,
+  "z1": 0.473388671875,
+  "y1": 1.001953125
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier01_hut05.cfg": {
+  "x0": -0.81298828125,
+  "x1": 0.421630859375,
+  "z0": -0.6484375,
+  "z1": 0.6484375,
+  "y1": 0.90771484375
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier01_hut06.cfg": {
+  "x0": -0.8720703125,
+  "x1": 0.85595703125,
+  "z0": -0.85009765625,
+  "z1": 0.80322265625,
+  "y1": 1.1611328125
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier01_hut07.cfg": {
+  "x0": -0.336181640625,
+  "x1": 0.431640625,
+  "z0": -0.58544921875,
+  "z1": 0.5791015625,
+  "y1": 0.75341796875
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier01_hut08.cfg": {
+  "x0": -1.0927734375,
+  "x1": 0.421630859375,
+  "z0": -0.69580078125,
+  "z1": 0.6015625,
+  "y1": 1.03125
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house01.cfg": {
+  "x0": -1.3162935535709188,
+  "x1": 1.2384732358316006,
+  "z0": -0.44268088105454106,
+  "z1": 1.4307113716439375,
+  "y1": 1.7490234375
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house02.cfg": {
+  "x0": -1.29239496875,
+  "x1": 0.29403081249999996,
+  "z0": -1.31645084375,
+  "z1": -0.29789615625,
+  "y1": 1.1591796875
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house03.cfg": {
+  "x0": -1.3162935535709188,
+  "x1": 1.2384732358316006,
+  "z0": -1.31645084375,
+  "z1": 1.4307113716439375,
+  "y1": 1.7490234375
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house04.cfg": {
+  "x0": -0.9584986963065547,
+  "x1": 1.1571106086954688,
+  "z0": -0.15215454752782043,
+  "z1": 1.4307113716439375,
+  "y1": 1.7490234375
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house06.cfg": {
+  "x0": -1.4822732147259268,
+  "x1": 1.400390625,
+  "z0": -1.3232421875,
+  "z1": 1.4249896509760855,
+  "y1": 1.7607421875
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house07.cfg": {
+  "x0": -0.5263671875,
+  "x1": 1.400390625,
+  "z0": -1.3232421875,
+  "z1": 1.3154296875,
+  "y1": 1.7607421875
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house09.cfg": {
+  "x0": -1.3272225625,
+  "x1": 1.3015297530950283,
+  "z0": -1.3287420937499999,
+  "z1": 1.34571675,
+  "y1": 1.7607421875
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house10.cfg": {
+  "x0": -1.3272225625,
+  "x1": 0.42424228125,
+  "z0": -1.3287420937499999,
+  "z1": -0.13562685937499996,
+  "y1": 1.7607421875
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house11.cfg": {
+  "x0": -1.156822759777218,
+  "x1": 1.3015297530950283,
+  "z0": -0.4761390319682128,
+  "z1": 1.34571675,
+  "y1": 1.712890625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house14.cfg": {
+  "x0": -1.3464110824125195,
+  "x1": 1.3823099168983508,
+  "z0": -1.3331237548405421,
+  "z1": 1.3063719211009697,
+  "y1": 1.72265625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house15.cfg": {
+  "x0": -1.3464110824125195,
+  "x1": 0.0567643220580859,
+  "z0": -0.2820999688147695,
+  "z1": 1.2022048888136685,
+  "y1": 1.35546875
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house16.cfg": {
+  "x0": -0.27611328125,
+  "x1": 1.3823099168983508,
+  "z0": -1.3331237548405421,
+  "z1": 1.3063719211009697,
+  "y1": 1.72265625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house17.cfg": {
+  "x0": -0.06188789447599319,
+  "x1": 1.3823099168983508,
+  "z0": -0.7623133664511414,
+  "z1": 1.3063719211009697,
+  "y1": 1.72265625
+ },
+ "data/dlc06/graphics/buildings/3rd_party/3rd_party_10/residence_colony02_tier02_house18.cfg": {
+  "x0": -0.27611328125,
+  "x1": 1.23658203125,
+  "z0": -1.3331237548405421,
+  "z1": -0.05486328124999995,
+  "y1": 0.9794921875
+ },
+ "data/dlc06/graphics/props/decoration/tent_01.cfg": {
+  "x0": -0.302734375,
+  "x1": 0.297607421875,
+  "z0": -0.433837890625,
+  "z1": 0.431640625,
+  "y1": 0.472412109375
+ },
+ "data/dlc06/graphics/props/decoration/tent_03.cfg": {
+  "x0": -0.43017578125,
+  "x1": 0.47802734375,
+  "z0": -0.35009765625,
+  "z1": 0.37841796875,
+  "y1": 0.57568359375
+ },
+ "data/graphics/buildings/orient/angereb/final_orient_07.cfg": {
+  "x0": -1.2607421875,
+  "x1": 1.4736328125,
+  "z0": -1.40625,
+  "z1": 1.4619140625,
+  "y1": 1.90234375
+ },
+ "data/graphics/buildings/orient/angereb/final_orient_08.cfg": {
+  "x0": -1.4736328125,
+  "x1": 1.2607421875,
+  "z0": -1.40625,
+  "z1": 1.4619140625,
+  "y1": 1.90234375
+ },
+ "data/graphics/buildings/orient/angereb/n_spice_farm.cfg": {
+  "x0": -1.4541015625,
+  "x1": 1.49609375,
+  "z0": -1.44140625,
+  "z1": 1.3349609375,
+  "y1": 1.9423828125
+ },
+ "data/graphics/buildings/orient/angereb/s_ambassador_house_01.cfg": {
+  "x0": -1.3994140625,
+  "x1": 1.5009765625,
+  "z0": -1.400390625,
+  "z1": 1.447265625,
+  "y1": 2.482421875
+ },
+ "data/graphics/buildings/orient/angereb/s_ambassador_house_02.cfg": {
+  "x0": -1.0224609375,
+  "x1": 1.2080078125,
+  "z0": -1.345703125,
+  "z1": 1.3525390625,
+  "y1": 2.35546875
+ },
+ "data/graphics/buildings/orient/angereb/s_ambassador_house_03.cfg": {
+  "x0": -1.46484375,
+  "x1": 1.498046875,
+  "z0": -1.2568359375,
+  "z1": 1.2236328125,
+  "y1": 2.376953125
+ },
+ "data/graphics/buildings/orient/angereb/s_ambassador_house_04.cfg": {
+  "x0": -1.46875,
+  "x1": 1.474609375,
+  "z0": -1.3271484375,
+  "z1": 1.4287109375,
+  "y1": 2.326171875
+ },
+ "data/graphics/buildings/orient/angereb/s_carpet_workshop.cfg": {
+  "x0": -1.30859375,
+  "x1": 1.2646484375,
+  "z0": -0.9736328125,
+  "z1": 1.2861328125,
+  "y1": 2.1015625
+ },
+ "data/graphics/buildings/orient/angereb/s_confectioner.cfg": {
+  "x0": -1.3623046875,
+  "x1": 1.3671875,
+  "z0": -1.15625,
+  "z1": 0.87158203125,
+  "y1": 1.7578125
+ },
+ "data/graphics/buildings/orient/angereb/s_mosaic_workshop.cfg": {
+  "x0": -1.453125,
+  "x1": 1.27734375,
+  "z0": -0.10479736328125,
+  "z1": 1.3642578125,
+  "y1": 1.3857421875
+ },
+ "data/graphics/buildings/orient/angereb/s_nomad_house_01.cfg": {
+  "x0": -1.490234375,
+  "x1": 1.4619140625,
+  "z0": -1.4814453125,
+  "z1": 1.4853515625,
+  "y1": 1.228515625
+ },
+ "data/graphics/buildings/orient/angereb/s_nomad_house_02.cfg": {
+  "x0": -1.5458984375,
+  "x1": 1.423828125,
+  "z0": -1.443359375,
+  "z1": 1.4638671875,
+  "y1": 1.2255859375
+ },
+ "data/graphics/buildings/orient/angereb/s_nomad_house_03.cfg": {
+  "x0": -1.486328125,
+  "x1": 1.4462890625,
+  "z0": -1.4375,
+  "z1": 1.287109375,
+  "y1": 1.283203125
+ },
+ "data/graphics/buildings/orient/angereb/s_nomad_house_04.cfg": {
+  "x0": -1.490234375,
+  "x1": 1.4365234375,
+  "z0": -1.326171875,
+  "z1": 1.4248046875,
+  "y1": 1.1630859375
+ },
+ "data/graphics/buildings/orient/angereb/s_oriental_market_building_01.cfg": {
+  "x0": -1.823725520838269,
+  "x1": 1.98005859375,
+  "z0": -1.94208984375,
+  "z1": 1.9441406250000002,
+  "y1": 5.446875
+ },
+ "data/graphics/buildings/orient/angereb/s_oriental_market_building_02.cfg": {
+  "x0": -1.823725520838269,
+  "x1": 1.98005859375,
+  "z0": -1.94208984375,
+  "z1": 1.9441406250000002,
+  "y1": 5.446875
+ },
+ "data/graphics/buildings/orient/angereb/s_perfumery.cfg": {
+  "x0": -1.2392578125,
+  "x1": 1.3466796875,
+  "z0": -1.462890625,
+  "z1": 1.3388671875,
+  "y1": 2.109375
+ },
+ "data/graphics/buildings/orient/angereb/s_roast_house.cfg": {
+  "x0": -1.2138671875,
+  "x1": 1.306640625,
+  "z0": -1.0419921875,
+  "z1": 1.353515625,
+  "y1": 2.314453125
+ },
+ "data/graphics/buildings/orient/angereb/s_tent03.cfg": {
+  "x0": -1.15625,
+  "x1": 1.0185546875,
+  "z0": -0.99365234375,
+  "z1": 0.99267578125,
+  "y1": 1.181640625
+ },
+ "data/graphics/buildings/orient/angereb/s_tent04.cfg": {
+  "x0": -1.4287109375,
+  "x1": 1.4125699996948242,
+  "z0": -1.326171875,
+  "z1": 1.3870949745178223,
+  "y1": 0.96044921875
+ },
+ "data/graphics/buildings/orient/angereb/s_tent05.cfg": {
+  "x0": -1.1965214474862764,
+  "x1": 0.9173374715665586,
+  "z0": -0.6898954672598204,
+  "z1": 0.4944680285763067,
+  "y1": 1.8994140625
+ },
+ "data/graphics/buildings/orient/sbm/iaam/orient/005kustengebaude/hafenturm/hafenturm.cfg": {
+  "x0": -0.63427734375,
+  "x1": 0.63427734375,
+  "z0": -0.87060546875,
+  "z1": 0.63427734375,
+  "y1": 2.818359375
+ }
+}

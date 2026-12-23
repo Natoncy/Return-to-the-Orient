@@ -1,0 +1,1254 @@
+<ModOps>
+
+    <!-- Karim, the Orient harbour master (Anno 1404 caravanserai keeper): voiced reactions of profile PaMSy 1404008203.
+         Structure = vanilla 3rd-party PaMSy children of 126 (Inuit 239 / Military Islander 292). -->
+    <ModOp Type="addNextSibling" GUID="147">
+        <Asset>
+            <BaseAssetGUID>126</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404008203</GUID>
+                    <Name>PaMSy_3rdParty_Karim_Orient</Name>
+                </Standard>
+                <ParticipantMessages>
+                    <MessageTriggers>
+                        <ClickKontor>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <DisabledForGameType />
+                                    <CooldownTime>900000</CooldownTime>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008361</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>1</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>1</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008361</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </ClickKontor>
+                        <ClickNPCBuilding>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </ClickNPCBuilding>
+                        <ClickNPCShip>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </ClickNPCShip>
+                        <QuestInvitation>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008368</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestInvitation>
+                        <QuestStarted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestStarted>
+                        <QuestSuccessful>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008365</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestSuccessful>
+                        <QuestFailed>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008371</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestFailed>
+                        <QuestAborted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008371</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestAborted>
+                        <QuestAbortedAutomatically>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <SideNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestAbortedAutomatically>
+                        <QuestEscortShipSelected>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestEscortShipSelected>
+                        <QuestReminder>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008370</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestReminder>
+                        <QuestResolveConfirmation>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008369</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestResolveConfirmation>
+                        <QuestInvitationSmugglerQuest>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestInvitationSmugglerQuest>
+                        <QuestSmugglerTradingStationReached>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestSmugglerTradingStationReached>
+                        <QuestStartInvitationGiveItem>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestStartInvitationGiveItem>
+                        <QuestStartFollowShip>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </QuestStartFollowShip>
+                        <ActiveTradeConfirmation>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <CooldownTime>1800000</CooldownTime>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008364</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </ActiveTradeConfirmation>
+                        <OpenActiveTradeMenu>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <CooldownTime>1800000</CooldownTime>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008363</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </OpenActiveTradeMenu>
+                        <SettlePermissionRequest>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </SettlePermissionRequest>
+                        <SettlePermissionAccepted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </SettlePermissionAccepted>
+                        <SettlePermissionDeclined>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </SettlePermissionDeclined>
+                        <SettlementRightsSeizeIsland>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>1</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </SettlementRightsSeizeIsland>
+                        <DiplomacyOffer>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOffer>
+                        <DiplomacyOfferThreat>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferThreat>
+                        <DiplomacyOfferAccept>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferAccept>
+                        <DiplomacyOfferRejected>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008366</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>1</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferRejected>
+                        <DiplomacyOfferRejectedTooOften>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferRejectedTooOften>
+                        <DiplomacyOfferThreatAccepted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferThreatAccepted>
+                        <DiplomacyOfferThreatRejected>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferThreatRejected>
+                        <DiplomacyDeclareWar>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>1</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyDeclareWar>
+                        <DiplomacyOfferPeace>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferPeace>
+                        <DiplomacyOfferPeaceAccepted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferPeaceAccepted>
+                        <DiplomacyOfferCeasefire>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferCeasefire>
+                        <DiplomacyOfferCeasefireAccepted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferCeasefireAccepted>
+                        <DiplomacyOfferTraderights>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferTraderights>
+                        <DiplomacyOfferTraderightsAccepted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008372</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferTraderightsAccepted>
+                        <DiplomacyCancelTraderights>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>1</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyCancelTraderights>
+                        <DiplomacyOfferAlliance>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferAlliance>
+                        <DiplomacyOfferAllianceAccepted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferAllianceAccepted>
+                        <DiplomacyCancelAlliance>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>1</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyCancelAlliance>
+                        <DiplomacyOfferGiftAccepted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>1</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>1</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008365</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferGiftAccepted>
+                        <DiplomacyOfferGiftRejected>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008366</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyOfferGiftRejected>
+                        <DiplomacyAskForQuestRejected>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008366</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyAskForQuestRejected>
+                        <DiplomacyRequestSupportFleetAccepted>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyRequestSupportFleetAccepted>
+                        <DiplomacyRequestSupportFleetRejected>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008366</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyRequestSupportFleetRejected>
+                        <DiplomacyAcceptFlatter>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008365</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyAcceptFlatter>
+                        <DiplomacyDeclineFlatter>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyDeclineFlatter>
+                        <DiplomacyAcceptInsult>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyAcceptInsult>
+                        <DiplomacyDeclineInsult>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyDeclineInsult>
+                        <DiplomacyCounterProposal>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </DiplomacyCounterProposal>
+                        <NewspaperPublishedWithPropaganda>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </NewspaperPublishedWithPropaganda>
+                        <ParticipantDiscovered>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008362</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </ParticipantDiscovered>
+                        <MenuIdleMessage>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008367</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </MenuIdleMessage>
+                        <MilitaryShipDestroyed>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>1</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </MilitaryShipDestroyed>
+                        <MilitaryParticipantDefeated>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>1</InheritedIndex>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle />
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </MilitaryParticipantDefeated>
+                        <NoQuestAvailable>
+                            <Reactions>
+                                <Item>
+                                    <VectorElement>
+                                        <InheritedIndex>0</InheritedIndex>
+                                        <InheritanceMapV2>
+                                            <Entry>
+                                                <TemplateName>PaMSy_Base</TemplateName>
+                                                <Index>0</Index>
+                                            </Entry>
+                                        </InheritanceMapV2>
+                                    </VectorElement>
+                                    <Notification>
+                                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                                        <Values>
+                                            <CharacterNotification />
+                                            <BaseNotification />
+                                            <NotificationSubtitle>
+                                                <Subtitle>1404008366</Subtitle>
+                                            </NotificationSubtitle>
+                                        </Values>
+                                    </Notification>
+                                </Item>
+                            </Reactions>
+                        </NoQuestAvailable>
+                    </MessageTriggers>
+                </ParticipantMessages>
+            </Values>
+        </Asset>
+    </ModOp>
+
+</ModOps>

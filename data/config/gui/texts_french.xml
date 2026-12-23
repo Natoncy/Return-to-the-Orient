@@ -6742,6 +6742,176 @@
       <Text>Augmente la main-d'œuvre des Bédouins</Text>
     </Text>
     <Text>
+      <GUID>1404008201</GUID>
+      <!-- HarborWarehouse7 | Third_party_Karim_Orient_Kontor | Karim's Caravanserai -->
+      <Text>Caravansérail de Karim</Text>
+    </Text>
+    <Text>
+      <GUID>1404008202</GUID>
+      <!-- Profile_3rdParty | Third_party_Karim (Caravanserai Keeper Orient) | Karim -->
+      <Text>Karim</Text>
+    </Text>
+    <Text>
+      <GUID>1404008204</GUID>
+      <!-- QuestLighthouse | Third_party_Karim_Orient_Lighthouse | Karim's Lighthouse -->
+      <Text>Phare de Karim</Text>
+    </Text>
+    <Text>
+      <GUID>1404008207</GUID>
+      <!-- Text | Karim background text | Karim keeps the largest caravanserai on the desert coast. Every caravan that crosses the dunes waters its camels behind his fortress walls, and no ship leaves his harbour with an empty hold.&lt;br/&gt;He greets each guest as an honoured sahib, swears that his camels are the fastest in the whole Orient, and has never been known to forget a favour - or a debt. -->
+      <Text>Karim tient le plus grand caravansérail de la côte du désert. Chaque caravane qui traverse les dunes abreuve ses chameaux derrière les murs de sa forteresse, et aucun navire ne quitte son port la cale vide.&lt;br/&gt;Il accueille chaque hôte comme un sahib honoré, jure que ses chameaux sont les plus rapides de tout l'Orient, et n'a jamais oublié une faveur – ni une dette.</Text>
+    </Text>
+    <Text>
+      <GUID>1404008331</GUID>
+      <!-- AudioText | AudioText Play_karim_7026600: Salam alaikum! Welcome to my humble caravanserai! | Salam alaikum! Welcome to my humble caravanserai! -->
+      <Text>Salam aleikoum ! Bienvenue dans mon humble caravansérail !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008332</GUID>
+      <!-- AudioText | AudioText Play_karim_7026602: It is an honour to welcome you to my caravanserai! | It is an honour to welcome you to my caravanserai! -->
+      <Text>C'est un honneur de vous accueillir dans mon caravansérail !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008333</GUID>
+      <!-- AudioText | AudioText Play_karim_7026660: Please come in, Sahib! Come in! | Please come in, Sahib! Come in! -->
+      <Text>Entrez donc, Sahib ! Entrez !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008334</GUID>
+      <!-- AudioText | AudioText Play_karim_7026664: Ah! Come, come! By all means, have a look round! | Ah! Come, come! By all means, have a look round! -->
+      <Text>Ah ! Venez, venez ! Je vous en prie, regardez donc !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008335</GUID>
+      <!-- AudioText | AudioText Play_karim_7026601: Greetings! My camels are among the fastest in the whole of the Orient! | Greetings! My camels are among the fastest in the whole of the Orient! -->
+      <Text>Salutations ! Mes chameaux sont les plus rapides de tout l'Orient !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008336</GUID>
+      <!-- AudioText | AudioText Play_karim_7026663: You will find goods from all over the world here! | You will find goods from all over the world here! -->
+      <Text>Vous trouverez ici des marchandises du monde entier !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008337</GUID>
+      <!-- AudioText | AudioText Play_karim_7026661: One word from you and I'll have the camels loaded up! | One word from you and I'll have the camels loaded up! -->
+      <Text>À votre demande, je ferai charger mes chameaux !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008338</GUID>
+      <!-- AudioText | AudioText Play_karim_7026634: It was a real honour to do business with you! | It was a real honour to do business with you! -->
+      <Text>C'était un véritable honneur de faire affaires avec vous !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008339</GUID>
+      <!-- AudioText | AudioText Play_karim_7026633: You will be satisfied with the quality of these goods. Inshallah! | You will be satisfied with the quality of these goods. Inshallah! -->
+      <Text>Vous serez satisfait par la qualité de ces marchandises. Inch'allah !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008340</GUID>
+      <!-- AudioText | AudioText Play_karim_7026674: So be it! I shall load up the camels forthwith! | So be it! I shall load up the camels forthwith! -->
+      <Text>D'accord ! Je fais immédiatement charger les chameaux !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008341</GUID>
+      <!-- AudioText | AudioText Play_karim_7026730: You have done me an invaluable service! | You have done me an invaluable service! -->
+      <Text>Vous m'avez rendu un immense service !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008342</GUID>
+      <!-- AudioText | AudioText Play_karim_7026731: Shukran – a million thanks! | Shukran – a million thanks! -->
+      <Text>Choukran ! Mille fois merci !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008343</GUID>
+      <!-- AudioText | AudioText Play_karim_7026732: I am forever in your debt! | I am forever in your debt! -->
+      <Text>Je vous suis à jamais redevable !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008344</GUID>
+      <!-- AudioText | AudioText Play_karim_7026650: My hands are tied just now. | My hands are tied just now. -->
+      <Text>Je suis pieds et poings liés, pour l'instant.</Text>
+    </Text>
+    <Text>
+      <GUID>1404008345</GUID>
+      <!-- AudioText | AudioText Play_karim_7026651: I'm afraid I can do nothing for you at the moment. | I'm afraid I can do nothing for you at the moment. -->
+      <Text>Je suis navré, mais je ne peux rien faire pour vous pour l'instant.</Text>
+    </Text>
+    <Text>
+      <GUID>1404008346</GUID>
+      <!-- AudioText | AudioText Play_karim_7026652: Regrettably I am unable to grant your request at present. | Regrettably I am unable to grant your request at present. -->
+      <Text>Malheureusement, je ne peux accéder à votre requête pour l'instant.</Text>
+    </Text>
+    <Text>
+      <GUID>1404008347</GUID>
+      <!-- AudioText | AudioText Play_karim_7026770: My camels are particularly noble beasts! More precious than an entire harem of temptresses! | My camels are particularly noble beasts! More precious than an entire harem of temptresses! -->
+      <Text>Mes chameaux sont des créatures extrêmement nobles ! Plus précieux que tout un harem de tentatrices !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008348</GUID>
+      <!-- AudioText | AudioText Play_karim_7026771: I built up this caravanserai with my own hands! It's my whole life! | I built up this caravanserai with my own hands! It's my whole life! -->
+      <Text>J'ai construit ce caravansérail de mes propres mains ! C'est l'œuvre de ma vie !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008349</GUID>
+      <!-- AudioText | AudioText Play_karim_7050030: Dates! Delicious dates! Who wants to try, and who wants some more? How about you? No? Very well… | Dates! Delicious dates! Who wants to try, and who wants some more? How about you? No? Very well… -->
+      <Text>Des dattes ! De délicieuses dattes ! Qui veut goûter, et qui en veut d'autres ? Et vous ? Non ? D'accord…</Text>
+    </Text>
+    <Text>
+      <GUID>1404008350</GUID>
+      <!-- AudioText | AudioText Play_karim_7026720: Could I rely on you for this matter? | Could I rely on you for this matter? -->
+      <Text>Je peux me fier à vous à ce sujet ?</Text>
+    </Text>
+    <Text>
+      <GUID>1404008351</GUID>
+      <!-- AudioText | AudioText Play_karim_7026721: Would you lend me a hand with this? | Would you lend me a hand with this? -->
+      <Text>Pouvez-vous m'aider ?</Text>
+    </Text>
+    <Text>
+      <GUID>1404008352</GUID>
+      <!-- AudioText | AudioText Play_karim_7026722: By Allah, I would be extremely grateful for your help! | By Allah, I would be extremely grateful for your help! -->
+      <Text>Par Allah, je vous serais très reconnaissant de m'aider !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008353</GUID>
+      <!-- AudioText | AudioText Play_karim_7026740: I see you were successful!? | I see you were successful!? -->
+      <Text>Je vois que vous avez réussi ?!</Text>
+    </Text>
+    <Text>
+      <GUID>1404008354</GUID>
+      <!-- AudioText | AudioText Play_karim_7026741: Oh... Have you completed my quest already? | Oh... Have you completed my quest already? -->
+      <Text>Oh... Vous avez déjà accompli ma quête ?!</Text>
+    </Text>
+    <Text>
+      <GUID>1404008355</GUID>
+      <!-- AudioText | AudioText Play_karim_7026750: I didn't want to rush you in any way... | I didn't want to rush you in any way... -->
+      <Text>Je ne voulais surtout pas vous bousculer...</Text>
+    </Text>
+    <Text>
+      <GUID>1404008356</GUID>
+      <!-- AudioText | AudioText Play_karim_7026751: Asif, asif! Please excuse my haste! | Asif, asif! Please excuse my haste! -->
+      <Text>Asif, asif ! Pardonnez mon empressement !</Text>
+    </Text>
+    <Text>
+      <GUID>1404008357</GUID>
+      <!-- AudioText | AudioText Play_karim_7026760: Ah... the matter has resolved itself. | Ah... the matter has resolved itself. -->
+      <Text>Ah... le problème s'est résolu de lui-même.</Text>
+    </Text>
+    <Text>
+      <GUID>1404008358</GUID>
+      <!-- AudioText | AudioText Play_karim_7026761: Don't trouble yourself any further... | Don't trouble yourself any further... -->
+      <Text>Ne vous donnez plus cette peine...</Text>
+    </Text>
+    <Text>
+      <GUID>1404008359</GUID>
+      <!-- AudioText | AudioText Play_karim_7026762: Forgive me for taking up your time... | Forgive me for taking up your time... -->
+      <Text>Pardonnez-moi de vous avoir fait perdre du temps...</Text>
+    </Text>
+    <Text>
+      <GUID>1404008360</GUID>
+      <!-- AudioText | AudioText Play_karim_203781: You scratch my back… you know…? | You scratch my back… you know…? -->
+      <Text>C'est donnant-donnant... vous savez... ?</Text>
+    </Text>
+    <Text>
       <GUID>1404009002</GUID>
       <!-- FactoryBuilding7 | Rammed Earth Works | Rammed Earth Works -->
       <Text>Atelier de pisé</Text>

@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" SchemaVersion="97">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{C244361B-31D3-4BA1-9530-7E41F5F09C30}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_karim_7026600" ID="{D2CE03EA-99BB-4E55-9CEB-06EBE2B955FB}">
+					<ChildrenList>
+						<Action Name="" ID="{581403A1-9E54-4C56-A862-4C55C0A67683}" ShortID="556634705">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026600" ID="{B03FD210-D304-4A41-97D6-43F46DE7A8BC}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026602" ID="{657F4903-49EC-4A99-A3C9-E2561C14262A}">
+					<ChildrenList>
+						<Action Name="" ID="{24338E1E-C7DB-4659-9F15-D0D02F469218}" ShortID="161157418">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026602" ID="{22CC0CB2-75E8-48E6-BDC0-9D22C10679CD}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026660" ID="{2DE93DBA-46D1-4AA2-9994-DE960C8A43E6}">
+					<ChildrenList>
+						<Action Name="" ID="{0D02B432-0EC1-4E27-A5D8-F1EE30867B5C}" ShortID="56061420">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026660" ID="{B3FB376D-3936-4857-B245-12250B63A246}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026664" ID="{65D45641-5915-424D-BE0F-864BC8A50F80}">
+					<ChildrenList>
+						<Action Name="" ID="{187201E4-4C73-4015-9E7B-23929F72283B}" ShortID="298162944">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026664" ID="{CD151CE5-8008-41AB-B369-C77908FC4C81}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026601" ID="{A7C0D9F6-B9DC-4C72-BD6B-35AC73936C49}">
+					<ChildrenList>
+						<Action Name="" ID="{1458A7BD-538B-473B-8A7F-4183F7538D34}" ShortID="692144936">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026601" ID="{8EA21B5B-D26A-40D9-989F-CC304D4CEDEF}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026663" ID="{6420E186-F4A1-4F54-89DB-D2F866887ACF}">
+					<ChildrenList>
+						<Action Name="" ID="{80D071F6-3587-422C-A22E-0795D33CCB4A}" ShortID="474099438">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026663" ID="{EE51A963-E08F-4D98-BB70-6BA1B417E663}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026661" ID="{FF934F04-05DA-4476-87BF-96A601BB6A29}">
+					<ChildrenList>
+						<Action Name="" ID="{A52743F0-88F2-4E55-992D-274A338EA2DF}" ShortID="1054264716">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026661" ID="{839DCA0E-36E1-4485-8216-84F1BBF7B3D2}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026634" ID="{98616772-F57A-486C-B7D3-A94E6455D310}">
+					<ChildrenList>
+						<Action Name="" ID="{92C2914A-4860-4569-A72A-A924A63F2A52}" ShortID="212364967">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026634" ID="{FC99914F-1D3E-47B9-A140-9E83199322FA}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026633" ID="{3B98F525-E995-4F77-8453-E35E4D094034}">
+					<ChildrenList>
+						<Action Name="" ID="{590B17A8-8993-4F47-917E-87E3219FB94E}" ShortID="742707191">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026633" ID="{F7A8FA25-B476-441B-A736-6BD679EA76FA}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026674" ID="{9DF7D276-56EF-4221-A56D-04B66B0187A1}">
+					<ChildrenList>
+						<Action Name="" ID="{A8B1C71B-1216-4CC6-A9A3-42475C381A41}" ShortID="751946183">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026674" ID="{95B7EDC7-0B10-4A5D-8A06-8A3FA06C6641}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026730" ID="{113F1245-A913-4D40-8FED-0D893E06BF1B}">
+					<ChildrenList>
+						<Action Name="" ID="{D8B37738-4051-4746-8F65-320E3EDECA9E}" ShortID="537632432">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026730" ID="{B5A02405-3A67-48ED-A6DF-B645BE03DF67}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026731" ID="{0A9E260F-E82D-472E-B655-5E73E3DFA914}">
+					<ChildrenList>
+						<Action Name="" ID="{43EF30A9-F882-43A2-982B-9A3782AAA046}" ShortID="122094884">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026731" ID="{C285B6CD-B395-4DED-B77C-C007BB236A37}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026732" ID="{ED5C6249-0383-4F2C-B426-2B936F30A365}">
+					<ChildrenList>
+						<Action Name="" ID="{D5A9BAE8-5FF0-4E59-86C3-AF82871D9C2E}" ShortID="490634865">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026732" ID="{019E36CC-3FCA-4C4E-ADEE-309F44CC5E19}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026650" ID="{5EF03498-18E5-4DEE-A39D-A310EA591139}">
+					<ChildrenList>
+						<Action Name="" ID="{B110E240-D87F-484F-A355-2E04E5B87C87}" ShortID="803332134">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026650" ID="{EB808D72-C3C2-4A41-9D37-74953413E36F}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026651" ID="{66E218F5-C7EE-4D9E-A5EA-C292AF02BA02}">
+					<ChildrenList>
+						<Action Name="" ID="{45AFEE7E-EF2D-4719-8A57-1856ADD60898}" ShortID="854948359">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026651" ID="{7E5D9E83-BA74-4D79-AF68-BD46794D3F95}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026652" ID="{051633BE-E0F0-4766-8797-EF187FD48828}">
+					<ChildrenList>
+						<Action Name="" ID="{BACC0573-9182-4257-9B0F-1459351C4869}" ShortID="298566158">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026652" ID="{305D4D68-3597-4988-964F-DC537BABAFD8}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026770" ID="{408F4242-0B01-4997-A20A-595BABF9BF6A}">
+					<ChildrenList>
+						<Action Name="" ID="{72D748CA-EDBB-4F01-94BB-CB7D2B6B3086}" ShortID="172693226">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026770" ID="{BAD8F8D0-EA9B-47B4-AB0B-3C5FD583FEF2}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026771" ID="{003192B4-F259-4F50-AB0E-08695EC0FF0A}">
+					<ChildrenList>
+						<Action Name="" ID="{D4865269-55B0-44C7-9F34-7054E62AF645}" ShortID="531776328">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026771" ID="{8BF1BBBE-A70A-4F58-B972-FF6C8B4B58BE}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7050030" ID="{A359D662-A37D-4677-B6B6-C9003E86E449}">
+					<ChildrenList>
+						<Action Name="" ID="{D6FFA39C-7BBF-42C1-8FC0-ED7F4F250CA6}" ShortID="708250086">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7050030" ID="{68741BF0-30AF-4359-9FFA-B753BB3D3004}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026720" ID="{E8BACEBE-BC07-4C86-92E0-B6C4F1FBB64D}">
+					<ChildrenList>
+						<Action Name="" ID="{8DFF4E76-0050-4369-B303-BAB063BEBCD5}" ShortID="414931420">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026720" ID="{17EDD380-4FC4-4BCE-B267-689319E84C9F}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026721" ID="{1809E81D-8089-4A0E-8D00-75D3A0E9DFFF}">
+					<ChildrenList>
+						<Action Name="" ID="{8F75DD52-222E-455C-9C17-4FF6453775B3}" ShortID="152060226">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026721" ID="{77275CEC-F4FC-4139-A574-6C46F3E632B4}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026722" ID="{C2473D3A-AE9E-4B10-B762-65F64A7C4490}">
+					<ChildrenList>
+						<Action Name="" ID="{666B98F5-1087-4933-B8E6-0706E8F87A4A}" ShortID="294717305">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026722" ID="{358B4470-129C-431A-9C68-A4DF9CC531D4}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026740" ID="{8FB7D58F-7545-4FC3-9253-5BF5D204BEE7}">
+					<ChildrenList>
+						<Action Name="" ID="{CFDC40F6-6FA6-4A5E-A82E-CAB40CD9FB37}" ShortID="890166602">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026740" ID="{1B27916D-B1A9-4222-8D21-893C839CBC21}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026741" ID="{3EEE77E4-9A57-4C91-B5C4-826B9BB48544}">
+					<ChildrenList>
+						<Action Name="" ID="{B7757DA1-1CC6-43F5-A530-AC63E388A6D3}" ShortID="992599347">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026741" ID="{DA6DFD03-0201-4A87-A8EB-7783C8A7C631}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026750" ID="{E7136F94-2600-4E72-8BB4-5DBC85B9C77D}">
+					<ChildrenList>
+						<Action Name="" ID="{F222523A-9A58-4BD0-9901-F56453F5C51D}" ShortID="955567242">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026750" ID="{51D4ADA8-221C-4767-8961-6B97E010456C}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026751" ID="{AE45FFA2-BAF5-4589-A6DA-923E16DAF4BD}">
+					<ChildrenList>
+						<Action Name="" ID="{4AB9CA9C-8579-462C-AC0A-A92028A67B8C}" ShortID="491596237">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026751" ID="{22DE436C-87E5-492A-8CB2-6EDAC7269AB3}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026760" ID="{7C717F5E-FB4F-4C14-838A-5ADABFC56E82}">
+					<ChildrenList>
+						<Action Name="" ID="{6EB9771E-E2C9-4184-A3A5-FCF48BA950F9}" ShortID="344146622">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026760" ID="{63758F31-6088-4DB5-A47A-FF57954B9F84}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026761" ID="{240E6E11-6228-4F86-9D8A-9A0A488AD05B}">
+					<ChildrenList>
+						<Action Name="" ID="{D8970C43-1165-4E14-A66E-4379C87918B7}" ShortID="1015458667">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026761" ID="{2D07E4A5-09C3-4FAB-866C-A2AD692F43DA}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_7026762" ID="{017AC1D1-1636-48D8-9FA1-288AFB5E6AFB}">
+					<ChildrenList>
+						<Action Name="" ID="{F4C7B23F-8604-45DB-AE2E-477E9CAE69B3}" ShortID="113215529">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_7026762" ID="{8F268350-EF7B-4219-9FFF-D8348E79CFF7}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_karim_203781" ID="{B61434E6-51E8-4103-988E-6B31ED260800}">
+					<ChildrenList>
+						<Action Name="" ID="{34EDD570-ED66-423F-A71A-63C7AB7BA661}" ShortID="881483381">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="karim_203781" ID="{BA74A930-73E5-4AD4-8125-9102505ADC1A}" WorkUnitID="{D1EF5451-122C-41C0-B13B-FA1A5BBFE7F3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

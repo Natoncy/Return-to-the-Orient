@@ -6742,6 +6742,176 @@
       <Text>提高贝都因人提供的劳动力</Text>
     </Text>
     <Text>
+      <GUID>1404008201</GUID>
+      <!-- HarborWarehouse7 | Third_party_Karim_Orient_Kontor | Karim's Caravanserai -->
+      <Text>卡里姆的商队驿站</Text>
+    </Text>
+    <Text>
+      <GUID>1404008202</GUID>
+      <!-- Profile_3rdParty | Third_party_Karim (Caravanserai Keeper Orient) | Karim -->
+      <Text>卡里姆</Text>
+    </Text>
+    <Text>
+      <GUID>1404008204</GUID>
+      <!-- QuestLighthouse | Third_party_Karim_Orient_Lighthouse | Karim's Lighthouse -->
+      <Text>卡里姆的灯塔</Text>
+    </Text>
+    <Text>
+      <GUID>1404008207</GUID>
+      <!-- Text | Karim background text | Karim keeps the largest caravanserai on the desert coast. Every caravan that crosses the dunes waters its camels behind his fortress walls, and no ship leaves his harbour with an empty hold.&lt;br/&gt;He greets each guest as an honoured sahib, swears that his camels are the fastest in the whole Orient, and has never been known to forget a favour - or a debt. -->
+      <Text>卡里姆经营着沙漠海岸最大的商队驿站。每一支穿越沙丘的商队都在他的要塞城墙内饮骆驼，没有一艘船会空着货舱离开他的港口。&lt;br/&gt;他把每位客人都奉为尊贵的老爷，发誓他的骆驼是整个东方最快的，而且从不忘记一份恩情——或一笔债。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008331</GUID>
+      <!-- AudioText | AudioText Play_karim_7026600: Salam alaikum! Welcome to my humble caravanserai! | Salam alaikum! Welcome to my humble caravanserai! -->
+      <Text>萨拉姆·阿莱库姆！欢迎光临我这简陋的商队驿站！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008332</GUID>
+      <!-- AudioText | AudioText Play_karim_7026602: It is an honour to welcome you to my caravanserai! | It is an honour to welcome you to my caravanserai! -->
+      <Text>能在我的商队驿站迎接您，真是荣幸！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008333</GUID>
+      <!-- AudioText | AudioText Play_karim_7026660: Please come in, Sahib! Come in! | Please come in, Sahib! Come in! -->
+      <Text>请进，老爷！请进！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008334</GUID>
+      <!-- AudioText | AudioText Play_karim_7026664: Ah! Come, come! By all means, have a look round! | Ah! Come, come! By all means, have a look round! -->
+      <Text>啊！来，来！请随便看看！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008335</GUID>
+      <!-- AudioText | AudioText Play_karim_7026601: Greetings! My camels are among the fastest in the whole of the Orient! | Greetings! My camels are among the fastest in the whole of the Orient! -->
+      <Text>您好！我的骆驼可是整个东方数一数二的快！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008336</GUID>
+      <!-- AudioText | AudioText Play_karim_7026663: You will find goods from all over the world here! | You will find goods from all over the world here! -->
+      <Text>在这里您能找到来自世界各地的货物！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008337</GUID>
+      <!-- AudioText | AudioText Play_karim_7026661: One word from you and I'll have the camels loaded up! | One word from you and I'll have the camels loaded up! -->
+      <Text>只要您一句话，我就让人给骆驼装货！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008338</GUID>
+      <!-- AudioText | AudioText Play_karim_7026634: It was a real honour to do business with you! | It was a real honour to do business with you! -->
+      <Text>能与您做生意，真是莫大的荣幸！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008339</GUID>
+      <!-- AudioText | AudioText Play_karim_7026633: You will be satisfied with the quality of these goods. Inshallah! | You will be satisfied with the quality of these goods. Inshallah! -->
+      <Text>这些货物的品质一定会让您满意。印沙安拉！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008340</GUID>
+      <!-- AudioText | AudioText Play_karim_7026674: So be it! I shall load up the camels forthwith! | So be it! I shall load up the camels forthwith! -->
+      <Text>就这么办！我马上给骆驼装货！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008341</GUID>
+      <!-- AudioText | AudioText Play_karim_7026730: You have done me an invaluable service! | You have done me an invaluable service! -->
+      <Text>您帮了我一个天大的忙！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008342</GUID>
+      <!-- AudioText | AudioText Play_karim_7026731: Shukran – a million thanks! | Shukran – a million thanks! -->
+      <Text>舒克兰——万分感谢！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008343</GUID>
+      <!-- AudioText | AudioText Play_karim_7026732: I am forever in your debt! | I am forever in your debt! -->
+      <Text>我永远欠您一份恩情！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008344</GUID>
+      <!-- AudioText | AudioText Play_karim_7026650: My hands are tied just now. | My hands are tied just now. -->
+      <Text>眼下我实在无能为力。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008345</GUID>
+      <!-- AudioText | AudioText Play_karim_7026651: I'm afraid I can do nothing for you at the moment. | I'm afraid I can do nothing for you at the moment. -->
+      <Text>恐怕我现在帮不上您什么忙。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008346</GUID>
+      <!-- AudioText | AudioText Play_karim_7026652: Regrettably I am unable to grant your request at present. | Regrettably I am unable to grant your request at present. -->
+      <Text>很遗憾，我目前无法答应您的请求。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008347</GUID>
+      <!-- AudioText | AudioText Play_karim_7026770: My camels are particularly noble beasts! More precious than an entire harem of temptresses! | My camels are particularly noble beasts! More precious than an entire harem of temptresses! -->
+      <Text>我的骆驼可是格外高贵的牲口！比一整座后宫的美人还要珍贵！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008348</GUID>
+      <!-- AudioText | AudioText Play_karim_7026771: I built up this caravanserai with my own hands! It's my whole life! | I built up this caravanserai with my own hands! It's my whole life! -->
+      <Text>这座商队驿站是我亲手建起来的！它就是我的全部生命！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008349</GUID>
+      <!-- AudioText | AudioText Play_karim_7050030: Dates! Delicious dates! Who wants to try, and who wants some more? How about you? No? Very well… | Dates! Delicious dates! Who wants to try, and who wants some more? How about you? No? Very well… -->
+      <Text>椰枣！美味的椰枣！谁想尝尝，谁还想再来点？您呢？不要？那好吧……</Text>
+    </Text>
+    <Text>
+      <GUID>1404008350</GUID>
+      <!-- AudioText | AudioText Play_karim_7026720: Could I rely on you for this matter? | Could I rely on you for this matter? -->
+      <Text>这件事我可以指望您吗？</Text>
+    </Text>
+    <Text>
+      <GUID>1404008351</GUID>
+      <!-- AudioText | AudioText Play_karim_7026721: Would you lend me a hand with this? | Would you lend me a hand with this? -->
+      <Text>您能帮我一把吗？</Text>
+    </Text>
+    <Text>
+      <GUID>1404008352</GUID>
+      <!-- AudioText | AudioText Play_karim_7026722: By Allah, I would be extremely grateful for your help! | By Allah, I would be extremely grateful for your help! -->
+      <Text>安拉在上，若您肯相助，我将感激不尽！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008353</GUID>
+      <!-- AudioText | AudioText Play_karim_7026740: I see you were successful!? | I see you were successful!? -->
+      <Text>看来您成功了！？</Text>
+    </Text>
+    <Text>
+      <GUID>1404008354</GUID>
+      <!-- AudioText | AudioText Play_karim_7026741: Oh... Have you completed my quest already? | Oh... Have you completed my quest already? -->
+      <Text>哦……您已经完成我的委托了？</Text>
+    </Text>
+    <Text>
+      <GUID>1404008355</GUID>
+      <!-- AudioText | AudioText Play_karim_7026750: I didn't want to rush you in any way... | I didn't want to rush you in any way... -->
+      <Text>我绝没有催促您的意思……</Text>
+    </Text>
+    <Text>
+      <GUID>1404008356</GUID>
+      <!-- AudioText | AudioText Play_karim_7026751: Asif, asif! Please excuse my haste! | Asif, asif! Please excuse my haste! -->
+      <Text>抱歉，抱歉！请原谅我的急躁！</Text>
+    </Text>
+    <Text>
+      <GUID>1404008357</GUID>
+      <!-- AudioText | AudioText Play_karim_7026760: Ah... the matter has resolved itself. | Ah... the matter has resolved itself. -->
+      <Text>啊……那件事已经自行解决了。</Text>
+    </Text>
+    <Text>
+      <GUID>1404008358</GUID>
+      <!-- AudioText | AudioText Play_karim_7026761: Don't trouble yourself any further... | Don't trouble yourself any further... -->
+      <Text>您不必再费心了……</Text>
+    </Text>
+    <Text>
+      <GUID>1404008359</GUID>
+      <!-- AudioText | AudioText Play_karim_7026762: Forgive me for taking up your time... | Forgive me for taking up your time... -->
+      <Text>请原谅我耽误了您的时间……</Text>
+    </Text>
+    <Text>
+      <GUID>1404008360</GUID>
+      <!-- AudioText | AudioText Play_karim_203781: You scratch my back… you know…? | You scratch my back… you know…? -->
+      <Text>礼尚往来嘛……您懂的……？</Text>
+    </Text>
+    <Text>
       <GUID>1404009002</GUID>
       <!-- FactoryBuilding7 | Rammed Earth Works | Rammed Earth Works -->
       <Text>夯土工坊</Text>

@@ -1,0 +1,30 @@
+<ModOps>
+
+    <!-- Items Karim offers in his caravanserai: the Orient items and the lighthouse beacons, like Madame Kahina's
+         Orient pool 1404000978 but without her Old World pools. -->
+    <ModOp Type="addNextSibling" GUID="190387">
+        <Asset>
+            <Template>RewardItemPool</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404008210</GUID>
+                    <Name>Third_party_Karim Orient</Name>
+                </Standard>
+                <RewardPool>
+                    <ItemsPool>
+                        <Item>
+                            <ItemLink>1404000979</ItemLink>
+                            <Weight>300</Weight>
+                        </Item>
+                        <Item>
+                            <ItemLink>1404007040</ItemLink>
+                            <Weight>60</Weight>
+                        </Item>
+                    </ItemsPool>
+                </RewardPool>
+                <Locked />
+            </Values>
+        </Asset>
+    </ModOp>
+
+</ModOps>

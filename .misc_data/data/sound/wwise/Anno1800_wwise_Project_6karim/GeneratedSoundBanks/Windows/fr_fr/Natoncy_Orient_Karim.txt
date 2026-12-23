@@ -1,0 +1,68 @@
+Event	ID	Name			Wwise Object Path	Notes
+	368480028	Play_karim_203781			\Default Work Unit\Play_karim_203781	
+	3162825436	Play_karim_7050030			\Default Work Unit\Play_karim_7050030	
+	3475640192	Play_karim_7026633			\Default Work Unit\Play_karim_7026633	
+	3475640199	Play_karim_7026634			\Default Work Unit\Play_karim_7026634	
+	3492417908	Play_karim_7026602			\Default Work Unit\Play_karim_7026602	
+	3492417910	Play_karim_7026600			\Default Work Unit\Play_karim_7026600	
+	3492417911	Play_karim_7026601			\Default Work Unit\Play_karim_7026601	
+	3509342528	Play_karim_7026750			\Default Work Unit\Play_karim_7026750	
+	3509342529	Play_karim_7026751			\Default Work Unit\Play_karim_7026751	
+	3525973080	Play_karim_7026664			\Default Work Unit\Play_karim_7026664	
+	3525973084	Play_karim_7026660			\Default Work Unit\Play_karim_7026660	
+	3525973085	Play_karim_7026661			\Default Work Unit\Play_karim_7026661	
+	3525973087	Play_karim_7026663			\Default Work Unit\Play_karim_7026663	
+	3526120242	Play_karim_7026741			\Default Work Unit\Play_karim_7026741	
+	3526120243	Play_karim_7026740			\Default Work Unit\Play_karim_7026740	
+	3542750667	Play_karim_7026674			\Default Work Unit\Play_karim_7026674	
+	3542897830	Play_karim_7026770			\Default Work Unit\Play_karim_7026770	
+	3542897831	Play_karim_7026771			\Default Work Unit\Play_karim_7026771	
+	3559675416	Play_karim_7026761			\Default Work Unit\Play_karim_7026761	
+	3559675417	Play_karim_7026760			\Default Work Unit\Play_karim_7026760	
+	3559675419	Play_karim_7026762			\Default Work Unit\Play_karim_7026762	
+	3576305940	Play_karim_7026651			\Default Work Unit\Play_karim_7026651	
+	3576305941	Play_karim_7026650			\Default Work Unit\Play_karim_7026650	
+	3576305943	Play_karim_7026652			\Default Work Unit\Play_karim_7026652	
+	3610008272	Play_karim_7026732			\Default Work Unit\Play_karim_7026732	
+	3610008274	Play_karim_7026730			\Default Work Unit\Play_karim_7026730	
+	3610008275	Play_karim_7026731			\Default Work Unit\Play_karim_7026731	
+	3626785860	Play_karim_7026721			\Default Work Unit\Play_karim_7026721	
+	3626785861	Play_karim_7026720			\Default Work Unit\Play_karim_7026720	
+	3626785863	Play_karim_7026722			\Default Work Unit\Play_karim_7026722	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1322396954	Menu_Volume_Master			\Default Work Unit\Menu_Volume_Master	
+	3305957125	Menu_Volume_VO			\Default Work Unit\Menu_Volume_VO	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	90243638	karim_7026720	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026720_1FABC0DD.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026720		24313
+	96769536	karim_7026770	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026770_07217D65.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026770		78429
+	112279066	karim_7026722	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026722_23BB4C51.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026722		46906
+	171447014	karim_7026660	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026660_F5718CA6.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026660		26747
+	198151508	karim_7026751	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026751_5596F2AB.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026751		38351
+	273635077	karim_7026652	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026652_F8146664.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026652		47385
+	277384962	karim_7026650	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026650_981C23CB.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026650		27959
+	295041067	karim_7026740	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026740_E6A06E16.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026740		19888
+	298186991	karim_7026721	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026721_48A050B9.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026721		12522
+	311437663	karim_7026661	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026661_7FA4657F.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026661		33291
+	324094396	karim_7026761	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026761_B90140D4.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026761		24302
+	357184190	karim_7026771	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026771_9A64D5AC.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026771		58267
+	399355971	karim_7026750	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026750_981C23CB.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026750		28924
+	424776426	karim_7026760	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026760_23655347.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026760		43748
+	428598153	karim_7026674	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026674_73820995.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026674		42478
+	501631185	karim_7026663	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026663_7BD6820A.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026663		34600
+	502057645	karim_7026762	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026762_75A00CB8.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026762		33903
+	615001034	karim_7026602	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026602_FF4F21D6.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026602		52801
+	633066980	karim_203781	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_203781_AEE9211B.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_203781		30734
+	640200465	karim_7026732	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026732_9D7ACB6E.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026732		31302
+	663482375	karim_7026600	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026600_5B5BBD63.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026600		57523
+	689115484	karim_7026731	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026731_815E3A4C.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026731		26713
+	690951029	karim_7026634	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026634_7BD6820A.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026634		40397
+	729537211	karim_7026730	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026730_DC589B1B.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026730		29628
+	839657171	karim_7026601	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026601_C0343E6D.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026601		49926
+	872261113	karim_7026633	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026633_E973FBE6.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026633		50848
+	877414264	karim_7026664	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026664_303F1EE4.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026664		46226
+	988000338	karim_7050030	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7050030_F48E91FD.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7050030		110411
+	1053095816	karim_7026741	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026741_AE96071F.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026741		31396
+	1061293935	karim_7026651	C:\Users\maxim\Documents\Anno 1800\mods\[Addon] Return to the Orient\.misc_data\data\sound\wwise\Anno1800_wwise_Project_6karim\.cache\Windows\Voices\fr_fr\karim_7026651_0E96A707.wem		\Actor-Mixer Hierarchy\Default Work Unit\Voice Mixxer\karim_7026651		45795
+
