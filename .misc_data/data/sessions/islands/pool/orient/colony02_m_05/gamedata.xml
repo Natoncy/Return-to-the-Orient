@@ -16549,6 +16549,594 @@
               </ObjectGroupCollection>
               <GameObject>
                 <objects>
+                  <None>
+                    <guid>1404002684</guid>
+                    <ID>-9152440338428722924</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>222.5 1.3672 222.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002683</guid>
+                    <ID>-9152440338428722925</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>202.5 0.6797 223.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002682</guid>
+                    <ID>-9152440338428722926</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>177.5 0.6094 220.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002681</guid>
+                    <ID>-9152440338428722927</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>225.5 2.25 202.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002680</guid>
+                    <ID>-9152440338428722928</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>201.5 1.7344 201.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002679</guid>
+                    <ID>-9152440338428722929</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>171.5 1.6875 200.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002678</guid>
+                    <ID>-9152440338428722930</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>151.5 1.8359 192.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002677</guid>
+                    <ID>-9152440338428722931</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>200.5 1.9297 178.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002676</guid>
+                    <ID>-9152440338428722932</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>168.5 2 173.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002675</guid>
+                    <ID>-9152440338428722933</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>145.5 1.9844 170.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002674</guid>
+                    <ID>-9152440338428722934</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>159.5 1.2578 144.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002673</guid>
+                    <ID>-9152440338428722935</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>139.5 2.3594 138.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002672</guid>
+                    <ID>-9152440338428722936</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>120.5 2.1797 129.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002671</guid>
+                    <ID>-9152440338428722937</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>159.5 2.625 106.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002670</guid>
+                    <ID>-9152440338428722938</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>139.5 1.9844 108.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002669</guid>
+                    <ID>-9152440338428722939</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>120.5 1.3594 111.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002668</guid>
+                    <ID>-9152440338428722940</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>133.5 1.7578 88.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002667</guid>
+                    <ID>-9152440338428722941</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>112.5 0.8047 78.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002666</guid>
+                    <ID>-9152440338428722942</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>68.5 0.7422 75.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002665</guid>
+                    <ID>-9152440338428722943</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>55.5 1.7109 83.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
+                  <None>
+                    <guid>1404002664</guid>
+                    <ID>-9152440338428722944</ID>
+                    <ObjectFolderID>0</ObjectFolderID>
+                    <Position>103.5 0.6875 57.5</Position>
+                    <ParticipantID>
+                      <id>8</id>
+                    </ParticipantID>
+                    <QuestObject>
+                      <QuestIDs />
+                      <ObjectWasVisible>
+                        <None>False</None>
+                        <None>False</None>
+                      </ObjectWasVisible>
+                      <OverwriteVisualParticipant />
+                    </QuestObject>
+                    <Mesh>
+                      <Flags>
+                        <flags>1</flags>
+                      </Flags>
+                      <DyeColorDetail>255 255 255 255</DyeColorDetail>
+                      <SequenceData>
+                        <CurrentSequenceStartTime>0</CurrentSequenceStartTime>
+                      </SequenceData>
+                      <Orientation>0 0 0 1</Orientation>
+                    </Mesh>
+                    <SoundEmitter />
+                  </None>
 
 
 

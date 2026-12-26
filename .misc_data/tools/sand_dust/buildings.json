@@ -1,0 +1,717 @@
+[
+[
+10284,
+"CreativeMode_Basin_DLC06",
+"IrrigationPropagationSourceNoSlot"
+],
+[
+1404000016,
+"residence_orient_tier01",
+"ResidenceBuilding7_Colony"
+],
+[
+1404000017,
+"residence_orient_tier02",
+"ResidenceBuilding7_Colony"
+],
+[
+1404000147,
+"service_orient_01 (Bazaar)",
+"Market"
+],
+[
+1404000148,
+"service_orient_02 (Mosque)",
+"PublicServiceBuilding"
+],
+[
+1404000149,
+"service_orient_03 (Bath House)",
+"PublicServiceBuilding"
+],
+[
+1404000156,
+"logistic_orient_01 (Warehouse I)",
+"Warehouse"
+],
+[
+1404000157,
+"final_orient_01 (Mosaic Workshop)",
+"FactoryBuilding7"
+],
+[
+1404000159,
+"agriculture_orient_01 (Date Plantation)",
+"FarmBuilding"
+],
+[
+1404000160,
+"agriculture_orient_02 (Almond Plantation)",
+"FarmBuilding"
+],
+[
+1404000161,
+"pearl_necklace_workshop_orient",
+"FactoryBuilding7"
+],
+[
+1404000162,
+"final_orient_03 (Confectioners Workshop)",
+"FactoryBuilding7"
+],
+[
+1404000169,
+"agriculture_orient_03 (Silk Plantation)",
+"FarmBuilding"
+],
+[
+1404000170,
+"final_orient_04 (Spice Mill)",
+"FactoryBuilding7"
+],
+[
+1404000171,
+"final_orient_05 (Carpet Workshop)",
+"FactoryBuilding7"
+],
+[
+1404000202,
+"town_hall_orient",
+"Guildhouse"
+],
+[
+1404000203,
+"guild_house_orient",
+"Guildhouse"
+],
+[
+1404000204,
+"consulate",
+"PostBoxBuildingWithPublicService"
+],
+[
+1404000212,
+"Noria",
+"IrrigationPropagationSourceNoSlot"
+],
+[
+1404000217,
+"harbor_orient_01 (Depot)",
+"HarborDepot"
+],
+[
+1404000218,
+"kontor_main_orient_01",
+"HarborWarehouse7"
+],
+[
+1404000291,
+"Coffee House",
+"Mall"
+],
+[
+1404000292,
+"agriculture_orient_04 (Rose Nursery)",
+"FarmBuilding"
+],
+[
+1404000294,
+"final_orient_06 (perfumery)",
+"FactoryBuilding7"
+],
+[
+1404000300,
+"agriculture_orient_05 (Pomegranate Farm)",
+"FarmBuilding"
+],
+[
+1404000303,
+"animal_orient_02 (Camel Farm)",
+"FarmBuilding"
+],
+[
+1404000308,
+"final_orient_07 (kaftan tailor)",
+"FactoryBuilding7"
+],
+[
+1404000309,
+"final_orient_08 (turban weaver)",
+"FactoryBuilding7"
+],
+[
+1404000312,
+"smith_orient_01 (ceremonial sabers)",
+"Multifactory"
+],
+[
+1404000315,
+"manufacturer_orient_02 (chandeliers)",
+"Multifactory"
+],
+[
+1404000316,
+"manufacturer_orient_03 (hookahs)",
+"Multifactory"
+],
+[
+1404000321,
+"manufacturer_orient_00 (base)",
+"Multifactory"
+],
+[
+1404000323,
+"grand_mosque_0",
+"MonumentColony"
+],
+[
+1404000324,
+"grand_mosque_1",
+"MonumentColony"
+],
+[
+1404000325,
+"grand_mosque_2",
+"MonumentColony"
+],
+[
+1404000327,
+"grand_mosque_3_complete",
+"MonumentColony"
+],
+[
+1404000355,
+"Orient_marketstall_Blank",
+"Mall"
+],
+[
+1404000356,
+"Marketstall_PocketWatches",
+"Mall"
+],
+[
+1404000365,
+"Marketstall_Fans",
+"Mall"
+],
+[
+1404000366,
+"Marketstall_Gramophones",
+"Mall"
+],
+[
+1404000367,
+"Marketstall_IceCream",
+"Mall"
+],
+[
+1404000369,
+"Marketstall_Scooter",
+"Mall"
+],
+[
+1404000370,
+"Marketstall_SteamCarriages",
+"Mall"
+],
+[
+1404000371,
+"Marketstall_Typewriters",
+"Mall"
+],
+[
+1404000373,
+"Marketstall_Biscuits",
+"Mall"
+],
+[
+1404000375,
+"institution_orient_01 (Police)",
+"CityInstitutionBuilding"
+],
+[
+1404000376,
+"institution_orient_02 (Fire Department)",
+"CityInstitutionBuilding"
+],
+[
+1404000861,
+"coastal_orient_01 (pearl diver)",
+"FactoryBuilding7"
+],
+[
+1404000862,
+"kontor_imperial_orient_01",
+"HarborWarehouse7"
+],
+[
+1404000863,
+"kontor_imperial_orient_02",
+"HarborWarehouse7"
+],
+[
+1404000864,
+"kontor_imperial_orient_03",
+"HarborWarehouse7"
+],
+[
+1404000865,
+"agriculture_orient_06 (Palm Lumberjack)",
+"FreeAreaBuilding"
+],
+[
+1404000867,
+"harbor_orient_04 (Oil Harbor I)",
+"HarborWarehouseStrategic"
+],
+[
+1404000868,
+"harbor_orient_04 (Oil Harbor II)",
+"HarborWarehouseStrategic"
+],
+[
+1404000869,
+"harbor_orient_04 (Oil Harbor III)",
+"HarborWarehouseStrategic"
+],
+[
+1404000870,
+"harbor_orient_04 (Oil Harbor IV)",
+"HarborWarehouseStrategic"
+],
+[
+1404000873,
+"harbor_orient_05 (Oil Storage)",
+"HarborDepot"
+],
+[
+1404000874,
+"heavy_orient_01 (Oil Heavy Industry)",
+"FarmBuilding"
+],
+[
+1404000875,
+"heavy_orient_01_field (Oil Pump)",
+"OilPumpBuilding"
+],
+[
+1404000878,
+"heavy_orient_03 (elmore module ORIENT)",
+"BuffFactoryModule"
+],
+[
+1404000883,
+"heavy_orient_04 (acid plant)",
+"FactoryBuilding7"
+],
+[
+1404000886,
+"heavy_orient_05 (elmore mixer)",
+"FactoryBuilding7"
+],
+[
+1404001106,
+"logistic_orient_02 (Warehouse II)",
+"Warehouse"
+],
+[
+1404001107,
+"logistic_orient_03 (Warehouse III)",
+"Warehouse"
+],
+[
+1404001108,
+"kontor_main_orient_02",
+"HarborWarehouse7"
+],
+[
+1404001109,
+"kontor_main_orient_03",
+"HarborWarehouse7"
+],
+[
+1404001113,
+"residence_orient_scholars",
+"ResidenceBuilding7_Colony"
+],
+[
+1404001115,
+"Research Outpost",
+"Hacienda"
+],
+[
+1404001151,
+"institution_orient_02 (Hospital)",
+"CityInstitutionBuilding"
+],
+[
+1404001230,
+"harbor_orient_02 (Pier)",
+"HarborLandingStage7"
+],
+[
+1404001231,
+"harbor_orient_03 (Repair Crane)",
+"RepairCrane"
+],
+[
+1404001232,
+"harbor_orient_02 (Advanced Pier)",
+"HarborLandingStage7_BuildPermit"
+],
+[
+1404001234,
+"Orient airship landing platform",
+"AirshipPlatform"
+],
+[
+1404001237,
+"Orient Airship Commuter Station",
+"AirshipPlatformModuleWorkforceTransfer"
+],
+[
+1404001238,
+"Orient Item Transfer Module",
+"AirshipPlatformModuleItemTransfer"
+],
+[
+1404001259,
+"harbor_office_orient",
+"HarborOffice"
+],
+[
+1404001271,
+"grand_mosque_3_public_service",
+"PublicServiceBuilding"
+],
+[
+1404001285,
+"factory_orient_01 (Clay Pit)",
+"SlotFactoryBuilding7"
+],
+[
+1404001300,
+"mining_orient_01 (Silver Ore Mine)",
+"SlotFactoryBuilding7"
+],
+[
+1404001302,
+"heavy_orient_02 (Silver Smelter)",
+"FactoryBuildingWithModules"
+],
+[
+1404003200,
+"trading_company_orient (Main Building)",
+"Hacienda_TradeCompany"
+],
+[
+1404003201,
+"trading_company_orient (Warehouse)",
+"HarborDepot"
+],
+[
+1404003202,
+"trading_company_orient (Ebony Import Dock)",
+"TradeCompany_Module"
+],
+[
+1404003203,
+"trading_company_orient (Honey Import Dock)",
+"TradeCompany_Module"
+],
+[
+1404003206,
+"trading_company_orient (Mosaic Export Dock)",
+"TradeCompany_Module"
+],
+[
+1404003207,
+"trading_company_orient (Rose Water Export Dock)",
+"TradeCompany_Module"
+],
+[
+1404003208,
+"trading_company_orient (Ceremonial Sabers Export Dock)",
+"TradeCompany_Module"
+],
+[
+1404003209,
+"trading_company_orient (Flotation Concentrate Export Dock)",
+"TradeCompany_Module"
+],
+[
+1404003210,
+"trading_company_orient (Pearl Necklaces Export Dock)",
+"TradeCompany_Module"
+],
+[
+1404003211,
+"trading_company_orient (Chandeliers Export Dock)",
+"TradeCompany_Module"
+],
+[
+1404003320,
+"Coffee House Black Coffee",
+"Mall"
+],
+[
+1404003321,
+"Coffee House Milk Coffee",
+"Mall"
+],
+[
+1404003322,
+"Coffee House Cardamom Coffee",
+"Mall"
+],
+[
+1404003323,
+"Coffee House Date Coffee",
+"Mall"
+],
+[
+1404003324,
+"Coffee House Rose Coffee",
+"Mall"
+],
+[
+1404003325,
+"Coffee House Honey Coffee",
+"Mall"
+],
+[
+1404003400,
+"agriculture_orient_silo_module (Silo, camel farm feed)",
+"BuffFactoryModule"
+],
+[
+1404003903,
+"river_orient_01 (Agate Collector)",
+"SlotFactoryBuilding7"
+],
+[
+1404004103,
+"river_orient_02 (River Noria)",
+"IrrigationPropagationSource"
+],
+[
+1404004107,
+"production_orient_12_ai (Rammed Earth Works, AI only)",
+"FactoryBuilding7"
+],
+[
+1404004109,
+"river_orient_01_ai (Agate Collector, AI only)",
+"FactoryBuilding7"
+],
+[
+1404004110,
+"tower_orient_01 (Puckle Gun)",
+"HarborBuildingAttacker"
+],
+[
+1404004111,
+"tower_orient_02 (Cannon Tower)",
+"HarborBuildingAttacker"
+],
+[
+1404004112,
+"harbor_orient_17 (Tower 03, Fire Tower)",
+"HarborBuildingAttacker"
+],
+[
+1404004113,
+"harbor_orient_18 (Tower 06, Armor Pierce Tower)",
+"HarborBuildingAttacker"
+],
+[
+1404004114,
+"harbor_orient_03 (Tower 05, FlaK)",
+"HarborBuildingAttacker"
+],
+[
+1404004115,
+"harbor_orient_06 (Tower 03, Monster Gun)",
+"HarborBuildingAttacker"
+],
+[
+1404004211,
+"orientSultansPalace",
+"Hacienda"
+],
+[
+1404004212,
+"residence_orient_sultanspalace",
+"ResidenceBuilding7_Colony"
+],
+[
+1404004300,
+"residence_orient_tier02_level2",
+"ResidenceBuilding7_Colony"
+],
+[
+1404004301,
+"residence_orient_tier02_level3",
+"ResidenceBuilding7_Colony"
+],
+[
+1404004800,
+"orient_lighthouse_0",
+"MonumentColony_ItemSocket"
+],
+[
+1404005007,
+"agriculture_orient_fertilizer_module",
+"BuffFactoryModule"
+],
+[
+1404005010,
+"orient_agriculture_tractor_module (Tractor)",
+"BuffFactoryModule"
+],
+[
+1404005011,
+"heavy_orient_07 (FuelStation)",
+"FactoryBuilding7"
+],
+[
+1404005012,
+"agriculture_orient_module_honey",
+"BuffFactoryModule"
+],
+[
+1404005020,
+"export_orient_01 (Tea Brewery)",
+"FactoryBuilding7"
+],
+[
+1404005023,
+"export_orient_02 (Lokum Baker)",
+"FactoryBuilding7"
+],
+[
+1404005025,
+"agriculture_orient_07 (Pistachio Farm)",
+"FarmBuilding"
+],
+[
+1404005027,
+"roastery_orient_01 (Pistachio Roaster)",
+"Multifactory"
+],
+[
+1404005035,
+"export_orient_04 (Fruit Manufactury)",
+"FactoryBuilding7"
+],
+[
+1404005044,
+"export_orient_06_incense_workshop (Incense Workshop)",
+"FactoryBuilding7"
+],
+[
+1404005045,
+"agriculture_orient_module_palm_leaves (palm leaves module)",
+"BuffFactoryModule"
+],
+[
+1404005076,
+"agriculture_orient_09 (Olive Plantation)",
+"FarmBuilding"
+],
+[
+1404005082,
+"agriculture_orient_10 (Chickpea farm)",
+"FarmBuilding"
+],
+[
+1404005084,
+"export_orient_09 (Hummus Kitchen)",
+"FactoryBuilding7"
+],
+[
+1404005086,
+"export_orient_10 (Cold Press)",
+"FactoryBuilding7"
+],
+[
+1404005090,
+"agriculture_orient_11 (Aniseed farm)",
+"FarmBuilding"
+],
+[
+1404005100,
+"roastery_orient_02 (Chickpea Roaster)",
+"Multifactory"
+],
+[
+1404005112,
+"heavy_orient_08 (Copper Smelter)",
+"FactoryBuildingWithModules"
+],
+[
+1404005113,
+"smith_orient_02 (alembics)",
+"Multifactory"
+],
+[
+1404005121,
+"export_orient_11 (Arak Distillery)",
+"FactoryBuilding7"
+],
+[
+1404005124,
+"roastery_orient_03 (Coffee Roaster)",
+"Multifactory"
+],
+[
+1404005130,
+"manufacturer_orient_06 (astrolabes)",
+"Multifactory"
+],
+[
+1404007000,
+"orient_lighthouse_1",
+"MonumentColony_ItemSocket"
+],
+[
+1404007001,
+"orient_lighthouse_2",
+"MonumentColony_ItemSocket"
+],
+[
+1404007002,
+"orient_lighthouse_3_complete",
+"MonumentColony_ItemSocket"
+],
+[
+1404008000,
+"smith_orient_00 (base)",
+"Multifactory"
+],
+[
+1404008100,
+"Bedouin Camp",
+"Hacienda"
+],
+[
+1404008101,
+"residence_orient_bedouin_tent",
+"ResidenceBuilding7_Colony"
+],
+[
+1404009002,
+"production_orient_12 (Rammed Earth Works)",
+"FarmBuilding"
+],
+[
+1404009003,
+"rammed earth sand pit",
+"BuffFactoryModule"
+],
+[
+1404009700,
+"harbor_orient_08 (Oriental Shipyard)",
+"Shipyard"
+]
+]
