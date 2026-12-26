@@ -2,14 +2,14 @@
 import sys,json,struct
 from PIL import Image
 from common import *
-AREA_PER_WISP=50      # tiles of usable ground per streak that is visible at the same time
-PUFFS,GAP=16,1        # a streak = PUFFS puffs from the same spot, one every GAP frames; the wind draws them out into a line
+AREA_PER_WISP=140     # tiles of usable ground per streak that is visible at the same time
+PUFFS,GAP=10,2        # a cloud = PUFFS puffs from the same spot, one every GAP frames; the wind draws them out into a line
 LIFE=(23,28)          # frames a puff lives; it is invisible until it moves fast enough
-SIZE=(4.6,7.2)        # quad size of a puff in tiles, about 0.7 of it is visible
+SIZE=(18,26)          # quad size of a puff in tiles, about 0.8 of it is visible; smaller near the sea
 REACH,RISE=19,2.4     # the wind can blow anywhere: ground up to RISE higher within REACH tiles is crossed above,
 HILLS=.25             # higher ground (the dust vanishes at its foot) may take up at most this share of the surroundings
 LIFT=(.30,.60)        # height above the highest ground within reach
-ALPHA=(.36,.54)       # peak opacity of one puff, multiplied with the texture; puffs of a streak overlap
+ALPHA=(.26,.42)       # peak opacity of one puff, multiplied with the texture; puffs of a streak overlap
 COLORS=[((.50,.31,.15),.45),((.62,.42,.22),.30),((.85,.68,.45),.25)]   # linear rgb, share
 HIDE=85               # radius in which a building hides the patch: covers this share (%) of its visible dust
 MIN_RADIUS,MAX_RADIUS=30,45    # limits of the hide radius
@@ -63,6 +63,8 @@ def main(n):
     ring=[(int(round(2*q*np.sin(w))),int(round(2*q*np.cos(w)))) for q in np.arange(4,REACH+4,2.5) for w in np.arange(16)/8*np.pi]
     for dz,dx in ring:                        # hills count 8 tiles and more away, where the dust spends most of its time
         t=np.roll(h,(dz,dx),(0,1));high=t>h+RISE;hill+=high*(dz*dz+dx*dx>16*16);hi=np.where(high,hi,np.maximum(hi,t))
+    for q in (REACH+5,REACH+8):               # wide puffs touch the ground a bit further out
+        for w in np.arange(16)/8*np.pi:t=np.roll(h,(int(round(2*q*np.sin(w))),int(round(2*q*np.cos(w)))),(0,1));hi=np.where(t>h+RISE,hi,np.maximum(hi,t))
     hill/=sum(a*a+b*b>16*16 for a,b in ring);ok=(lo>.45)&(up-lo<1.3)&(hill<HILLS)      # dry, flat, buildable or not
     sea=coast(h);ok&=sea>SHORE+7              # closer to the sea a streak would be too short
     Z,X=np.mgrid[0:h.shape[0],0:h.shape[1]]/2
@@ -82,19 +84,19 @@ def main(n):
             while len(mids)<want and tries<6000:
                 tries+=1;q=R.choice(np.flatnonzero(good));start=int(R.integers(FRAMES));m=int(R.integers(LIFE[0],LIFE[1]+1))
                 if tries<4000 and any((xx[q]-a)**2+(zz[q]-c)**2<64 and min(abs(start-f),FRAMES-abs(start-f))<9 for a,c,f in mids):continue
-                t=np.linspace(0,1,m);room=float(g(sea,xx[q],zz[q]))-SHORE-1.5-SIZE[1]*.4;last=min(1,(max(room,0)/drift(1,m*MS/1000,1.45))**.5)   # age at which the strongest wind brings it to the shore
+                t=np.linspace(0,1,m);shore=float(g(sea,xx[q],zz[q]))-SHORE;size0=min(R.uniform(*SIZE),max(6,shore*.75));room=shore-1.5-size0*.55;last=min(1,(max(room,0)/drift(1,m*MS/1000,1.45))**.5)   # age at which the strongest wind brings it to the shore
                 if last<.5:continue
                 fade=smooth((t-.36*last)/(.24*last))*smooth((last-t)/(.26*last));fade[0]=0;fade[t>=last]=0;y=float(g(hi,xx[q],zz[q]))+R.uniform(*LIFT)
                 D=drift(t,m*MS/1000,1.45)[fade>.05][:,None];w=np.arange(16)/8*np.pi              # strongest wind, 16 directions
                 if (g(h,xx[q]+D*np.cos(w),zz[q]+D*np.sin(w))>y-.05).mean()>.30:continue           # too much of it would end up inside hills
-                mids.append((xx[q],zz[q],start));size0=R.uniform(*SIZE);al=R.uniform(*ALPHA)
+                mids.append((xx[q],zz[q],start));al=R.uniform(*ALPHA)
                 rgb=np.array(COLORS[R.choice(3,p=[c[1] for c in COLORS])][0])*R.uniform(.92,1.08)
                 k=R.uniform(0,6.28,4);bend=lambda j:np.array([np.sin(j*.33+k[0])+.5*np.sin(j*.8+k[1]),np.sin(j*.33+k[2])+.5*np.sin(j*.8+k[3])])*R0      # slightly wavy
-                R0=R.uniform(.5,1.1)
+                R0=R.uniform(1,2.2)
                 for j in range(PUFFS):
                     e=np.sin((j+.8)/(PUFFS+.6)*np.pi)**.6                     # thinner at both ends
                     size=size0*(.55+.45*e)*R.uniform(.88,1.12);col=np.empty((m,4),'u1');col[:,:3]=np.round(np.clip(rgb[::-1],0,1)*255);col[:,3]=np.round(fade*al*e*R.uniform(.8,1.2)*255)
-                    bx,bz=bend(j)+R.uniform(-.25,.25,2);p=np.array([xx[q]+bx,y+j*.004,zz[q]+bz])
+                    bx,bz=bend(j)+R.normal(0,size0*.13,2).clip(-size0*.2,size0*.2);p=np.array([xx[q]+bx,y+j*.004,zz[q]+bz])
                     P.append(dict(pos=np.repeat((p-o)[None],m,0),start=(start+j*GAP)%FRAMES,mat=int(R.integers(4)),size=np.array([size,size,size]),col=col))
             if len(mids)<2:continue
             # how far the visible dust reaches from the object: a building closer than this hides the patch
