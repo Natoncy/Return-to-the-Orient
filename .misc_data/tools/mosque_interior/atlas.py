@@ -11,7 +11,8 @@ CELLS = dict(
     tile=(512, 1024, 512, 512), wood=(1024, 1024, 256, 256), panel=(1280, 1024, 512, 256), marble=(1792, 1024, 256, 256),
     ablaq=(1024, 1280, 256, 256), books=(1280, 1280, 512, 256), roundel=(1792, 1280, 256, 256),
     gold=(0, 1408, 128, 128), glass=(128, 1408, 128, 128),
-    band=(0, 1536, 1024, 96), trim=(0, 1632, 1024, 64), rug=(1024, 1536, 1024, 96))
+    band=(0, 1536, 1024, 96), trim=(0, 1632, 1024, 64), rug=(1024, 1536, 1024, 96),
+    hide=(0, 1704, 128, 128), red=(136, 1704, 128, 128), tan=(272, 1704, 128, 128), dark=(408, 1704, 128, 128))      # shoe leather
 NAVY, TEAL, BLUE = (24, 44, 84), (46, 112, 118), (52, 92, 148)
 CREAM, SAND, WHITE = (226, 208, 170), (205, 172, 116), (238, 232, 216)
 GOLD, DGOLD, RED, DRED = (214, 164, 62), (150, 104, 34), (150, 40, 34), (98, 22, 26)
@@ -177,14 +178,17 @@ def paint(out, src):
     art = dict(dome=dome(), dado=dado(), wall=wall(), star=girih(512, 512, 4, SAND, GOLD, NAVY, CREAM, TEAL), medallion=medallion(), carpet=carpet(),
                window=win, tile=girih(512, 512, 6, WHITE, GOLD, TEAL, WHITE, NAVY), wood=wood(256, 256, 0), panel=wood(512, 256, 3), marble=marble(), ablaq=ablaq(),
                books=books(), roundel=roundel(), gold=flat(128, 128, GOLD, 7), glass=flat(128, 128, (255, 214, 132), 4),
-               band=band(1024, 96, NAVY, TEAL, CREAM, 12), trim=band(1024, 64, RED, GOLD, NAVY, 20), rug=band(1024, 96, NAVY, RED, CREAM, 14))
+               band=band(1024, 96, NAVY, TEAL, CREAM, 12), trim=band(1024, 64, RED, GOLD, NAVY, 20), rug=band(1024, 96, NAVY, RED, CREAM, 14),
+               hide=flat(128, 128, (104, 62, 36), 8), red=flat(128, 128, (142, 42, 34), 8), tan=flat(128, 128, (206, 162, 84), 8), dark=flat(128, 128, (44, 30, 24), 5))
     for k, (x, y, w, h) in CELLS.items():
         diff[y:y + h, x:x + w] = np.asarray(art[k].resize((w, h), Image.LANCZOS))
         if k in ('dado', 'tile', 'dome', 'gold', 'roundel', 'band', 'marble'): gloss[y:y + h, x:x + w] = 150 if k == 'gold' else 90
     x, y, w, h = CELLS['window']; glow[y:y + h, x:x + w] = np.asarray(wm.resize((w, h), Image.LANCZOS)); x, y, w, h = CELLS['glass']; glow[y:y + h, x:x + w] = 255
     g = photo(src); f = diff.astype(np.float32)
     for k, (x, y, w, h) in CELLS.items():
-        q = g['white' if k in ('marble', 'dado', 'tile', 'window') else 'sand'][y:y + h, x:x + w]; amt = dict(wall=.9, marble=.7, ablaq=.8, dome=.75, star=.8, dado=.7, tile=.7, band=.8, trim=.8, roundel=.6).get(k, .45)
+        q = g['white' if k == 'marble' else 'sand'][y:y + h, x:x + w]          # 'white' has inlaid curves and joints, which show through tiles like dents
+        if k in ('dado', 'tile', 'window'): q = q.mean(2, keepdims=True)
+        amt = dict(wall=.9, marble=.7, ablaq=.8, dome=.75, star=.8, dado=.45, tile=.45, band=.8, trim=.8, roundel=.6).get(k, .45)
         c = f[y:y + h, x:x + w]; l = c.mean(2, keepdims=True); c = l + (c - l) * (.72 if k not in ('glass', 'window') else .95); f[y:y + h, x:x + w] = c * (1 + (q - 1) * amt)
     diff = f.clip(0, 255).astype(np.uint8)
     # soft relief from luminance, only where the picture has carved or laid pieces

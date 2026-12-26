@@ -19,8 +19,8 @@ def load(path):
     return dict(b=b, meta=m, vb=vb, ib=ib, mi=mi, nv=nv, ni=ni, V=V, P=V[:, :6].copy().view('<f2').astype(float),
                 N=V[:, 8:11] / 127.5 - 1, UV=V[:, 20:24].copy().view('<f2').astype(float),
                 I=np.frombuffer(b, '<u2', ni, ib).reshape(-1, 3).astype(int))
-def pack(P, N, UV, I):
-    """vanilla convention: T = -dP/du, B = -dP/dv, 4th byte of N/T/B = 1 when the z byte is below 128"""
+def pack(P, N, UV, I, plain=False):
+    """vanilla convention: T = -dP/du, B = -dP/dv, 4th byte of N/T/B = 1 when the z byte is below 128; plain = without the no-sun trick above"""
     T, B = np.zeros_like(P), np.zeros_like(P)
     a, b, c = P[I[:, 0]], P[I[:, 1]], P[I[:, 2]]; ua, ub, uc = UV[I[:, 0]], UV[I[:, 1]], UV[I[:, 2]]
     e1, e2, d1, d2 = b - a, c - a, ub - ua, uc - ua; det = d1[:, 0] * d2[:, 1] - d2[:, 0] * d1[:, 1]
@@ -31,15 +31,16 @@ def pack(P, N, UV, I):
         v = v - N * (v * N).sum(1, keepdims=True); l = np.linalg.norm(v, axis=1, keepdims=True)
         return np.where(l > 1e-9, v / np.maximum(l, 1e-9), f)
     alt = np.where(np.abs(N[:, 1:2]) < .9, np.cross(N, [0, 1, 0]), np.cross(N, [1, 0, 0])); alt /= np.linalg.norm(alt, axis=1, keepdims=True)
-    T = unit(T, alt); B = unit(B, np.cross(N, T)); T, B = (LEAN * v - K * N for v in (T, B)); UV = UV - SHIFT        # stored tangents point backwards
+    T = unit(T, alt); B = unit(B, np.cross(N, T))
+    if not plain: T, B = (LEAN * v - K * N for v in (T, B)); UV = UV - SHIFT        # stored tangents point backwards
     V = np.zeros((len(P), 24), np.uint8); V[:, :8] = np.c_[P, np.ones(len(P))].astype('<f2').view(np.uint8).reshape(-1, 8)
     for o, v in ((8, N), (12, T), (16, B)):
         q = np.rint(v * 127.5 + 127.5).clip(0, 255).astype(np.uint8); V[:, o:o + 3] = q; V[:, o + 3] = q[:, 2] < 128
-    V[:, 20:24] = UV.astype('<f2').view(np.uint8).reshape(-1, 4)
+    V[:, 20:24] = np.ascontiguousarray(UV, '<f2').view(np.uint8).reshape(-1, 4)
     return V
-def write(path, frame, P, N, UV, I):
+def write(path, frame, P, N, UV, I, plain=False):
     f = frame; b = f['b']; assert len(P) < 65536
-    V = pack(P, N, UV, I); idx = I.astype('<u2').tobytes()
+    V = pack(P, N, UV, I, plain); idx = I.astype('<u2').tobytes()
     vend = f['vb'] + f['nv'] * 24; assert f['ib'] - 8 == vend, (vend, f['ib'])
     iend = f['ib'] + f['ni'] * 2; head, tail = bytearray(b[:f['vb']]), bytearray(b[iend:]); nib = f['vb'] + V.size + 8; shift = nib + len(idx) - iend
     m, moved = f['meta'], []

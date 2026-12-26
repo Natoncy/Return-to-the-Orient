@@ -640,4 +640,90 @@
         </Asset>
     </ModOp>
 
+    <!-- Barefoot worshippers, used ONLY in the prayer hall of the Grand Mosque (s_sultan_mosque.fc, group grandmosque_hall). Made by .misc_data/tools/mosque_interior/barefoot.py -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002070</GUID>
+                    <Name>Orient | Grand Mosque Barefoot Tier 01 Normal Male</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bare/nomad01_normal.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/units/orient/inhabitants/residents/residence_colony_02_tier_01_normal_m_02/residence_colony_02_tier01_normal_m_02.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="117777">
+        <Asset>
+            <BaseAssetGUID>117777</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002071</GUID>
+                    <Name>Orient | Grand Mosque Barefoot Tier 01 Muscular Male</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bare/nomad01_muscular.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/units/orient/inhabitants/residents/residence_colony_02_tier_01_muscular_m_02/residence_colony_02_tier_01_muscular_m_02.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="117776">
+        <Asset>
+            <BaseAssetGUID>117776</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002072</GUID>
+                    <Name>Orient | Grand Mosque Barefoot Tier 02 Normal Male</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bare/envoy01_normal.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bare/envoy02_normal.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="117778">
+        <Asset>
+            <BaseAssetGUID>117778</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002073</GUID>
+                    <Name>Orient | Grand Mosque Barefoot Tier 02 Muscular Male</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bare/envoy01_muscular.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/bare/envoy02_muscular.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+
 </ModOps>

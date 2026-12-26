@@ -88,6 +88,7 @@ if (require.main === module) {
   const JOBS = [['01', 'orient_portrait_nomad', -14, -136, 26], ['02', 'orient_portrait_envoy', -14, -162, 8]];
   for (const [t, name, yaw, ztop, zbot] of JOBS) {
     const bust = loadGltf(`g${t}/out.gltf`); bust.tex = PNG.decode(`tex/resident_orient_tier${t}_diff_0.png`);
+    bust.alphaTest = 128; // the Envoy's pearl chain and mustache are cut-out cards
     const body = loadGltf(`body${t}/body.gltf`); body.tex = PNG.decode(`body${t}/body_diff.png`);
     const scale = 256 / (zbot - ztop);
     renderIcon([bust, body], { yaw, pitch: 0, center: [0, 10, (ztop + zbot) / 2], scale }, `${name}.png`);

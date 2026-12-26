@@ -113,7 +113,7 @@ def lamps(k=1.):
     def pt(x, y, z, w, r=.12): l = bpy.data.lights.new('mi_l', 'POINT'); l.energy = w * k; l.color = (1, .80, .56); l.shadow_soft_size = r; o = bpy.data.objects.new('mi_l', l); o.location = (x, z, y); coll().objects.link(o)
     for i in range(8): a = i * math.pi / 4; pt(1.0 * math.cos(a), 1.30, 2.99 + 1.0 * math.sin(a), 2.6)
     pt(0, 2.2, 2.99, 9, .2)
-    for x, z in ((-2.2, 2.99), (2.2, 2.99), (0, .95), (0, 4.98)): pt(x, 1.42, z, 6, .25)
+    for x, y, z in ((-2.2, 1.42, 2.99), (2.2, 1.42, 2.99), (0, 1.82, .95), (0, 1.42, 4.98)): pt(x, y, z, 6, .25)
     for s in (-1, 1):
         for z in (.92, 5.06): pt(s * 2.27, 1.40, z, 3.2)
     for i in range(16):                                      # daylight through the drum windows
@@ -134,6 +134,8 @@ def setup(W, full=False):
     a = mesh('mi_primary', z['P'], z['N'], z['I'][b], uvs, m); mesh('mi_shared', z['P'], z['N'], z['I'][~b], uvs, m)
     M = lambda I: mesh('mi_mosque', o['P'], o['N'], I, dict(src=o['UV']), material('mi_mosque', W + '/s_sultan_mosque_diff_0.png', cull=True)); q = M(o['I'])
     if not full: k = visible(o, *trees('mi_primary', 'mi_shared', 'mi_mosque')); bpy.data.objects.remove(q); M(o['I'][k]); print('seen from the hall:', k.sum(), 'of', len(k), 'triangles')
+    for x in bpy.context.scene.objects:                       # e.g. the cube of the start-up scene, which stands in the entrance
+        if x.name not in coll().objects: x.hide_render = True
     lamps(); cycles(); return a
 def bake(W, only=None):
     s = cycles(); a = bpy.data.objects['mi_primary']; w, h = [int(x) for x in np.load(W + '/interior.npz')['size']]; os.makedirs(W + '/bake', exist_ok=True)

@@ -434,12 +434,12 @@
 
 		<Position>
 			<xf>-0.25</xf>
-			<zf>0.75</zf>
+			<zf>1.5</zf>
 		</Position>
 
 		<Position>
 			<xf>0.25</xf>
-			<zf>0.75</zf>
+			<zf>1.5</zf>
 		</Position>
 
 		<Position>
@@ -477,7 +477,31 @@
 
 		<Position>
 			<xf>-1</xf>
-			<zf>0.5</zf>
+			<zf>1.5</zf>
+		</Position>
+
+		<Position>
+			<xf>-1</xf>
+			<zf>2</zf>
+		</Position>
+
+		<Position>
+			<xf>0.5</xf>
+			<zf>2</zf>
+		</Position>
+
+		<Position>
+			<xf>0.5</xf>
+			<zf>1.5</zf>
+		</Position>
+
+	</FeedbackBlocker>
+
+	<FeedbackBlocker>
+
+		<Position>
+			<xf>-1</xf>
+			<zf>2</zf>
 		</Position>
 
 		<Position>
@@ -492,7 +516,7 @@
 
 		<Position>
 			<xf>1</xf>
-			<zf>0.5</zf>
+			<zf>2</zf>
 		</Position>
 
 	</FeedbackBlocker>
@@ -517,6 +541,78 @@
 		<Position>
 			<xf>0.5</xf>
 			<zf>4.75</zf>
+		</Position>
+
+	</FeedbackBlocker>
+
+	<FeedbackBlocker>
+
+		<Position>
+			<xf>-0.5</xf>
+			<zf>0.75</zf>
+		</Position>
+
+		<Position>
+			<xf>-0.5</xf>
+			<zf>1.25</zf>
+		</Position>
+
+		<Position>
+			<xf>0.5</xf>
+			<zf>1.25</zf>
+		</Position>
+
+		<Position>
+			<xf>0.5</xf>
+			<zf>0.75</zf>
+		</Position>
+
+	</FeedbackBlocker>
+
+	<FeedbackBlocker>
+
+		<Position>
+			<xf>-1</xf>
+			<zf>0.5</zf>
+		</Position>
+
+		<Position>
+			<xf>-1</xf>
+			<zf>1.5</zf>
+		</Position>
+
+		<Position>
+			<xf>-0.5</xf>
+			<zf>1.5</zf>
+		</Position>
+
+		<Position>
+			<xf>-0.5</xf>
+			<zf>0.5</zf>
+		</Position>
+
+	</FeedbackBlocker>
+
+	<FeedbackBlocker>
+
+		<Position>
+			<xf>0.5</xf>
+			<zf>0.5</zf>
+		</Position>
+
+		<Position>
+			<xf>0.5</xf>
+			<zf>1.5</zf>
+		</Position>
+
+		<Position>
+			<xf>1</xf>
+			<zf>1.5</zf>
+		</Position>
+
+		<Position>
+			<xf>1</xf>
+			<zf>0.5</zf>
 		</Position>
 
 	</FeedbackBlocker>

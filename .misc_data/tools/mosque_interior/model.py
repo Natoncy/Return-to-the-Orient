@@ -63,6 +63,13 @@ class Mesh:
                 T.append((a, b, c)); k.pop(i); break
             else: raise ValueError('ear clipping failed')
         T.append(tuple(k)); u, v = np.array([uvf(p) for p in L]).T; s.add(L, np.broadcast_to(n, L.shape), np.c_[s.uv(cell, u, v)], np.array(T), q)
+    def board(m, o, eu, ev, loop, th, cell, uvf, edge='gold', skip=()):
+        """flat piece with thickness: outline (u, v) from o along eu and ev; skip = edges that nobody sees"""
+        o, eu, ev = V3(*o), V3(*eu), V3(*ev); n = np.cross(eu, ev); n /= np.linalg.norm(n); q = np.array(loop, float); a = sum(q[i][0] * q[i - 1][1] - q[i - 1][0] * q[i][1] for i in range(len(q))); L = [o + u * eu + v * ev for u, v in loop]; co = {tuple(np.round(p, 9)): c for p, c in zip(L, loop)}
+        for f in (1, -1): m.poly([p + n * f * th / 2 for p in L], n * f, cell, lambda p, f=f: uvf(*co[tuple(np.round(p - n * f * th / 2, 9))]))
+        for i in range(len(q)):
+            if i in skip: continue
+            p, r = q[i], q[(i + 1) % len(q)]; d = (r - p) * np.sign(a); w = eu * -d[1] + ev * d[0]; A = L[i] - n * th / 2; m.quad(A, n * th, L[(i + 1) % len(q)] - L[i], w / np.linalg.norm(w), edge, (.1, .1, .3, .6))
     def pack(s, W, H, pad=5):
         """returns P, N, source uv, atlas uv, triangles, bake flag per triangle, texels per tile"""
         P, N, UV, L, I, isl = (np.concatenate(x) for x in (s.P, s.N, s.UV, s.L, s.I, s.isl)); n = len(s.islands); mem = [np.flatnonzero(isl == k) for k in range(n)]; src = list(range(n)); swap = {}; first = {}; look = {}
@@ -108,7 +115,7 @@ class Mesh:
 
 XW, ZF, ZB, YA, YC, XC, ZC, YS = 3.38, .37, 6.0, 2.0, 3.03, 3.02, 5.62, 3.40    # lower walls, front, back, aisle ceiling, clerestory top / walls, half-dome springing
 ARCH = lambda w, a, b, top: [(-w, 0), (-w, a), (-w * .80, b), (-w * .40, top - .19), (0, top), (w * .40, top - .19), (w * .80, b), (w, a), (w, 0)]
-DOORS = [(0, ARCH(.375, .94, 1.29, 1.745))] + [(s * .773, ARCH(.258, .75, 1.10, 1.545)) for s in (-1, 1)] + [(s * 2.285, ARCH(.378, .94, 1.29, 1.745)) for s in (-1, 1)]
+DOORS = [(0, ARCH(.375, .94, 1.29, 1.745))] + [(s * .773, ARCH(.258, .75, 1.10, 1.545)) for s in (-1, 1)] + [(s * 2.285, ARCH(.374, .94, 1.286, 1.741)) for s in (-1, 1)]    # 4 mm clear of the mosque's own arches
 
 def skin(P, I):
     """returns f(origin, points): how far the outer skin of the mosque is from the origin in the direction of every point"""
@@ -122,7 +129,75 @@ def skin(P, I):
             if n == 0: return t[j]
         return 9.
     return lambda o, Q: np.array([one(np.asarray(o, float), q) for q in np.reshape(Q, (-1, 3))]).reshape(np.shape(Q)[:-1])
+CUSHIONS = (2.58, 2.86, 3.14, 3.42)
 HD = 1.29                                                                # height of the half-domes and of the arches before them
+
+DIKKA = dict(y=(.89, .96), xo=1.10, zf=1.385, ax=.45, cx=1.055, az=.505, bz=1.335)      # below the wheel chandelier at (0, .95)
+RACK = (.545, 1.00), (.390, .4484)                                                       # x (mirrored), z
+def entrance(m):
+    """dikka (gallery of the muezzins) on columns round the central entrance, one platform below the small chandelier; kursi, shoe racks"""
+    up, dn = V3(0, 1, 0), V3(0, -1, 0); g = lambda k: DIKKA[k]; y0, y1 = g('y'); xo, zf, ax, cx, az, bz = (g(k) for k in ('xo', 'zf', 'ax', 'cx', 'az', 'bz'))
+    # ---- dikka: floor with a hatch for the ladder, painted soffit and edge, carved parapet
+    hz, hx = .53, .95
+    floor = [(-xo, xo, hz, zf), (-hx, xo, ZF, hz)]
+    for a, b, c, d in floor:
+        m.tiled((a, y0, c), (b - a, 0, 0), (0, 0, d - c), dn, 'star', .34, .34)
+        with m.dense(.3): m.tiled((a, y1, c), (b - a, 0, 0), (0, 0, d - c), up, 'wood', .5, .5)
+    m.quad((-hx, y0, ZF), (0, 0, hz - ZF), (0, y1 - y0, 0), (-1, 0, 0), 'wood', (0, 0, .6, .3)); m.quad((-xo, y0, hz), (xo - hx, 0, 0), (0, y1 - y0, 0), (0, 0, -1), 'wood', (0, 0, .6, .3))
+    runs = [((-xo, zf), (xo, zf), (0, 1))] + [((s * xo, zf), (s * xo, ZF if s > 0 else hz), (s, 0)) for s in (-1, 1)]
+    runs += [((xo, ZF), (-hx, ZF), (0, -1))]                              # the back shows through the door arches
+    H, t = .20, .02
+    for a, b, n in runs:
+        A, B, n = V3(a[0], 0, a[1]), V3(b[0], 0, b[1]), V3(n[0], 0, n[1]); d = B - A; L = np.linalg.norm(d); e = d / L; k = max(1, round(L / .30))
+        m.tiled(A + up * y0, d, (0, y1 - y0, 0), n, 'trim', 1.12, y1 - y0)
+        for i in range(k):
+            for f, o in ((1, 0), (-1, t)): m.quad(A + d * (i / k) - n * o + up * y1, d / k, (0, H, 0), n * f, 'panel', (0, 0, .667, 1) if L / k > .2 else (0, 0, .333, 1))
+        for q, w, nn in ((A + n * .006 + up * (y1 + H), -n * (t + .012), up), (A + n * .006 + up * (y1 + H - .018), up * .018, n), (A - n * (t + .006) + up * (y1 + H - .018), up * .018, -n)): m.quad(q, d, w, nn, 'gold', (0, .2, 1, .4))
+    for x, z in [(s * x, zf - t / 2) for s in (-1, 1) for x in (ax, xo - t / 2)] + [(-xo + t / 2, hz + t / 2), (-hx + .012, ZF + .02), (xo - t / 2, ZF + .02)]:
+        with m.same('post'): m.box((x - .017, y1 - .012, z - .017), (x + .017, y1 + H + .03, z + .017), 'wood', 'xXzZY'); m.lathe([(.008, 0), (.018, .014), (.012, .032), (0, .05)], (x, y1 + H + .03, z), 'gold', 6)
+    # ---- columns and the pointed arches between them
+    top = .23; c = y0 - top
+    for s in (-1, 1):
+        for x, z in ((ax, az), (ax, bz), (cx, bz)):
+            with m.same('column'):
+                m.lathe([(.047, 0), (.047, .035), (.040, .05), (.044, .062), (.035, .085), (.034, .5 * c), (.031, c - .12)], (s * x, 0, z), 'marble', 12)
+                m.lathe([(r, c - h) for r, h in ((.031, .13), (.040, .115), (.034, .10), (.036, .075), (.050, .02), (.052, 0), (0, 0))], (s * x, 0, z), 'gold', 12); m.box((s * x - .030, c, z - .030), (s * x + .030, y0, z + .030), 'wood', 'xXzZ')
+    def arch(p, q):
+        """painted spandrel between two columns"""
+        p, q = V3(p[0], 0, p[1]), V3(q[0], 0, q[1]); L = np.linalg.norm(q - p) - .06; e = (q - p) / np.linalg.norm(q - p); half = [(0, 0), (.02, .035), (.10, .10), (.25, .155), (.5, .195)]; loop = [(u * L, v) for u, v in half] + [((1 - u) * L, v) for u, v in half[-2::-1]] + [(L, top), (0, top)]
+        m.board(p + e * .03 + up * c, e, up, loop, .024, 'star', lambda u, v: (u / max(L, .6), 1 - v / .6), 'gold', (len(loop) - 3, len(loop) - 2, len(loop) - 1))
+    arch((-ax, az), (ax, az)); arch((-ax, bz), (ax, bz))
+    for s in (-1, 1): arch((s * ax, az), (s * ax, bz)); arch((s * ax, bz), (s * cx, bz))
+    for z in (ZF + .035, ZF + .115): m.box((-1.105, 0, z), (-1.087, y1 + .16, z + .018), 'wood')           # ladder to the hatch, left end
+    for i in range(int((y1 - .02) / .105)): m.box((-1.102, .09 + i * .105, ZF + .053), (-1.090, .102 + i * .105, ZF + .115), 'wood', 'xXyY')
+    # ---- kursi, the seat of the Quran reader, facing the mihrab: before the dikka, beside the large pier
+    X, Z = .90, 1.505; old, m.res = m.res, 2.4; m.box((X - .14, 0, Z), (X + .14, .05, Z + .295), 'wood', 'xXzZY'); m.box((X - .12, .05, Z + .03), (X + .12, .27, Z + .175), 'panel', 'xXzZY', 'panel'); m.box((X - .10, .27, Z + .035), (X + .10, .295, Z + .165), 'rug', 'xXzZY', 'rug')
+    w = .12; back = [(-w, 0), (-w, .40), (-w * .86, .46), (-w * .45, .515), (0, .57), (w * .45, .515), (w * .86, .46), (w, .40), (w, 0)]; m.board((X, .05, Z + .02), (1, 0, 0), (0, 1, 0), back, .018, 'panel', lambda u, v: (v / .6, .5 + u / .3), 'gold', (len(back) - 1,))
+    for s in (-1, 1): m.board((X + s * .127, .05, Z + .03), (0, 0, 1), (0, 1, 0), [(0, 0), (.145, 0), (.145, .27), (.12, .315), (.05, .325), (0, .37)], .014, 'panel', lambda u, v: (v / .6, .02 + u / .3), 'gold', (0,)); m.lathe([(.008, 0), (.016, .012), (.010, .028), (0, .042)], (X + s * .108, .458, Z + .02), 'gold', 6)
+    m.box((X - .075, .05, Z + .202), (X + .075, .235, Z + .282), 'panel', 'xXzZ', 'wood'); m.box((X - .085, .235, Z + .192), (X + .085, .25, Z + .290), 'gold', 'xXzZyY')
+    for k in (-1, 1):                                                    # lectern with the open book, spine towards the reader
+        m.board((X + k * .004, .25, Z + .198), (k * .84, .54, 0), (0, 0, 1), [(0, 0), (.10, 0), (.10, .086), (0, .086)], .006, 'panel', lambda u, v: (u / .5, v / .25), 'wood')
+        m.quad((X, .257, Z + .202), (k * .072, .0466, 0), (0, 0, .078), V3(-k * .055, .085, 0) / math.hypot(.055, .085), 'marble', (.2, .2, .4, .4))
+    for i, (a, b) in enumerate(((-.235, -.185), (-.185, -.14))): m.box((X + a, 0, Z + .05), (X + b, .085 * (i + 1), Z + .165), 'wood', 'xzZY')
+    m.res = old
+    # ---- two shoe racks with two rows inside, behind the balustrades left and right of the entrance
+    (a, b), (z0, z1), lev = *RACK, (.045, .135)
+    for s in (-1, 1):
+        for x in (a, b - .016): x = min(s * x, s * (x + .016)); m.box((x, 0, z0), (x + .016, .165, z1), 'wood')
+        for y in lev: m.box((min(s * a, s * b) + .016, y - .014, z0 + .002), (max(s * a, s * b) - .016, y, z1 - .002), 'wood', 'yYzZ')
+    def shoe(x, y, z, cell):
+        """as simple as the feet of the Orient units (6 points, .058 x .024 x .018 at their scale of .5), toe towards the balustrade"""
+        heel, toe, top = [V3(x + s * .0085, y, z + .029) for s in (-1, 1)], [V3(x + s * .0065, y, z - .029) for s in (-1, 1)], [V3(x + s * .0095, y + .018, z + .008) for s in (-1, 1)]
+        with m.same('shoe' + cell), m.dense(1.5):
+            for (p, q, r, t), c in (((*toe, *top), cell), ((heel[1], heel[0], top[1], top[0]), 'dark')): n = np.cross(q - p, r - p); m.grid(np.array([[r, t], [p, q]]), np.broadcast_to(n * np.sign(n[1]), (2, 2, 3)), c, np.array([[0, 1.]] * 2), np.array([[0, 0], [1., 1]]))
+            for k, f in ((0, -1), (1, 1)): n = np.cross(toe[k] - heel[k], top[k] - heel[k]); m.poly([heel[k], toe[k], top[k]], n * np.sign(n[0]) * f / np.linalg.norm(n), cell, lambda p: ((z - p[2]) / .06 + .5, 1 - (p[1] - y) / .06))
+    r = np.random.default_rng(7); n = 6; w = (b - a - .032) / n
+    for o in (-1, 1):
+        for j, y in enumerate(lev):
+            for i in range(n):
+                if (o, j, i) in ((-1, 0, 4), (-1, 1, 1), (1, 0, 2), (1, 1, 5)): continue      # free places
+                c = ('hide', 'red', 'tan', 'dark')[r.integers(4)]; x = o * (a + .016 + w * (i + .5)) + r.uniform(-.004, .004)
+                for s in (-1, 1): shoe(x + s * .0135, y, (z0 + z1) / 2, c)
 
 def build(P0, I0):
     m = Mesh(); up, dn = V3(0, 1, 0), V3(0, -1, 0); exit_ = skin(P0, I0)
@@ -156,7 +231,7 @@ def build(P0, I0):
     for s in (-1, 1):
         wall((s * XW, ZF), (s * XW, 1.47), (-s, 0), (.5,)); wall((s * XW, 1.47), (s * XW, 4.51), (-s, 0), (.26, .5, .74)); wall((s * XW, 4.51), (s * XW, 5.66), (-s, 0), (.46,))
         k = math.sqrt(.5); wall((s * XW, 5.66), (s * 3.04, ZB), (-s * k, -k)); wall((s * 3.04, ZB), (s * 1.12, ZB), (0, -1), (.21, .58))
-        wall((s * 1.15, ZB), (s * .62, ZB), (0, -1))
+        wall((s * 1.12, ZB), (s * .62, ZB), (0, -1))
     m.res = .8
     # ---- soffits between the lower and the clerestory walls
     for s in (-1, 1): m.tiled((min(s * XC, s * XW), YA, ZF), (XW - XC, 0, 0), (0, 0, ZB - ZF), dn, 'star', .36, .36)
@@ -176,8 +251,8 @@ def build(P0, I0):
     for x0, x1 in ((-XW, -1.53), (-1.15, 1.15), (1.53, XW)):
         H = [h for h in DOORS if x0 < h[0] < x1]; pierced(ZF, (0, 0, 1), x0, x1, YA, H, 'wall', 7.2)
         m.tiled((x0, YA - .12, ZF + .006), (x1 - x0, 0, 0), (0, .12, 0), (0, 0, 1), 'trim', 1.6, .12)
-    for c, o in DOORS:
-        jamb(.312, ZF, c, o, 'ablaq'); q = np.array(o); out = q * [1, 1]; big = np.array([(x * (1 + .085 / max(abs(q[0, 0]), .1)), y + (.09 if y > 0 else 0)) for x, y in q]); L = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))]
+    for c, o in DOORS:                                                  # frames are narrower where two arches share a pillar: overlapping ones flicker
+        jamb(.312, ZF, c, o, 'ablaq'); q = np.array(o); out = q * [1, 1]; e = .085 if abs(c) > 1 else .062; big = np.array([(x * (1 + e / max(abs(q[0, 0]), .1)), y + (.09 if y > 0 else 0)) for x, y in q]); L = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))]
         P = np.stack([np.c_[c + q[:, 0], q[:, 1], np.full(len(q), ZF + .008)], np.c_[c + big[:, 0], big[:, 1], np.full(len(q), ZF + .008)]], 1)
         for i in range(len(q) - 1):                                    # striped voussoirs around every arch
             f = (L[i + 1] - L[i]) / 1.0; m.grid(P[i:i + 2], np.broadcast_to(V3(0, 0, 1), (2, 2, 3)), 'ablaq', np.array([[0, .25]] * 2), np.array([[0, 0], [min(f, 1)] * 2]))
@@ -192,7 +267,7 @@ def build(P0, I0):
     for s in (-1, 1):
         upper((s * XC, ZF), (s * XC, 1.47), (-s, 0), (.5,)); upper((s * XC, 1.47), (s * XC, 4.51), (-s, 0), (.26, .5, .74)); upper((s * XC, 4.51), (s * XC, ZC), (-s, 0), (.5,))
         for z, n in ((ZF, 1), (ZC, -1)): upper((s * XC, z), (s * 1.12, z), (0, n), (.24, .56))
-    for z, n in ((ZF, 1), (ZC, -1)): upper((1.15, z), (-1.15, z), (0, n), (.2, .5, .8))
+    for z, n in ((ZF, 1), (ZC, -1)): upper((1.12, z), (-1.12, z), (0, n), (.2, .5, .8))
     for x, z, n in ((.39, ZC - .014, -1), (-.39, ZC - .014, -1)): m.quad((x - .17, 2.36, z), (.34, 0, 0), (0, .34, 0), (0, 0, n), 'roundel')
     m.res = .8
     # ---- lining of the pillars and arch walls between the bays: the shell only has the faces its builder could see from outside
@@ -279,7 +354,7 @@ def build(P0, I0):
     m.res = 1.25
     # ---- mihrab: gilded frame, tiled wall, real niche with a half-dome
     z = ZB - .205; ni = ARCH(.24, .72, .93, 1.12); pierced(z, (0, 0, -1), -.62, .62, 1.62, [(0, ni)], 'tile', 1.75)
-    for s in (-1, 1): m.box((min(s * .62, s * .70), 0, z - .05), (max(s * .62, s * .70), 1.72, ZB), 'gold', 'xXz')
+    for s in (-1, 1): m.box((min(s * .62, s * .70), 0, z - .05), (max(s * .62, s * .70), 1.62, ZB), 'gold', 'xXz')
     m.box((-.70, 1.62, z - .05), (.70, 1.74, ZB), 'gold', 'xXyYz'); m.quad((-.60, 1.635, z - .056), (1.2, 0, 0), (0, .09, 0), (0, 0, -1), 'band'); m.quad((-.70, 1.74, ZB - .02), (1.4, 0, 0), (0, .18, 0), (0, 0, -1), 'trim'); m.quad((-.70, 1.92, ZB - .01), (1.4, 0, 0), (0, .08, 0), (0, 0, -1), 'wall', (0, 0, .8, .05))
     a = np.linspace(0, math.pi, 11); y = np.array([0, .36, .72]); P = np.stack([np.stack([.24 * np.cos(a), np.full_like(a, q), z + .24 * np.sin(a)], -1) for q in y]); N = np.stack([np.stack([-np.cos(a), 0 * a, -np.sin(a)], -1)] * 3); m.grid(P, N, 'dado', np.repeat((a / math.pi)[None], 3, 0), np.repeat(np.array([[1.], [.5], [0]]), 11, 1))
     m.quad((-.14, .02, ZB), (.28, 0, 0), (0, 0, .04), up, 'marble', (0, 0, 1, .1))
@@ -301,15 +376,18 @@ def build(P0, I0):
     m.box((x0 - .04, .72, zf - .04), (x1 + .04, .86, zf + .004), 'panel', 'xXyYzZ', 'wood'); m.box((x0 - .04, H + .60, zt - .03), (x1 + .04, H + .68, ZB - .01), 'panel', 'xXyYzZ', 'wood')
     c = ((x0 + x1) / 2, H + .68, (zt + ZB) / 2); m.lathe([(.15, 0), (.15, .05), (.10, .10), (.055, .24), (.02, .36), (.012, .42)], c, 'dome', 10, (.42, .08, .58, .3)); m.lathe([(.008, .42), (.022, .45), (.008, .48), (.0, .55)], c, 'gold', 6)
     # ---- bookshelves and reading stands in the side arms, candle stands by the mihrab
+    def stand(cx, cz, y=.02):
+        """folding stand with an open book, spine along x: for a reader sitting at smaller or larger x"""
+        with m.same('stand'), m.dense(2.2):
+            for k in (-1, 1):
+                m.board((cx - .07, y, cz - k * .07), (1, 0, 0), (0, .20 / .244, k * .14 / .244), [(0, 0), (.14, 0), (.14, .244), (.07, .254), (0, .244)], .007, 'panel', lambda u, v: (v / .5, u / .25), 'wood')
+                m.quad((cx - .06, y + .145, cz), (.12, 0, 0), (0, .055, k * .075), V3(0, .075, -k * .055) / .093, 'marble', (.2, .2, .4, .4))
     for s in (-1, 1):
         for zc in (2.32, 3.68):
             a, b = sorted((s * XW, s * 3.17)); m.box((a, 0, zc - .40), (b, .80, zc + .40), 'wood', 'zZY'); xf = s * 3.17; m.quad((xf, 0, zc + .40 * (-s)), (0, 0, .80 * s), (0, .80, 0), (-s, 0, 0), 'books')
-        for zc in (2.72, 3.28):                                         # folding stands with an open book
-            for k in (-1, 1):
-                for f in (-1, 1): nn = V3(f * .26, k * f * .10, 0) / math.hypot(.26, .10); m.quad((s * 2.86 - k * .07, .02, zc - .07), (0, 0, .14), (k * .14, .20, 0), V3(-k * .20, .14, 0) * f / math.hypot(.2, .14), 'panel', (0, 0, .33, 1))
-                m.quad((s * 2.86, .165, zc - .06), (k * .075, .055, 0), (0, 0, .12), V3(-k * .055, .075, 0) / .093, 'marble', (.2, .2, .4, .4))
+        for zc in CUSHIONS: stand(s * 2.86, zc)                          # one before every cushion, the reader looks at the shelves
         cx = s * .62
-        with m.same('candle'): m.lathe([(.075, 0), (.08, .02), (.03, .05), (.018, .10), (.032, .16), (.016, .22), (.016, .40), (.034, .43), (.05, .47), (.05, .48), (0, .48)], (cx, 0, 5.62), 'gold', 10); m.lathe([(.024, .48), (.024, .70), (.018, .705), (0, .70)], (cx, 0, 5.62), 'marble', 8)
+        with m.same('candle'): m.lathe([(.075, 0), (.08, .02), (.03, .05), (.018, .10), (.032, .16), (.016, .22), (.016, .40), (.034, .43), (.05, .47), (.05, .48), (0, .48)], (cx, 0, 5.62), 'gold', 10); m.lathe([(.024, .48), (.024, .70), (.018, .705), (0, .70)], (cx, 0, 5.62), 'marble', 8); m.lathe([(.003, .70), (.002, .722), (0, .722)], (cx, 0, 5.62), 'dark', 4)
         with m.same('burner'): m.lathe([(.06, 0), (.065, .015), (.02, .04), (.016, .12), (.03, .16), (.07, .20), (.078, .25), (.066, .27), (.05, .31), (.02, .35), (.008, .36), (.012, .385), (0, .40)], (s * 1.34, 0, 1.18), 'gold', 10)
         for z, r, k in ((.62, .085, 1.), (.80, .07, .85), (.66, .06, .7)):    # water jars in the front corners
             with m.same('jar%g' % k): m.lathe(np.array([(.05, 0), (.085, .05), (.10, .13), (.085, .21), (.04, .26), (.035, .30), (.05, .325), (.036, .32), (.03, .28)]) * k, (s * {.62: 3.22, .80: 3.24, .66: 3.02}[z], 0, z), 'star', 12, (0, 0, .75, .5))
@@ -317,12 +395,13 @@ def build(P0, I0):
             r, y0 = .05, .02 + .05 + (.085 if i == 2 else 0); t = np.linspace(0, 2 * math.pi, 9); P = np.stack([np.stack([s * x + r * np.cos(t), y0 + r * np.sin(t), np.full_like(t, z + q)], -1) for q in (0, .62)]); N = np.stack([np.stack([np.cos(t), np.sin(t), 0 * t], -1)] * 2)
             m.grid(P, N, 'rug', np.array([[0.] * 9, [.6] * 9]), np.repeat(np.linspace(0, 1, 9)[None], 2, 0))
             for q, nn in ((0, -1), (.62, 1)): m.grid(np.stack([np.repeat([[s * x, y0, z + q]], 9, 0), P[0] * [1, 1, 0] + [0, 0, z + q]]), np.broadcast_to(V3(0, 0, nn), (2, 9, 3)), 'medallion', np.stack([np.full(9, .5), .5 + .2 * np.cos(t)]), np.stack([np.full(9, .5), .5 + .2 * np.sin(t)]))
-        for zc in (2.58, 2.86, 3.14, 3.42):                              # cushions before the reading stands
+        for zc in CUSHIONS:                                              # cushions before the reading stands
             with m.same('cushion'):
                 t = np.linspace(0, 2 * math.pi, 17); sq = 1 / np.maximum(np.abs(np.cos(t)), np.abs(np.sin(t))) ** .75; m.grid(np.stack([np.stack([s * 2.62 + r * sq * np.cos(t), np.full_like(t, y), zc + r * sq * np.sin(t)], -1) for r, y in ((.075, .02), (.088, .045), (.078, .066), (.045, .078), (.0, .080))]), np.stack([np.stack([k * np.cos(t), 0 * t + q, k * np.sin(t)], -1) for k, q in ((1, -.4), (1, .3), (.6, .8), (.2, 1), (0, 1))]), 'medallion', np.stack([.5 + k * sq * np.cos(t) for k in (.36, .33, .30, .17, 0)]), np.stack([.5 + k * sq * np.sin(t) for k in (.36, .33, .30, .17, 0)]))
     # longcase clock left of the mihrab, a common gift to Ottoman mosques in the 1800s
     m.box((-1.02, 0, 5.80), (-.76, .16, 5.99), 'wood', 'xXzY'); m.box((-.98, .16, 5.83), (-.80, .74, 5.99), 'panel', 'xXz', 'wood'); m.box((-1.01, .74, 5.81), (-.77, 1.00, 5.99), 'wood', 'xXyYz')
     m.quad((-.985, .765, 5.802), (.19, 0, 0), (0, .19, 0), (0, 0, -1), 'roundel'); m.box((-1.03, 1.00, 5.79), (-.75, 1.03, 5.99), 'gold', 'xXyYz'); m.lathe([(.03, 0), (.012, .03), (.022, .06), (0, .11)], (-.89, 1.03, 5.89), 'gold', 8)
+    entrance(m)
     # ---- hanging lamps: glass oil lamps on gilded wheels
     m.res = 1.
     def chain(x, z, y0, y1):
@@ -367,7 +446,7 @@ def build(P0, I0):
     m.lathe([(0, 1.10), (.018, 1.12), (.010, 1.15), (.055, 1.20), (.085, 1.27), (.06, 1.34), (.026, 1.40), (.022, 1.50), (.055, 1.57), (.062, 1.63), (.03, 1.70), (.02, 1.80), (.045, 1.88), (.03, 1.96), (.014, 2.06), (.014, 2.30), (.04, 2.36), (.05, 2.44), (.03, 2.54), (.012, 2.64), (0, 2.68)], (0, 0, cz), 'gold', 14)
     with m.same('chain'): pass
     chain(0, cz, 2.64, 7.37)
-    for x, z, top in ((-2.2, 2.99, 4.6), (2.2, 2.99, 4.6), (0, .95, 4.6), (0, 4.98, 4.6)): wheel(x, z, 1.50, .30, 8, top)
+    for x, y, z in ((-2.2, 1.5, 2.99), (2.2, 1.5, 2.99), (0, 1.9, .95), (0, 1.5, 4.98)): wheel(x, z, y, .30, 8, 4.6)      # the one above the dikka hangs higher; its light: install.py LIGHTS, bake.py lamps
     for s in (-1, 1):
         for z in (.92, 5.06): chain(s * 2.27, z, 1.66, 3.62); lamp(s * 2.27, z, 1.44, 1.7)
     return m

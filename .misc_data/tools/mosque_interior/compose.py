@@ -3,6 +3,7 @@ diff = colour x occlusion x softened hall light; norm = RG normal (green flipped
 windows and lamps, A gloss; metal = no metal, flat parallax; mask = what the lamps light at night; height = constant, keeps
 the sun off (see rdmio.py)."""
 import sys, os, subprocess, numpy as np, rdmio
+from PIL import ImageDraw, ImageFilter
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 3, *'data/graphics/1404_import/buildings/public/south/sultan_mosque/maps'.split('/'))
@@ -15,6 +16,12 @@ def spread(a, m):
     f = A[-1] / np.maximum(M[-1], 1e-6)[..., None]
     for x, w in zip(A[-2::-1], M[-2::-1]): f = f.repeat(2, 0).repeat(2, 1); g = w[..., None]; f = np.where(g > 0, x / np.maximum(g, 1e-6), f)
     return f
+def qibla(W, shape):
+    """texels of the qibla wall with its niche: they get no relief at all"""
+    z = np.load(W + '/interior.npz'); T, N, A = z['P'][z['I']], z['N'][z['I']], z['A'][z['I']] * np.float32(shape[::-1]); x, d = np.abs(T[..., 0]).max(1), T[..., 2].min(1)
+    k = (d > 5.995) & (N[..., 2].mean(1) < -.9) | (d > 5.74) & (x < .71) & (T[..., 1].max(1) < 1.75); im = Image.new('L', shape[::-1]); dr = ImageDraw.Draw(im)
+    for t in A[k]: dr.polygon([tuple(p) for p in t], fill=255)
+    return np.asarray(im.filter(ImageFilter.MaxFilter(9))) > 0
 def compose(W):
     img = lambda n: np.asarray(Image.open(f'{W}/bake/{n}.png').convert('RGB')).astype(np.float32) / 255
     with ThreadPoolExecutor(4) as ex: col, nor, misc, ao = ex.map(img, ('color', 'normal', 'misc', 'ao'))
@@ -25,6 +32,7 @@ def compose(W):
     grey = diff.mean(2, keepdims=True); diff = (grey + (diff - grey) * .88) * .94
     lamp = np.clip((L[..., 0] - .85 * L[..., 2]) / (1 - .85 * .56), 0, None); lamp /= np.percentile(lamp[m], 90)       # warm light only: daylight has more blue than red
     mask = np.clip(np.clip(lamp, 0, 1.3) * .26 * (1 - glow) + glow * .85, 0, 1)
+    nor = np.where(qibla(W, m.shape)[..., None], np.float32([.5, .5, 1]), nor)
     x, y = rdmio.lean(2 * nor[..., 0] - 1, 1 - 2 * nor[..., 1]); norm = np.dstack([x / 2 + .5, y / 2 + .5, glow * .5, misc[..., 0]])
     print(f'covered {m.mean():.2f}, light median {med:.3f}, diff mean {(diff[m].mean(0) * 255).round(0)}, night mask mean {mask[m].mean():.2f}')
     d = spread(diff.clip(0, 1), m); n = spread(norm, m); k = spread(mask[..., None], m)
