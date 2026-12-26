@@ -557,7 +557,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118754</ExecutionObject>
+                                            <ExecutionObject>1404002075</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>
@@ -1120,6 +1120,13 @@
                     <GUID>1404001664</GUID>
                     <Name>RQ_Envoy_Select_RuinAReputation_TariqBey</Name>
                 </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/quest/councilmember/councilmember.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
                 <Text>
                     <LocaText>
                         <English>

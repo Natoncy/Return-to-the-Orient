@@ -438,7 +438,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118755</ExecutionObject>
+                                            <ExecutionObject>1404002074</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>
@@ -534,7 +534,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/dlc06/graphics/quest/quest_unit_groups/group_of_youngsters/group_of_youngsters.cfg</Filename>
+                            <Filename>data/graphics/units/orient/quest/group_of_youngsters/group_of_youngsters.cfg</Filename>
                         </Item>
                     </Variations>
                 </Object>

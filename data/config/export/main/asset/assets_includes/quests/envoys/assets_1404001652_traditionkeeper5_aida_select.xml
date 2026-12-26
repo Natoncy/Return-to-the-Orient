@@ -501,7 +501,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118754</ExecutionObject>
+                                            <ExecutionObject>1404002075</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>
@@ -598,7 +598,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/dlc06/graphics/quest/quest_unit_groups/woman_hiding/woman_hiding.cfg</Filename>
+                            <Filename>data/graphics/units/orient/quest/woman_hiding/woman_hiding.cfg</Filename>
                         </Item>
                     </Variations>
                 </Object>

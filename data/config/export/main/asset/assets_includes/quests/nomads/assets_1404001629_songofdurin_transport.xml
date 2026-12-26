@@ -379,7 +379,7 @@
                                                                 <Template>ConditionObjectPrebuiltObject</Template>
                                                                 <Values>
                                                                     <ConditionObjectPrebuiltObject>
-                                                                        <PrebuiltObject>118755</PrebuiltObject>
+                                                                        <PrebuiltObject>1404002074</PrebuiltObject>
                                                                     </ConditionObjectPrebuiltObject>
                                                                     <ConditionScanner />
                                                                     <ConditionObjectiveSignsAndFeedback />
@@ -473,7 +473,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118755</ExecutionObject>
+                                            <ExecutionObject>1404002074</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>

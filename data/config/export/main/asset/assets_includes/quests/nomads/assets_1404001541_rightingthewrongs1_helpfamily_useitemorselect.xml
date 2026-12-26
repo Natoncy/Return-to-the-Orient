@@ -177,7 +177,7 @@
                                                 </ActionSpawnObjects>
                                                 <SpawnArea>
                                                     <SpawnContext>Object</SpawnContext>
-                                                    <ContextGUID>118755</ContextGUID>
+                                                    <ContextGUID>1404002074</ContextGUID>
                                                     <DistanceToContext>10</DistanceToContext>
                                                 </SpawnArea>
                                                 <SessionFilter>
@@ -481,7 +481,7 @@
                                 <Values>
                                     <ConditionQuestObjective>
                                         <TextCombinedContextValue>1404001555</TextCombinedContextValue>
-                                        <QuestTrackerIcon>data/ui/2kimages/main/3dicons/resident/icon_resident_elder.png</QuestTrackerIcon>
+                                        <QuestTrackerIcon>data/graphics/icons/residents/icon_resident_envoy.png</QuestTrackerIcon>
                                         <OnSuccessActions>
                                             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                             <Values>
@@ -550,7 +550,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118755</ExecutionObject>
+                                            <ExecutionObject>1404002074</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>
@@ -682,7 +682,7 @@
                 <Standard>
                     <GUID>1404001546</GUID>
                     <Name>Landowner</Name>
-                    <IconFilename>data/ui/2kimages/main/3dicons/resident/icon_resident_elder.png</IconFilename>
+                    <IconFilename>data/graphics/icons/residents/icon_resident_envoy.png</IconFilename>
                 </Standard>
                 <Collectable>
                     <DestroyOnCollect>0</DestroyOnCollect>
@@ -712,7 +712,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/dlc06/graphics/quest/quest_unit_groups/starting_groups/starting_group_elder_female.cfg</Filename>
+                            <Filename>data/graphics/units/orient/quest/starting_group_envoy_female/starting_group_envoy_female.cfg</Filename>
                         </Item>
                     </Variations>
                 </Object>

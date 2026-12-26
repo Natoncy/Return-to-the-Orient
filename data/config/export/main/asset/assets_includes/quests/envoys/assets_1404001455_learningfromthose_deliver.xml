@@ -397,7 +397,7 @@
                                                         <Template>ObjectFilter</Template>
                                                         <Values>
                                                             <ObjectFilter>
-                                                                <ObjectGUID>118754</ObjectGUID>
+                                                                <ObjectGUID>1404002075</ObjectGUID>
                                                             </ObjectFilter>
                                                         </Values>
                                                     </FakeMinimapObjects>
@@ -423,7 +423,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118754</ExecutionObject>
+                                            <ExecutionObject>1404002075</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>

@@ -1,0 +1,54 @@
+<ModOps>
+
+    <!-- Quest givers of the Orient resident quests. The vanilla Enbesa ones spawn Enbesan crowds, and their
+         names show up in the objectives ("Sail to Shepherd" / "Farmer Starter Object"). -->
+
+    <!-- Nomad (vanilla ShepherdStarterObject) -->
+    <ModOp Type="addNextSibling" GUID="118755">
+        <Asset>
+            <BaseAssetGUID>118755</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002074</GUID>
+                    <Name>NomadStarterObject</Name>
+                    <IconFilename>data/graphics/icons/residents/icon_resident_nomad.png</IconFilename>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/quest/starting_group_nomad/starting_group_nomad.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Text>
+                    <TextOverride>1404000018</TextOverride>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Envoy (vanilla ElderStarterObject) -->
+    <ModOp Type="addNextSibling" GUID="118754">
+        <Asset>
+            <BaseAssetGUID>118754</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002075</GUID>
+                    <Name>EnvoyStarterObject</Name>
+                    <IconFilename>data/graphics/icons/residents/icon_resident_envoy.png</IconFilename>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/quest/starting_group_envoy/starting_group_envoy.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+                <Text>
+                    <TextOverride>1404000019</TextOverride>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+</ModOps>

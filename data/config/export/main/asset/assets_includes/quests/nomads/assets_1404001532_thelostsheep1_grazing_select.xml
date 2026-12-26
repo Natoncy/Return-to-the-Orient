@@ -171,7 +171,7 @@
                                                 </ActionSpawnObjects>
                                                 <SpawnArea>
                                                     <SpawnContext>Object</SpawnContext>
-                                                    <ContextGUID>118755</ContextGUID>
+                                                    <ContextGUID>1404002074</ContextGUID>
                                                     <SpawnAreaType>Campaign_02</SpawnAreaType>
                                                     <DistanceToContext>200</DistanceToContext>
                                                 </SpawnArea>
@@ -515,7 +515,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118755</ExecutionObject>
+                                            <ExecutionObject>1404002074</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>
@@ -612,7 +612,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/dlc06/graphics/quest/quest_unit_groups/shepherd_standing_with_sheep/shepherd_standing_with_sheep.cfg</Filename>
+                            <Filename>data/graphics/units/orient/quest/nomad_with_sheep/nomad_with_sheep.cfg</Filename>
                         </Item>
                     </Variations>
                 </Object>

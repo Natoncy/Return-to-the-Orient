@@ -373,7 +373,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118755</ExecutionObject>
+                                            <ExecutionObject>1404002074</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>
@@ -468,7 +468,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/dlc06/graphics/quest/quest_unit_groups/residence_colony_02_tier_01_small_m_01/residence_colony_02_tier_01_small_m_01_quest.cfg</Filename>
+                            <Filename>data/graphics/units/orient/quest/little_brother/little_brother.cfg</Filename>
                         </Item>
                     </Variations>
                 </Object>

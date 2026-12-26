@@ -347,7 +347,7 @@
                                                         <Values>
                                                             <SpawnArea>
                                                                 <SpawnContext>Object</SpawnContext>
-                                                                <ContextGUID>118755</ContextGUID>
+                                                                <ContextGUID>1404002074</ContextGUID>
                                                                 <DistanceToContext>3</DistanceToContext>
                                                                 <MinObjectDistance>2</MinObjectDistance>
                                                                 <MaxObjectDistance>3</MaxObjectDistance>
@@ -388,7 +388,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118755</ExecutionObject>
+                                            <ExecutionObject>1404002074</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>

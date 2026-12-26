@@ -1,6 +1,7 @@
 <ModOps>
 
     <Include File="assets_matchers.xml" />
+    <Include File="assets_starter_objects.xml" />
     <Include File="envoys/assets__index.xml" />
     <Include File="nomads/assets__index.xml" />
     <Include File="pools/assets__index.xml" />

@@ -388,7 +388,7 @@
                                                         <Values>
                                                             <SpawnArea>
                                                                 <SpawnContext>Object</SpawnContext>
-                                                                <ContextGUID>118754</ContextGUID>
+                                                                <ContextGUID>1404002075</ContextGUID>
                                                                 <SpawnAreaType>Campaign_01</SpawnAreaType>
                                                                 <DistanceToContext>300</DistanceToContext>
                                                             </SpawnArea>
@@ -430,7 +430,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118754</ExecutionObject>
+                                            <ExecutionObject>1404002075</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>
@@ -546,7 +546,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/dlc06/graphics/quest/quest_unit_groups/shepherd_camp_with_lion/shepherd_camp_with_lion.cfg</Filename>
+                            <Filename>data/graphics/units/orient/quest/nomad_camp_with_lion/nomad_camp_with_lion.cfg</Filename>
                         </Item>
                     </Variations>
                 </Object>

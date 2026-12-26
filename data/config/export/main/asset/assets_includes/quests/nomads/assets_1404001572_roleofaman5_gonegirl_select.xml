@@ -481,7 +481,7 @@
                                     <Template>ConditionObjectSpawnedObject</Template>
                                     <Values>
                                         <ConditionObjectSpawnedObject>
-                                            <ExecutionObject>118755</ExecutionObject>
+                                            <ExecutionObject>1404002074</ExecutionObject>
                                             <ObjectSpawnArea>
                                                 <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
                                                 <Values>
@@ -578,7 +578,7 @@
                 <Object>
                     <Variations>
                         <Item>
-                            <Filename>data/dlc06/graphics/quest/quest_unit_groups/gone_girl_family/gone_girl_family.cfg</Filename>
+                            <Filename>data/graphics/units/orient/quest/gone_girl_family/gone_girl_family.cfg</Filename>
                         </Item>
                     </Variations>
                 </Object>
