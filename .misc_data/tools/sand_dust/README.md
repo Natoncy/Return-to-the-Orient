@@ -1,7 +1,9 @@
 # Drifting sand dust for the Orient islands
 
-The dust is split into patches of 31 x 31 tiles (`CHUNK`). A patch hides while a building stands near it (radius = covers `HIDE` % of its visible dust,
-14-27 tiles) and comes back when the last one is gone. Streets, fields and ornaments don't count.
+The dust is split into 66 compact patches of up to about 2400 tiles of ground (`SPOT`, `WIDE`). A patch hides while a building stands near it (radius = covers `HIDE` % of
+its visible dust, 30-37 tiles) and comes back when the last one is gone. Every patch looks once a minute (58-62 s, `EVERY` and `SPREAD` in place.py):
+timer -> two checks "building near" / "no building near", MutuallyExclusive, so the first one that is true ends the round -> ActionResetTrigger.
+Near the sea a streak fades out before the strongest wind can carry it over the shore (`SHORE`). Streets, fields and ornaments don't count.
 
 1. `python texture.py` (needs TEXCONV = path of texconv.exe) draws the texture (4 soft round puffs without a direction).
 2. `python build.py colony02_l_01` writes one .cfg/.ifo/.rdp per patch to `data/graphics/effects/orient/sand_dust`. The puffs stand still in the files:
@@ -14,7 +16,7 @@ The dust is split into patches of 31 x 31 tiles (`CHUNK`). A patch hides while a
 5. `pack.ps1 colony02_l_01 <empty temp folder>` packs the island and copies it into `.misc_data` and the mod.
 6. `python check.py colony02_l_01` verifies the result, `python check_guids.py` looks for GUID clashes with every installed mod.
 
-Knobs: top of `build.py` (`HIDE` smaller = tighter hide radius but more dust over the outermost houses, `AREA_PER_WISP` smaller = denser, `PUFFS`, `LIFE`, `ALPHA`, `COLORS`, `SIZE`, `REACH`), `IMPACT` and `CHUNK` in `common.py`.
+Knobs: top of `build.py` (`HIDE` smaller = tighter hide radius but more dust over the outermost houses, `AREA_PER_WISP` smaller = denser, `PUFFS`, `LIFE`, `ALPHA`, `COLORS`, `SIZE`, `REACH`), `IMPACT` in `common.py`.
 GUIDs: 1404002500 building pool, 1404002501-749 patches, +250 their triggers. (1404010000+ belongs to Paradise in Chains; check_guids.py finds such clashes.) The 12 S/M/L islands have dust (not the decoration islands and not the trader island); `FIRST` in `place.py` holds the first GUID of each, `python layout.py` rewrites it after a build with other patch counts. place.py needs the `out/<island>.json` of all 12, so run build.py for every island first.
 Island changes only reach new games. Changes to .rdp/.cfg/texture reach games that already have the patches.
 

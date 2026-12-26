@@ -2,7 +2,7 @@
 import sys,struct,json,re
 from common import *
 from place import FIRST
-n=sys.argv[1];s,W,H,h,b=load(n);d=os.path.join(MOD,FX);bad=0;M=[]
+n=sys.argv[1];s,W,H,h,b=load(n);d=os.path.join(MOD,FX);bad=0;M=[];far=coast(h);wet=0
 def chk(c,m):
     global bad
     if not c:bad+=1;print('FAIL',m)
@@ -19,10 +19,10 @@ for k,c in enumerate(json.load(open(os.path.join(OUT,n+'.json')))):
     e=np.cumsum(t);chk((al[e-1]==0).all() and (al[e-t]==0).all(),'fade')
     f=np.arange(T)-np.repeat(e-t,t);L=np.repeat(t,t);vis=al>5;D=drift(f/L,L*v2('FrameTime')/1000,1.45);low=9;over=[]      # strongest wind from 16 directions
     for w in np.arange(16)/8*np.pi:
-        X=p[:,0]+D*np.cos(w);Z=p[:,2]+D*np.sin(w);g=h[np.clip(np.round(Z*2).astype(int),0,2*H),np.clip(np.round(X*2).astype(int),0,2*W)];q=(p[:,1]-g)[vis];low=min(low,q.min());over.append((q<.05).mean())
+        X=p[:,0]+D*np.cos(w);Z=p[:,2]+D*np.sin(w);g=h[np.clip(np.round(Z*2).astype(int),0,2*H),np.clip(np.round(X*2).astype(int),0,2*W)];q=(p[:,1]-g)[vis];wet=max(wet,(far[np.clip(np.round(Z*2).astype(int),0,2*H),np.clip(np.round(X*2).astype(int),0,2*W)][vis]<=0).sum());low=min(low,q.min());over.append((q<.05).mean())
     chk(np.mean(over)<.2 and max(over)<.5,f'dust inside hills {low:.2f}, share {np.mean(over):.3f}, worst direction {max(over):.3f}');M.append((np.mean(over),max(over)));lift=(p[:,1]-h[np.round(p[:,2]*2).astype(int),np.round(p[:,0]*2).astype(int)])
     chk(all((p[x-y:x]==p[x-1]).all() for x,y in zip(e,t)),'puff moves by itself');chk(f'<WindImpact>{IMPACT:.6f}<' in open(os.path.join(d,c['file']+'.cfg')).read(),'wind')
     o=re.search(rf'<guid>{FIRST[n]+k}</guid>.*?<Position>([^<]+)',s,re.S);chk(o and np.allclose([float(x) for x in o[1].split()],c['pos'],atol=1e-3),'object')
     for x in('cfg','ifo'):q=open(os.path.join(d,c['file']+'.'+x),encoding='utf8').read();chk('{' not in q and '<!--' not in q,x);__import__('xml.dom.minidom').dom.minidom.parseString(q)
     print(c['file'],N,'puffs, lift over ground',round(lift.min(),2),'-',round(lift.max(),2))
-print(f'behind hills in the strongest wind: average {np.mean([m[0] for m in M])*100:.0f} %, worst patch {max(m[0] for m in M)*100:.0f} %, worst direction {max(m[1] for m in M)*100:.0f} %');print('PASS' if not bad else f'{bad} problems')
+chk(wet==0,f'{wet} dust puffs over the sea');print(f'over the sea {wet}, behind hills in the strongest wind: average {np.mean([m[0] for m in M])*100:.0f} %, worst patch {max(m[0] for m in M)*100:.0f} %, worst direction {max(m[1] for m in M)*100:.0f} %');print('PASS' if not bad else f'{bad} problems')

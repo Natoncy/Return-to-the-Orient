@@ -2,9 +2,9 @@
   <BoundingBox>
     <Name>BoundingBox</Name>
     <Position>
-      <xf>-0.399339</xf>
-      <yf>2.091847</yf>
-      <zf>0.482930</zf>
+      <xf>-4.754168</xf>
+      <yf>1.606495</yf>
+      <zf>-1.053671</zf>
     </Position>
     <Rotation>
       <xf>0</xf>
@@ -13,9 +13,9 @@
       <wf>1</wf>
     </Rotation>
     <Extents>
-      <xf>34.034397</xf>
-      <yf>1.217202</yf>
-      <zf>34.929014</zf>
+      <xf>58.935680</xf>
+      <yf>1.734033</yf>
+      <zf>56.247946</zf>
     </Extents>
   </BoundingBox>
   <MeshBoundingBox>

@@ -2,11 +2,12 @@
 import sys,json,re
 from common import *
 POOL=1404002500                               # 1404002501-749 = patches, trigger of a patch = patch + 250. 14040100xx belongs to Paradise in Chains!
-FIRST={'colony02_l_01':1404002501, 'colony02_l_03':1404002532, 'colony02_l_05':1404002563,
-       'colony02_l_06':1404002595, 'colony02_m_02':1404002627, 'colony02_m_04':1404002648,
-       'colony02_m_05':1404002664, 'colony02_m_09':1404002686, 'colony02_s_01':1404002704,
-       'colony02_s_02':1404002714, 'colony02_s_03':1404002722, 'colony02_s_05':1404002732}   # first patch GUID per island, written by layout.py
+FIRST={'colony02_l_01':1404002501, 'colony02_l_03':1404002511, 'colony02_l_05':1404002521,
+       'colony02_l_06':1404002531, 'colony02_m_02':1404002542, 'colony02_m_04':1404002549,
+       'colony02_m_05':1404002556, 'colony02_m_09':1404002563, 'colony02_s_01':1404002570,
+       'colony02_s_02':1404002575, 'colony02_s_03':1404002581, 'colony02_s_05':1404002586}   # first patch GUID per island, written by layout.py
 SESSION=1404000000
+EVERY,SPREAD=60000,2000                       # ms between two checks of a patch; spread, so that they do not all look at the same moment
 INC=os.path.join(MOD,'data/config/export/main/asset/assets_includes')
 def patches(n):
     c=json.load(open(os.path.join(OUT,n+'.json')));e=min([g for g in FIRST.values() if g>FIRST[n]]+[POOL+250])
@@ -14,49 +15,71 @@ def patches(n):
     return [(FIRST[n]+k,x) for k,x in enumerate(c)]
 def ind(t,n):return ''.join(' '*n+l+'\n' for l in t.strip('\n').split('\n'))
 def write(f,t):open(os.path.join(INC,f),'w',encoding='utf8',newline='\r\n').write(t)
-def near(g,r,neg):
+def check(g,r,neg):        # ends at once if a building is (neg: is not) within r tiles of the patch, then hides (neg: shows) it
+    n='<ConditionPropsNegatable>\n    <NegateCondition>1</NegateCondition>\n</ConditionPropsNegatable>' if neg else '<ConditionPropsNegatable />'
     return f'''
-<SubTriggers>
-    <Item>
-        <SubTrigger>
-            <Template>AutoCreateTrigger</Template>
-            <Values>
-                <Trigger>
-                    <TriggerCondition>
-                        <Template>ConditionObjectPosition</Template>
-                        <Values>
-                            <Condition />
-                            <ConditionPropsSessionSettings />
-                            <ConditionObjectPosition>
-                                <Radius>{r}</Radius>
-                                <ExpectObjectExists>0</ExpectObjectExists>
-                                <ExpectTargetExists>0</ExpectTargetExists>
-                            </ConditionObjectPosition>
-                            <ObjectFilter>
-                                <ObjectGUID>{g}</ObjectGUID>
-                                <ObjectSession>{SESSION}</ObjectSession>
-                            </ObjectFilter>
-                            <ObjectTargetFilter>
-                                <TargetGUID>{POOL}</TargetGUID>
-                                <TargetObjectSession>{SESSION}</TargetObjectSession>
-                            </ObjectTargetFilter>
-                            '''+('<ConditionPropsNegatable>\n                                <NegateCondition>1</NegateCondition>\n                            </ConditionPropsNegatable>' if neg else '<ConditionPropsNegatable />')+'''
-                        </Values>
-                    </TriggerCondition>
-                </Trigger>
-            </Values>
-        </SubTrigger>
-    </Item>
-</SubTriggers>
+<Item>
+    <SubTrigger>
+        <Template>AutoCreateTrigger</Template>
+        <Values>
+            <Trigger>
+                <TriggerCondition>
+                    <Template>ConditionObjectPosition</Template>
+                    <Values>
+                        <Condition />
+                        <ConditionPropsSessionSettings />
+                        <ConditionObjectPosition>
+                            <Radius>{r}</Radius>
+                            <ExpectObjectExists>0</ExpectObjectExists>
+                            <ExpectTargetExists>0</ExpectTargetExists>
+                        </ConditionObjectPosition>
+                        <ObjectFilter>
+                            <ObjectGUID>{g}</ObjectGUID>
+                            <ObjectSession>{SESSION}</ObjectSession>
+                        </ObjectFilter>
+                        <ObjectTargetFilter>
+                            <TargetGUID>{POOL}</TargetGUID>
+                            <TargetObjectSession>{SESSION}</TargetObjectSession>
+                        </ObjectTargetFilter>
+'''+ind(n,24)+'''                    </Values>
+                </TriggerCondition>
+'''+ind(show(g,neg),16)+'''            </Trigger>
+        </Values>
+    </SubTrigger>
+</Item>
 '''
-def always():return '''
+def trigger(g,r,ms):       # waits ms, looks once (only one of the two checks can be true, MutuallyExclusive ends with the first), starts again
+    return f'''
 <TriggerCondition>
-    <Template>ConditionAlwaysTrue</Template>
+    <Template>ConditionTimer</Template>
     <Values>
-        <Condition />
-        <ConditionAlwaysTrue />
+        <Condition>
+            <SubConditionCompletionOrder>MutuallyExclusive</SubConditionCompletionOrder>
+        </Condition>
+        <ConditionTimer>
+            <TimeLimit>{ms}</TimeLimit>
+        </ConditionTimer>
     </Values>
 </TriggerCondition>
+<TriggerActions>
+    <Item>
+        <TriggerAction>
+            <Template>ActionResetTrigger</Template>
+            <Values>
+                <Action />
+                <ActionResetTrigger />
+            </Values>
+        </TriggerAction>
+    </Item>
+</TriggerActions>
+<SubTriggers>
+'''+ind(check(g,r,0),4)+ind(check(g,r,1),4)+'''</SubTriggers>
+<ResetTrigger>
+    <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+    <Values>
+        <EmptyAutoCreateValue />
+    </Values>
+</ResetTrigger>
 '''
 def show(g,v):return f'''
 <TriggerActions>
@@ -83,13 +106,13 @@ def asset():
     t+=f'        <Asset>\n            <Template>AssetPool</Template>\n            <Values>\n                <Standard>\n                    <GUID>{POOL}</GUID>\n                    <Name>sand dust - buildings that hide it</Name>\n                </Standard>\n                <AssetPool>\n                    <AssetList>\n'
     for g,_,_ in json.load(open(os.path.join(TOOL,'buildings.json'))):t+=f'                        <Item>\n                            <Asset>{g}</Asset>\n                        </Item>\n'
     t+='                    </AssetList>\n                </AssetPool>\n            </Values>\n        </Asset>\n'
-    q='<ModOps>\n\n    <!-- a dust patch hides while a building stands near it and comes back when the last one is gone.\n         Generated by .misc_data/tools/sand_dust -->\n    <ModOp Type="addNextSibling" GUID="130248">\n'
+    q='<ModOps>\n\n    <!-- a dust patch hides while a building stands near it and comes back when the last one is gone.\n         Every patch looks about once a minute (58 - 62 s, so that not all look at once).\n         Generated by .misc_data/tools/sand_dust -->\n    <ModOp Type="addNextSibling" GUID="130248">\n'
+    k=0;N=sum(len(patches(n)) for n in FIRST)
     for n in FIRST:
         for g,c in patches(n):
             t+=f'        <Asset>\n            <Template>VisualObject</Template>\n            <Values>\n                <Standard>\n                    <GUID>{g}</GUID>\n                    <Name>sand_dust_{c["file"]}</Name>\n                </Standard>\n                <Mesh />\n                <Object>\n                    <Variations>\n                        <Item>\n                            <Filename>{FX}/{c["file"]}.cfg</Filename>\n                        </Item>\n                    </Variations>\n                    <AssignDefaultParticipant>1</AssignDefaultParticipant>\n                </Object>\n                <QuestObject />\n                <SoundEmitter />\n            </Values>\n        </Asset>\n'
-            reset='<ResetTrigger>\n    <Template>AutoCreateTrigger</Template>\n    <Values>\n        <Trigger>\n'+ind(always(),12)+ind(show(g,1),12)+ind(near(g,c['reach'],1),12)+'        </Trigger>\n    </Values>\n</ResetTrigger>'
             q+=f'        <Asset>\n            <Template>Trigger</Template>\n            <Values>\n                <Standard>\n                    <GUID>{g+250}</GUID>\n                    <Name>sand_dust_{c["file"]} hide near buildings</Name>\n                </Standard>\n                <Trigger>\n'
-            q+=ind(always(),20)+ind(show(g,0),20)+ind(near(g,c['reach'],0),20)+ind(reset,20)
+            q+=ind(trigger(g,c['reach'],EVERY-SPREAD+round(2*SPREAD*(k:=k+1)/N/100)*100),20)
             q+='                </Trigger>\n                <TriggerSetup>\n                    <AutoRegisterTrigger>1</AutoRegisterTrigger>\n                    <UsedBySecondParties>0</UsedBySecondParties>\n                </TriggerSetup>\n            </Values>\n        </Asset>\n'
     write('buildings/assets_sand_dust_orient.xml',t+'    </ModOp>\n\n</ModOps>\n');write('triggers/assets_sand_dust_triggers.xml',q+'    </ModOp>\n\n</ModOps>\n')
 OBJ='''                  <None>

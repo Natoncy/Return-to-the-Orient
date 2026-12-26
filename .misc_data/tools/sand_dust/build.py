@@ -1,4 +1,4 @@
-# Dust effect for one island: one .rdp/.cfg/.ifo per patch (CHUNK x CHUNK tiles). The puffs stand still, the game's wind moves them.
+# Dust effect for one island: one .rdp/.cfg/.ifo per patch (about SPOT tiles of ground). The puffs stand still, the game's wind moves them.
 import sys,json,struct
 from PIL import Image
 from common import *
@@ -11,9 +11,12 @@ HILLS=.25             # higher ground (the dust vanishes at its foot) may take u
 LIFT=(.30,.60)        # height above the highest ground within reach
 ALPHA=(.36,.54)       # peak opacity of one puff, multiplied with the texture; puffs of a streak overlap
 COLORS=[((.50,.31,.15),.45),((.62,.42,.22),.30),((.85,.68,.45),.25)]   # linear rgb, share
-HIDE=75               # radius in which a building hides the patch: covers this share (%) of its visible dust
-MAX_RADIUS=27         # no hide radius is larger than this
-MIN_AREA=80           # patches with less dry flat ground than this are left out
+HIDE=85               # radius in which a building hides the patch: covers this share (%) of its visible dust
+MIN_RADIUS,MAX_RADIUS=30,45    # limits of the hide radius
+SPOT=2400             # tiles of usable ground per patch
+WIDE=34               # 90 % of its ground is closer to its centre than this
+SHORE=1.5             # the dust is gone this many tiles before the sea, whatever way the wind blows
+MIN_AREA=150           # patches with less dry flat ground than this are left out
 FRAMES,MS=50,400.     # loop: 20 s; FRAMES must stay <= 255, the game smooths between the frames
 def filt(a,r,f):      # max/min over a disc of radius r (height map cells)
     out=a.copy()
@@ -44,6 +47,16 @@ VISIBLE=(np.mean(LIFE)*.6+PUFFS*GAP*.7)*MS/1000     # seconds a streak can be se
 smooth=lambda x:(lambda y:y*y*(3-2*y))(np.clip(x,0,1))
 CFG=open(os.path.join(TOOL,'template.cfg'),encoding='utf8').read()
 IFO=open(os.path.join(TOOL,'template.ifo'),encoding='utf8').read()
+def spots(ok):          # splits the good tiles into compact spots of about SPOT tiles (k-means), from north-west to south-east
+    z,x=np.nonzero(ok);p=np.stack([x,z],1)+.5;k=max(1,round(len(p)/SPOT))-1;wide=99
+    while wide>WIDE:      # more spots if one is too spread out
+     k+=1;c=[p[0]]
+     for _ in range(k-1):c.append(p[np.min([((p-q)**2).sum(1) for q in c],0).argmax()])
+     c=np.array(c)
+     for _ in range(60):
+        l=((p[:,None]-c[None])**2).sum(2).argmin(1);c=np.array([p[l==i].mean(0) if (l==i).any() else c[i] for i in range(k)])
+     wide=max(np.percentile(np.hypot(*(p[l==i]-c[i]).T),90) if (l==i).sum()>=MIN_AREA else 0 for i in range(k))
+    return [(p[l==i,0],p[l==i,1]) for i in np.lexsort((c[:,0],c[:,1]//40))]
 def main(n):
     s,W,H,h,_=load(n);R=np.random.default_rng(sum(map(ord,n)))
     r=2*7;lo,up=filt(h,r,np.minimum),filt(h,r,np.maximum);hi=h.copy();hill=np.zeros(h.shape)
@@ -51,18 +64,17 @@ def main(n):
     for dz,dx in ring:                        # hills count 8 tiles and more away, where the dust spends most of its time
         t=np.roll(h,(dz,dx),(0,1));high=t>h+RISE;hill+=high*(dz*dz+dx*dx>16*16);hi=np.where(high,hi,np.maximum(hi,t))
     hill/=sum(a*a+b*b>16*16 for a,b in ring);ok=(lo>.45)&(up-lo<1.3)&(hill<HILLS)      # dry, flat, buildable or not
+    sea=coast(h);ok&=sea>SHORE+7              # closer to the sea a streak would be too short
     Z,X=np.mgrid[0:h.shape[0],0:h.shape[1]]/2
-    for x0,z0,x1,z1 in VALLEY.get(n,[]):ok|=(X>x0)&(X<x1)&(Z>z0)&(Z<z1)&(h>.35)&(lo>-.6)&(up-lo<1.7)&(hill<HILLS)
+    for x0,z0,x1,z1 in VALLEY.get(n,[]):ok|=(X>x0)&(X<x1)&(Z>z0)&(Z<z1)&(h>.35)&(lo>-.6)&(up-lo<1.7)&(hill<HILLS)&(sea>SHORE+7)
     for x,z,q in NO_DUST.get(n,[]):ok&=(X-x)**2+(Z-z)**2>q*q
     g=lambda a,x,z:a[np.clip(np.round(z*2).astype(int),0,2*H),np.clip(np.round(x*2).astype(int),0,2*W)]
     d=os.path.join(MOD,FX);
     for f in os.listdir(d):
         if f.startswith(n+'_'):os.remove(os.path.join(d,f))
     chunks=[];allp=[]
-    for cz in range(0,H,CHUNK):
-        for cx in range(0,W,CHUNK):
-            zz,xx=np.mgrid[cz:min(cz+CHUNK,H),cx:min(cx+CHUNK,W)]+.5;zz=zz.ravel();xx=xx.ravel()
-            good=g(ok,xx,zz);area=int(good.sum())
+    for xx,zz in spots(ok[1:-1:2,1:-1:2]):
+            area=len(xx);good=np.ones(area,bool)
             if area<MIN_AREA:continue
             want=area/AREA_PER_WISP*(FRAMES*MS/1000)/VISIBLE
             i=np.argmin((xx-xx[good].mean())**2+(zz-zz[good].mean())**2+1e9*~good);o=np.array([xx[i],float(g(h,xx[i],zz[i])),zz[i]])
@@ -70,7 +82,9 @@ def main(n):
             while len(mids)<want and tries<6000:
                 tries+=1;q=R.choice(np.flatnonzero(good));start=int(R.integers(FRAMES));m=int(R.integers(LIFE[0],LIFE[1]+1))
                 if tries<4000 and any((xx[q]-a)**2+(zz[q]-c)**2<64 and min(abs(start-f),FRAMES-abs(start-f))<9 for a,c,f in mids):continue
-                t=np.linspace(0,1,m);fade=smooth((t-.36)/.24)*smooth((1-t)/.26);fade[0]=fade[-1]=0;y=float(g(hi,xx[q],zz[q]))+R.uniform(*LIFT)
+                t=np.linspace(0,1,m);room=float(g(sea,xx[q],zz[q]))-SHORE-1.5-SIZE[1]*.4;last=min(1,(max(room,0)/drift(1,m*MS/1000,1.45))**.5)   # age at which the strongest wind brings it to the shore
+                if last<.5:continue
+                fade=smooth((t-.36*last)/(.24*last))*smooth((last-t)/(.26*last));fade[0]=0;fade[t>=last]=0;y=float(g(hi,xx[q],zz[q]))+R.uniform(*LIFT)
                 D=drift(t,m*MS/1000,1.45)[fade>.05][:,None];w=np.arange(16)/8*np.pi              # strongest wind, 16 directions
                 if (g(h,xx[q]+D*np.cos(w),zz[q]+D*np.sin(w))>y-.05).mean()>.30:continue           # too much of it would end up inside hills
                 mids.append((xx[q],zz[q],start));size0=R.uniform(*SIZE);al=R.uniform(*ALPHA)
@@ -88,7 +102,7 @@ def main(n):
             for p in P:
                 t=np.linspace(0,1,len(p['pos']));k=p['col'][:,3]>20;f=drift(t,len(t)*MS/1000)[k]
                 v+=[np.hypot(p['pos'][k,0]+f*np.cos(w),p['pos'][k,2]+f*np.sin(w))+p['size'][0]*.3 for w in np.arange(12)/12*2*np.pi]
-            v=np.concatenate(v);reach=min(int(np.ceil(np.percentile(v,HIDE))),MAX_RADIUS)
+            v=np.concatenate(v);reach=max(MIN_RADIUS,min(int(np.ceil(np.percentile(v,HIDE))),MAX_RADIUS))
             data,lo3,hi3,ms=rdp(P);nm=f'{n}_{len(chunks)}'
             far=drift(1,LIFE[1]*MS/1000,1.45)+ms/2;c=(lo3+hi3)/2;e=(hi3-lo3)/2+[far,.2,far]
             v=dict(cx=c[0],cy=c[1],cz=c[2],ex=e[0],ey=e[1],ez=e[2],rad=float(np.linalg.norm(e)))
