@@ -14,6 +14,9 @@ AREAS = MID + SIDE + [(-b, -a, c, d) for a, b, c, d in SIDE] + [(-1.75, -1, 4.75
 OLD = [(-.25, .25, -.5, .75), (-1, 1, .5, 4.75), (-1, 1, 1.5, 4.75), (.5, 1, .5, 1)]                                        # areas of earlier versions, removed from the .ifo
 RUG = lambda i, j: ((i + .5) * 6 / 14, .64 + (j + .5) * (5.53 - .64) / 8)                     # centre of a prayer rug of the carpet (model.py), i from the middle to the side, j from the door
 PRAY = [(s * x, z) for j in (6, 5) for i in (0, 1) for x, z in (RUG(i, j),) for s in (-1, 1)] + [(s * x, z) for j in (3, 4) for x, z in (RUG(4, j),) for s in (-1, 1)] + [(0, RUG(0, 7)[1])]                   # the front one on the axis of the mihrab, between two rugs (user)
+BENCH = dict(top=.0975, seat=(.378, .461), half=.172, at=.082, sit=.368)     # benches on the step round the courtyard fountain, one per side: height above the step, front and back edge and seats as distance from the axis / from the middle of the side; sit = feet of the people (washclip.py)
+STEP, FX, FZ = .117, 0, -3.0117                                              # top of the step, axis of the fountain
+SEATS = [(0, 1), (2, -1), (3, 1), (5, -1)]     # side, left or right seat: taken ones, the other eight stay free (user: half of the eight before)
 LIGHTS = [('big', 0, 1.25, 2.99)] + [('small', 0, 1.7, 1.0)] + [('small', x, 1.3, z) for x, z in ((-2.2, 2.99), (2.2, 2.99), (0, 4.98), (-2.27, .95), (2.27, .95), (-2.27, 5.06), (2.27, 5.06))]
 CANDLES = [('candle', s * .62, .70, 5.62) for s in (-1, 1)]                               # tops of the two candles, model.py
 SIZE = dict(big=(2.6, 1.3), small=(1.5, .9), candle=(.8, .6))                                                                     # range, brightness
@@ -72,12 +75,34 @@ def particles():
         s += '<Color>' + ''.join(f'<{q}>{x:.6f}</{q}>\n' for q, x in zip('xyz', c)) + f'</Color>\n<Alpha>{a:.6f}</Alpha>\n<TextureAtlas></TextureAtlas>\n</Config>\n'
     return s + '</Particles>\n'
 def basin(W):
-    """inner stone rim and water of the washing basin in the courtyard: a hexagon round (0, -3.012) whose shell is open at the top"""
+    """inner stone rim and water of the washing basin in the courtyard: a hexagon round (0, -3.012) whose shell is open at the top; benches and taps round it"""
     a = np.arange(7) * math.pi / 3; R, Y = .2688, .2981; ring = lambda r, y: np.c_[r * np.cos(a), np.full(7, y), -3.0117 + r * np.sin(a)]; P, N, UV, I = [], [], [], []; n = 0
     for lo, hi, k in ((ring(R, Y), ring(.236, Y), 0), (ring(.236, Y), ring(.236, .25), 1)):
         for i in range(6):
             m = (a[i] + a[i + 1]) / 2; nn = [[0, 1, 0], [-math.cos(m), 0, -math.sin(m)]][k]; q = np.array([lo[i], lo[i + 1], hi[i + 1], hi[i]]); P.append(q); N.append([nn] * 4); u = .2009 + .0215 * (i % 3); UV.append([(u, (.3640, .3602)[k]), (u + .0149, (.3640, .3602)[k]), (u + .0137, (.3602, .3570)[k]), (u + .0012, (.3602, .3570)[k])])
             t = [[0, 1, 2], [0, 2, 3]]; f = np.cross(q[1] - q[0], q[2] - q[0]) @ nn > 0; I += [[n + j for j in (x if f else x[::-1])] for x in t]; n += 4
+    def quad(q, nn, uv):
+        nonlocal n, I
+        q = np.array(q, float); P.append(q); N.append([nn] * 4); UV.append(uv); f = np.cross(q[1] - q[0], q[2] - q[0]) @ nn > 0; I += [[n + j for j in (x if f else x[::-1])] for x in ([0, 1, 2], [0, 2, 3])]; n += 4
+    def box(side, out, along, up, skin, faces='tbslr'):
+        """block on one side of the fountain: distance from the axis, along the side, height; faces top, underside, outer, inner, both ends"""
+        m = math.pi / 6 + side * math.pi / 3; e, t = np.array([math.cos(m), 0, math.sin(m)]), np.array([-math.sin(m), 0, math.cos(m)]); at = lambda o, l, y: [FX, y, FZ] + e * o + t * l; o, l, y = out, along, up; u0, v0, ku, kv = skin; up_ = np.array([0., 1, 0])
+        def face(c, nn, w, h): quad(c, nn, [(u0, v0), (u0, v0 + w * kv), (u0 + h * ku, v0 + w * kv), (u0 + h * ku, v0)])
+        L, O, Y = l[1] - l[0], o[1] - o[0], y[1] - y[0]
+        if 't' in faces: face([at(o[0], l[0], y[1]), at(o[0], l[1], y[1]), at(o[1], l[1], y[1]), at(o[1], l[0], y[1])], up_, L, O)
+        if 'b' in faces: face([at(o[0], l[0], y[0]), at(o[0], l[1], y[0]), at(o[1], l[1], y[0]), at(o[1], l[0], y[0])], -up_, L, O)
+        if 's' in faces:
+            for x, s in ((o[1], 1), (o[0], -1)): face([at(x, l[0], y[0]), at(x, l[1], y[0]), at(x, l[1], y[1]), at(x, l[0], y[1])], e * s, L, Y)
+        for x, s, k in ((l[1], 1, 'l'), (l[0], -1, 'r')):
+            if k in faces: face([at(o[0], x, y[0]), at(o[1], x, y[0]), at(o[1], x, y[1]), at(o[0], x, y[1])], t * s, O, Y)
+    B = BENCH; o0, o1 = B['seat']; top = STEP + B['top']
+    for k in range(6):
+        stone = lambda i: (.798 + .012 * ((k + i) % 4), .704 + .004 * k, .0886, .177); brass = (.700, .02 + .02 * k, .10, .20)      # plain sandstone and gold of the mosque's texture, square texels
+        box(k, (o0, o1), (-B['half'], B['half']), (top - .018, top), stone(0))
+        for i, l in enumerate((-.118, .118)): box(k, (o0 + .012, o1 - .012), (l - .018, l + .018), (STEP - .004, top - .018), stone(i + 1), 'slr')
+        for l in (-B['at'], B['at']):                                                              # tap: pipe, outlet, handle
+            box(k, (.246, .318), (l - .004, l + .004), (.268, .276), brass); box(k, (.310, .318), (l - .004, l + .004), (.258, .268), brass, 'bslr')
+            box(k, (.291, .297), (l - .003, l + .003), (.276, .284), brass, 'slr'); box(k, (.291, .297), (l - .010, l + .010), (.284, .288), brass)
     frame = rdmio.load(W + f'/{S}_lod0.rdm'); rdmio.write(DIR + f'rdm/{S}_basin_lod0.rdm', frame, np.concatenate(P), np.concatenate(N).astype(float), np.concatenate(UV), np.array(I), True)
     rows = [ring(r, .276)[:6] for r in (.08, .16, .238)]; P = np.r_[[[0, .276, -3.0117]], np.concatenate(rows)]; I = [[0, 1 + i, 1 + (i + 1) % 6] for i in range(6)]
     for k in range(2): I += [t for i in range(6) for p, q in [(1 + 6 * k + i, 1 + 6 * k + (i + 1) % 6)] for t in ([p, p + 6, q + 6], [p, q + 6, q])]
@@ -104,26 +129,41 @@ def ifo():
     known = [mine(r) for r in AREAS]; gone = known + [mine(r) for r in OLD]; b = BLOCK.sub(lambda m: b'' if corners(m.group(0).decode()) in gone else m.group(0), b); last = list(BLOCK.finditer(b))[-1].end()
     t = ''.join('\t<FeedbackBlocker>\n\n' + ''.join(f'\t\t<Position>\n\t\t\t<xf>{g(q[i])}</xf>\n\t\t\t<zf>{g(q[i + 1])}</zf>\n\t\t</Position>\n\n' for i in range(0, 8, 2)) + '\t</FeedbackBlocker>\n\n' for q in known)
     save(p, b[:last] + crlf(t) + b[last:])
+WASH, WASHER = b'grandmosque_wash', 1404002076                             # people on the benches, washclip.py
 HALL, BAREFOOT = b'grandmosque_hall', {1404002047: 1404002070, 1404002048: 1404002071, 1404002052: 1404002072, 1404002053: 1404002073}     # assets_inhabitant_building_feedback.xml, barefoot.py
+def seats():
+    """where the feet of the people on the benches stand, looking at the fountain"""
+    out = []
+    for k, s in SEATS: m = math.pi / 6 + k * math.pi / 3; d, l = BENCH['sit'], s * BENCH['at']; out.append((FX + math.cos(m) * d - math.sin(m) * l, STEP, FZ + math.sin(m) * d + math.cos(m) * l, (m + math.pi) % (2 * math.pi)))
+    return out
 def fc():
-    """worshippers of the hall: a group and an actor of their own, copied from the ones in the courtyard, with the barefoot units. Names must run <group>_0, _1, ..., else the units all stand on the first dummy"""
+    """worshippers of the hall and people washing at the fountain: a group and an actor each, copied from the ones in the courtyard, with units of their own. Names must run <group>_0, _1, ..., else the units all stand on the first dummy"""
     p = DIR + S + '.fc'; b = read(p); PR, I0 = b'grandmosque_prayer', b'<i><hasValue>1</hasValue>\r\n'
     b = re.sub(I0 + rb'<Name>' + PR + rb'_(?:hall_\d+|1[89]|[2-9]\d)</Name>.*?</i>\r\n', b'', b, flags=re.S)                                             # earlier versions: in the group of the courtyard
     IMAM = b'grandmosque_imam'                                                                   # the lone man in the middle of the courtyard: removed (user)
-    for g in (HALL, IMAM): b = re.sub(I0 + rb'<Name>' + g + rb'</Name>\r\n<Groups>.*?</Dummies>\r\n<Id>\d+</Id>\r\n</i>\r\n', b'', b, flags=re.S); b = b.replace(b'<i>%s (-1)</i>\r\n' % g, b'')
+    for g in (HALL, WASH, IMAM): b = re.sub(I0 + rb'<Name>' + g + rb'</Name>\r\n<Groups>.*?</Dummies>\r\n<Id>\d+</Id>\r\n</i>\r\n', b'', b, flags=re.S); b = b.replace(b'<i>%s (-1)</i>\r\n' % g, b'')
     def actors(b):
         """(start, end) of every actor"""
         s = [m.start() for m in re.finditer(I0 + rb'<AssetVariationList>', b)]; return list(zip(s, s[1:] + [b.index(b'</FeedbackConfigs>')]))
     for i, j in reversed(actors(b)):
-        if any(b'<MultiplyActorByDummyCount>%s<' % g in b[i:j] for g in (HALL, IMAM)): b = b[:i] + b[j:]
-    n = max(int(x) for x in re.findall(rb'<Id>(\d+)</Id>', b)); t = ''
-    for i, (x, z) in enumerate(PRAY): t += f'<i><hasValue>1</hasValue>\n<Name>grandmosque_hall_{i}</Name>\n<Position><x>{x:.6f}</x>\n<y>0.020000</y>\n<z>{z:.6f}</z>\n</Position>\n<Orientation><w>0.707107</w>\n<x>0.000000</x>\n<y>-0.707107</y>\n<z>0.000000</z>\n</Orientation>\n<Extents><x>0.100000</x>\n<y>0.100000</y>\n<z>0.100000</z>\n</Extents>\n<RotationY>1.570796</RotationY>\n<Id>{n + 1 + i}</Id>\n<HeightAdaptationMode>1</HeightAdaptationMode>\n</i>\n'
-    e = b.index(b'</Groups>\r\n<Dummies></Dummies>\r\n<Id>'); last = n + len(PRAY) + 1; b = b[:e] + crlf(f'<i><hasValue>1</hasValue>\n<Name>grandmosque_hall</Name>\n<Groups></Groups>\n<Dummies>{t}</Dummies>\n<Id>{last}</Id>\n</i>\n') + b[e:]
-    (i, j), = [(i, j) for i, j in actors(b) if b'<MultiplyActorByDummyCount>%s<' % PR in b[i:j]]; a = b[i:j]; first = re.search(rb'<DummyId>(\d+)</DummyId>', a).group(1); assert set(re.findall(rb'<DummyId>(\d+)</DummyId>', a)) == {first}
-    a = a.replace(PR, HALL).replace(b'<DummyId>%s<' % first, b'<DummyId>%d<' % (n + 1))
-    for u, v in BAREFOOT.items(): u, v = struct.pack('<i', u), struct.pack('<i', v); assert a.count(u) == 1, u; a = a.replace(u, v)
-    e = actors(b)[-1][1]; b = b[:e] + a + b[e:]; e = b.index(b'</ActorNames>'); b = b[:e] + b'<i>%s (-1)</i>\r\n' % HALL + b[e:]
-    for g, c in ((PR, 18), (HALL, len(PRAY))): assert [int(x) for x in re.findall(rb'<Name>' + g + rb'_(\d+)</Name>', b)] == list(range(c)), g
+        if any(b'<MultiplyActorByDummyCount>%s<' % g in b[i:j] for g in (HALL, WASH, IMAM)): b = b[:i] + b[j:]
+    (i, j), = [(i, j) for i, j in actors(b) if b'<MultiplyActorByDummyCount>%s<' % PR in b[i:j]]; model = b[i:j]; first = re.search(rb'<DummyId>(\d+)</DummyId>', model).group(1); assert set(re.findall(rb'<DummyId>(\d+)</DummyId>', model)) == {first}
+    def add(b, group, spots, change):
+        """spots: x, y, z and the direction the people look in, as angle from +x towards +z; change: turns a copy of the courtyard actor into the new one"""
+        n = max(int(x) for x in re.findall(rb'<Id>(\d+)</Id>', b)); t = ''; last = n + len(spots) + 1; g = group.decode()
+        for i, (x, y, z, a) in enumerate(spots): t += f'<i><hasValue>1</hasValue>\n<Name>{g}_{i}</Name>\n<Position><x>{x:.6f}</x>\n<y>{y:.6f}</y>\n<z>{z:.6f}</z>\n</Position>\n<Orientation><w>{math.cos(a / 2):.6f}</w>\n<x>0.000000</x>\n<y>{-math.sin(a / 2):.6f}</y>\n<z>0.000000</z>\n</Orientation>\n<Extents><x>0.100000</x>\n<y>0.100000</y>\n<z>0.100000</z>\n</Extents>\n<RotationY>{a % (2 * math.pi):.6f}</RotationY>\n<Id>{n + 1 + i}</Id>\n<HeightAdaptationMode>1</HeightAdaptationMode>\n</i>\n'
+        e = b.index(b'</Groups>\r\n<Dummies></Dummies>\r\n<Id>'); b = b[:e] + crlf(f'<i><hasValue>1</hasValue>\n<Name>{g}</Name>\n<Groups></Groups>\n<Dummies>{t}</Dummies>\n<Id>{last}</Id>\n</i>\n') + b[e:]
+        a = change(model.replace(PR, group).replace(b'<DummyId>%s<' % first, b'<DummyId>%d<' % (n + 1))); e = actors(b)[-1][1]; b = b[:e] + a + b[e:]; e = b.index(b'</ActorNames>'); return b[:e] + b'<i>%s (-1)</i>\r\n' % group + b[e:], last
+    def barefoot(a):
+        for u, v in BAREFOOT.items(): u, v = struct.pack('<i', u), struct.pack('<i', v); assert a.count(u) == 1, u; a = a.replace(u, v)
+        return a
+    def washing(a):
+        """one unit type; washes once or twice (3000), then rests for a while (1000); not all at the same time"""
+        a, c = re.subn(rb'(<GuidVariationList>CDATA\[).*?(\]</GuidVariationList>)', lambda m: m.group(1) + struct.pack('<3i', 8, WASHER, -1) + m.group(2), a, flags=re.S); assert c == 1; T = lambda v, lo, hi, tl, th: crlf(f'<m_IdleSequenceID>{v}</m_IdleSequenceID>\n<MinPlayCount>{lo}</MinPlayCount>\n<MinPlayTime>{tl}</MinPlayTime>\n<MaxPlayCount>{hi}</MaxPlayCount>\n<MaxPlayTime>{th}</MaxPlayTime>\n')
+        for u, v in ((T(1021, 2, 3, 0, 0), T(3000, 1, 2, 0, 0)), (T(1000, 1, 0, 1500, 3000), T(1000, 1, 0, 1500, 7000)), (T(1000, 1, 0, 500, 2000), T(1000, 1, 0, 500, 7000))): assert a.count(u) == 8, u; a = a.replace(u, v)
+        return a
+    b, last = add(b, HALL, [(x, .02, z, math.pi / 2) for x, z in PRAY], barefoot); b, last = add(b, WASH, seats(), washing)
+    for g, c in ((PR, 18), (HALL, len(PRAY)), (WASH, len(SEATS))): assert [int(x) for x in re.findall(rb'<Name>' + g + rb'_(\d+)</Name>', b)] == list(range(c)), g
     b, c = re.subn(rb'<IdCounter>\d+</IdCounter>', b'<IdCounter>%d</IdCounter>' % last, b); assert c == 1, c; open(p, 'wb').write(b)
 def check(W, lo=.06, hi=.42, q=.02):
     """walk areas and worshippers against everything between shin and head height; every area must be reachable from the courtyard"""

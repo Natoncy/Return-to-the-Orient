@@ -12,6 +12,7 @@ Axes: +y up, +z = mihrab wall, courtyard at -z, one tile = 1. Blender shows (x, 
 | 2 | `python mesh.py <work>` | `interior.npz`: `model.py` builds the hall and packs the 4096 x 2048 bake atlas |
 | 3 | `bake.py` in Blender 3.5: `setup(W)`, `bake(W)` (over MCP: `later(bake, W)`, one minute), or without an open Blender `blender -b --factory-startup -P headless.py -- <work> <this folder> bake` | `<work>/bake/` |
 | 4 | `python compose.py <work>` | `maps/s_sultan_mosque_hall_{diff,norm,metal,mask,height}_{0,1,2}.dds` |
+| - | `python washclip.py <work>` (only after changing the clip) | `units/orient/1404/wash/`: clip and units of the men washing at the courtyard fountain |
 | 5 | `python install.py <work>` (add `check` to only check) | hall, basin and water meshes, light and candle files, entries in `s_sultan_mosque.{cfg,ifo,fc}`, `walk.png` |
 
 `<work>` needs `s_sultan_mosque_lod0.rdm`, its diffuse as `s_sultan_mosque_diff_0.png` and `orig.npz` (P, N, UV, I of that mesh, see `rdmio.load`).
@@ -39,6 +40,8 @@ Axes: +y up, +z = mihrab wall, courtyard at -z, one tile = 1. Blender shows (x, 
 - The qibla wall has no relief (`qibla()` in `compose.py`). Do not lay the 'white' photo over tiles: its inlaid curves look like dents.
 - Shoes are wedges like the feet of the Orient units (6 points at their scale of .5).
 - Basin spray (`SPRAY` in `install.py`) is the block of `s_fountain_01.cfg`, smaller. Emitter y = water height - 2.2 x scale, see the comment there.
+- Benches and taps round the fountain (`BENCH`, `SEATS`, `basin()` in `install.py`) belong to the basin mesh and stand on its step (y .117), between basin and columns, so the walk areas stay as they are.
+- The men on them are asset 1404002076 (group `grandmosque_wash`), sequence 1000 = sitting still, 3000 = washing. `sit` in `BENCH`, `TAP` in `washclip.py` and the tap height in `basin()` belong together: hands at unit height .25 = .125 above the step.
 - Baked OpenGL normals need the green channel flipped. Blue = always-on glow (windows, lamp glass), mask = lamp light at night.
 - **No direct sun on the hall** (settings and maths at the top of `rdmio.py`). The game pushes its far shadow test 1-2 tiles forward, so low sun
   shone through the walls and flickered; thicker walls do not help. The material therefore has a constant height map of 16 with self shadowing

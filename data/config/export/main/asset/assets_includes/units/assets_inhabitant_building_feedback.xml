@@ -726,4 +726,33 @@
         </Asset>
     </ModOp>
 
+    <!-- People washing on the benches round the courtyard fountain of the Grand Mosque (s_sultan_mosque.fc, group grandmosque_wash): sequence 1000 = sitting still, 3000 = washing. Made by .misc_data/tools/mosque_interior/washclip.py -->
+    <ModOp Type="addNextSibling" GUID="117775">
+        <Asset>
+            <BaseAssetGUID>117775</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404002076</GUID>
+                    <Name>Orient | Grand Mosque Washing Men</Name>
+                </Standard>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/wash/nomad01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/wash/nomad02.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/wash/envoy01.cfg</Filename>
+                        </Item>
+                        <Item>
+                            <Filename>data/graphics/units/orient/1404/wash/envoy02.cfg</Filename>
+                        </Item>
+                    </Variations>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+
 </ModOps>
