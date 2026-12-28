@@ -68,8 +68,7 @@ The need already shows (hidden/preview) one trigger stage earlier.
         - Ornate Candles (Enbesa)
           - Beeswax (Enbesa)
           - Cotton (New World)
-        - Glass (Old World)
-          - Quartz Sand (Old World)
+        - Agates (Orient)
       - Lokum (Orient) [production: 15 level 3 houses built]
   - Luxury (listed in the game in this order: Orient needs first, market stalls last)
     - Pearl Necklaces (Orient) [need: 1 Envoy]
