@@ -373,13 +373,7 @@
             <ItemEffect>
                 <EffectTargets>
                     <Item>
-                        <GUID>1010297</GUID>
-                    </Item>
-                    <Item>
-                        <GUID>1010282</GUID>
-                    </Item>
-                    <Item>
-                        <GUID>1010327</GUID>
+                        <GUID>1404423040</GUID>
                     </Item>
                 </EffectTargets>
                 <AllowStacking>0</AllowStacking>
