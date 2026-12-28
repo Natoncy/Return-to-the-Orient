@@ -226,4 +226,224 @@
     </ModuleOwner>
   </ModOp>
 
+  <ModOp Type="addNextSibling" GUID='1010284' Condition="#advanced_furnance_kurila">
+    <Asset>
+      <Template>BuffFactoryModule</Template>
+      <Values>
+        <Standard>
+          <GUID>1404005242</GUID>
+          <Name>heavy_orient_06_slow (elmore module MODERATE)</Name>
+          <IconFilename>data/graphics/icons/products/icon_waschtrommel.png</IconFilename>
+          <InfoDescription>1404005006</InfoDescription>
+        </Standard>
+        <Text>
+          <LocaText>
+            <English>
+              <Text>Ore Drum Module</Text>
+              <Status>Exported</Status>
+            </English>
+          </LocaText>
+          <LineID>55287</LineID>
+        </Text>
+        <Building>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <BuildingCategoryName>1404005043</BuildingCategoryName>
+        </Building>
+        <Blocking/>
+        <Mesh/>
+        <BuffFactory/>
+        <FactoryBase>
+          <FactoryInputs>
+            <Item>
+              <Product>1404000879</Product>
+              <Amount>1</Amount>
+              <StorageAmount>5</StorageAmount>
+            </Item>
+          </FactoryInputs>
+          <CycleTime>60</CycleTime>
+          <IsMainFactory>0</IsMainFactory>
+        </FactoryBase>
+        <FeedbackController/>
+        <Pausable/>
+        <Selection>
+          <OnSelection>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <ActionList/>
+            </Values>
+          </OnSelection>
+          <ParticipantMessageArcheType>Resident_tier04_atWork</ParticipantMessageArcheType>
+        </Selection>
+        <Attackable>
+          <AttackableType>IslandBuilding</AttackableType>
+        </Attackable>
+        <Maintenance>
+          <Maintenances>
+            <Item>
+              <Product>1010017</Product>
+              <Amount>750</Amount>
+              <InactiveAmount>500</InactiveAmount>
+            </Item>
+            <Item>
+              <Product>1010115</Product>
+              <Amount>30</Amount>
+            </Item>
+            <Item>
+              <Product>1010117</Product>
+              <Amount>75</Amount>
+            </Item>
+          </Maintenances>
+        </Maintenance>
+        <AmbientMoodProvider/>
+        <LogisticNode/>
+        <Constructable/>
+        <Locked/>
+        <IncidentInfectable/>
+        <Object>
+          <Variations>
+            <Item>
+              <Filename>data/graphics/buildings/orient/heavy_orient_06/heavy_orient_06_01.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/graphics/buildings/orient/heavy_orient_06/heavy_orient_06_02.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/graphics/buildings/orient/heavy_orient_06/heavy_orient_06_03.cfg</Filename>
+            </Item>
+          </Variations>
+        </Object>
+        <SoundEmitter>
+          <ActiveSounds>
+            <Item>
+              <Sound>282241</Sound>
+            </Item>
+          </ActiveSounds>
+        </SoundEmitter>
+        <Cost>
+          <Costs>
+            <Item>
+              <Ingredient>1010017</Ingredient>
+              <Amount>10000</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010196</Ingredient>
+              <Amount>10</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010205</Ingredient>
+              <Amount>0</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010218</Ingredient>
+              <Amount>25</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010202</Ingredient>
+              <Amount>10</Amount>
+            </Item>
+          </Costs>
+        </Cost>
+        <BuildingModule>
+            <ModuleType>Elmore</ModuleType>
+        </BuildingModule>
+        <Infolayer/>
+        <UpgradeList/>
+        <BuffFactory>
+            <ProductionBuffs>
+                <Item>
+                    <ProductivityBuff>1404005243</ProductivityBuff>
+                </Item>
+            </ProductionBuffs>
+        </BuffFactory>
+      </Values>
+    </Asset>
+  </ModOp>
+
+  <ModOp Type="addNextSibling" GUID="112297" Condition="#advanced_furnance_kurila">
+    <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+            <Standard>
+                <GUID>1404005243</GUID>
+                <Name>Elmore Module MODERATE Buff</Name>
+                <IconFilename>data/graphics/icons/products/icon_waschtrommel.png</IconFilename>
+                <InfoDescription>1404005006</InfoDescription>
+            </Standard>
+            <ItemEffect>
+                <EffectTargets>
+                    <Item>
+                        <GUID>1404423040</GUID>
+                    </Item>
+                </EffectTargets>
+                <AllowStacking>0</AllowStacking>
+            </ItemEffect>
+            <Text>
+              <LocaText>
+                <English>
+                  <Text>Ore Drum</Text>
+                  <Status>Exported</Status>
+                </English>
+              </LocaText>
+              <LineID>55287</LineID>
+            </Text>
+            <FactoryUpgrade>
+              <ProductivityUpgrade>
+                <Value>-50</Value>
+                <Percental>1</Percental>
+              </ProductivityUpgrade>
+              <AdditionalOutput>
+                <Item>
+                  <ForceProductSameAsFactoryOutput>1</ForceProductSameAsFactoryOutput>
+                  <AdditionalOutputCycle>1</AdditionalOutputCycle>
+                  <Amount>1</Amount>
+                </Item>
+              </AdditionalOutput>
+            </FactoryUpgrade>
+            <BuildingUpgrade>
+              <WorkforceAmountUpgrade>
+                <Value>20</Value>
+                <Percental>1</Percental>
+              </WorkforceAmountUpgrade>
+            </BuildingUpgrade>
+            <Buff />
+            <CultureUpgrade />
+            <ModuleOwnerUpgrade />
+            <IncidentInfectableUpgrade />
+            <PowerplantUpgrade />
+            <IndustrializableUpgrade />
+            <ItemContainerUpgrade />
+            <IncidentInfluencerUpgrade />
+            <IrrigationUpgrade />
+            <EcoSystemProviderUpgrade />
+            <ResourceUpgrade />
+        </Values>
+    </Asset>
+  </ModOp>
+
+  <!-- add module to factory -->
+  <ModOp Type="replace" GUID="1404423040" Path="/Template" Condition="#advanced_furnance_kurila">
+		<Template>FactoryBuildingWithModules</Template>
+	</ModOp>
+
+  <ModOp GUID="1404423040" Path="/Values/" Type="add" Condition="#advanced_furnance_kurila">
+    <ModuleOwner>
+      <ModuleLimits>
+        <Main>
+          <Limit>0</Limit>
+        </Main>
+      </ModuleLimits>
+      <ConstructionOptions>
+        <Item>
+          <ModuleGUID>0</ModuleGUID>
+        </Item>
+      </ConstructionOptions>
+      <AdjustModuleOrientationOnceSpecialModuleWasPlaced>1</AdjustModuleOrientationOnceSpecialModuleWasPlaced>
+      <FertilizerModuleData>
+        <Module>1404005242</Module>
+      </FertilizerModuleData>
+      <ModuleBuildRadius>0</ModuleBuildRadius>
+    </ModuleOwner>
+  </ModOp>
+
 </ModOps>
