@@ -27,6 +27,15 @@
                         <Item>
                             <GUID>1404001109</GUID>
                         </Item>
+						<Item>
+							<GUID>1404000862</GUID>
+						</Item>
+						<Item>
+							<GUID>1404000863</GUID>
+						</Item>
+						<Item>
+							<GUID>1404000864</GUID>
+						</Item>
 					</EffectTargetGUIDs>
 				</ItemEffectTargetPool>
 			</Values>
