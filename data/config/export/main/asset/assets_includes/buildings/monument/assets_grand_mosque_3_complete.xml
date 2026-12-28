@@ -24,6 +24,10 @@
 						<Item>
 							<Filename>data/graphics/1404_import/buildings/public/south/sultan_mosque/s_sultan_mosque.cfg</Filename>
 						</Item>
+						<!-- variation 1: crowded, shown while a pilgrimage runs (MonumentVariations of 1404000329-331) -->
+						<Item>
+							<Filename>data/graphics/1404_import/buildings/public/south/sultan_mosque/s_sultan_mosque_pilgrimage.cfg</Filename>
+						</Item>
 					</Variations>
 					<Skins>
 						<DefaultSkinName>1404000327</DefaultSkinName>

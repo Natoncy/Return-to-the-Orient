@@ -1,6 +1,6 @@
-"""python install.py <work dir>: mesh, material, lights, candle flames, walk areas and worshippers of the prayer hall, water in the courtyard basin -> s_sultan_mosque.{cfg,ifo,fc}.
+"""python install.py <work dir>: mesh, material, lights, candle flames, walk areas and worshippers of the prayer hall, water in the courtyard basin -> s_sultan_mosque.{cfg,ifo,fc} and, with a crowd, s_sultan_mosque_pilgrimage.{cfg,ifo,fc}.
 Safe to run again: earlier entries of this script are replaced. <work dir> holds interior.npz and s_sultan_mosque_lod0.rdm."""
-import struct, sys, os, re, math, numpy as np, rdmio
+import struct, sys, os, re, math, shutil, numpy as np, rdmio
 HERE = os.path.dirname(os.path.abspath(__file__)); REL = 'data/graphics/1404_import/buildings/public/south/sultan_mosque/'
 DIR = os.path.normpath(os.path.join(HERE, *['..'] * 3, REL)) + os.sep; S = 's_sultan_mosque'; H = S + '_hall'
 FOUNTAIN = os.path.normpath(DIR + '../../../ornament/south/fountain_01/s_fountain_01.cfg')                          # its water material is used for the basin
@@ -17,6 +17,12 @@ PRAY = [(s * x, z) for j in (6, 5) for i in (0, 1) for x, z in (RUG(i, j),) for 
 BENCH = dict(top=.0975, seat=(.378, .461), half=.172, at=.082, sit=.368)     # benches on the step round the courtyard fountain, one per side: height above the step, front and back edge and seats as distance from the axis / from the middle of the side; sit = feet of the people (washclip.py)
 STEP, FX, FZ = .117, 0, -3.0117                                              # top of the step, axis of the fountain
 SEATS = [(0, 1), (2, -1), (3, 1), (5, -1)]     # side, left or right seat: taken ones, the other eight stay free (user: half of the eight before)
+# the crowded version for pilgrimages (user, 2026-12-28): <mosque>_pilgrimage.{cfg,ifo,fc}; spots that touch anything solid are dropped by clear()
+CROWD = '_pilgrimage'
+CROWD_HALL = [(s * x, z) for j in range(6, 0, -1) for i in range(7) if (i, j) != (0, 1) for x, z in (RUG(i, j),) for s in (-1, 1)] + [PRAY[-1]]     # every rug but the row at the doors and the way in; the front row is the leader's
+ROWS = [-1.10 - .61 * k for k in range(8)]
+CROWD_YARD = [(s * (.45 + .43 * i), z) for z in ROWS for i in range(6) for s in (-1, 1) if not (i == 5 and -2.4 < z < -1.6)]                          # rows; the axis and the side gates stay free
+CROWD_ARCADE = [(s * 3.42, z) for z in ROWS[3:] for s in (-1, 1)] + [(s * (1.31 + .43 * i), -6.12) for i in range(4) for s in (-1, 1)]               # under the arcades
 LIGHTS = [('big', 0, 1.25, 2.99)] + [('small', 0, 1.7, 1.0)] + [('small', x, 1.3, z) for x, z in ((-2.2, 2.99), (2.2, 2.99), (0, 4.98), (-2.27, .95), (2.27, .95), (-2.27, 5.06), (2.27, 5.06))]
 CANDLES = [('candle', s * .62, .70, 5.62) for s in (-1, 1)]                               # tops of the two candles, model.py
 SIZE = dict(big=(2.6, 1.3), small=(1.5, .9), candle=(.8, .6))                                                                     # range, brightness
@@ -130,30 +136,35 @@ def ifo():
     t = ''.join('\t<FeedbackBlocker>\n\n' + ''.join(f'\t\t<Position>\n\t\t\t<xf>{g(q[i])}</xf>\n\t\t\t<zf>{g(q[i + 1])}</zf>\n\t\t</Position>\n\n' for i in range(0, 8, 2)) + '\t</FeedbackBlocker>\n\n' for q in known)
     save(p, b[:last] + crlf(t) + b[last:])
 WASH, WASHER = b'grandmosque_wash', 1404002076                             # people on the benches, washclip.py
+ARCADE = b'grandmosque_arcade'
 HALL, BAREFOOT = b'grandmosque_hall', {1404002047: 1404002070, 1404002048: 1404002071, 1404002052: 1404002072, 1404002053: 1404002073}     # assets_inhabitant_building_feedback.xml, barefoot.py
 def seats():
     """where the feet of the people on the benches stand, looking at the fountain"""
     out = []
     for k, s in SEATS: m = math.pi / 6 + k * math.pi / 3; d, l = BENCH['sit'], s * BENCH['at']; out.append((FX + math.cos(m) * d - math.sin(m) * l, STEP, FZ + math.sin(m) * d + math.cos(m) * l, (m + math.pi) % (2 * math.pi)))
     return out
-def fc():
-    """worshippers of the hall and people washing at the fountain: a group and an actor each, copied from the ones in the courtyard, with units of their own. Names must run <group>_0, _1, ..., else the units all stand on the first dummy"""
+def fc(crowd=None):
+    """worshippers of the hall and people washing at the fountain: a group and an actor each, copied from the ones in the courtyard, with units of their own. Names must run <group>_0, _1, ..., else the units all stand on the first dummy. crowd: spots of the hall, the courtyard and the arcades for the crowded version, a file of its own made from the finished normal one"""
     p = DIR + S + '.fc'; b = read(p); PR, I0 = b'grandmosque_prayer', b'<i><hasValue>1</hasValue>\r\n'
     b = re.sub(I0 + rb'<Name>' + PR + rb'_(?:hall_\d+|1[89]|[2-9]\d)</Name>.*?</i>\r\n', b'', b, flags=re.S)                                             # earlier versions: in the group of the courtyard
     IMAM = b'grandmosque_imam'                                                                   # the lone man in the middle of the courtyard: removed (user)
-    for g in (HALL, WASH, IMAM): b = re.sub(I0 + rb'<Name>' + g + rb'</Name>\r\n<Groups>.*?</Dummies>\r\n<Id>\d+</Id>\r\n</i>\r\n', b'', b, flags=re.S); b = b.replace(b'<i>%s (-1)</i>\r\n' % g, b'')
     def actors(b):
         """(start, end) of every actor"""
         s = [m.start() for m in re.finditer(I0 + rb'<AssetVariationList>', b)]; return list(zip(s, s[1:] + [b.index(b'</FeedbackConfigs>')]))
-    for i, j in reversed(actors(b)):
-        if any(b'<MultiplyActorByDummyCount>%s<' % g in b[i:j] for g in (HALL, WASH, IMAM)): b = b[:i] + b[j:]
+    def drop(b, groups):
+        """without the groups, their actors and their names"""
+        for g in groups: b = re.sub(I0 + rb'<Name>' + g + rb'</Name>\r\n<Groups>.*?</Dummies>\r\n<Id>\d+</Id>\r\n</i>\r\n', b'', b, flags=re.S); b = b.replace(b'<i>%s (-1)</i>\r\n' % g, b'')
+        for i, j in reversed(actors(b)):
+            if any(b'<MultiplyActorByDummyCount>%s<' % g in b[i:j] for g in groups): b = b[:i] + b[j:]
+        return b
+    b = drop(b, (HALL, WASH, IMAM))
     (i, j), = [(i, j) for i, j in actors(b) if b'<MultiplyActorByDummyCount>%s<' % PR in b[i:j]]; model = b[i:j]; first = re.search(rb'<DummyId>(\d+)</DummyId>', model).group(1); assert set(re.findall(rb'<DummyId>(\d+)</DummyId>', model)) == {first}
     def add(b, group, spots, change):
         """spots: x, y, z and the direction the people look in, as angle from +x towards +z; change: turns a copy of the courtyard actor into the new one"""
         n = max(int(x) for x in re.findall(rb'<Id>(\d+)</Id>', b)); t = ''; last = n + len(spots) + 1; g = group.decode()
         for i, (x, y, z, a) in enumerate(spots): t += f'<i><hasValue>1</hasValue>\n<Name>{g}_{i}</Name>\n<Position><x>{x:.6f}</x>\n<y>{y:.6f}</y>\n<z>{z:.6f}</z>\n</Position>\n<Orientation><w>{math.cos(a / 2):.6f}</w>\n<x>0.000000</x>\n<y>{-math.sin(a / 2):.6f}</y>\n<z>0.000000</z>\n</Orientation>\n<Extents><x>0.100000</x>\n<y>0.100000</y>\n<z>0.100000</z>\n</Extents>\n<RotationY>{a % (2 * math.pi):.6f}</RotationY>\n<Id>{n + 1 + i}</Id>\n<HeightAdaptationMode>1</HeightAdaptationMode>\n</i>\n'
         e = b.index(b'</Groups>\r\n<Dummies></Dummies>\r\n<Id>'); b = b[:e] + crlf(f'<i><hasValue>1</hasValue>\n<Name>{g}</Name>\n<Groups></Groups>\n<Dummies>{t}</Dummies>\n<Id>{last}</Id>\n</i>\n') + b[e:]
-        a = change(model.replace(PR, group).replace(b'<DummyId>%s<' % first, b'<DummyId>%d<' % (n + 1))); e = actors(b)[-1][1]; b = b[:e] + a + b[e:]; e = b.index(b'</ActorNames>'); return b[:e] + b'<i>%s (-1)</i>\r\n' % group + b[e:], last
+        a = change(model.replace(PR, group).replace(b'<DummyId>%s<' % first, b'<DummyId>%d<' % (n + 1))); e = b.index(b'</FeedbackConfigs>'); b = b[:e] + a + b[e:]; e = b.index(b'</ActorNames>'); return b[:e] + b'<i>%s (-1)</i>\r\n' % group + b[e:], last
     def barefoot(a):
         for u, v in BAREFOOT.items(): u, v = struct.pack('<i', u), struct.pack('<i', v); assert a.count(u) == 1, u; a = a.replace(u, v)
         return a
@@ -162,39 +173,52 @@ def fc():
         a, c = re.subn(rb'(<GuidVariationList>CDATA\[).*?(\]</GuidVariationList>)', lambda m: m.group(1) + struct.pack('<3i', 8, WASHER, -1) + m.group(2), a, flags=re.S); assert c == 1; T = lambda v, lo, hi, tl, th: crlf(f'<m_IdleSequenceID>{v}</m_IdleSequenceID>\n<MinPlayCount>{lo}</MinPlayCount>\n<MinPlayTime>{tl}</MinPlayTime>\n<MaxPlayCount>{hi}</MaxPlayCount>\n<MaxPlayTime>{th}</MaxPlayTime>\n')
         for u, v in ((T(1021, 2, 3, 0, 0), T(3000, 1, 2, 0, 0)), (T(1000, 1, 0, 1500, 3000), T(1000, 1, 0, 1500, 7000)), (T(1000, 1, 0, 500, 2000), T(1000, 1, 0, 500, 7000))): assert a.count(u) == 8, u; a = a.replace(u, v)
         return a
-    b, last = add(b, HALL, [(x, .02, z, math.pi / 2) for x, z in PRAY], barefoot); b, last = add(b, WASH, seats(), washing)
-    for g, c in ((PR, 18), (HALL, len(PRAY)), (WASH, len(SEATS))): assert [int(x) for x in re.findall(rb'<Name>' + g + rb'_(\d+)</Name>', b)] == list(range(c)), g
-    b, c = re.subn(rb'<IdCounter>\d+</IdCounter>', b'<IdCounter>%d</IdCounter>' % last, b); assert c == 1, c; open(p, 'wb').write(b)
-def check(W, lo=.06, hi=.42, q=.02):
-    """walk areas and worshippers against everything between shin and head height; every area must be reachable from the courtyard"""
-    z, o = np.load(W + '/interior.npz'), rdmio.load(W + f'/{S}_lod0.rdm'); X, Z = np.arange(-4, 4, q), np.arange(-6, 7, q); occ = np.zeros((len(Z), len(X)), bool)
+    look = lambda spots, y=0: [(x, y, z, math.pi / 2) for x, z in spots]; hall, yard, arcade = crowd or (PRAY, None, None)
+    if crowd: b = drop(b, (PR, ARCADE)); b, last = add(b, PR, look(yard), lambda a: a); b, last = add(b, ARCADE, look(arcade), lambda a: a)
+    b, last = add(b, HALL, look(hall, .02), barefoot); b, last = add(b, WASH, seats(), washing)
+    for g, c in ((PR, len(yard) if crowd else 18), (HALL, len(hall)), (WASH, len(SEATS))) + (((ARCADE, len(arcade)),) if crowd else ()): assert [int(x) for x in re.findall(rb'<Name>' + g + rb'_(\d+)</Name>', b)] == list(range(c)), g
+    b, c = re.subn(rb'<IdCounter>\d+</IdCounter>', b'<IdCounter>%d</IdCounter>' % last, b); assert c == 1, c; open(DIR + S + (CROWD if crowd else '') + '.fc', 'wb').write(b)
+def solid(W, lo=.06, hi=.42, q=.02):
+    """grid of everything between shin and head height"""
+    z, o = np.load(W + '/interior.npz'), rdmio.load(W + f'/{S}_lod0.rdm'); X, Z = np.arange(-4, 4, q), np.arange(-7, 7, q); occ = np.zeros((len(Z), len(X)), bool)
     for P, I in ((z['P'], z['I']), (o['P'], o['I'])):
         T = P[I]; T = T[(T[..., 1].max(1) > lo) & (T[..., 1].min(1) < hi)]
         for y in np.arange(lo, hi, .03):                                            # outline of every triangle at this height
             a = T[(T[..., 1].max(1) > y) & (T[..., 1].min(1) < y)]
             for t in a:
                 s = [t[i] + (t[j] - t[i]) * (y - t[i, 1]) / (t[j, 1] - t[i, 1]) for i, j in ((0, 1), (1, 2), (2, 0)) if (t[i, 1] > y) != (t[j, 1] > y)]
-                w = np.linspace(s[0], s[1], int(np.abs(s[1] - s[0]).max() / (q / 2)) + 2); i, j = ((w[:, 2] + 6) / q).astype(int), ((w[:, 0] + 4) / q).astype(int); k = (i >= 0) & (i < len(Z)) & (j >= 0) & (j < len(X)); occ[i[k], j[k]] = True
-    CX, CZ = np.meshgrid(X + q / 2, Z + q / 2); old = [corners(m.group(0).decode()) for m in BLOCK.finditer(read(DIR + S + '.ifo'))]; walk = np.zeros_like(occ); hits = {}
+                w = np.linspace(s[0], s[1], int(np.abs(s[1] - s[0]).max() / (q / 2)) + 2); i, j = ((w[:, 2] + 7) / q).astype(int), ((w[:, 0] + 4) / q).astype(int); k = (i >= 0) & (i < len(Z)) & (j >= 0) & (j < len(X)); occ[i[k], j[k]] = True
+    CX, CZ = np.meshgrid(X + q / 2, Z + q / 2); return occ, CX, CZ
+def flood(free, q=.02):
+    """cells connected with the courtyard at (0, -2)"""
+    reach = np.zeros_like(free); reach[int(5 / q), int(4 / q)] = True
+    while True:
+        g = reach.copy(); g[1:] |= reach[:-1]; g[:-1] |= reach[1:]; g[:, 1:] |= reach[:, :-1]; g[:, :-1] |= reach[:, 1:]; g &= free
+        if (g == reach).all(): return reach
+        reach = g
+def clear(W):
+    """the crowd without everybody who would touch something while bowing (.08 to each side, .06 back, .11 forward, plus some air)"""
+    occ, CX, CZ = solid(W); free = flood(~occ); ok = lambda x, z: free[(np.abs(CX - x) < .13) & (CZ > z - .09) & (CZ < z + .17)].all(); out = [[p for p in g if ok(*p)] for g in (CROWD_HALL, CROWD_YARD, CROWD_ARCADE)]
+    print('pilgrimage crowd: hall %d of %d, courtyard %d of %d, arcades %d of %d' % tuple(x for a, b in zip(out, (CROWD_HALL, CROWD_YARD, CROWD_ARCADE)) for x in (len(a), len(b)))); return out
+def check(W, q=.02):
+    """walk areas and worshippers against everything between shin and head height; every area must be reachable from the courtyard"""
+    occ, CX, CZ = solid(W); old = [corners(m.group(0).decode()) for m in BLOCK.finditer(read(DIR + S + '.ifo'))]; walk = np.zeros_like(occ); hits = {}
     for c in old:
         inside = np.zeros_like(occ); n = len(c) // 2
         for i in range(n): (x0, z0), (x1, z1) = c[2 * i:2 * i + 2], c[2 * (i + 1) % (2 * n):][:2]; inside ^= ((z0 > CZ) != (z1 > CZ)) & (CX < (x1 - x0) * (CZ - z0) / ((z1 - z0) or 1e-9) + x0)
         walk |= inside; h = inside & occ & (CZ > -.5)
         if h.any(): hits[tuple(c)] = sorted({(round(float(x), 1), round(float(y), 1)) for x, y in zip(CX[h], CZ[h])})[:8]
-    reach = np.zeros_like(occ); reach[int(4 / q), int(4 / q)] = True                     # courtyard centre (0, -2)
-    while True:
-        g = reach.copy(); g[1:] |= reach[:-1]; g[:-1] |= reach[1:]; g[:, 1:] |= reach[:, :-1]; g[:, :-1] |= reach[:, 1:]; g &= walk
-        if (g == reach).all(): break
-        reach = g
+    reach = flood(walk)
     near = lambda x, z: np.hypot(CX[occ] - x, CZ[occ] - z).min(); hall = walk & (CZ > .4) & (np.abs(CX) < 3.4) & (CZ < 6)
     print(f'{len(old)} walk areas, hall {hall.sum() * q * q:.1f} tiles walkable, not reachable from the courtyard: {(walk & ~reach & (CZ > -.5) & (np.abs(CX) < 3.4) & (CZ < 6)).sum()} cells'); print('areas cut by geometry:', hits or 'none'); print('nearest obstacle to a worshipper: %.2f' % min(near(*w) for w in PRAY))
     from PIL import Image
     im = np.full(occ.shape + (3,), 235, np.uint8); im[walk] = (150, 215, 150); im[occ] = (60, 40, 40)
-    for x, w in PRAY: i, j = int((w + 6) / q), int((x + 4) / q); im[i - 3:i + 4, j - 3:j + 4] = (200, 40, 40)
+    for x, w in PRAY: i, j = int((w + 7) / q), int((x + 4) / q); im[i - 3:i + 4, j - 3:j + 4] = (200, 40, 40)
     Image.fromarray(im[::-1]).resize((im.shape[1] * 2, im.shape[0] * 2), 0).save(W + '/walk.png'); return hits
 if __name__ == '__main__':
     W = sys.argv[1]
     if len(sys.argv) < 3:
         z = np.load(W + '/interior.npz'); rdmio.write(DIR + f'rdm/{H}_lod0.rdm', rdmio.load(W + f'/{S}_lod0.rdm'), z['P'], z['N'], z['A'], z['I'])
-        cfg(); lights(); basin(W); ifo(); fc()
+        cfg(); lights(); basin(W); ifo(); fc(); fc(clear(W))
+        for e in ('.cfg', '.ifo'): shutil.copyfile(DIR + S + e, DIR + S + CROWD + e)
     check(W)

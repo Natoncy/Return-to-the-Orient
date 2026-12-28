@@ -54,3 +54,10 @@ Axes: +y up, +z = mihrab wall, courtyard at -z, one tile = 1. Blender shows (x, 
 - `python barefoot.py <work dir>` paints bare feet on nomad01, envoy01 and envoy02 (copied from nomad02, who is barefoot anyway) and writes `data/graphics/units/orient/1404/bare/*.{cfg,ifo}`.
 - Units 1404002070-073 (`assets_inhabitant_building_feedback.xml`). User rule: only inside the prayer hall. Never use them in another .fc.
 - `install.py` puts them on the group `grandmosque_hall`. The courtyard (`grandmosque_prayer`) keeps its shoes. The front man stands on the axis (x 0), not on a rug; the lone imam in the courtyard was removed (`install.py` drops his group).
+
+## Crowded version for pilgrimages
+
+- `s_sultan_mosque_pilgrimage.{cfg,ifo,fc}` is the same model with 170 people instead of 35: 60 in the hall, 88 in the courtyard, 18 under the arcades, 4 at the fountain. `install.py` writes it every time from the finished normal files; never edit it by hand.
+- It is variation 1 of the monument 1404000327. The three pilgrimages (1404000329-331) ask for it with `MonumentVariations` / `VariationIndex` 1, like the stadium 6121; without an event the game shows variation 0. Keep `RandomIdleVariations` empty, else the crowd could show up on normal days.
+- Spots: `CROWD_HALL` (rug centres), `CROWD_YARD`, `CROWD_ARCADE` in `install.py`. `clear()` drops every spot where a bowing man would touch something solid. Free on purpose: the middle axis of the courtyard, the side gates, the rugs behind the doors and the front row (leader only).
+- Hall = barefoot units, courtyard and arcades = units with shoes, as in the normal version.
