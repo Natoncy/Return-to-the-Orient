@@ -3,7 +3,10 @@
 Old World service building that consumes Sultan's Seals and lets Orient goods count for vanilla needs: assets, buff, unlock, model, icon.
 Prefixes: `A/` = `data/config/export/main/asset/assets_includes/`, `G/` = `data/graphics/buildings/orient/`. `<extracted>` = your extracted vanilla data.
 
-> **Not in `develop` as of 2026-12-29:** the new club-based model (`.misc_data/tools/oriental_embassy/club/`, the `oriental_embassy_banner`, `_body`, `_orient` and `_ground` files). Until it is committed, those paths do not exist in a checkout.
+> **Two new models exist.** The tower below is in the files since 2026-12-29. The club-based one is a separate, uncommitted work on the
+> same `.cfg` and `.ifo`: whoever commits second gets a conflict there, and one of the two has to be chosen.
+>
+> **Not in `develop` as of 2026-12-29:** the club-based model (`.misc_data/tools/oriental_embassy/club/`, the `oriental_embassy_banner`, `_body`, `_orient` and `_ground` files). Until it is committed, those paths do not exist in a checkout.
 
 ## GUIDs and files
 
@@ -57,7 +60,28 @@ with `temple_silhouette.png`: mosque icon frame, green field, crescent removed (
 diffusion), a classical temple shaded with the consulate turban's colour ramp. The field is flattened (the mosque's round glow left a dark
 half circle beside the temple), highlights are near-white with a crisp edge bevel, and the pediment hole is a crescent opening to the top right.
 
-## Current model (club based, 2026-12-28)
+## Tower model (2026-12-29)
+
+Skyscraper-like seat of the Sultan's envoy, 17.3 high (investor skyscrapers 5.4 to 13.9, monument 23.8), made for the Old World climate: brick and
+sandstone, slate roofs, dormers, chimneys, glazed windows, turret clocks, clipped yews. All domes are gilded, because blue, green and grey roofs already mean
+engineers, investors and New Horizons magnates. **Untested in game.**
+
+- Files in `G/oriental_embassy/`: `rdm/oriental_embassy_tower_lod0..3.rdm` (34,000 / 20,300 / 6,700 / 4,600 triangles), `maps/oriental_embassy_tower_{diff,norm,metal,mask,ground_diff}_0..2.dds`.
+  One model, one material, no vanilla or 1404 geometry.
+- The gold is real metal: `_metal` R 215 to 235, gloss (alpha of `_norm`) 165 to 170. Cobalt ribs and drops are not metallic.
+- **Stands level on slopes, like vanilla:** `ADJUST_TO_TERRAIN_HEIGHT` 0 and the lights' `AdaptTerrainHeight` 0; a stone slab reaches 1.2 below the ground and shows on the downhill side.
+  With 1 the whole tower leaned with the slope (seen in game). This is an exception to the project rule in `orient-model-status.md`.
+- Relief per material: `RELIEF` in `build_textures.py` (sharp edge, wide bevel, roughness).
+- `cAlphaRef` 0.4 and `RenderPropertyFlags` + 256 for the pierced railings and the banners.
+- Night: `_mask` R lights all windows, G leaves the small ones dark, B lights them late; each instance picks one channel.
+  The first version glowed far too bright in game (seen 2026-12-29). Now glass, mask and `cEmissiveColor` 1.333 follow `monument_05_04`; the clock and the lamps have a low mask value.
+- BuildBlocker unchanged (x +-3, z +-2). `infolayer` at y 18, above the tip, as vanilla does on `monument_05_04` (25 at a height of 23.8). Eight stacked hit boxes follow the outline.
+- The decal keeps the paving's `oriental_embassy_ground_norm` and `_metal`; only the diffuse is new (shadow of the tower).
+- Tools and rebuild steps: `.misc_data/tools/oriental_embassy/tower/README.md`.
+- The previous model's files (`indian_warehouse_*`, `s_ambassador_house03_*`, `s_sultan_residence_*`, `warehouse_*`, `oriental_embassy_ground_diff_*`) were deleted on 2026-12-29; git has them. Its tools and the embassy entries of `uv_repack` and `night_glow/masks.json` need them back to run.
+- Look at in game: brightness of the brick and gold, the icon height, clicking the shaft, LOD changes, the new night windows, a sloped plot.
+
+## Club-based model (2026-12-28, not in this checkout)
 
 Idea: fits the Old World, still reads as the Sultanate's embassy. Vanilla members' club `service_09` cut down to the 6x4 footprint, plus new
 Orient parts on their own atlas: horseshoe tile portal, main dome, two lantern domelets, mashrabiya bays, green crescent banners. Untested in game.
@@ -95,7 +119,7 @@ Preview render: `.misc_data/oriental_embassy_preview.png`.
 
 Kept because its scripts are still in `.misc_data/tools/oriental_embassy/` (`promote.js`, `ground.js`, `reskin/`) and the lessons are general. The
 new model does not use them. Its meshes and textures (`indian_warehouse_*`, `s_ambassador_house03_*`, `s_sultan_residence_*`,
-`warehouse_*` in `G/oriental_embassy/`) are no longer referenced by the new cfg; deleting them was left open.
+`warehouse_*` in `G/oriental_embassy/`) are deleted.
 
 - `promote.js` built it from the IAAM model `speicherstadt/warehouse_var01.cfg` in the mod's `sbm` folder. That folder was deleted; commit 2525a4ce
   still has it, and promote.js needs it. Dropped then: 6 quay plates `s_footbridge_4x2`, `s_footbridge_wood01_4x1`, market stand, goods piles, harbour crane and
