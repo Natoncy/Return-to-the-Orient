@@ -7821,5 +7821,10 @@
       <!-- Text | Notif2 Text | The Orient -->
       <Text>东方</Text>
     </Text>
+    <Text>
+      <GUID>1404005244</GUID>
+      <!-- Text | Alt Region Name | Region: Wadi Al Zahir -->
+      <Text>地区：Wadi Al Zahir</Text>
+    </Text>
   </ModOp>
 </ModOps>
