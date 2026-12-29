@@ -15,7 +15,7 @@ What was changed on the models of Return to the Orient, which spots were picked 
 
 ## Terrain height
 
-**Project rule:** every model material of a land building uses `ADJUST_TO_TERRAIN_HEIGHT` 1, with Y offsets baked into the mesh and duplicate meshes where the offsets differ. Mixed values had split the embassy on slopes.
+**Project rule:** every model material of a land building uses `ADJUST_TO_TERRAIN_HEIGHT` 1, with Y offsets baked into the mesh and duplicate meshes where the offsets differ. **Exception: tall buildings** such as the embassy tower use 0 and a foundation below the ground, see [terrain-adaption.md](../anno-modding/models/terrain-adaption.md). Mixed values had split the embassy on slopes.
 
 - First run of `.misc_data/tools/terrain_bake` on 2026-11-10: 44 cfgs and 117 rdm files (76 in place, 41 `_bN` copies), max error 2 mm. After it, all 320 top-level land cfgs had every MODEL material at 1. Not tested in game.
 - `heavy_orient_07` was skipped because its vehicle is skinned.

@@ -55,6 +55,8 @@ OpenGL style is the rule for models, but check atlases that were converted or ha
 | `electricity_01_ground_norm` (ground decal) | u slope, falls with dh/du | v slope | B about 0, flat = 127 |
 | Enbesa fuel station ground | full xyz in RGB (B about 250) | | not the XY + gloss layout |
 
+- **How strong is vanilla's relief?** Standard deviation of R and G on brick walls (`factory_06_norm`): 33/26 at `_0`, 30/20 at `_1`, 25/13 at `_2`. A painted wall with thin joints had only 11/16 and looked flat.
+  One pixel wide joints vanish in the smaller mips: add slopes of the blurred height (radius about 2 px) for a wide bevel, let single stones stand out by different amounts, and add some noise.
 - Mirroring a normal map in u needs `R' = 254 - R` on the mirrored part. Diffuse, metal and height mirror plainly.
 - 1404-import normals may have alpha (gloss) 0 everywhere.
 - A normal map that is (0,0,0,0) under a repainted area means bent normals and zero gloss, not "flat". Flat is about (127,127).
@@ -69,6 +71,10 @@ OpenGL style is the rule for models, but check atlases that were converted or ha
   - The grey level is the switch-on order, brightest first.
   - The colour is hard-coded: greyscale(diffuse) x (0.9, 0.3, 0), or x (0.75, 0.7, 0.45) when electrified, times `cEmissiveColor`.
   - It is emissive plus bloom only and lights nothing around it.
+- **Windows far too bright at night? Darken the glass in the diffuse, not the mask.** The mask works like a switch: at full night the shader shows `saturate(4 x mask)`, so 25 % grey is already full brightness. The glow then shows the
+  brightness of the diffuse texel. `cDiffuseColor` has no effect on it, `cEmissiveColor` does (it is a gamma value: 1.333 = 1.9 times, 2.0 = 4.6 times).
+  - Vanilla skyscrapers (`monument_05`, `residence_tier05_*`): panes pure white in the mask, bars black. Glass under them has a linear luminance of about 0.06 (median), 0.15 to 0.29 (90 %). `cEmissiveColor` 1.0 to 1.333.
+  - Bright things that must stay bright by day (clock dial, lamp glass) need a mask below 64. Values below 0.35 are squared first, so the shown share is `min(1, 11.4 x mask^2)` with the mask from 0 to 1.
 - Vanilla production buildings use grey or white masks. Vanilla residences put windows in R, G or B separately. The hand-made 1404-import masks are pure white on openings.
 - Automatic window detection is only a candidate finder (pixel F1 about 0.27 against hand-made masks). Always pick by eye.
 - After converting a model, check that every `cNightGlowMap` path exists; dead references are common.

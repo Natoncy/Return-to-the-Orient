@@ -46,6 +46,18 @@ Leave these alone:
 - Mine work areas on a slope. With adaption, scaffold and fences were lifted into the air. Vanilla has only the rock mesh at 1.
 - Models at the water's edge (harbours, quays, piers, canals, river slots). They stay at 0.
 
+### Tall buildings: rigid, with a foundation
+
+With 1, every vertex follows the ground below it, so a tower visibly leans on a slope (seen in game). Vanilla skyscrapers, the skyscraper monument and `service_09` use **0** and have walls that go on below y 0; on a slope that part shows on the downhill side.
+
+| Vanilla mesh | Plot width | Lowest y |
+|---|---|---|
+| `residence_tier04_01`, `residence_tier05_01` | 3 | -0.5 |
+| `service_09` | 6 | -0.89 |
+| `monument_05_04` (only one material, `ground`, has 1) | 8 | -1.0 |
+
+Set the lights and other `FILE` entries fixed to the building to `AdaptTerrainHeight` 0 too, and let the bounding boxes start at the foundation's lower edge.
+
 ## Props
 
 - For props, terrain adaption is bit 0 of `Flags`.
