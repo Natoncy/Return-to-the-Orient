@@ -50,6 +50,11 @@ texconv -sepalpha -f BC7_UNORM -m 0 -y -o <dir> x.png
   - The top level, headers and file sizes look correct, so the usual checks miss it. Decode every internal mip to RGBA8 and compare the means:
     a normal map should stay near (127,121) at every level.
   - Diffuse maps with high alpha barely change. Alpha-cutout atlases and normal maps break.
+- **The Linux build of texconv (Anno Modding Tools 2.7.0) ruins PNG input**, even with `-sepalpha`: it turns the colours into linear values and multiplies them by
+  alpha, level 0 included. A flat normal map came out near 8 instead of 128, diffuse maps far too dark. It cannot write PNG reliably either ("requires WIC").
+  - Fix: give it an uncompressed RGBA8 DDS (DX10 header, DXGI 28) with a finished mip chain and leave out `-m`. The result then matches the source at every level.
+  - BC7 runs on the processor there: a 2048 map takes minutes. `-bc q` (mode 6 only) takes seconds, mean error about 1.5 of 255.
+  - Pillow reads BC7 and BC1 DDS files, so the check needs no other tool.
 - `-f BC7_UNORM -m 0` gives headers and sizes identical to vanilla. A round trip costs about 0.1 mean error.
 - **Pillow destroys normal maps when shrinking**: `Image.resize` weights RGBA colours by alpha. Gloss in alpha is about 0 on hair and matt parts, so the normals there are wiped out in `_1` .. `_4`: pixelated light in game while `_0` looks fine.
   Resize every channel on its own, compare the levels with each other to find damaged maps, and rebuild them from the masters (result in game not confirmed when written):

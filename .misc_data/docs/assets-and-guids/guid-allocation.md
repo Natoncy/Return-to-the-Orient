@@ -144,6 +144,7 @@ History of the quest block: develop and the former `quests` branch once used the
 | 4220-4227 | Creative Docklands group 4220, creative field ornaments 4221-4227 |
 | 4229-4231 | Orient canal and crossings |
 | 4240-4248 | Creative palace copies and group 4240-4246, palace public service 4247, storage tower 4248 |
+| 4249 | Mosaic Fountain ornament, creative trigger only (`.misc_data/tools/mosaic_fountain`) |
 | 4250-4269 | Sultan's Palace decrees, four GUIDs each |
 | 4300-4301 | Envoy residence levels 2 and 3 |
 | 4400 | Creative Grand Mosque |
