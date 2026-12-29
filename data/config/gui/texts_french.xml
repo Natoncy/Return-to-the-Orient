@@ -7996,5 +7996,10 @@
       <!-- Text | Notif2 Text | The Orient -->
       <Text>L'Orient</Text>
     </Text>
+    <Text>
+      <GUID>1404005244</GUID>
+      <!-- Text | Alt Region Name | Region: Wadi Al Zahir -->
+      <Text>Région : Wadi Al Zahir</Text>
+    </Text>
   </ModOp>
 </ModOps>
