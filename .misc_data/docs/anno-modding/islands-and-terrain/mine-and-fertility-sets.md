@@ -24,12 +24,13 @@ Vanilla mine sets:
 
 - New World Starter sets 141554 Balanced, 141494 Clay Focus, 141555 Gold Focus, 141556 Oil Focus always have clay, gold and oil within the first 4 slots (Clay Focus has oil 4th).
 - New World Normal sets 141561 Balanced, 141557 Gold no Oil, 141558 Oil no Gold, 141559 Oil and Gold no Clay.
-- The Arctic uses `Normal;Starter` on one set.
+- The Arctic's only gold set, 116032, allows `Normal;Starter`; its gas set 114286 allows `CliffIsland`. Arctic islands placed as `Cliff` therefore keep empty mine places while their gas slots are filled. Cure: name the deposits in the map template (below).
 
 ## Fixed deposits in the map template
 
 - `.a7tinfo`: `MineSlotMapping` per island is a list of pairs (slot object id int64, Slot asset GUID int32; 0 = the place stays empty). An empty list lets the game roll the slots.
 - **Name every mine, clay and oil place of the island.** What happens to places you leave out is unresolved: one source says they are filled at random, another that any entry fixes the whole island. A complete list avoids the question.
+- Mountain and cave work areas (1000253, 100419) are slot objects in the same list of the `.a7minfo`, but no places for a deposit. Leave them out of the mapping.
 - The object ids come from the island's `.a7minfo`, `ObjectMetaInfo/SlotObjects` (ObjectId 8 bytes little-endian signed, ObjectGuid 4 bytes). They change with each generation of an island: a template from an older run points at deposits that no longer exist.
 - A script that chooses slots should do so deterministically (for example crc32 of the island label), otherwise every build gives another map. Leave ThirdParty and Decoration islands unmapped.
 - Fertilities work alike: explicit `FertilityGuids` with `RandomizeFertilities` 0. Without a fertility list the game picks a FertilitySet; an empty list means none.

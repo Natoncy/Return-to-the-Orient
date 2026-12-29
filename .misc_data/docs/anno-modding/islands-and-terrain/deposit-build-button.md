@@ -24,6 +24,7 @@ Never change the vanilla entries of 5000000 or of the template: that changes the
 
 - SlotType values: None, Random, Coast, WorkAreaMountain, River, DistributionCenter, Coal, Iron, Clay, Tin, Copper, Cement,
   Unused, GoldOre, WorkAreaCave, Oil, Gas, Bauxite, SAGas, DLC12Ore1, DLC12Ore2.
+- Free in the Arctic: Bauxite, SAGas, DLC12Ore1 and DLC12Ore2 (region 160001 lists only GoldOre 116029, the template covers Coal to Cement).
 - Bauxite, SAGas, DLC12Ore1 and DLC12Ore2 are New World only in vanilla, and no mod on mod.io used them in the Old World
   (scan of 925 downloads). Whether a type named after New World Rising needs that DLC is open.
 - Precedents: Kingsgrove adds `GoldOre` to 5000000 with a plain `add` on `/Values/Region`: an own deposit with one blank
