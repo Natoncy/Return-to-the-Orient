@@ -37,6 +37,15 @@ Measured on 296 mines in 35 vanilla moderate pool islands:
 
 General slot rule: every vanilla clay, oil and ore slot has terrain slope <= 0.12 for a full tile in every direction. Work-area slots are the opposite (median 0.74): they belong on a hillside.
 
+## Arctic mines
+
+Measured on the 21 mine slots (placeholder 116037) of the eight vanilla islands `colony03_a01_01..08`, with the gold mine 116029 (`mining_colony03_01`). Heights were read on copies with all heights stretched 1.3 x; the values here are divided by that.
+
+- Same footprint as the Old World's ore mines: front 3x3 (x, z +-1.5), back block x 1.5..6.5, z +-2.5, mountain = local +x. Level to local x 5, the foot at 5.5-6, about 1.8 up at 7 and 3 up at 9.
+- The work area (slot 1000253, asset 116031: rail `mining_01/mining_rail_01.cfg` and a working place) lies 9-14 tiles away and 4-7 up, up to 10 to the side.
+- **The rail is drawn by the game through the building.** It starts at the `.ifo` dummy `mining_ground` (0.55, 0.06, 0.02), runs along local z 0 and is about 0.8 up at x 3, 1.3 up at x 4 with z up to +-1.7. Keep the strip z +-0.4 from x 0.5 to the back of the model free, and do not move that dummy.
+- The four glaciers `colony03_a02_01..04` have only gas slots (113750).
+
 ## Moving a slot
 
 - "Back" and "move" are ambiguous. Agree on "toward the mountain" or "away from it" first.
