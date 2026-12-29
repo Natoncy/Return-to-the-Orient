@@ -75,7 +75,7 @@ Mostly checked in software renders; the picker facts come from game screenshots.
 
 ## Light and shadow faults
 
-- **Dark jagged patches with the straight edges of triangles, looking like shadows**: check the smaller mips of the normal map. `texconv -m 0` weights the colours by alpha; a normal map's alpha is the gloss, so at gloss 0 the normals in every smaller mip become 0. Always add `-sepalpha` for normal maps. The largest mip is fine, so a check of the full-size picture finds nothing, and decoding with `texconv -m 0` rebuilds the mips: cut the stored mip out of the file to look at it. Applies to every model, not only portraits.
+- **Dark jagged patches with the straight edges of triangles, looking like shadows**: check the smaller mips of the normal map. `texconv -m 0` weights the colours by alpha; a normal map's alpha is the gloss, so at gloss 0 the normals in every smaller mip become 0. Always add `-sepalpha` for normal maps, but not for colour maps with a cut-out alpha, whose hidden colours would bleed in. The largest mip is fine, so a check of the full-size picture finds nothing, and decoding with `texconv -m 0` rebuilds the mips: cut the stored mip out of the file to look at it. Applies to every model, not only portraits. Confirmed in game on a portrait.
 - **No switch for shadows**: no shader reads `cModelShadowBias`, and `CastShadows` was only found on particles. The diffuse alpha is no way out either, ShaderID 8 cuts the visible model by it too.
 - **Pixelated light on hair in game, fine at level 0**: damaged normal map levels, see Pillow in [texture-formats-and-lods.md](texture-formats-and-lods.md).
 

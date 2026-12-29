@@ -1,0 +1,2177 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "12",
+  "SoundbankVersion": "135",
+  "RootPaths": {
+   "ProjectRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_6karim\\",
+   "SourceFilesRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_6karim\\.cache\\Windows\\",
+   "SoundBanksRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_6karim\\GeneratedSoundBanks\\Windows\\",
+   "ExternalSourcesInputFile": "",
+   "ExternalSourcesOutputRoot": "C:\\Users\\maxim\\Documents\\Anno 1800\\mods\\[Addon] Return to the Orient\\.misc_data\\data\\sound\\wwise\\Anno1800_wwise_Project_6karim\\GeneratedSoundBanks\\Windows"
+  },
+  "DialogueEvents": [],
+  "StreamedFiles": [],
+  "MediaFilesNotInAnyBank": [],
+  "SoundBanks": [
+   {
+    "Id": "1355168291",
+    "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
+    "Language": "SFX",
+    "Hash": "1034224485",
+    "ObjectPath": "Init",
+    "ShortName": "Init",
+    "Path": "Init.bnk",
+    "GameParameters": [
+     {
+      "Id": "1322396954",
+      "Name": "Menu_Volume_Master",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_Master",
+      "GUID": "{75985DEF-F0E6-45E1-8B90-BF008EE66803}"
+     }
+    ]
+   },
+   {
+    "Id": "1403272298",
+    "GUID": "{D60772BF-3384-4DB1-BE90-7318841F7525}",
+    "Language": "ru_ru",
+    "Hash": "4207478560",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Natoncy_Orient_Karim",
+    "ShortName": "Natoncy_Orient_Karim",
+    "Path": "ru_ru\\Natoncy_Orient_Karim.bnk",
+    "IncludedEvents": [
+     {
+      "Id": "368480028",
+      "Name": "Play_karim_203781",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_203781",
+      "GUID": "{B61434E6-51E8-4103-988E-6B31ED260800}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.985306",
+      "DurationMax": "1.985306",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "481408859",
+        "Language": "ru_ru",
+        "ShortName": "karim_203781.wav",
+        "Path": "Voices\\ru_ru\\karim_203781_FE7F28FA.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417910",
+      "Name": "Play_karim_7026600",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026600",
+      "GUID": "{D2CE03EA-99BB-4E55-9CEB-06EBE2B955FB}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.616326",
+      "DurationMax": "5.616326",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "763631582",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026600.wav",
+        "Path": "Voices\\ru_ru\\karim_7026600_02F5EAE9.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417911",
+      "Name": "Play_karim_7026601",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026601",
+      "GUID": "{A7C0D9F6-B9DC-4C72-BD6B-35AC73936C49}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.093877",
+      "DurationMax": "5.093877",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "626235029",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026601.wav",
+        "Path": "Voices\\ru_ru\\karim_7026601_108A4DD0.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417908",
+      "Name": "Play_karim_7026602",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026602",
+      "GUID": "{657F4903-49EC-4A99-A3C9-E2561C14262A}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.407347",
+      "DurationMax": "5.407347",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "839625307",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026602.wav",
+        "Path": "Voices\\ru_ru\\karim_7026602_11347620.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3475640192",
+      "Name": "Play_karim_7026633",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026633",
+      "GUID": "{3B98F525-E995-4F77-8453-E35E4D094034}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.466939",
+      "DurationMax": "4.466939",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "665186360",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026633.wav",
+        "Path": "Voices\\ru_ru\\karim_7026633_E52E9D61.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3475640199",
+      "Name": "Play_karim_7026634",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026634",
+      "GUID": "{98616772-F57A-486C-B7D3-A94E6455D310}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.101224",
+      "DurationMax": "4.101224",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "334954451",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026634.wav",
+        "Path": "Voices\\ru_ru\\karim_7026634_9E3264E4.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305941",
+      "Name": "Play_karim_7026650",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026650",
+      "GUID": "{5EF03498-18E5-4DEE-A39D-A310EA591139}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.899592",
+      "DurationMax": "2.899592",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "790296122",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026650.wav",
+        "Path": "Voices\\ru_ru\\karim_7026650_C40B1B14.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305940",
+      "Name": "Play_karim_7026651",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026651",
+      "GUID": "{66E218F5-C7EE-4D9E-A5EA-C292AF02BA02}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.04898",
+      "DurationMax": "4.04898",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "989561964",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026651.wav",
+        "Path": "Voices\\ru_ru\\karim_7026651_49643469.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305943",
+      "Name": "Play_karim_7026652",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026652",
+      "GUID": "{051633BE-E0F0-4766-8797-EF187FD48828}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.642449",
+      "DurationMax": "5.642449",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "264950382",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026652.wav",
+        "Path": "Voices\\ru_ru\\karim_7026652_2F38839E.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973084",
+      "Name": "Play_karim_7026660",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026660",
+      "GUID": "{2DE93DBA-46D1-4AA2-9994-DE960C8A43E6}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.448163",
+      "DurationMax": "3.448163",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "692029923",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026660.wav",
+        "Path": "Voices\\ru_ru\\karim_7026660_46AD074D.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973085",
+      "Name": "Play_karim_7026661",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026661",
+      "GUID": "{FF934F04-05DA-4476-87BF-96A601BB6A29}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.832653",
+      "DurationMax": "4.832653",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "974985633",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026661.wav",
+        "Path": "Voices\\ru_ru\\karim_7026661_F8B4DB82.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973087",
+      "Name": "Play_karim_7026663",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026663",
+      "GUID": "{6420E186-F4A1-4F54-89DB-D2F866887ACF}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.179592",
+      "DurationMax": "4.179592",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "793910070",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026663.wav",
+        "Path": "Voices\\ru_ru\\karim_7026663_A298A15F.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973080",
+      "Name": "Play_karim_7026664",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026664",
+      "GUID": "{65D45641-5915-424D-BE0F-864BC8A50F80}",
+      "DurationType": "OneShot",
+      "DurationMin": "6.217143",
+      "DurationMax": "6.217143",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "162400685",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026664.wav",
+        "Path": "Voices\\ru_ru\\karim_7026664_6F5FAFA3.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542750667",
+      "Name": "Play_karim_7026674",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026674",
+      "GUID": "{9DF7D276-56EF-4221-A56D-04B66B0187A1}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.709388",
+      "DurationMax": "3.709388",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "110565769",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026674.wav",
+        "Path": "Voices\\ru_ru\\karim_7026674_DB273487.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785861",
+      "Name": "Play_karim_7026720",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026720",
+      "GUID": "{E8BACEBE-BC07-4C86-92E0-B6C4F1FBB64D}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.873469",
+      "DurationMax": "2.873469",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "275927997",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026720.wav",
+        "Path": "Voices\\ru_ru\\karim_7026720_C04A892E.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785860",
+      "Name": "Play_karim_7026721",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026721",
+      "GUID": "{1809E81D-8089-4A0E-8D00-75D3A0E9DFFF}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.847347",
+      "DurationMax": "2.847347",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "151388471",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026721.wav",
+        "Path": "Voices\\ru_ru\\karim_7026721_4FBA0100.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785863",
+      "Name": "Play_karim_7026722",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026722",
+      "GUID": "{C2473D3A-AE9E-4B10-B762-65F64A7C4490}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.675919",
+      "DurationMax": "4.675919",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "216408092",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026722.wav",
+        "Path": "Voices\\ru_ru\\karim_7026722_A4269B0F.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008274",
+      "Name": "Play_karim_7026730",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026730",
+      "GUID": "{113F1245-A913-4D40-8FED-0D893E06BF1B}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.73551",
+      "DurationMax": "3.73551",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "164031991",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026730.wav",
+        "Path": "Voices\\ru_ru\\karim_7026730_2893A278.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008275",
+      "Name": "Play_karim_7026731",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026731",
+      "GUID": "{0A9E260F-E82D-472E-B655-5E73E3DFA914}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.918367",
+      "DurationMax": "3.918367",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "467729135",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026731.wav",
+        "Path": "Voices\\ru_ru\\karim_7026731_1F69D9B3.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008272",
+      "Name": "Play_karim_7026732",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026732",
+      "GUID": "{ED5C6249-0383-4F2C-B426-2B936F30A365}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.168163",
+      "DurationMax": "2.168163",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "924673225",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026732.wav",
+        "Path": "Voices\\ru_ru\\karim_7026732_AE96071F.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3526120243",
+      "Name": "Play_karim_7026740",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026740",
+      "GUID": "{8FB7D58F-7545-4FC3-9253-5BF5D204BEE7}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.63102",
+      "DurationMax": "3.63102",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "114929912",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026740.wav",
+        "Path": "Voices\\ru_ru\\karim_7026740_F4B6DB3D.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3526120242",
+      "Name": "Play_karim_7026741",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026741",
+      "GUID": "{3EEE77E4-9A57-4C91-B5C4-826B9BB48544}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.15347",
+      "DurationMax": "4.15347",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "819188166",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026741.wav",
+        "Path": "Voices\\ru_ru\\karim_7026741_1510B9C0.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3509342528",
+      "Name": "Play_karim_7026750",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026750",
+      "GUID": "{E7136F94-2600-4E72-8BB4-5DBC85B9C77D}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.813878",
+      "DurationMax": "3.813878",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "666357609",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026750.wav",
+        "Path": "Voices\\ru_ru\\karim_7026750_6AABE4BE.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3509342529",
+      "Name": "Play_karim_7026751",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026751",
+      "GUID": "{AE45FFA2-BAF5-4589-A6DA-923E16DAF4BD}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.970612",
+      "DurationMax": "3.970612",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "655773524",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026751.wav",
+        "Path": "Voices\\ru_ru\\karim_7026751_19E9AAB5.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675417",
+      "Name": "Play_karim_7026760",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026760",
+      "GUID": "{7C717F5E-FB4F-4C14-838A-5ADABFC56E82}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.291429",
+      "DurationMax": "3.291429",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "519982681",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026760.wav",
+        "Path": "Voices\\ru_ru\\karim_7026760_1023A4EE.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675416",
+      "Name": "Play_karim_7026761",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026761",
+      "GUID": "{240E6E11-6228-4F86-9D8A-9A0A488AD05B}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.194286",
+      "DurationMax": "2.194286",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "403455346",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026761.wav",
+        "Path": "Voices\\ru_ru\\karim_7026761_AD5415CB.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675419",
+      "Name": "Play_karim_7026762",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026762",
+      "GUID": "{017AC1D1-1636-48D8-9FA1-288AFB5E6AFB}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.422041",
+      "DurationMax": "3.422041",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "18317077",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026762.wav",
+        "Path": "Voices\\ru_ru\\karim_7026762_E78EAD7D.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542897830",
+      "Name": "Play_karim_7026770",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026770",
+      "GUID": "{408F4242-0B01-4997-A20A-595BABF9BF6A}",
+      "DurationType": "OneShot",
+      "DurationMin": "9.508572",
+      "DurationMax": "9.508572",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "51557335",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026770.wav",
+        "Path": "Voices\\ru_ru\\karim_7026770_E7D43D6B.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542897831",
+      "Name": "Play_karim_7026771",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026771",
+      "GUID": "{003192B4-F259-4F50-AB0E-08695EC0FF0A}",
+      "DurationType": "OneShot",
+      "DurationMin": "6.478367",
+      "DurationMax": "6.478367",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "140423467",
+        "Language": "ru_ru",
+        "ShortName": "karim_7026771.wav",
+        "Path": "Voices\\ru_ru\\karim_7026771_6DEFB584.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3162825436",
+      "Name": "Play_karim_7050030",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7050030",
+      "GUID": "{A359D662-A37D-4677-B6B6-C9003E86E449}",
+      "DurationType": "OneShot",
+      "DurationMin": "13.139592",
+      "DurationMax": "13.139592",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "826191590",
+        "Language": "ru_ru",
+        "ShortName": "karim_7050030.wav",
+        "Path": "Voices\\ru_ru\\karim_7050030_DBC2E207.wem"
+       }
+      ]
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "1322396954",
+      "Name": "Menu_Volume_Master",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_Master",
+      "GUID": "{75985DEF-F0E6-45E1-8B90-BF008EE66803}"
+     },
+     {
+      "Id": "3305957125",
+      "Name": "Menu_Volume_VO",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_VO",
+      "GUID": "{964F2AAE-50A9-48DB-AD20-50838773A2C5}"
+     }
+    ]
+   },
+   {
+    "Id": "1403272298",
+    "GUID": "{D60772BF-3384-4DB1-BE90-7318841F7525}",
+    "Language": "de_de",
+    "Hash": "3513198133",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Natoncy_Orient_Karim",
+    "ShortName": "Natoncy_Orient_Karim",
+    "Path": "de_de\\Natoncy_Orient_Karim.bnk",
+    "IncludedEvents": [
+     {
+      "Id": "368480028",
+      "Name": "Play_karim_203781",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_203781",
+      "GUID": "{B61434E6-51E8-4103-988E-6B31ED260800}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.507755",
+      "DurationMax": "2.507755",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "988495651",
+        "Language": "de_de",
+        "ShortName": "karim_203781.wav",
+        "Path": "Voices\\de_de\\karim_203781_90ED44DB.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417910",
+      "Name": "Play_karim_7026600",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026600",
+      "GUID": "{D2CE03EA-99BB-4E55-9CEB-06EBE2B955FB}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.996735",
+      "DurationMax": "3.996735",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "432368951",
+        "Language": "de_de",
+        "ShortName": "karim_7026600.wav",
+        "Path": "Voices\\de_de\\karim_7026600_1731B1AD.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417911",
+      "Name": "Play_karim_7026601",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026601",
+      "GUID": "{A7C0D9F6-B9DC-4C72-BD6B-35AC73936C49}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.937143",
+      "DurationMax": "4.937143",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "883154740",
+        "Language": "de_de",
+        "ShortName": "karim_7026601.wav",
+        "Path": "Voices\\de_de\\karim_7026601_E2685993.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417908",
+      "Name": "Play_karim_7026602",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026602",
+      "GUID": "{657F4903-49EC-4A99-A3C9-E2561C14262A}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.466939",
+      "DurationMax": "4.466939",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "506370800",
+        "Language": "de_de",
+        "ShortName": "karim_7026602.wav",
+        "Path": "Voices\\de_de\\karim_7026602_535E3E7E.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3475640192",
+      "Name": "Play_karim_7026633",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026633",
+      "GUID": "{3B98F525-E995-4F77-8453-E35E4D094034}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.702041",
+      "DurationMax": "4.702041",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "510214108",
+        "Language": "de_de",
+        "ShortName": "karim_7026633.wav",
+        "Path": "Voices\\de_de\\karim_7026633_9F11AA3F.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3475640199",
+      "Name": "Play_karim_7026634",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026634",
+      "GUID": "{98616772-F57A-486C-B7D3-A94E6455D310}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.73551",
+      "DurationMax": "3.73551",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "133210119",
+        "Language": "de_de",
+        "ShortName": "karim_7026634.wav",
+        "Path": "Voices\\de_de\\karim_7026634_87B9F5AB.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305941",
+      "Name": "Play_karim_7026650",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026650",
+      "GUID": "{5EF03498-18E5-4DEE-A39D-A310EA591139}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.638367",
+      "DurationMax": "2.638367",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "830978554",
+        "Language": "de_de",
+        "ShortName": "karim_7026650.wav",
+        "Path": "Voices\\de_de\\karim_7026650_84C70EF9.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305940",
+      "Name": "Play_karim_7026651",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026651",
+      "GUID": "{66E218F5-C7EE-4D9E-A5EA-C292AF02BA02}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.873469",
+      "DurationMax": "2.873469",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "575314005",
+        "Language": "de_de",
+        "ShortName": "karim_7026651.wav",
+        "Path": "Voices\\de_de\\karim_7026651_4ACB4FBA.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305943",
+      "Name": "Play_karim_7026652",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026652",
+      "GUID": "{051633BE-E0F0-4766-8797-EF187FD48828}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.101224",
+      "DurationMax": "4.101224",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "992274250",
+        "Language": "de_de",
+        "ShortName": "karim_7026652.wav",
+        "Path": "Voices\\de_de\\karim_7026652_27C9188D.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973084",
+      "Name": "Play_karim_7026660",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026660",
+      "GUID": "{2DE93DBA-46D1-4AA2-9994-DE960C8A43E6}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.638367",
+      "DurationMax": "2.638367",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "65046430",
+        "Language": "de_de",
+        "ShortName": "karim_7026660.wav",
+        "Path": "Voices\\de_de\\karim_7026660_B9783F08.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973085",
+      "Name": "Play_karim_7026661",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026661",
+      "GUID": "{FF934F04-05DA-4476-87BF-96A601BB6A29}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.004082",
+      "DurationMax": "3.004082",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "988342532",
+        "Language": "de_de",
+        "ShortName": "karim_7026661.wav",
+        "Path": "Voices\\de_de\\karim_7026661_1E202767.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973087",
+      "Name": "Play_karim_7026663",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026663",
+      "GUID": "{6420E186-F4A1-4F54-89DB-D2F866887ACF}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.474286",
+      "DurationMax": "3.474286",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "226692961",
+        "Language": "de_de",
+        "ShortName": "karim_7026663.wav",
+        "Path": "Voices\\de_de\\karim_7026663_DE8B13B7.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973080",
+      "Name": "Play_karim_7026664",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026664",
+      "GUID": "{65D45641-5915-424D-BE0F-864BC8A50F80}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.866122",
+      "DurationMax": "3.866122",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "47332650",
+        "Language": "de_de",
+        "ShortName": "karim_7026664.wav",
+        "Path": "Voices\\de_de\\karim_7026664_579FF004.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542750667",
+      "Name": "Play_karim_7026674",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026674",
+      "GUID": "{9DF7D276-56EF-4221-A56D-04B66B0187A1}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.265306",
+      "DurationMax": "3.265306",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "643249385",
+        "Language": "de_de",
+        "ShortName": "karim_7026674.wav",
+        "Path": "Voices\\de_de\\karim_7026674_48AB3F04.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785861",
+      "Name": "Play_karim_7026720",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026720",
+      "GUID": "{E8BACEBE-BC07-4C86-92E0-B6C4F1FBB64D}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.821224",
+      "DurationMax": "2.821224",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "289836282",
+        "Language": "de_de",
+        "ShortName": "karim_7026720.wav",
+        "Path": "Voices\\de_de\\karim_7026720_F67C4252.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785860",
+      "Name": "Play_karim_7026721",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026721",
+      "GUID": "{1809E81D-8089-4A0E-8D00-75D3A0E9DFFF}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.56",
+      "DurationMax": "2.56",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "434997892",
+        "Language": "de_de",
+        "ShortName": "karim_7026721.wav",
+        "Path": "Voices\\de_de\\karim_7026721_CE37731E.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785863",
+      "Name": "Play_karim_7026722",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026722",
+      "GUID": "{C2473D3A-AE9E-4B10-B762-65F64A7C4490}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.84",
+      "DurationMax": "3.84",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "800659934",
+        "Language": "de_de",
+        "ShortName": "karim_7026722.wav",
+        "Path": "Voices\\de_de\\karim_7026722_3ABC0BDF.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008274",
+      "Name": "Play_karim_7026730",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026730",
+      "GUID": "{113F1245-A913-4D40-8FED-0D893E06BF1B}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.977959",
+      "DurationMax": "2.977959",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "573620997",
+        "Language": "de_de",
+        "ShortName": "karim_7026730.wav",
+        "Path": "Voices\\de_de\\karim_7026730_F4F482A3.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008275",
+      "Name": "Play_karim_7026731",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026731",
+      "GUID": "{0A9E260F-E82D-472E-B655-5E73E3DFA914}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.84",
+      "DurationMax": "3.84",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "876375179",
+        "Language": "de_de",
+        "ShortName": "karim_7026731.wav",
+        "Path": "Voices\\de_de\\karim_7026731_9CD23F1C.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008272",
+      "Name": "Play_karim_7026732",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026732",
+      "GUID": "{ED5C6249-0383-4F2C-B426-2B936F30A365}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.507755",
+      "DurationMax": "2.507755",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "867995103",
+        "Language": "de_de",
+        "ShortName": "karim_7026732.wav",
+        "Path": "Voices\\de_de\\karim_7026732_D4F2269B.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3526120243",
+      "Name": "Play_karim_7026740",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026740",
+      "GUID": "{8FB7D58F-7545-4FC3-9253-5BF5D204BEE7}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.168163",
+      "DurationMax": "2.168163",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "705263483",
+        "Language": "de_de",
+        "ShortName": "karim_7026740.wav",
+        "Path": "Voices\\de_de\\karim_7026740_49FC3285.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3526120242",
+      "Name": "Play_karim_7026741",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026741",
+      "GUID": "{3EEE77E4-9A57-4C91-B5C4-826B9BB48544}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.795102",
+      "DurationMax": "2.795102",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "671469052",
+        "Language": "de_de",
+        "ShortName": "karim_7026741.wav",
+        "Path": "Voices\\de_de\\karim_7026741_3D496AA7.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3509342528",
+      "Name": "Play_karim_7026750",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026750",
+      "GUID": "{E7136F94-2600-4E72-8BB4-5DBC85B9C77D}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.194286",
+      "DurationMax": "2.194286",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "821657076",
+        "Language": "de_de",
+        "ShortName": "karim_7026750.wav",
+        "Path": "Voices\\de_de\\karim_7026750_2B9F603D.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3509342529",
+      "Name": "Play_karim_7026751",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026751",
+      "GUID": "{AE45FFA2-BAF5-4589-A6DA-923E16DAF4BD}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.030204",
+      "DurationMax": "3.030204",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "727389237",
+        "Language": "de_de",
+        "ShortName": "karim_7026751.wav",
+        "Path": "Voices\\de_de\\karim_7026751_206B5B34.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675417",
+      "Name": "Play_karim_7026760",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026760",
+      "GUID": "{7C717F5E-FB4F-4C14-838A-5ADABFC56E82}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.977959",
+      "DurationMax": "2.977959",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "266902526",
+        "Language": "de_de",
+        "ShortName": "karim_7026760.wav",
+        "Path": "Voices\\de_de\\karim_7026760_31CE0500.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675416",
+      "Name": "Play_karim_7026761",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026761",
+      "GUID": "{240E6E11-6228-4F86-9D8A-9A0A488AD05B}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.436735",
+      "DurationMax": "1.436735",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "459508062",
+        "Language": "de_de",
+        "ShortName": "karim_7026761.wav",
+        "Path": "Voices\\de_de\\karim_7026761_B50FF999.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675419",
+      "Name": "Play_karim_7026762",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026762",
+      "GUID": "{017AC1D1-1636-48D8-9FA1-288AFB5E6AFB}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.474286",
+      "DurationMax": "3.474286",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "666399422",
+        "Language": "de_de",
+        "ShortName": "karim_7026762.wav",
+        "Path": "Voices\\de_de\\karim_7026762_DE8B13B7.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542897830",
+      "Name": "Play_karim_7026770",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026770",
+      "GUID": "{408F4242-0B01-4997-A20A-595BABF9BF6A}",
+      "DurationType": "OneShot",
+      "DurationMin": "7.183673",
+      "DurationMax": "7.183673",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "193768929",
+        "Language": "de_de",
+        "ShortName": "karim_7026770.wav",
+        "Path": "Voices\\de_de\\karim_7026770_C653F0C9.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542897831",
+      "Name": "Play_karim_7026771",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026771",
+      "GUID": "{003192B4-F259-4F50-AB0E-08695EC0FF0A}",
+      "DurationType": "OneShot",
+      "DurationMin": "6.19102",
+      "DurationMax": "6.19102",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "11345954",
+        "Language": "de_de",
+        "ShortName": "karim_7026771.wav",
+        "Path": "Voices\\de_de\\karim_7026771_332D0F12.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3162825436",
+      "Name": "Play_karim_7050030",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7050030",
+      "GUID": "{A359D662-A37D-4677-B6B6-C9003E86E449}",
+      "DurationType": "OneShot",
+      "DurationMin": "8.071836",
+      "DurationMax": "8.071836",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "586347354",
+        "Language": "de_de",
+        "ShortName": "karim_7050030.wav",
+        "Path": "Voices\\de_de\\karim_7050030_C42317A1.wem"
+       }
+      ]
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "1322396954",
+      "Name": "Menu_Volume_Master",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_Master",
+      "GUID": "{75985DEF-F0E6-45E1-8B90-BF008EE66803}"
+     },
+     {
+      "Id": "3305957125",
+      "Name": "Menu_Volume_VO",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_VO",
+      "GUID": "{964F2AAE-50A9-48DB-AD20-50838773A2C5}"
+     }
+    ]
+   },
+   {
+    "Id": "1403272298",
+    "GUID": "{D60772BF-3384-4DB1-BE90-7318841F7525}",
+    "Language": "fr_fr",
+    "Hash": "1963338749",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Natoncy_Orient_Karim",
+    "ShortName": "Natoncy_Orient_Karim",
+    "Path": "fr_fr\\Natoncy_Orient_Karim.bnk",
+    "IncludedEvents": [
+     {
+      "Id": "368480028",
+      "Name": "Play_karim_203781",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_203781",
+      "GUID": "{B61434E6-51E8-4103-988E-6B31ED260800}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.011429",
+      "DurationMax": "2.011429",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "633066980",
+        "Language": "fr_fr",
+        "ShortName": "karim_203781.wav",
+        "Path": "Voices\\fr_fr\\karim_203781_AEE9211B.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417910",
+      "Name": "Play_karim_7026600",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026600",
+      "GUID": "{D2CE03EA-99BB-4E55-9CEB-06EBE2B955FB}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.683265",
+      "DurationMax": "3.683265",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "663482375",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026600.wav",
+        "Path": "Voices\\fr_fr\\karim_7026600_5B5BBD63.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417911",
+      "Name": "Play_karim_7026601",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026601",
+      "GUID": "{A7C0D9F6-B9DC-4C72-BD6B-35AC73936C49}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.552653",
+      "DurationMax": "3.552653",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "839657171",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026601.wav",
+        "Path": "Voices\\fr_fr\\karim_7026601_C0343E6D.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417908",
+      "Name": "Play_karim_7026602",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026602",
+      "GUID": "{657F4903-49EC-4A99-A3C9-E2561C14262A}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.004082",
+      "DurationMax": "3.004082",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "615001034",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026602.wav",
+        "Path": "Voices\\fr_fr\\karim_7026602_FF4F21D6.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3475640192",
+      "Name": "Play_karim_7026633",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026633",
+      "GUID": "{3B98F525-E995-4F77-8453-E35E4D094034}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.63102",
+      "DurationMax": "3.63102",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "872261113",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026633.wav",
+        "Path": "Voices\\fr_fr\\karim_7026633_E973FBE6.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3475640199",
+      "Name": "Play_karim_7026634",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026634",
+      "GUID": "{98616772-F57A-486C-B7D3-A94E6455D310}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.429388",
+      "DurationMax": "2.429388",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "690951029",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026634.wav",
+        "Path": "Voices\\fr_fr\\karim_7026634_7BD6820A.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305941",
+      "Name": "Play_karim_7026650",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026650",
+      "GUID": "{5EF03498-18E5-4DEE-A39D-A310EA591139}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.011429",
+      "DurationMax": "2.011429",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "277384962",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026650.wav",
+        "Path": "Voices\\fr_fr\\karim_7026650_981C23CB.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305940",
+      "Name": "Play_karim_7026651",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026651",
+      "GUID": "{66E218F5-C7EE-4D9E-A5EA-C292AF02BA02}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.795102",
+      "DurationMax": "2.795102",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "1061293935",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026651.wav",
+        "Path": "Voices\\fr_fr\\karim_7026651_0E96A707.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305943",
+      "Name": "Play_karim_7026652",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026652",
+      "GUID": "{051633BE-E0F0-4766-8797-EF187FD48828}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.899592",
+      "DurationMax": "2.899592",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "273635077",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026652.wav",
+        "Path": "Voices\\fr_fr\\karim_7026652_F8146664.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973084",
+      "Name": "Play_karim_7026660",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026660",
+      "GUID": "{2DE93DBA-46D1-4AA2-9994-DE960C8A43E6}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.906939",
+      "DurationMax": "1.906939",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "171447014",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026660.wav",
+        "Path": "Voices\\fr_fr\\karim_7026660_F5718CA6.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973085",
+      "Name": "Play_karim_7026661",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026661",
+      "GUID": "{FF934F04-05DA-4476-87BF-96A601BB6A29}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.168163",
+      "DurationMax": "2.168163",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "311437663",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026661.wav",
+        "Path": "Voices\\fr_fr\\karim_7026661_7FA4657F.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973087",
+      "Name": "Play_karim_7026663",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026663",
+      "GUID": "{6420E186-F4A1-4F54-89DB-D2F866887ACF}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.429388",
+      "DurationMax": "2.429388",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "501631185",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026663.wav",
+        "Path": "Voices\\fr_fr\\karim_7026663_7BD6820A.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973080",
+      "Name": "Play_karim_7026664",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026664",
+      "GUID": "{65D45641-5915-424D-BE0F-864BC8A50F80}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.265306",
+      "DurationMax": "3.265306",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "877414264",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026664.wav",
+        "Path": "Voices\\fr_fr\\karim_7026664_303F1EE4.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542750667",
+      "Name": "Play_karim_7026674",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026674",
+      "GUID": "{9DF7D276-56EF-4221-A56D-04B66B0187A1}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.873469",
+      "DurationMax": "2.873469",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "428598153",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026674.wav",
+        "Path": "Voices\\fr_fr\\karim_7026674_73820995.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785861",
+      "Name": "Play_karim_7026720",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026720",
+      "GUID": "{E8BACEBE-BC07-4C86-92E0-B6C4F1FBB64D}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.776327",
+      "DurationMax": "1.776327",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "90243638",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026720.wav",
+        "Path": "Voices\\fr_fr\\karim_7026720_1FABC0DD.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785860",
+      "Name": "Play_karim_7026721",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026721",
+      "GUID": "{1809E81D-8089-4A0E-8D00-75D3A0E9DFFF}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.862041",
+      "DurationMax": "0.862041",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "298186991",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026721.wav",
+        "Path": "Voices\\fr_fr\\karim_7026721_48A050B9.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785863",
+      "Name": "Play_karim_7026722",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026722",
+      "GUID": "{C2473D3A-AE9E-4B10-B762-65F64A7C4490}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.343673",
+      "DurationMax": "3.343673",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "112279066",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026722.wav",
+        "Path": "Voices\\fr_fr\\karim_7026722_23BB4C51.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008274",
+      "Name": "Play_karim_7026730",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026730",
+      "GUID": "{113F1245-A913-4D40-8FED-0D893E06BF1B}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.298775",
+      "DurationMax": "2.298775",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "729537211",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026730.wav",
+        "Path": "Voices\\fr_fr\\karim_7026730_DC589B1B.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008275",
+      "Name": "Play_karim_7026731",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026731",
+      "GUID": "{0A9E260F-E82D-472E-B655-5E73E3DFA914}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.35102",
+      "DurationMax": "2.35102",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "689115484",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026731.wav",
+        "Path": "Voices\\fr_fr\\karim_7026731_815E3A4C.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008272",
+      "Name": "Play_karim_7026732",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026732",
+      "GUID": "{ED5C6249-0383-4F2C-B426-2B936F30A365}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.933061",
+      "DurationMax": "1.933061",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "640200465",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026732.wav",
+        "Path": "Voices\\fr_fr\\karim_7026732_9D7ACB6E.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3526120243",
+      "Name": "Play_karim_7026740",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026740",
+      "GUID": "{8FB7D58F-7545-4FC3-9253-5BF5D204BEE7}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.410612",
+      "DurationMax": "1.410612",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "295041067",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026740.wav",
+        "Path": "Voices\\fr_fr\\karim_7026740_E6A06E16.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3526120242",
+      "Name": "Play_karim_7026741",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026741",
+      "GUID": "{3EEE77E4-9A57-4C91-B5C4-826B9BB48544}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.194286",
+      "DurationMax": "2.194286",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "1053095816",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026741.wav",
+        "Path": "Voices\\fr_fr\\karim_7026741_AE96071F.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3509342528",
+      "Name": "Play_karim_7026750",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026750",
+      "GUID": "{E7136F94-2600-4E72-8BB4-5DBC85B9C77D}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.959184",
+      "DurationMax": "1.959184",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "399355971",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026750.wav",
+        "Path": "Voices\\fr_fr\\karim_7026750_981C23CB.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3509342529",
+      "Name": "Play_karim_7026751",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026751",
+      "GUID": "{AE45FFA2-BAF5-4589-A6DA-923E16DAF4BD}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.481633",
+      "DurationMax": "2.481633",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "198151508",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026751.wav",
+        "Path": "Voices\\fr_fr\\karim_7026751_5596F2AB.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675417",
+      "Name": "Play_karim_7026760",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026760",
+      "GUID": "{7C717F5E-FB4F-4C14-838A-5ADABFC56E82}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.533878",
+      "DurationMax": "2.533878",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "424776426",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026760.wav",
+        "Path": "Voices\\fr_fr\\karim_7026760_23655347.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675416",
+      "Name": "Play_karim_7026761",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026761",
+      "GUID": "{240E6E11-6228-4F86-9D8A-9A0A488AD05B}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.567347",
+      "DurationMax": "1.567347",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "324094396",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026761.wav",
+        "Path": "Voices\\fr_fr\\karim_7026761_B90140D4.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675419",
+      "Name": "Play_karim_7026762",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026762",
+      "GUID": "{017AC1D1-1636-48D8-9FA1-288AFB5E6AFB}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.959184",
+      "DurationMax": "1.959184",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "502057645",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026762.wav",
+        "Path": "Voices\\fr_fr\\karim_7026762_75A00CB8.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542897830",
+      "Name": "Play_karim_7026770",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026770",
+      "GUID": "{408F4242-0B01-4997-A20A-595BABF9BF6A}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.668571",
+      "DurationMax": "5.668571",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "96769536",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026770.wav",
+        "Path": "Voices\\fr_fr\\karim_7026770_07217D65.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542897831",
+      "Name": "Play_karim_7026771",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026771",
+      "GUID": "{003192B4-F259-4F50-AB0E-08695EC0FF0A}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.179592",
+      "DurationMax": "4.179592",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "357184190",
+        "Language": "fr_fr",
+        "ShortName": "karim_7026771.wav",
+        "Path": "Voices\\fr_fr\\karim_7026771_9A64D5AC.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3162825436",
+      "Name": "Play_karim_7050030",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7050030",
+      "GUID": "{A359D662-A37D-4677-B6B6-C9003E86E449}",
+      "DurationType": "OneShot",
+      "DurationMin": "7.915102",
+      "DurationMax": "7.915102",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "988000338",
+        "Language": "fr_fr",
+        "ShortName": "karim_7050030.wav",
+        "Path": "Voices\\fr_fr\\karim_7050030_F48E91FD.wem"
+       }
+      ]
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "1322396954",
+      "Name": "Menu_Volume_Master",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_Master",
+      "GUID": "{75985DEF-F0E6-45E1-8B90-BF008EE66803}"
+     },
+     {
+      "Id": "3305957125",
+      "Name": "Menu_Volume_VO",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_VO",
+      "GUID": "{964F2AAE-50A9-48DB-AD20-50838773A2C5}"
+     }
+    ]
+   },
+   {
+    "Id": "1403272298",
+    "GUID": "{D60772BF-3384-4DB1-BE90-7318841F7525}",
+    "Language": "en_us",
+    "Hash": "1343005346",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Natoncy_Orient_Karim",
+    "ShortName": "Natoncy_Orient_Karim",
+    "Path": "en_us\\Natoncy_Orient_Karim.bnk",
+    "IncludedEvents": [
+     {
+      "Id": "368480028",
+      "Name": "Play_karim_203781",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_203781",
+      "GUID": "{B61434E6-51E8-4103-988E-6B31ED260800}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.899592",
+      "DurationMax": "2.899592",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "899644487",
+        "Language": "en_us",
+        "ShortName": "karim_203781.wav",
+        "Path": "Voices\\en_us\\karim_203781_4F7D7031.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417910",
+      "Name": "Play_karim_7026600",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026600",
+      "GUID": "{D2CE03EA-99BB-4E55-9CEB-06EBE2B955FB}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.534195",
+      "DurationMax": "4.534195",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "851748924",
+        "Language": "en_us",
+        "ShortName": "karim_7026600.wav",
+        "Path": "Voices\\en_us\\karim_7026600_BD1475AC.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417911",
+      "Name": "Play_karim_7026601",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026601",
+      "GUID": "{A7C0D9F6-B9DC-4C72-BD6B-35AC73936C49}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.570023",
+      "DurationMax": "4.570023",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "144833122",
+        "Language": "en_us",
+        "ShortName": "karim_7026601.wav",
+        "Path": "Voices\\en_us\\karim_7026601_815219C2.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3492417908",
+      "Name": "Play_karim_7026602",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026602",
+      "GUID": "{657F4903-49EC-4A99-A3C9-E2561C14262A}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.477778",
+      "DurationMax": "3.477778",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "92215472",
+        "Language": "en_us",
+        "ShortName": "karim_7026602.wav",
+        "Path": "Voices\\en_us\\karim_7026602_AB73A407.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3475640192",
+      "Name": "Play_karim_7026633",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026633",
+      "GUID": "{3B98F525-E995-4F77-8453-E35E4D094034}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.899343",
+      "DurationMax": "4.899343",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "94042073",
+        "Language": "en_us",
+        "ShortName": "karim_7026633.wav",
+        "Path": "Voices\\en_us\\karim_7026633_B6948991.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3475640199",
+      "Name": "Play_karim_7026634",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026634",
+      "GUID": "{98616772-F57A-486C-B7D3-A94E6455D310}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.617392",
+      "DurationMax": "3.617392",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "264168728",
+        "Language": "en_us",
+        "ShortName": "karim_7026634.wav",
+        "Path": "Voices\\en_us\\karim_7026634_1528228D.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305941",
+      "Name": "Play_karim_7026650",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026650",
+      "GUID": "{5EF03498-18E5-4DEE-A39D-A310EA591139}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.828957",
+      "DurationMax": "2.828957",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "870069345",
+        "Language": "en_us",
+        "ShortName": "karim_7026650.wav",
+        "Path": "Voices\\en_us\\karim_7026650_2D84CF85.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305940",
+      "Name": "Play_karim_7026651",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026651",
+      "GUID": "{66E218F5-C7EE-4D9E-A5EA-C292AF02BA02}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.470975",
+      "DurationMax": "3.470975",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "791557953",
+        "Language": "en_us",
+        "ShortName": "karim_7026651.wav",
+        "Path": "Voices\\en_us\\karim_7026651_62F50FB6.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3576305943",
+      "Name": "Play_karim_7026652",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026652",
+      "GUID": "{051633BE-E0F0-4766-8797-EF187FD48828}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.408639",
+      "DurationMax": "4.408639",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "373816070",
+        "Language": "en_us",
+        "ShortName": "karim_7026652.wav",
+        "Path": "Voices\\en_us\\karim_7026652_AC02980F.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973084",
+      "Name": "Play_karim_7026660",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026660",
+      "GUID": "{2DE93DBA-46D1-4AA2-9994-DE960C8A43E6}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.008571",
+      "DurationMax": "3.008571",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "817888736",
+        "Language": "en_us",
+        "ShortName": "karim_7026660.wav",
+        "Path": "Voices\\en_us\\karim_7026660_91F75731.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973085",
+      "Name": "Play_karim_7026661",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026661",
+      "GUID": "{FF934F04-05DA-4476-87BF-96A601BB6A29}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.",
+      "DurationMax": "4.",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "914506239",
+        "Language": "en_us",
+        "ShortName": "karim_7026661.wav",
+        "Path": "Voices\\en_us\\karim_7026661_C48E5688.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973087",
+      "Name": "Play_karim_7026663",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026663",
+      "GUID": "{6420E186-F4A1-4F54-89DB-D2F866887ACF}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.951565",
+      "DurationMax": "3.951565",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "561541351",
+        "Language": "en_us",
+        "ShortName": "karim_7026663.wav",
+        "Path": "Voices\\en_us\\karim_7026663_88D58BAE.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3525973080",
+      "Name": "Play_karim_7026664",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026664",
+      "GUID": "{65D45641-5915-424D-BE0F-864BC8A50F80}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.175941",
+      "DurationMax": "4.175941",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "38436081",
+        "Language": "en_us",
+        "ShortName": "karim_7026664.wav",
+        "Path": "Voices\\en_us\\karim_7026664_44AF5B2D.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542750667",
+      "Name": "Play_karim_7026674",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026674",
+      "GUID": "{9DF7D276-56EF-4221-A56D-04B66B0187A1}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.117982",
+      "DurationMax": "3.117982",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "958195532",
+        "Language": "en_us",
+        "ShortName": "karim_7026674.wav",
+        "Path": "Voices\\en_us\\karim_7026674_83A1F137.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785861",
+      "Name": "Play_karim_7026720",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026720",
+      "GUID": "{E8BACEBE-BC07-4C86-92E0-B6C4F1FBB64D}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.454875",
+      "DurationMax": "2.454875",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "104124388",
+        "Language": "en_us",
+        "ShortName": "karim_7026720.wav",
+        "Path": "Voices\\en_us\\karim_7026720_A33C6C18.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785860",
+      "Name": "Play_karim_7026721",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026721",
+      "GUID": "{1809E81D-8089-4A0E-8D00-75D3A0E9DFFF}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.403764",
+      "DurationMax": "2.403764",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "4738589",
+        "Language": "en_us",
+        "ShortName": "karim_7026721.wav",
+        "Path": "Voices\\en_us\\karim_7026721_465B5F78.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3626785863",
+      "Name": "Play_karim_7026722",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026722",
+      "GUID": "{C2473D3A-AE9E-4B10-B762-65F64A7C4490}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.448775",
+      "DurationMax": "4.448775",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "682774337",
+        "Language": "en_us",
+        "ShortName": "karim_7026722.wav",
+        "Path": "Voices\\en_us\\karim_7026722_66B2AD77.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008274",
+      "Name": "Play_karim_7026730",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026730",
+      "GUID": "{113F1245-A913-4D40-8FED-0D893E06BF1B}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.802993",
+      "DurationMax": "3.802993",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "659685439",
+        "Language": "en_us",
+        "ShortName": "karim_7026730.wav",
+        "Path": "Voices\\en_us\\karim_7026730_077AB31F.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008275",
+      "Name": "Play_karim_7026731",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026731",
+      "GUID": "{0A9E260F-E82D-472E-B655-5E73E3DFA914}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.797801",
+      "DurationMax": "2.797801",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "109958890",
+        "Language": "en_us",
+        "ShortName": "karim_7026731.wav",
+        "Path": "Voices\\en_us\\karim_7026731_21EF83BD.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3610008272",
+      "Name": "Play_karim_7026732",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026732",
+      "GUID": "{ED5C6249-0383-4F2C-B426-2B936F30A365}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.606961",
+      "DurationMax": "2.606961",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "743869204",
+        "Language": "en_us",
+        "ShortName": "karim_7026732.wav",
+        "Path": "Voices\\en_us\\karim_7026732_45E544A8.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3526120243",
+      "Name": "Play_karim_7026740",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026740",
+      "GUID": "{8FB7D58F-7545-4FC3-9253-5BF5D204BEE7}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.030658",
+      "DurationMax": "2.030658",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "377464496",
+        "Language": "en_us",
+        "ShortName": "karim_7026740.wav",
+        "Path": "Voices\\en_us\\karim_7026740_569F7D96.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3526120242",
+      "Name": "Play_karim_7026741",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026741",
+      "GUID": "{3EEE77E4-9A57-4C91-B5C4-826B9BB48544}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.917256",
+      "DurationMax": "2.917256",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "932986269",
+        "Language": "en_us",
+        "ShortName": "karim_7026741.wav",
+        "Path": "Voices\\en_us\\karim_7026741_972ABCAC.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3509342528",
+      "Name": "Play_karim_7026750",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026750",
+      "GUID": "{E7136F94-2600-4E72-8BB4-5DBC85B9C77D}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.676349",
+      "DurationMax": "2.676349",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "73073226",
+        "Language": "en_us",
+        "ShortName": "karim_7026750.wav",
+        "Path": "Voices\\en_us\\karim_7026750_471BB152.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3509342529",
+      "Name": "Play_karim_7026751",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026751",
+      "GUID": "{AE45FFA2-BAF5-4589-A6DA-923E16DAF4BD}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.473787",
+      "DurationMax": "3.473787",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "646112311",
+        "Language": "en_us",
+        "ShortName": "karim_7026751.wav",
+        "Path": "Voices\\en_us\\karim_7026751_37EA37E9.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675417",
+      "Name": "Play_karim_7026760",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026760",
+      "GUID": "{7C717F5E-FB4F-4C14-838A-5ADABFC56E82}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.599955",
+      "DurationMax": "3.599955",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "406162006",
+        "Language": "en_us",
+        "ShortName": "karim_7026760.wav",
+        "Path": "Voices\\en_us\\karim_7026760_014F05D6.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675416",
+      "Name": "Play_karim_7026761",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026761",
+      "GUID": "{240E6E11-6228-4F86-9D8A-9A0A488AD05B}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.12356",
+      "DurationMax": "3.12356",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "577199503",
+        "Language": "en_us",
+        "ShortName": "karim_7026761.wav",
+        "Path": "Voices\\en_us\\karim_7026761_E617FAC9.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3559675419",
+      "Name": "Play_karim_7026762",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026762",
+      "GUID": "{017AC1D1-1636-48D8-9FA1-288AFB5E6AFB}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.443628",
+      "DurationMax": "2.443628",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "764797419",
+        "Language": "en_us",
+        "ShortName": "karim_7026762.wav",
+        "Path": "Voices\\en_us\\karim_7026762_C70B5F8F.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542897830",
+      "Name": "Play_karim_7026770",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026770",
+      "GUID": "{408F4242-0B01-4997-A20A-595BABF9BF6A}",
+      "DurationType": "OneShot",
+      "DurationMin": "6.834309",
+      "DurationMax": "6.834309",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "27587394",
+        "Language": "en_us",
+        "ShortName": "karim_7026770.wav",
+        "Path": "Voices\\en_us\\karim_7026770_FE3BAC0B.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3542897831",
+      "Name": "Play_karim_7026771",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7026771",
+      "GUID": "{003192B4-F259-4F50-AB0E-08695EC0FF0A}",
+      "DurationType": "OneShot",
+      "DurationMin": "6.295556",
+      "DurationMax": "6.295556",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "880431915",
+        "Language": "en_us",
+        "ShortName": "karim_7026771.wav",
+        "Path": "Voices\\en_us\\karim_7026771_821F6FE7.wem"
+       }
+      ]
+     },
+     {
+      "Id": "3162825436",
+      "Name": "Play_karim_7050030",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_karim_7050030",
+      "GUID": "{A359D662-A37D-4677-B6B6-C9003E86E449}",
+      "DurationType": "OneShot",
+      "DurationMin": "10.501225",
+      "DurationMax": "10.501225",
+      "IncludedMemoryFiles": [
+       {
+        "Id": "482123209",
+        "Language": "en_us",
+        "ShortName": "karim_7050030.wav",
+        "Path": "Voices\\en_us\\karim_7050030_E521168B.wem"
+       }
+      ]
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "1322396954",
+      "Name": "Menu_Volume_Master",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_Master",
+      "GUID": "{75985DEF-F0E6-45E1-8B90-BF008EE66803}"
+     },
+     {
+      "Id": "3305957125",
+      "Name": "Menu_Volume_VO",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Menu_Volume_VO",
+      "GUID": "{964F2AAE-50A9-48DB-AD20-50838773A2C5}"
+     }
+    ]
+   }
+  ]
+ }
+}

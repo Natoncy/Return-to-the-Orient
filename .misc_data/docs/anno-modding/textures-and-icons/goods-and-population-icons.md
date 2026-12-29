@@ -25,6 +25,14 @@ Measured over 225 vanilla goods and 267 item icons at 128 px, against photo-like
 
 They are digital paintings: flat strokes, sharp edges, lifted slightly blue shadows, drawn inner lines, a dark outline with a soft halo.
 
+## Public service icons are crests
+
+Vanilla shows a public service (marketplace, pub, church, school) not as an object but as a copper crest with a coloured field and a flat silver-blue emblem. A goods-style picture looks wrong among them.
+
+- Old World crest: ribbon with MDCCC. Enbesa crest: two scrolls and a zigzag, used by `icon_bazaar` (brown), `icon_music_plaza` (teal) and `icon_monastery` (magenta), all in `<extracted>/data/ui/2kimages/main/3dicons`.
+- Emblem: cream light left of the middle, pale blue, cyan rim on the right, engraved lines in steel blue about (66, 104, 148), a dark line around it in a darkened field colour.
+- To get the empty crest, compare icons with the same crest: they differ only in field and emblem, so `colour 1 - colour 2 = k * (field 1 - field 2)` gives the share k of the field per pixel, soft edges included. The middle of Enbesa's lower edge is hidden in two of the three; let the emblem stand on it, like the drum.
+
 ## "Hand painted" filter for generated masters
 
 Works with numpy and PIL only, on a 512 px master:

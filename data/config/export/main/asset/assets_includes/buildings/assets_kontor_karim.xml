@@ -1,0 +1,189 @@
+<ModOps>
+
+    <!-- Karim's harbour on the Orient copy of Kidusi Anitoni: his kontor is the 1404 caravanserai on the pier head of
+         the vanilla kontor, the quest lighthouse is an Orient copy of the vanilla one (owner
+         Event_character_01_Arctic instead of Africa_Kidusi). The models come from .misc_data/tools/kidusi_orient/build.py. -->
+    <ModOp Type="addNextSibling" GUID="100686">
+        <Asset>
+            <Template>HarborWarehouse7</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404008201</GUID>
+                    <Name>Third_party_Karim_Orient_Kontor</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/icon_kontor.png</IconFilename>
+                    <InfoDescription>2979</InfoDescription>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Karim's Caravanserai</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Blocking>
+                    <HidePropsRadius>-20</HidePropsRadius>
+                    <DeletePropsRadius>-20</DeletePropsRadius>
+                    <BlockHarborFeedback>1</BlockHarborFeedback>
+                    <HasBuildingBaseTiles>1</HasBuildingBaseTiles>
+                    <HarbourAreaExpand>1</HarbourAreaExpand>
+                </Blocking>
+                <Building>
+                    <BuildingType>Warehouse</BuildingType>
+                    <SnapRadius>10</SnapRadius>
+                </Building>
+                <Cost />
+                <Selection>
+                    <GUIType>Kontor</GUIType>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                    <Colors>
+                        <SelectionColorType>PropertySelectionColor</SelectionColorType>
+                        <SelectionColor>-337045</SelectionColor>
+                        <WeakSelectionColorType>NoColor</WeakSelectionColorType>
+                    </Colors>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/orient/kidusi/kidusi_kontor.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <AssignDefaultParticipant>1</AssignDefaultParticipant>
+                    <DefaultParticipant>Event_character_01_Arctic</DefaultParticipant>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter>
+                    <BuildingRepaired>
+                        <Item>
+                            <Sound>203866</Sound>
+                        </Item>
+                    </BuildingRepaired>
+                </SoundEmitter>
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <Warehouse>
+                    <WarehouseStorage>
+                        <StorageMax>150</StorageMax>
+                    </WarehouseStorage>
+                </Warehouse>
+                <LogisticNode>
+                    <QueueConfiguration>
+                        <ProcessingQueueParallelCount>4</ProcessingQueueParallelCount>
+                    </QueueConfiguration>
+                </LogisticNode>
+                <DistributionCenter />
+                <MinimapToken>
+                    <TokenAsset>1404008220</TokenAsset>
+                </MinimapToken>
+                <AmbientMoodProvider />
+                <LoadingPier>
+                    <NumOfPiers>2</NumOfPiers>
+                    <LoadingSpeed>10</LoadingSpeed>
+                </LoadingPier>
+                <StorageBase />
+                <Attackable>
+                    <AttackableType>HarbourBuilding</AttackableType>
+                    <MaximumHitPoints>8000</MaximumHitPoints>
+                    <HPBarOffset>15</HPBarOffset>
+                    <HasRuinState>1</HasRuinState>
+                    <ExplosionEffectsMin>1</ExplosionEffectsMin>
+                    <ExplosionEffectsMax>1</ExplosionEffectsMax>
+                </Attackable>
+                <Upgradable>
+                    <CurrentTier>3</CurrentTier>
+                </Upgradable>
+                <Maintenance />
+                <Pausable />
+                <Distribution />
+                <UpgradeList />
+                <Culture />
+                <QuestObject />
+                <Attacker>
+                    <Turrets />
+                </Attacker>
+                <CommandQueue />
+                <BuildingUnique />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="129034">
+        <Asset>
+            <BaseAssetGUID>129034</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1404008204</GUID>
+                    <Name>Third_party_Karim_Orient_Lighthouse</Name>
+                    <IconFilename>data/ui/2kimages/main/profiles/portrait_1404_caravanserai_keeper.png</IconFilename>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Karim's Lighthouse</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <Filename>data/graphics/buildings/orient/kidusi/karim_lighthouse.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <AssignDefaultParticipant>1</AssignDefaultParticipant>
+                    <DefaultParticipant>Event_character_01_Arctic</DefaultParticipant>
+                </Object>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- minimap icon of Karim's harbour: the crescent and star of the session. 1404008221 replaces it on the strategic map,
+         like 25113 does for the vanilla trader flag 500494 -->
+    <ModOp Type="addNextSibling" GUID="500494">
+        <Asset>
+            <Template>MinimapDot</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404008220</GUID>
+                    <Name>Third_party_Karim_Orient_MinimapToken</Name>
+                    <IconFilename>data/ui/2kimages/main/assets/icon_minimap_trader_orient.png</IconFilename>
+                </Standard>
+                <MinimapTokenSettings>
+                    <Tooltip>2731</Tooltip>
+                </MinimapTokenSettings>
+            </Values>
+        </Asset>
+        <Asset>
+            <Template>MinimapDot</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404008221</GUID>
+                    <Name>Third_party_Karim_Orient_StrategicMapToken</Name>
+                    <IconFilename>data/ui/2kimages/main/assets/icon_minimap_trader_orient.png</IconFilename>
+                </Standard>
+                <MinimapTokenSettings>
+                    <Tooltip>2731</Tooltip>
+                </MinimapTokenSettings>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="500204" Path="Values/MinimapScene/MinimapDotSortOrder/Item[Asset='500494']">
+        <Item>
+            <Asset>1404008220</Asset>
+        </Item>
+    </ModOp>
+    <ModOp Type="addNextSibling" GUID="25121" Path="Values/MinimapTokenReplacement/TokenList/Item[MinimapTokenSettings='500494']">
+        <Item>
+            <MinimapTokenSettings>1404008220</MinimapTokenSettings>
+            <StrategicMapReplacement>1404008221</StrategicMapReplacement>
+        </Item>
+    </ModOp>
+
+</ModOps>

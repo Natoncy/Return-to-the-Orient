@@ -45,6 +45,16 @@ Measured on the 21 mine slots (placeholder 116037) of the eight vanilla islands 
 - The work area (slot 1000253, asset 116031: rail `mining_01/mining_rail_01.cfg` and a working place) lies 9-14 tiles away and 4-7 up, up to 10 to the side.
 - **The rail is drawn by the game through the building.** It starts at the `.ifo` dummy `mining_ground` (0.55, 0.06, 0.02), runs along local z 0 and is about 0.8 up at x 3, 1.3 up at x 4 with z up to +-1.7. Keep the strip z +-0.4 from x 0.5 to the back of the model free, and do not move that dummy.
 - The four glaciers `colony03_a02_01..04` have only gas slots (113750).
+- **Upper end of the rail**, in the work area's own coordinates (+x looks down the slope): it ends at (-0.62, 0.24, 0) and passes about (1.2..2.2, -0.6..-0.95, 0). Carts appear and vanish at both ends, so a model needs something to hide them there: a tunnel mouth above, a shed below.
+- Ground round the work area's origin at z 0, relative to it, not stretched back (median, min..max): x -1.5: 0.9 (-0.5..1.9); x 0: -0.9 (-1.4..-0.4); x 1.5: -1.7; x 2.5: -2.3 (-3.3..-1.6). A model of your own needs walls down to about -3.2 at its front and no terrain adaption.
+
+## A mine head and rail carts of your own
+
+- The building at the upper end is the `WorkArea` asset in the mine's `Slot/WorkArea` (Arctic gold: 116031). Copy it, give it your `.cfg` and set the mine's `Slot/WorkArea` to the copy. The slot objects on the islands stay as they are.
+- **The carts are chosen by the work area,** not by the mine: `FeedbackSessionDescription/MineLorryConfig/LorryVariants` in the balancing asset 2001096, one item per work area (`MineToSpawnAt`, `LorryEmpty`, `LorryFull`). A copied work area needs its own item, or it has no entry there. The Arctic's balancing 142725 inherits this list; South America's 141486 has its own.
+- `LorryEmpty` and `LorryFull` are `FeedbackUnitClass` assets (behaviour `INTERNAL_MineLorry`), each with one `TrafficFeedbackUnit` (`UnitType` MineLorry) that names the cart's `.cfg`. Arctic gold: 141574 / 141575 with the units 141572 / 141573.
+- A cart is 0.63 long, 0.34 wide and up to 0.54 high, its length along x. Its wheels are separate models turned by an `ANIMATION_TRANSFORM` with condition 32, driven by sequence 2000: keep them and exchange only tub and load.
+- Read from the game files; own mine heads and carts are not confirmed in game.
 
 ## Moving a slot
 

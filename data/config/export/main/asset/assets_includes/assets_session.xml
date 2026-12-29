@@ -406,6 +406,9 @@
                         <Item>
                             <ParticipantID>Third_party_08_Kahina</ParticipantID>
                         </Item>
+                        <Item>
+                            <ParticipantID>Event_character_01_Arctic</ParticipantID>
+                        </Item>
                     </FixedPreplacedParticipants>
                 </MapTemplate>
             </Values>

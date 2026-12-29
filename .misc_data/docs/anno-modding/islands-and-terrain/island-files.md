@@ -42,6 +42,8 @@ RdaConsole pack -v 2 -f gamedata.data rd3d.data -o <island>.a7m -y -n
 ```
 
 - `.a7minfo` of the Orient (v2) round-trips with `FileDBReader compress -c 2` and no interpreter; `-c 1` gives a wrong file there. (The Orient batch files pass the `a7tinfo.xml` interpreter.)
+- **Check the node sizes when you repack a vanilla (v1) island.** The stock `Island_Gamedata_V2.xml` turns `DisablePropGridHandling` and `IsInitialized` from 1 into 4 bytes, and `EscortMetaID`, `MetaID` and `Collector` from 8 into 4.
+  Add `Convert` lines for them (`Byte` and `Int64`). Test: repack the untouched file, decompress both without an interpreter (also the nested `AreaManagerData` documents) and compare.
 - `gamedata.xml` can be kept as the real source: recompressing it gave a `gamedata.data` byte-identical to the content of the shipped `.a7m` (checked on 23 islands),
   and packing reproduced the shipped `.a7m` byte for byte. Twelve XMLs differ from a fresh decode of the shipped file only in `ByteCount`, the indentation of
   the filter nesting and trailing blank lines (round-trip artifacts).

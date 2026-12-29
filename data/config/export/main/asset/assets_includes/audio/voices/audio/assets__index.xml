@@ -5,5 +5,6 @@
     <Include File="assets_audio_trade_ship.xml" />
     <Include File="assets_audio_war_ship.xml" />
     <Include File="assets_audio_intro.xml" />
+    <Include File="assets_audio_karim.xml" />
 
 </ModOps>

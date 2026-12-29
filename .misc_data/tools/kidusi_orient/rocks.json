@@ -1,0 +1,132 @@
+{
+ "note": "boulders of the Enbesa cliffs, the same props stand around both niches already",
+ "rocks": [
+  {
+   "file": "rock_colony02_09",
+   "pos": [
+    128.6,
+    8.0,
+    107.1
+   ],
+   "deg": 35,
+   "scale": 0.95
+  },
+  {
+   "file": "rock_colony02_08",
+   "pos": [
+    126.3,
+    7.8,
+    105.6
+   ],
+   "deg": 120,
+   "scale": 1.2
+  },
+  {
+   "file": "rock_colony02_10",
+   "pos": [
+    129.6,
+    9.0,
+    109.0
+   ],
+   "deg": 200,
+   "scale": 0.75
+  },
+  {
+   "file": "rock_colony02_09",
+   "pos": [
+    81.2,
+    14.2,
+    89.6
+   ],
+   "deg": 5,
+   "scale": 0.95
+  },
+  {
+   "file": "rock_colony02_10",
+   "pos": [
+    84.6,
+    14.2,
+    89.8
+   ],
+   "deg": 140,
+   "scale": 0.72
+  },
+  {
+   "file": "rock_colony02_08",
+   "pos": [
+    87.2,
+    13.8,
+    90.6
+   ],
+   "deg": 60,
+   "scale": 0.95
+  },
+  {
+   "file": "rock_colony02_08",
+   "pos": [
+    56.4,
+    0.2,
+    135.9
+   ],
+   "deg": 60,
+   "scale": 0.8
+  },
+  {
+   "file": "rock_colony02_10",
+   "pos": [
+    58.4,
+    1.6,
+    136.0
+   ],
+   "deg": 150,
+   "scale": 0.42
+  },
+  {
+   "file": "rock_colony02_09",
+   "pos": [
+    54.6,
+    0.4,
+    136.3
+   ],
+   "deg": 280,
+   "scale": 0.33
+  }
+ ],
+ "remove": [
+  {
+   "file": "pot_04_02.prp",
+   "pos": [
+    126.57,
+    105.48
+   ]
+  },
+  {
+   "file": "addon_01_fence_02_element_side_04.prp",
+   "pos": [
+    57.236,
+    63.851
+   ]
+  },
+  {
+   "file": "addon_01_fence_02_element_side_03.prp",
+   "pos": [
+    58.063,
+    62.227
+   ]
+  },
+  {
+   "file": "addon_01_fence_02_element_side_03.prp",
+   "pos": [
+    57.124,
+    63.365
+   ]
+  },
+  {
+   "file": "addon_01_fence_02_element_side_03.prp",
+   "pos": [
+    57.253,
+    61.699
+   ]
+  }
+ ]
+}

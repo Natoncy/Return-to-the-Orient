@@ -80,6 +80,47 @@
         </Asset>
     </ModOp>
 
+    <!-- balance scale: also the company logo of the trader Karim (1404008202) -->
+    <ModOp Type="addNextSibling" GUID="5909">
+        <Asset>
+            <Template>PlayerLogo</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404008208</GUID>
+                    <Name>PlayerLogo_Orient_Scale</Name>
+                    <IconFilename>data/ui/2kimages/main/profiles/playerlogos/small/player_logo_orient_scale.png</IconFilename>
+                </Standard>
+                <PlayerLogo>
+                    <DefaultLogo>data/ui/2kimages/main/profiles/playerlogos/large/player_logo_orient_scale.png</DefaultLogo>
+                    <MiniLogo>data/ui/2kimages/main/profiles/playerlogos/small/player_logo_orient_scale.png</MiniLogo>
+                </PlayerLogo>
+                <Locked>
+                    <DefaultLockedState>0</DefaultLockedState>
+                </Locked>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="5909">
+        <Asset>
+            <Template>PlayerLogo</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404008209</GUID>
+                    <Name>PlayerLogo_Orient_Crescent</Name>
+                    <IconFilename>data/ui/2kimages/main/profiles/playerlogos/small/player_logo_orient_crescent.png</IconFilename>
+                </Standard>
+                <PlayerLogo>
+                    <DefaultLogo>data/ui/2kimages/main/profiles/playerlogos/large/player_logo_orient_crescent.png</DefaultLogo>
+                    <MiniLogo>data/ui/2kimages/main/profiles/playerlogos/small/player_logo_orient_crescent.png</MiniLogo>
+                </PlayerLogo>
+                <Locked>
+                    <DefaultLockedState>0</DefaultLockedState>
+                </Locked>
+            </Values>
+        </Asset>
+    </ModOp>
+
     <!-- offer them in the logo picker of the new game / profile screen -->
     <ModOp Type="add" GUID="500769" Path="Values/CreateGameScene/Logos">
         <Item>
@@ -93,6 +134,12 @@
         </Item>
         <Item>
             <Logo>1404001313</Logo>
+        </Item>
+        <Item>
+            <Logo>1404008208</Logo>
+        </Item>
+        <Item>
+            <Logo>1404008209</Logo>
         </Item>
     </ModOp>
 

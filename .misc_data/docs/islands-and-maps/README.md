@@ -43,5 +43,5 @@ Paths are relative to the repo root. `AI/` = `data/config/export/main/asset/asse
 | [orient-deposits-and-fertilities.md](orient-deposits-and-fertilities.md) [orient] | set and fertility GUIDs, new-fertility checklist, "no mines" reports | you add a deposit or fertility, or mines are missing |
 | [orient-water-and-river-slots.md](orient-water-and-river-slots.md) [orient] | lakes, river slots, Agate Collector and Agates | you touch these |
 | [orient-sand-dust.md](orient-sand-dust.md) [orient] | the dust patches, the failed blowing-sand versions, vegetation setup | you change the dust or add buildings that should hide it |
-| [orient-trader-islands.md](orient-trader-islands.md) [orient] | Madame Kahina's skin, Karim's fortress island (branch `native_trader`) | you edit a trader island |
+| [orient-trader-islands.md](orient-trader-islands.md) [orient] | Madame Kahina's skin, Karim's island (Kidusi Anitoni), his older fortress island (branch) | you edit a trader island |
 | [orient-intro-and-world-map.md](orient-intro-and-world-map.md) [orient] | intro movie and triggers, camera sequences, the shared world map mod | you change the intro, map limits or ship routes |

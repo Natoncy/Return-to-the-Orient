@@ -1,0 +1,384 @@
+<ModOps>
+
+  <ModOp Type="addNextSibling" GUID="204954">
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008361</GUID>
+          <Name>TextPool_Orient_Karim_Welcome</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008331</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008332</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008333</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008334</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008335</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008362</GUID>
+          <Name>TextPool_Orient_Karim_Discovered</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008331</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008332</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008363</GUID>
+          <Name>TextPool_Orient_Karim_OpenTrade</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008336</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008334</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008337</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008364</GUID>
+          <Name>TextPool_Orient_Karim_TradeDone</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008338</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008339</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008340</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008365</GUID>
+          <Name>TextPool_Orient_Karim_Thanks</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008341</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008342</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008343</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008366</GUID>
+          <Name>TextPool_Orient_Karim_Decline</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008344</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008345</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008346</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008367</GUID>
+          <Name>TextPool_Orient_Karim_Idle</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008347</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008348</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008349</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008335</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008368</GUID>
+          <Name>TextPool_Orient_Karim_QuestInvitation</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008350</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008351</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008352</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008369</GUID>
+          <Name>TextPool_Orient_Karim_QuestResolve</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008353</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008354</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008370</GUID>
+          <Name>TextPool_Orient_Karim_QuestReminder</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008355</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008356</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008371</GUID>
+          <Name>TextPool_Orient_Karim_QuestAborted</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008357</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008358</AudioText>
+            </Item>
+            <Item>
+              <AudioText>1404008359</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>TextPool</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008372</GUID>
+          <Name>TextPool_Orient_Karim_Agreement</Name>
+        </Standard>
+        <TextPool />
+        <PreConditionList>
+          <Condition>
+            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+            <Values>
+              <Condition />
+              <ConditionAlwaysTrue />
+            </Values>
+          </Condition>
+        </PreConditionList>
+        <AudioTextPool>
+          <AudioTextList>
+            <Item>
+              <AudioText>1404008360</AudioText>
+            </Item>
+          </AudioTextList>
+        </AudioTextPool>
+      </Values>
+    </Asset>
+  </ModOp>
+
+</ModOps>

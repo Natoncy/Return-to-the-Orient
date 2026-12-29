@@ -735,6 +735,10 @@
                     <Progression>
                         <EarlyGame>
                             <TradeFleet>
+                                <Item>
+                                    <ShipAsset>1404005167</ShipAsset>
+                                    <Amount>1</Amount>
+                                </Item>
                             </TradeFleet>
                             <GoodsProduction>
                                 <Item>
@@ -756,6 +760,10 @@
                         </EarlyGame>
                         <EarlyMidGame>
                             <TradeFleet>
+                                <Item>
+                                    <ShipAsset>1404005167</ShipAsset>
+                                    <Amount>2</Amount>
+                                </Item>
                             </TradeFleet>
                             <GoodsProduction>
                                 <Item>
@@ -777,6 +785,10 @@
                         </EarlyMidGame>
                         <MidGame>
                             <TradeFleet>
+                                <Item>
+                                    <ShipAsset>1404005167</ShipAsset>
+                                    <Amount>2</Amount>
+                                </Item>
                             </TradeFleet>
                             <GoodsProduction>
                                 <Item>
@@ -812,6 +824,10 @@
                         </MidGame>
                         <LateMidGame>
                             <TradeFleet>
+                                <Item>
+                                    <ShipAsset>1404005167</ShipAsset>
+                                    <Amount>3</Amount>
+                                </Item>
                             </TradeFleet>
                             <GoodsProduction>
                                 <Item>
@@ -854,6 +870,10 @@
                         </LateMidGame>
                         <LateGame>
                             <TradeFleet>
+                                <Item>
+                                    <ShipAsset>1404005167</ShipAsset>
+                                    <Amount>3</Amount>
+                                </Item>
                             </TradeFleet>
                             <GoodsProduction>
                                 <Item>
@@ -910,6 +930,10 @@
                         </LateGame>
                         <EndGame>
                             <TradeFleet>
+                                <Item>
+                                    <ShipAsset>1404005167</ShipAsset>
+                                    <Amount>3</Amount>
+                                </Item>
                             </TradeFleet>
                             <GoodsProduction>
                                 <Item>

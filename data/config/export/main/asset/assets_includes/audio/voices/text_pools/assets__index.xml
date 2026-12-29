@@ -4,5 +4,6 @@
     <Include File="assets_text_pool_envoy.xml" />
     <Include File="assets_text_pool_trade_ship.xml" />
     <Include File="assets_text_pool_war_ship.xml" />
+    <Include File="assets_text_pool_karim.xml" />
 
 </ModOps>

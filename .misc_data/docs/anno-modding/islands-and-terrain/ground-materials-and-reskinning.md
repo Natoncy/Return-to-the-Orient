@@ -89,6 +89,8 @@ Three edits, the same way New World Expanded (Taludas) and Return to the Orient 
 
 Also needed:
 
+- **Count the painted IDs per island before you reuse a set.** An ID that is a rare accent on most islands can be the base layer of another one (ID 0 on Kidusi Anitoni). If the set declares it late, it covers the sand. Fix: a copy of the set with that ID first.
+- Props of type `Terrain` (dirt planes, rocks) name their own ground textures (`cPropTerrainDiffuseTex`). A dirt plane needs a copy with the new sand. Their shader does not cut by the alpha of the diffuse texture.
 - A reskin can map the material IDs of one region to another and keep the alphas: the painted layout stays.
 - The ground cover baked into the `.tmc` meshes (`GroundObjects`: jungle flowers, water plants) carries prop names too. Give it the new names or remove it.
 - Remove herds, corals, quest markers and region-specific slots that do not fit, and swap mine slots to those of the target region (Old World 1000029 -> Arctic 116037, see [mine-slot-geometry.md](mine-slot-geometry.md)). Placed animals: [wild-animals.md](wild-animals.md).
@@ -117,5 +119,7 @@ Also needed:
   nested cfgs included.
 - **Compare model footprints before swapping a GUID.** Islands contain miniature models: the Enbesa huts on Angereb are 0.7-1.7 wide, tier-2 houses 1.4-2.9, tents 0.6-0.9 at scale about 2, while a buildable house is about 3 wide. Swapped at the old scale, houses were about twice too big, hung over edges and cut into each other.
   Fix: per object choose the model and a 0/90 degree turn, scale uniformly to fit the old footprint box (cap 1.25), align the box centres.
+- **Quest islands hide terrain under scenery.** On Kidusi Anitoni the dig pit is closed by a dirt plane (`VisualQuestSessionObject` 128878) that the quest removes. To keep it closed, place a plain VisualObject copy instead.
+- Some placed lights (114222) are pure light sources without a mesh. Do not swap them for lamp models.
 - Cloth colours of the Kahina tents are `cDiffuseColor` dyes in the cfg, not textures.
 - Whole-island preview: load every placed VisualObject cfg at its Position/Orientation (xyzw) with its variation into a renderer (the Orient used `.misc_data/tools/ornament_icons/render.js`, in the Return to the Orient repo). Pass a `view` by hand there, since `Math.max(...array)` overflows with about 1 million triangles.

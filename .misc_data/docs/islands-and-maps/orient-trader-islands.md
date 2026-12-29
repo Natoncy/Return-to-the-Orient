@@ -1,6 +1,6 @@
 # Orient trader islands
 
-Madame Kahina's Orient skin (in `develop`) and Karim's fortress island (on a branch). General rules for re-pointing and scaling placed scenery: "Restyling placed scenery" in [island-files.md](../anno-modding/islands-and-terrain/island-files.md).
+Madame Kahina's Orient skin and Karim's island. General rules for re-pointing and scaling placed scenery: "Restyling placed scenery" in [island-files.md](../anno-modding/islands-and-terrain/island-files.md).
 
 `AI/` = `data/config/export/main/asset/assets_includes/`. `<extracted>` = extracted vanilla game data.
 
@@ -16,13 +16,28 @@ Goal: a Middle Eastern look **without touching the Old World Kahina island**, wh
   - 910-919: the neighbours (platform, islet gates, chimney, quay system 2, fountain, statue, pavilion, crane, crate tower, water wheel), 99 objects
 - The Orient kontor 1404000974 points straight to `kahina_kontor.cfg`. The island asset is 1404000973.
 - In an existing save the placed objects keep their vanilla GUIDs; only the kontor changes there. Expected, not verified.
+- Trade ships come from `Trader/Progression/<stage>/TradeFleet` in the profile (1404000975, `AI/assets_profile_kahina_orient.xml`); an empty list means the trader sends none. Dhows (1404005167) per stage, EarlyGame to EndGame: 1, 2, 2, 3, 3, 3. `ShipTrader` is not needed for it (vanilla Old Nate has a fleet without it). Not tested in game.
 - The buildings use tileable shader-8 materials (white_painted_bricks, concrete_brown, roof_slate_shingles, roof_golden, window_panes, baked_elements, marble_tiles) plus the hall atlas `3rd_party_08_02`. So the reskin is new maps + cfg copies; meshes stay vanilla paths.
 - Choices: grey plaster -> cream, brown concrete -> sandstone, slate and hall vaults -> teal-green glazed tile with more gloss, red granite -> dark sandstone, glass grid -> dark wood lattice. The gold domes stay. The geometry is still baroque.
 - Still vanilla: awnings and cloth (their colours fit a bazaar), pergolas, wooden decks, piers and stairs, and 73 `lightpost_02` props (no Orient lamp exists).
 
-## Karim's fortress island: branch `native_trader`
+## Karim's island: `colony02_storyisland_01` (Kidusi Anitoni)
 
-**Not in `develop`.** The assets (1404008200-8399), the island `colony02_storyisland_02` and the tool `.misc_data/tools/angereb_orient` with its README live on the branch `native_trader`. Read a file without switching:
+An Orient copy of the monastery island in the east corner, harbour of the third-party trader Karim (ParticipantID **Event_character_01_Arctic** = 41, chosen instead of Mod13). A first version loaded in game; the later round (mirrored island, market, foundation, lighthouse, minimap icon) is **not tested in game yet.**
+Tool, rebuild steps and the list of swaps: `.misc_data/tools/kidusi_orient/README.md`.
+
+- Map element 2400/288, `Rotation90` 3, label `karim_orient_island`. The island files are mirrored (x -> S - x) as the last build step; the rotation belongs to that. Map changes only show in a new game.
+- Trader emblem: a balance scale (player logo 1404008208, `CompanyIcon` of the profile). Minimap icon: the crescent and star of the session (MinimapDot 1404008220/8221). Both drawn by `.misc_data/tools/player_logos/`.
+- GUIDs (prefix 140400): island 8200, kontor 8201, profile 8202, PaMSy 8203, quest lighthouse 8204, biography 8207, item pool 8210, feedback 8212-8219, scenery 8230-8296, audio 8300-8372.
+- Files: `AI/buildings/assets_kidusi_orient.xml` (generated), `AI/buildings/assets_kontor_karim.xml`, `AI/assets_profile_karim_orient.xml`, `AI/islands/assets_orient_storyisland_01.xml`, `AI/reward_pools/trade/assets_karim_orient.xml`, `data/graphics/buildings/orient/kidusi/`.
+- **The excavation stays covered.** Vanilla hides the dig pit under 128878, which the Enbesa quest removes. Here it is 1404008263, plain scenery. Keep it: the pit is meant to stay closed.
+- Terrain: reskinned like the other islands, but with its own material set `enbesa_orient_karim`, because material ID 0 is the base layer here. Reason and script: tool README. Keep it in step with `enbesa_orient`.
+- Same conventions as below: no teal, no military equipment, rigid cfg copies for buildable models on decks, terrain-adapted ones on the ground.
+- Portrait, voice, goods and prices are the ones described in the next section.
+
+## Karim's older fortress island: branch `native_trader`
+
+**Not in `develop`, and replaced by the island above.** It uses the same GUIDs, so do not merge the branch. The assets (1404008200-8399), the island `colony02_storyisland_02` and the tool `.misc_data/tools/angereb_orient` with its README live on the branch `native_trader`. Read a file without switching:
 `git show native_trader:.misc_data/tools/angereb_orient/README.md`.
 
 - Karim is the Anno 1404 caravanserai keeper, a third-party trader with the ParticipantID **Mod13** (183) on an Orient copy of Angereb (`colony02_storyisland_02`, 192x192; vanilla profile 120283 Prince Caleb, participant Africa_Angereb = id 100 in the gamedata, kontor 123720). Island label `karim_orient_island`.

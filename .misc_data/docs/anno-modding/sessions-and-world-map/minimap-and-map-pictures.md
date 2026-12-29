@@ -15,6 +15,15 @@ How the game draws both, what an island file must hold so they look right, and w
   The brown outline is drawn only where heights fall to <= 0, at least 2 px wide.
 - **Owner layer:** a settled island's colour goes on every tile with the "land" bit (gameplay `WorldManager/Water`, 1 = dry land) inside that island's `.a7minfo` ActiveMapRect, no matter whose tile it is. A pixel across the rectangle's edge looks up to 6 tiles past it. Unowned islands never get a colour.
 
+### Own icon for a trader's harbour
+
+1. A `MinimapDot` asset with the icon (vanilla third-party flag: 500494), a second one for the strategic map.
+2. The kontor's `TokenAsset` points at the first.
+3. MinimapScene 500204: add it to `MinimapDotSortOrder`. Next to 500494 it is drawn at the same level.
+4. 25121 `TokenReplacementList/TokenList`: an entry that swaps the first for the second on the strategic map.
+
+The icon is a small white picture with a dark rim (20 px). Checked against the merged assets, not in game.
+
 ## Settling one island tints its neighbour
 
 Functions 1408C2E40, 14090C5D0, 1409324E0; the simulation matched a screenshot (92 % of the neighbour tinted, only the strips outside the rectangle not).

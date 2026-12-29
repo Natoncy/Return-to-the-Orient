@@ -1,0 +1,456 @@
+<ModOps>
+
+  <ModOp Type="addNextSibling" GUID="204954">
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008331</GUID>
+          <Name>AudioText Play_karim_7026600: Salam alaikum! Welcome to my humble caravanserai!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008301</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008332</GUID>
+          <Name>AudioText Play_karim_7026602: It is an honour to welcome you to my caravanserai!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008302</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008333</GUID>
+          <Name>AudioText Play_karim_7026660: Please come in, Sahib! Come in!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008303</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008334</GUID>
+          <Name>AudioText Play_karim_7026664: Ah! Come, come! By all means, have a look round!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008304</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008335</GUID>
+          <Name>AudioText Play_karim_7026601: Greetings! My camels are among the fastest in the whole of the Orient!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008305</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008336</GUID>
+          <Name>AudioText Play_karim_7026663: You will find goods from all over the world here!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008306</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008337</GUID>
+          <Name>AudioText Play_karim_7026661: One word from you and I'll have the camels loaded up!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008307</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008338</GUID>
+          <Name>AudioText Play_karim_7026634: It was a real honour to do business with you!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008308</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008339</GUID>
+          <Name>AudioText Play_karim_7026633: You will be satisfied with the quality of these goods. Inshallah!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008309</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008340</GUID>
+          <Name>AudioText Play_karim_7026674: So be it! I shall load up the camels forthwith!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008310</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008341</GUID>
+          <Name>AudioText Play_karim_7026730: You have done me an invaluable service!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008311</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008342</GUID>
+          <Name>AudioText Play_karim_7026731: Shukran – a million thanks!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008312</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008343</GUID>
+          <Name>AudioText Play_karim_7026732: I am forever in your debt!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008313</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008344</GUID>
+          <Name>AudioText Play_karim_7026650: My hands are tied just now.</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008314</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008345</GUID>
+          <Name>AudioText Play_karim_7026651: I'm afraid I can do nothing for you at the moment.</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008315</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008346</GUID>
+          <Name>AudioText Play_karim_7026652: Regrettably I am unable to grant your request at present.</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008316</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008347</GUID>
+          <Name>AudioText Play_karim_7026770: My camels are particularly noble beasts! More precious than an entire harem of temptresses!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008317</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008348</GUID>
+          <Name>AudioText Play_karim_7026771: I built up this caravanserai with my own hands! It's my whole life!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008318</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008349</GUID>
+          <Name>AudioText Play_karim_7050030: Dates! Delicious dates! Who wants to try, and who wants some more? How about you? No? Very well…</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008319</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008350</GUID>
+          <Name>AudioText Play_karim_7026720: Could I rely on you for this matter?</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008320</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008351</GUID>
+          <Name>AudioText Play_karim_7026721: Would you lend me a hand with this?</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008321</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008352</GUID>
+          <Name>AudioText Play_karim_7026722: By Allah, I would be extremely grateful for your help!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008322</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008353</GUID>
+          <Name>AudioText Play_karim_7026740: I see you were successful!?</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008323</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008354</GUID>
+          <Name>AudioText Play_karim_7026741: Oh... Have you completed my quest already?</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008324</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008355</GUID>
+          <Name>AudioText Play_karim_7026750: I didn't want to rush you in any way...</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008325</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008356</GUID>
+          <Name>AudioText Play_karim_7026751: Asif, asif! Please excuse my haste!</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008326</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008357</GUID>
+          <Name>AudioText Play_karim_7026760: Ah... the matter has resolved itself.</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008327</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008358</GUID>
+          <Name>AudioText Play_karim_7026761: Don't trouble yourself any further...</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008328</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008359</GUID>
+          <Name>AudioText Play_karim_7026762: Forgive me for taking up your time...</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008329</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Neutral</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>AudioText</Template>
+      <Values>
+        <Standard>
+          <GUID>1404008360</GUID>
+          <Name>AudioText Play_karim_203781: You scratch my back… you know…?</Name>
+        </Standard>
+        <Text />
+        <AudioText>
+          <AudioAsset>1404008330</AudioAsset>
+          <SpeechAudioType>PaMSy</SpeechAudioType>
+          <Mood>Positve</Mood>
+        </AudioText>
+      </Values>
+    </Asset>
+  </ModOp>
+
+</ModOps>

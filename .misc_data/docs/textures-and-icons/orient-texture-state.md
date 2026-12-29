@@ -12,7 +12,7 @@ General rules: [texture-formats-and-lods.md](../anno-modding/textures-and-icons/
 - Left alone on purpose: vendored `data_shared_mods_*` content and the map images under `data/sessions`.
 - A few files still break the convention: `_0.._3.dds` of the storage tower, rammed earth and Sultan's Palace icons, and `.png` files in the lighthouse `maps` folders.
 - `.misc_data/tools/xml_path_check` counts an existing `.png` as resolved. `ornament_icons/scene.js` resolves `<base>_0.dds` first, then `.png`.
-- Player logos: `data/ui/2kimages/main/profiles/playerlogos/{large,small}/player_logo_orient_*` (caravan, mosque, oasis, sabres). Their DDS were stripped once, which left them blank on banners and sails; they were regenerated (`annotex -f=diff -l=4`), untested in game.
+- Player logos: `data/ui/2kimages/main/profiles/playerlogos/{large,small}/player_logo_orient_*` (caravan, mosque, oasis, sabres, crescent, scale). Crescent, scale and the trader's minimap icon `icon_minimap_trader_orient` are drawn by `.misc_data/tools/player_logos/make.py`. The DDS of the first four were stripped once, which left them blank on banners and sails; they were regenerated (`annotex -f=diff -l=4`), untested in game.
 - Many 1404 and IAAM models use `.dds.lnk` files for the lower tiers. If you regenerate such a texture, only `_0.dds` has to be written.
 
 ## Night-glow masks

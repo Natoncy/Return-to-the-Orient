@@ -17,4 +17,6 @@
     <Include File="assets_quests.xml" />
     <Include File="assets_recipe_description.xml" />
 
+    <Include File="assets_karim.xml" />
+
 </ModOps>

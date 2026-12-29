@@ -6,8 +6,8 @@ Which islands and map files the mod has, the scripts that build them, and what w
 
 ## Which islands and which files
 
-23 pool islands: `colony02_d_01`-`d_10` (decoration), `colony02_l_01/03/05/06`, `m_02/04/05/09`, `s_01/02/03/05`, and Madame Kahina's
-`moderate_3rdparty08_01`. "The 12 S/M/L islands" are the settleable ones. They are copies of the Enbesa (DLC06, colony02) pool.
+24 pool islands: `colony02_d_01`-`d_10` (decoration), `colony02_l_01/03/05/06`, `m_02/04/05/09`, `s_01/02/03/05`, Madame Kahina's
+`moderate_3rdparty08_01` and Karim's `colony02_storyisland_01`. "The 12 S/M/L islands" are the settleable ones. They are copies of the Enbesa (DLC06, colony02) pool.
 
 | Path | Content |
 |---|---|
@@ -31,7 +31,7 @@ The island files are FileDB V2; the vanilla copies in `original` are V1.
 ## The session map
 
 - Live template: `data/sessions/maps/orient/orient_wadi_al_zahir.a7t`, `.a7te`, `.a7tinfo`, used by MapTemplate asset 1404000002 in `AI/assets_session.xml`. The `orient*.` files in `.misc_data/data/sessions/maps/` are old drafts.
-- Current content (map 2880x2880, playable 256-2624): ship start 1728/2416; 4 Small, 4 Medium (all Normal), 4 Large (all Starter); Kahina's island fixed at 2224/2096, `Rotation90` 3, label `kahina_orient_island`.
+- Current content (map 2880x2880, playable 256-2624): ship start 1728/2416; 4 Small, 4 Medium (all Normal), 4 Large (all Starter); Kahina's island fixed at 2224/2096, `Rotation90` 3, label `kahina_orient_island`; Karim's island fixed at 2400/288, `Rotation90` 3, label `karim_orient_island`.
 - The S/M/L slots are random: which island file lands in a slot is chosen when the map is generated.
 - The 4 Large slots are Starter since 2026-10-28, and `AI/islands/assets_orient_l_01/03/05/06.xml` have `IslandType` `Normal;Starter`.
 - The sea-area grid was fixed on 2026-11-23; see "Sea area ID" in [map-templates.md](../anno-modding/sessions-and-world-map/map-templates.md). It must be checked after every re-export of the `.a7t`.
