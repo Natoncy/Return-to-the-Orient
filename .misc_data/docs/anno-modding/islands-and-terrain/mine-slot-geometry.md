@@ -1,0 +1,71 @@
+# Mine slot geometry
+
+How mine slots, their work areas and the terrain fit together, measured on vanilla islands, and how to move a slot. The Orient's own slots are in [orient-mine-slots.md](https://github.com/Natoncy/Return-to-the-Orient/blob/develop/.misc_data/docs/islands-and-maps/orient-mine-slots.md).
+
+Format facts: [island-files.md](island-files.md). Cart paths and cutouts in general: [paths-and-terrain-cutouts.md](paths-and-terrain-cutouts.md).
+
+## Slot GUIDs per region
+
+| Region | Mine slot | Work area |
+|---|---|---|
+| Old World, Enbesa-based islands | 1000029 | 100419 cave (1000253 mountain exists too) |
+| New World | also 614 | 618; the cart path ends on the slot itself |
+| Arctic | 116037 | 1000253 mountain |
+
+Return to the Orient's islands have mine entrances without cart paths.
+
+## How a mine slot is built
+
+- An island mine is a placeholder **1000029** plus a cave work-area slot **100419** in the same `ObjectFolderID`. The cave slot is where the quarry is drawn. The generator replaces the placeholder with a deposit.
+- The numbers below are for mines with the vanilla **cement mine** footprint (mining_06: front 3x3 at +-1.5, back block x 1.5..6.5, z +-2.5) and the clay-pit work area (the same mesh as the cement quarry `mining_06_slot_01`).
+- **Mountain = local +x.** Direction d is a quaternion rotation of -d about y.
+- Apart from the shared folder (and, for some ore mines, an ObjectGroup) nothing links slot and work area except names and consecutive IDs. The deposit slot is 3 x 3; the mine's `.ifo` also reserves a 5 x 5 entrance zone at local x 1.5..6.5.
+- Mining blockers are only props and decals. The mountain is island terrain.
+- Vanilla pairs pit work areas (WorkAreaCave, empty `AreaPathConfig`: clay 100418, cement 1010547) with the mining_06 building. A work area based on 1010549 (gold: WorkAreaMountain + rail `AreaPathConfig`) with this building did not show in game.
+
+## Vanilla geometry rule
+
+Measured on 296 mines in 35 vanilla moderate pool islands:
+
+| Part | Rule |
+|---|---|
+| Slot | flat ground; Y = terrain at the slot centre (exact 1/128 value); front 3x3 slope <= 0.12, deviation <= 0.3 |
+| Mountain foot (mean rise over z +-2.5 above 0.5 m) | local x **5.5** (p10-p90: 4.5-6.5). Rise about 0.13 at 4 m, 0.34 at 5 m, 0.9 at 6 m, 2.6 at 8 m |
+| Cave position | local x **5.25** (4.75-5.75, about foot - 0.25), z within +-1.3, relative direction within +-0.8 |
+| Cave Y | **terrain 1.5 m in front of the cave along its own -x** (fit error 0.13 m), so it sits near mine level, sunk about 0.3 m into the slope |
+| Cave area | stays in the 8193 `AreaManagerData` block even if its tile is area 1 |
+
+General slot rule: every vanilla clay, oil and ore slot has terrain slope <= 0.12 for a full tile in every direction. Work-area slots are the opposite (median 0.74): they belong on a hillside.
+
+## Moving a slot
+
+- "Back" and "move" are ambiguous. Agree on "toward the mountain" or "away from it" first.
+- Move in whole tiles. Take the new mine Y from the exact height-map vertex, the cave Y from the rule above.
+- Check at the new spot: front 3x3 all area 8193, deviation and gradient small, no slot, cave or ruin within 5 m, and no props in the pit (below).
+- Write the change to `gamedata.xml` **and** the `.a7minfo` XML (mine `5D420F00`, cave `43880100`), then repack both. New games only.
+- **Left** (seen from the building looking at the mountain) = mine local +z = world (-sin d, cos d). Assumes a left-handed world; not confirmed in game.
+- **Rotating a work area:** change only the cave's `<Direction>` in the gamedata; `.a7minfo` stores no direction. Clockwise from above = Direction decreases. Untested in game.
+- Do not try a move inside an existing save; see [savegame-scans.md](../tools/savegame-scans.md).
+
+What the distance does: the closer the pit is to the hill, the deeper its terrain cutout bites into the mountain. On the Orient islands a mean hill height above the pit of about 0.6-1.1 m looked bad; after moves of 1 tile it roughly halves.
+
+## Floating rocks in the pit
+
+**Cause:** the work area hides terrain with two cutout meshes, but props are not cut. Pebbles, hill rocks and dead bushes inside the footprint float or show their buried underside.
+
+| Cutout mesh | Range in cave-local space |
+|---|---|
+| `_volume_cutout` (ShaderID 4, absolute, cfg y +0.116) | x -1.71..2.44, z -2.46..2.64, y -0.61..2.96 |
+| `_cutout` (terrain-adapted plane) | x -1.71..0.58 |
+
+The pit's back wall is at local +x (the mountain side).
+
+**Finding them:** rasterise each prop's `.rdm` vertices (all Meta blocks, quaternion xyzw, q v q*) against the cutout footprint on a 0.1 m grid. A part is visible if it is above the pit mesh top, taken both as absolute and as terrain-relative. Remove:
+
+- pebbles with >= 0.05 m2 visible, or >= 50 % inside the footprint with anything visible
+- rocks with >= 0.1 m2 visible
+- dead or dry bushes and stumps with >= 0.05 m2 visible
+
+Search rd3d `PropGrid` **and** gamedata `Prop` objects (117669 pebbles, 117647/117691 bushes). Mind the two parser traps in [island-files.md](island-files.md).
+
+**A good way to find bad slots:** build a mine on every broken slot in a test game and match the save's mines to the island slots (method in [savegame-scans.md](../tools/savegame-scans.md)). In the Orient test all 50 marked mines matched exactly.
