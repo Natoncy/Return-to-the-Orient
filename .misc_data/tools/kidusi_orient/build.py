@@ -15,6 +15,8 @@ import math, os, re, struct, sys, json, subprocess, shutil, tempfile, hashlib
 import numpy as np
 from PIL import Image
 import xml.etree.ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import paths, pond
 
 MOD = sys.argv[1]
 VA = sys.argv[2]
@@ -418,6 +420,8 @@ PLAN = [
     (0, 1404008293, 'karim_camels', 'extra', [G('units/orient/camel/camel.cfg')]),
     (0, 1404008270, 'karim_oasis', 'extra', None),                  # OASIS, see oasis.py
     (0, 1404008271, 'karim_oasis_canals', 'extra', None),           # CANALS
+    (0, 1404008272, 'karim_paths', 'extra', None),                  # ground decals, paths.py
+    (0, 1404008273, 'karim_pond_water', 'extra', None),             # pond.py
     (100689, 1404008913, None, 'remap', {}),
     # tombs (a bazaar stands there now), priests, European scholar, hidden quest props, quest way points
     *[(g, None, None, 'delete', None) for g in (
@@ -592,12 +596,36 @@ FEEDBACK = [(128753, 1404008212, 'karim_fb_talk_groups'), (128749, 1404008213, '
             (128752, 1404008217, 'karim_fb_fisher'),
             (128766, 1404008219, 'karim_fb_patrol_group')]
 
+def pond_cfg():
+    """the canal's water on one level mesh in the shape of the pond"""
+    s = open(os.path.join(VAN, CANALS[-1]), encoding='latin1').read()
+    s = re.sub(r'<PropContainers>.*?</PropContainers>\s*', '', s, 0, re.S)
+    rdm = DST + '/rdm/karim_pond_water.rdm'
+    os.makedirs(os.path.join(MOD, DST, 'rdm'), exist_ok=True)
+    lo, hi = pond.water(os.path.join(VAN, 'data/dlc06/graphics/effects/street/irrigation_system_01/rdm/1x1_water_plane.rdm'), os.path.join(MOD, rdm))
+    s, k = re.subn(r'<FileName>[^<]*1x1_water_plane\.rdm', lambda m: '<FileName>' + rdm, s)
+    assert k == 1
+    s = s.replace('<ADJUST_TO_TERRAIN_HEIGHT>1<', '<ADJUST_TO_TERRAIN_HEIGHT>0<')
+    for pre in ('', 'Mesh'):
+        for i, a in enumerate('xyz'):
+            s = re.sub(r'<%sCenter\.%s>[^<]*<' % (pre, a), '<%sCenter.%s>%f<' % (pre, a, (lo[i] + hi[i]) / 2), s)
+            s = re.sub(r'<%sExtent\.%s>[^<]*<' % (pre, a), '<%sExtent.%s>%f<' % (pre, a, max(0.5, (hi[i] - lo[i]) / 2)), s)
+    r = '%f' % (max(hi - lo) / 2 ** 0.5)
+    s = re.sub(r'<(Mesh)?Radius>[^<]*<', lambda m: '<%sRadius>%s<' % (m.group(1) or '', r), s)
+    out = DST + '/karim_pond_water.cfg'
+    paths.ifo(os.path.join(MOD, out[:-4] + '.ifo'), (max(-lo[0], hi[0]), 0.5, max(-lo[2], hi[2])))
+    open(os.path.join(MOD, out), 'w', encoding='latin1', newline='').write(s)
+    return out
+
+TALK_GROUND = 3
+
 def feedback(imap):
     import struct
     os.makedirs(os.path.join(MOD, DST, 'fb'), exist_ok=True)
     out = ''
     for old, new, name in FEEDBACK:
         items = ''
+        files = []
         for c in variations(old):
             src = os.path.join(VAN, c)[:-4]
             base = os.path.basename(src)
@@ -616,6 +644,20 @@ def feedback(imap):
                         n += 1
             open(os.path.join(MOD, DST, 'fb', base + '.fc'), 'wb').write(bytes(b))
             print('feedback', base, n, 'units')
+            files.append(base)
+        if new == 1404008212:
+            # variation TALK_GROUND: every figure on the ground below itself (mode 0 keeps the height of the group's middle)
+            assert len(files) == TALK_GROUND, files
+            p = os.path.join(MOD, DST, 'fb', files[0])
+            files.append(files[0] + '_ground')
+            for ext in ('.cfg', '.ifo', '.bfg', '.fc'):
+                if os.path.exists(p + ext):
+                    b = open(p + ext, 'rb').read()
+                    if ext == '.fc':
+                        b, k = re.subn(rb'<HeightAdaptationMode>0<', b'<HeightAdaptationMode>1<', b)
+                        assert k == 13, k
+                    open(p + '_ground' + ext, 'wb').write(b)
+        for base in files:
             items += '''
                         <Item>
                             <Filename>%s/fb/%s.cfg</Filename>
@@ -691,6 +733,7 @@ def main():
             cfgs = [convert_cfg(c, rigid=True) or c for c in cfgs] + [convert_cfg(c, adapt=True) or c for c in cfgs]
         elif mode == 'extra':
             cfgs = CANALS if new == 1404008271 else [oasis_cfg(c) for c in OASIS] if new == 1404008270 else \
+                [paths.cfg(n, MOD) for n in paths.AREAS] if new == 1404008272 else [pond_cfg()] if new == 1404008273 else \
                 [convert_cfg(c, adapt=True) or c for c in payload]
             if new == 1404008293:
                 cfgs = camel_idles()

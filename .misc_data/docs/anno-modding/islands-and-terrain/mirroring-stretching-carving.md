@@ -35,6 +35,7 @@ An island full of kit parts (walls, stairs, piers, a large composed building) ca
 
 - Sample every placed model's surface and compare it with itself flipped left-right and front-back about its box centre. Left-right symmetric: Direction -d. Front-back symmetric: pi - d, quaternion (z, w, x, y). Prefer -d unless the other is clearly better.
 - **Shift models whose box is not centred on the origin:** by -2 x box centre along the flipped local axis, times the scale. Otherwise joints open by twice the offset.
+- **Check loose rocks (PropGrid) next to stairs, walls and paths.** They are turned too, not mirrored, and boulders are lopsided: two of them ended up on top of a staircase. Shift them by hand.
 - What fits neither way needs a mirrored mesh. On a vanilla third-party island with 1200 objects that was one irregular ground cover.
 - **Mirror about a diagonal** by mirroring x -> S - x and changing the map element's `Rotation90`: 2 -> 3 (or 0 -> 1) mirrors about x + z = const of the island file, so a harbour on that diagonal keeps its coast.
 - Write positions in the unmirrored layout and mirror as the last build step. Hand-placed lists then stay valid.

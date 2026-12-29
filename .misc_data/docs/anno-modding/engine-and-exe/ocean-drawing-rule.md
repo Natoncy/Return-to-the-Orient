@@ -32,7 +32,7 @@ shader: CoarseHeightMap + page detail of at most 1 m).
 
 ## The cure: probes (confirmed in game)
 - Every square of 256, 512 and 1024 that holds water must have at least one marked block under one of its nine points,
-  wherever the camera stands. (2048 and more always reaches outside the map or into the open sea.)
+  wherever the camera stands. (2048 and more always reaches outside the map or into the open sea; on maps larger than 2048 tiles test 2048 as well.)
 - Compute the smallest set of land blocks that achieves this (a set cover; 32 blocks on that map, 30 of them outside the
   playable area). In each, pick the lowest tile and write 0 into the ONE CoarseHeightMap node at that tile's centre.
 - That tile's ground funnels down to sea level; nothing around it moves. Leave gameplay heights, meshes and height pages

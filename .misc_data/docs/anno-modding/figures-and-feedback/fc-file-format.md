@@ -63,6 +63,8 @@ The file is XML-like text, but `CDATA[...]` blocks hold raw binary: an int32 byt
 | 0 | keeps the dummy's y | water buildings, harbour decks, scaffold decks |
 | 1 | adds the dummy's y on top of the terrain height | land buildings, ground spots |
 
+- Mode 0 is relative to the **object's own height**, not to the ground under the figure. A vanilla talk group (mode 0, figures up to 3 units from the middle) placed on a slope therefore has some figures floating
+  and others sunk in. For land with a slope use a copy of the `.fc` with mode 1 and y 0 (the `_at` files of the vanilla groups are mode 0 too).
 - Mode 1 with a small platform y makes units float: the bazaar's 0.10-0.12 platform heights floated until y was set to 0. Raised spots with mode 1 and
   y ≈ 1 (bath pools, terrace) sit right.
 - In-game tests on land buildings (bath house, bazaars) showed mode 0 actors invisible and mode 1 actors visible. This is **not a general rule**: vanilla land

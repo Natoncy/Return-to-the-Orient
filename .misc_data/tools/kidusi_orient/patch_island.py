@@ -104,7 +104,7 @@ def swallowed(b, guid, oid):
         return 'library'
     if oasis.at(int(192 - x), int(z)) != '_':
         return 'in the oasis'
-    if not (0 < x < 191 and 0 < z < 191) or GROUND['share'][round(z * 2), round(x * 2)] < 0.3:
+    if not (0 < x < 191 and 0 < z < 191) or GROUND['soil'][round(z * 2), round(x * 2)] < 0.3:
         return None
     return 'buried' if TOPS.get(oid, y) < ground(x, z) + 0.12 else None
 stats = collections.Counter()

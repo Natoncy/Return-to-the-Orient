@@ -17,8 +17,10 @@ Scope: fixed limits in the renderer and what is really known about flickering sh
 | Permanent GPU descriptor pool (DX12) | 499,968 | runs into the per-frame slices; logs "Increase the size of the ... descriptor pool"; led to one crash |
 | Upload ring for dynamic buffers (DX12) | per context | logs "Increase the size of the dynamic resource pool 'Upload'!" and the map fails |
 | Terrain mesh cache | settings value x `TerrainCacheSizeFactor`, 41 MB measured at run time | removes nodes, in theory also visible ones |
+| Ground mesh chunks (`.tmc`), all islands of all sessions | 80 MiB, fixed; 3 load at a time | the least recently used ones go, coarser ground is drawn: blurry |
+| Ground nodes with a mesh | 2,000 | the least recently used ones go |
 | Streamed terrain page cache | 90 MB, fixed | - |
-| Baked terrain texture cache | 812 slices of about 426 KB (budget 209,715,200 x 1.65) | - |
+| Baked terrain texture cache | 812 slices of about 426 KB (budget 209,715,200 x 1.65), one per ground node; at most 5 new ones per frame (settings +0x170) | the least recently used ones go |
 
 - Measured peaks in one large save: 4,323 models and 29,535 props, nothing skipped. The shadow capacity was not the cause there.
 - The GPU culling shaders `model_culler.fx` and `prop_culler.fx` do not check bounds when writing.
@@ -36,6 +38,8 @@ Scope: fixed limits in the renderer and what is really known about flickering sh
 | 0x141EBA720 | baked terrain texture cache setup (settings global 0x62BC5E8, fields +0x164, +0xB0) |
 | 0x1EB98C0, 0x1EB98D9 | terrain mesh cache: make room, budget (settings +0x168 and +0xB0); object at global 0x62BC758 |
 | 0x1EB7AEB | page cache budget; object at `[0x62BC758]+0xD8` |
+| 0x1DDE030, 0xF9937F0 | mesh chunks: request, trim; object at `[0x62BC758]+0xC0` (+0x24 bytes used, +0x3088 loading now) |
+| 0x1DE252A-0x1DE37A6 | walk through the ground nodes: which are split, which are drawn |
 | 0x1D5EF20, 0x1D69ECA-0x1D69F15 | dynamic buffer map (DX12), upload ring sizes |
 | `[modelRenderer+0x8A8]`, `[propRenderer+0xA8]` (prop renderer global 0x62BC688) | per-cascade culling switches |
 

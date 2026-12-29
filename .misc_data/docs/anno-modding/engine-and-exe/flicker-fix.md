@@ -18,6 +18,7 @@ What the separate AnnoDescriptorFix DLL does and what tests showed. How to read 
 All on one PC with a save of about 30 loaded sessions:
 
 - **Blurry island terrain:** it came from the number of loaded sessions, not from the DLL. A save without the extra test sessions was sharp. Version 1.5.0 cured it on DX11. That version raised two budgets at once, the terrain node textures (80 to 1600 MB) and the general texture budget (to 8192 MB). Which of the two did it was not separated. The automatic budget of 1.6.0 was not tested again in the game.
+- The "node textures" turned out to be the `.tmc` mesh chunks (read in the code: 32 x 32 nodes each, loaded 3 at a time by 0x1DDE030). Islands with heavy chunks fill that budget alone, see [terrain-height-and-meshes.md](../islands-and-terrain/terrain-height-and-meshes.md).
 - Last measurement with 1.5.0: node textures used 872 MB against the game's 80 MB. The game's own texture budget was 3,145 MB, with 2,647 MB resident.
 - **Flicker:** it could not be reproduced on that PC, neither on DX11 nor DX12, even with the DLL switched off. So none of the patches is proven against a real flicker.
 - Forcing `ShadowCascadeCulling=0`, or a terrain mesh cache of 5 MB, did not cause flicker on DX11. An earlier DX12 test found that `ShadowCascadeCulling=0` made flicker worse.
@@ -33,7 +34,7 @@ If someone reports flicker, get a scene that reproduces it and an on/off compari
 | 0x1EB98D9 | Terrain mesh cache budget (`mov eax,[r8+168h]`). LRU cache object at global 0x62BC758, make-room loop 0x1EB98C0, hard cap of 2000 nodes at 0x1EB9C9B |
 | 0x1EB7AEB | Streamed page cache budget (`mov dword [rdi+4], 5A00000h`). Object at `[0x62BC758]+0xD8` (+4 budget, +8 used, +0x50 pages), trim 0x1DD3130 |
 | 0x1D69ECA-0x1D69F15 | DX12 upload ring sizes. `Increase the size of the dynamic resource pool 'Upload'!` in the log means a ring was full |
-| 0xF993842, 0xF993926 | Terrain node texture cache, 80 MiB fixed (`cmp dword [rdi+24h], 5000000h`, in `.text1`). Object `[0x62BC758]+0xC0` (+0x20 enabled, +0x24 bytes used), trim 0xF9937F0 (reached by a jump at 0x1DDCA80) |
+| 0xF993842, 0xF993926 | Cache of the ground mesh chunks (`.tmc` files), first taken for "terrain node textures"; 80 MiB fixed (`cmp dword [rdi+24h], 5000000h`, in `.text1`). Object `[0x62BC758]+0xC0` (+0x20 enabled, +0x24 bytes used), trim 0xF9937F0 (reached by a jump at 0x1DDCA80) |
 | 0x1DEC590 | Sets the general texture budget. Object `[0x62BC750]+0x50` (+0xE0 used, +0xF0 low = 2/3 of high, +0xF8 high), eviction 0x1DEC6F0 |
 
 - Texture budget formula: high = max(uint32(0.3 x adapter memory), (3 - settings[+0x180]) x 512 MiB + 256 MiB). The `mov edx,edx` at 0x1DEC627 cuts the value to 32 bits. A 16 GB card therefore gets 1792 MiB and a 24 GB card about 3.2 GB.

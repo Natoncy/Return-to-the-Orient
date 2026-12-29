@@ -1,11 +1,13 @@
 """Shape of the new ground: the excavation filled up to the old sand cover, the plateau of the former library levelled.
 
-heights(H, cover) -> new heights, share of new ground (both on the height-map vertices, 2 per tile, island NOT mirrored)
+heights(H) -> new heights, share of new ground, the same without the stairs = share of new sand (all on the height-map vertices, 2 per tile, island NOT mirrored)
 - H = vanilla CoarseHeightMap in world units, cover = cover.json (surface of the vanilla excavation cover)
 - inside the cover the ground is what could be seen before: the higher one of cover and terrain, with a soft crease between
   them. The rim of the cover lies below the terrain all around, so nothing has to be blended there
 - PLATEAU: level ground at 9.6 with a ramp down to the dig site instead of the old terrace steps
 - the oasis (oasis.json) is eased, with nearly level pads below its buildings
+- the ground along the harbour stairs (stairs.py) is cut down to the steps
+- the pond (pond.py) in place of the ritual pool: a hollow with a flat rim
 
 Everything else (rd3d, gamedata, meshes, height pages, painted ground) takes its heights from here.
 """
@@ -52,7 +54,7 @@ def plateau_share(shape):
 
 
 def heights(H):
-    import oasis
+    import oasis, pond, stairs
     C = load_cover(H.shape)
     inside = ~np.isnan(C)
     d = np.where(inside, C - H, -9.0)
@@ -89,7 +91,11 @@ def heights(H):
         q = step(-e, 0, np.minimum(np.minimum(x - x0, x1 - x), np.minimum(z - z0, z1 - z)))
         N = N * (1 - q) + plane * q
         share = np.maximum(share, q * (share > 0.2))
-    return N, np.clip(np.maximum(share, blur(share, 1.0) * (np.abs(N - H) > 0.02)), 0, 1)
+    N, w = pond.shape(N, x, z)
+    share = np.maximum(share, w)
+    soil = np.clip(np.maximum(share, blur(share, 1.0) * (np.abs(N - H) > 0.02)), 0, 1)
+    N, w = stairs.shape(N, x, z)
+    return N, np.maximum(soil, w), soil
 
 
 if __name__ == '__main__':
@@ -98,7 +104,7 @@ if __name__ == '__main__':
     s = open(sys.argv[1], encoding='utf-8').read()                        # vanilla rd3d.xml
     m = re.search(r'<CoarseHeightMap>\s*<width>(\d+)</width>\s*<height>\d+</height>\s*<map>([^<]*)', s)
     H = np.array([int(v) for v in m.group(2).split()], dtype=float).reshape(-1, int(m.group(1))) / 256
-    N, share = heights(H)
+    N, share, soil = heights(H)
     N = np.where(np.abs(N - H) < 1 / 256, H, np.round(N * 256) / 256)
-    np.savez_compressed(os.path.join(HERE, 'out/ground.npz'), H=H, N=N, share=share)
+    np.savez_compressed(os.path.join(HERE, 'out/ground.npz'), H=H, N=N, share=share, soil=soil)
     print('%d height vertices changed, up to %.2f up and %.2f down' % ((N != H).sum(), (N - H).max(), (H - N).max()))

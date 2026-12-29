@@ -18,7 +18,7 @@ The other half of the reskin (VegetationPropSetName) sits in the gamedata, see p
 import json, math, os, re, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import oasis
+import oasis, pond
 
 EMPTY = 'data/graphics/props/orient/empty/empty.prp'
 P = 'data/dlc06/graphics/props/terrain_props/'
@@ -49,7 +49,7 @@ def swap(m):
 s = s[:a] + re.sub(r'(<None>)([^<]*)(</None>)', swap, s[a:b]) + s[b:]
 HERE = os.path.dirname(os.path.abspath(__file__))
 Z = np.load(os.path.join(HERE, 'out/ground.npz'))
-HN, share = Z['N'], Z['share']
+HN, share = Z['N'], Z['soil']
 m = re.search(r'<CoarseHeightMap>\s*<width>(\d+)</width>\s*<height>\d+</height>\s*<map>([^<]*)', s)
 W, H = int(m.group(1)), np.array([int(v) for v in m.group(2).split()])
 assert np.array_equal(H, np.round(Z['H'] * 256).ravel()), 'out/ground.npz belongs to another island'
@@ -124,6 +124,11 @@ def gone_prop(t):
     return any(f.endswith(g['file']) and math.hypot(x - g['pos'][0], z - g['pos'][1]) < 0.3 for g in R['remove'])
 kept_i = [t for t in inst if not gone_prop(t)]
 assert len(inst) - len(kept_i) == len(R['remove']), len(inst) - len(kept_i)
+for g in R['move']:                                            # by = [x, y, z], not mirrored
+    k = [i for i, t in enumerate(kept_i) if names[int((re.search(r'<Index>(\d+)<', t) or [0, 0])[1])].endswith(g['file'])
+         and math.dist(list(map(float, re.search(r'<Position>([^<]*)<', t).group(1).split())), g['pos']) < 0.1]
+    assert len(k) == 1, g
+    kept_i[k[0]] = re.sub(r'<Position>[^<]*<', '<Position>%.5f %.5f %.5f<' % tuple(p + d for p, d in zip(g['pos'], g['by'])), kept_i[k[0]])
 swallowed = []
 def buried(t):
     """below the new ground, or furniture and pots of the library; its rocks at the cliff stay"""
@@ -132,7 +137,8 @@ def buried(t):
     if f == EMPTY:
         return False
     house = 99.5 < x < 121.5 and 103.5 < z < 119.5 and '/rocks/' not in f
-    down = share[round(z * 2), round(x * 2)] > 0.3 and y < ground(x, z) - 0.1
+    shore = pond.distance(192 - x, z) < 3 and '/rocks/' in f            # boulders reach deep into the ground
+    down = share[round(z * 2), round(x * 2)] > 0.3 and y < ground(x, z) - 0.1 and not shore
     oas = oasis.at(int(192 - x), int(z)) != '_' and '/rocks/' not in f
     if house or down or oas:
         swallowed.append(os.path.basename(f)[:-4])
@@ -144,7 +150,31 @@ for g in R['rocks']:
     q = math.radians(g['deg']) / 2
     kept_i.append('<None><Index>%d</Index><Position>%g %g %g</Position><Rotation>0 %.7g 0 %.7g</Rotation><Scale>%g %g %g</Scale><Color>1 1 1 1</Color></None>' %
                   (names.index(f), *g['pos'], math.sin(q), math.cos(q), *[g['scale']] * 3))
-green_props = oasis.plants(ground)
+green_props = oasis.plants(ground) + pond.plants(ground)
+def fence(line, scale):
+    """pieces along a line of the mirrored island: 1 unit (01, 02) and half a unit (03, 05), tilted with the ground"""
+    out, F2 = [], 'data/dlc01/graphics/props/fences/addon_01_fence_02_element_side_0%d.prp'
+    for (a, b), (c, d) in zip(line, line[1:]):
+        L = math.hypot(c - a, d - b)
+        halves = max(1, round(L / (0.49 * scale)))
+        sizes = [2] * (halves // 2) + [1] * (halves % 2)
+        k, at = L / (halves * 0.49), 0
+        for i, w in enumerate(sizes):
+            t0, t1 = at / halves, (at + w) / halves
+            at += w
+            p, q = [(S0 - (a + (c - a) * t), b + (d - b) * t) for t in (t0, t1)]
+            y0, y1 = ground(*p), ground(*q)
+            yaw, tilt = math.atan2(-(q[1] - p[1]), q[0] - p[0]) / 2, math.atan2(y1 - y0, L * w / halves) / 2
+            sy, cy, sz, cz = math.sin(yaw), math.cos(yaw), math.sin(tilt), math.cos(tilt)
+            out.append((F2 % ((1, 2) if w == 2 else (3, 5))[i % 2], (p[0] + q[0]) / 2, (y0 + y1) / 2 - 0.02, (p[1] + q[1]) / 2,
+                        (sy * sz, sy * cz, cy * sz, cy * cz), min(k, scale * 1.15)))
+    return out
+S0 = 192
+fences = [f for g in R['fences'] for f in fence(g['line'], g['scale'])]
+for f, x, y, z, q, k in fences:
+    f = next(n for n in names if n.replace('\\', '/').endswith(os.path.basename(f)))
+    kept_i.append('<None><Index>%d</Index><Position>%.5f %.5f %.5f</Position><Rotation>%.7g %.7g %.7g %.7g</Rotation><Scale>%.4g %.4g %.4g</Scale><Color>1 1 1 1</Color></None>' %
+                  (names.index(f), x, y, z, *q, k, k, k))
 more = []
 for f, x, y, z, a, k in green_props:
     if f not in names:
@@ -154,7 +184,7 @@ for f, x, y, z, a, k in green_props:
                   (names.index(f), x, y, z, math.sin(a / 2), math.cos(a / 2), k, k, k))
 s = s[:i0] + '<Instances>' + ''.join(kept_i) + s[i1:]
 s = s[:b] + ''.join('<None>%s</None>' % f for f in more) + s[b:]
-print(len(swallowed), 'buried props and library furniture removed,', len(green_props), 'plants in the oasis')
+print(len(swallowed), 'buried props and library furniture removed,', len(green_props), 'plants in the oasis and at the pond,', len(fences), 'fence pieces')
 print(len(R['rocks']), 'rocks added,', len(R['remove']), 'props removed')
 open(sys.argv[3], 'w', encoding='utf-8', newline='').write(s)
 print(len(gone), 'props emptied,', len(kept), 'kept')

@@ -25,7 +25,7 @@ How a terrain material set reaches the game from a mod, how the ground shader us
 - `MaterialIDs2`: int32 per tile (= block of 2 x 2 texels, x-fastest, 320x320 on a 320 island), six 5-bit material IDs. `MaterialAlphas2`: int32 per texel (two texels per tile side), six 5-bit alphas (0-31).
 - Coverage = bilinear sum of `alpha / 31` of the slots that hold the material. `alpha = saturate(sharp * (diffuse.a - 1) + (sharp + 1) * coverage)`. UV = world / `Repetition`, V flipped. Materials are drawn in the order of the set.
 - ID 0 can be a padding slot when the set does not declare it. Padding slots may carry alpha 31, and the game draws undeclared IDs last. Set their alpha to 0.
-- **`UsedMaterialBits`** of the mesh nodes (one bit per ID) must list every painted material on EVERY node, also on mesh levels 0 and 1 that have no vertices. The game bakes the ground from these bits.
+- **`UsedMaterialBits`** of the mesh nodes (one bit per ID) must list every painted material on EVERY node, also on mesh levels 0 and 1 that have no vertices. The game bakes the ground from these bits. Vanilla gives nodes smaller than 8 tiles (levels 0 to 2) the bits of their whole 8 x 8 block.
 - Blend layers with soft edges. Shares that jump between neighbouring samples of the material map show as blocks; blur them.
 - Terrain diffuse textures are BC7, `<name>_diff_<mip>.dds`.
 

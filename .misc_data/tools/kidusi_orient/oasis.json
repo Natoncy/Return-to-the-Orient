@@ -33,6 +33,7 @@
   "P": {"deg": [0], "var": [5], "slope": 0.05, "edge": 0.8},
   "A": {"deg": [180], "var": [6], "slope": 0.05, "edge": 0.8}
  },
+ "cleared": {"note": "fertile tiles left without palms and grass: the path to the pond passes", "tiles": [[90, 100], [90, 101], [91, 101], [90, 102], [91, 102]]},
  "palms": {"share": 0.62, "gap": 0.95},
  "people": [[78.6, 96.6, 20], [90.6, 96.4, 200], [77.4, 91.95, 90], [85.8, 88.4, 300]]
 }

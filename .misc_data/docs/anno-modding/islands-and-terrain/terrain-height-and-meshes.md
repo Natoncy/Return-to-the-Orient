@@ -105,8 +105,18 @@ The game tessellates by the page deltas, not by slope (`csComputeGranularityMap`
 - Each node is a surface patch plus a skirt: the border ring repeated 41 units (0.16 m) lower.
 - `GroundObjects` = baked grass: absolute float x, z on 1-unit corners, plus a rotation byte.
 - `UsedMaterialBits`: see [ground-materials-and-reskinning.md](ground-materials-and-reskinning.md).
-- Vanilla uses adaptive tessellation. A uniform grid also works, has no cracks, is slightly more accurate and about 1.7 times as large.
+- Vanilla uses adaptive tessellation. A uniform grid also works and has no cracks, but is 2 to 8 times as large at levels 2 and 3 on large islands; see the next section.
 - Use full mesh density (a vertex per height sample) where the camera gets close; half density broke narrow scarps into blobs. A 512-tile island: 106 MB of meshes at full, 40 MB at half, 20 MB at a quarter density.
+
+### Keep the chunks light, or the ground is blurry up close
+
+Read in the code (build 2024-11-11), sizes measured; that light chunks cure the blur of a heavy island is not confirmed in game.
+
+- A ground node is split into its four children only if their chunks are loaded. Until then the parent is drawn, shape and texture: ground like smeared paint and flattened cliffs with straight edges, while trees and rocks stay sharp.
+- At most 3 chunks load at a time, level after level. The game keeps 80 MiB of chunks for all islands of all loaded sessions and drops the least recently used ones, except those whose nodes cover 128 tiles or more.
+- So the size of one chunk and the sum of what one view needs both count. Crown Falls has 1.3 MB per chunk at level 2, 2.8 at level 3, 4.1 at level 4; `moderate_l_01` has 0.6, 0.6 and 1.4.
+- Vanilla's meshes miss the coarse height map by this much (largest miss per node, 75 % of the nodes): 0.2 to 0.3 m at levels 2 and 3, 0.4 to 0.6 at 4 and 5, 0.7 at 6. A grid per node with the fewest cells (2, 4, 8, ...) that keeps to these values halves the size of a uniform one.
+- Decoration islands far from the playable area need only a quarter of the density.
 
 ## Several islands as one land
 

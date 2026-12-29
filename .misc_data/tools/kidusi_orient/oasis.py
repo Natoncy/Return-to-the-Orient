@@ -29,6 +29,8 @@ def at(X, Z):
     r, c = Z - Z0, X - X0
     return ROWS[r][c] if 0 <= r < len(ROWS) and 0 <= c < len(ROWS[r]) and ROWS[r][c] != ' ' else '_'
 
+CLEARED = {tuple(t) for t in O['cleared']['tiles']}
+
 def tiles():
     for r, row in enumerate(ROWS):
         for c in range(len(row)):
@@ -74,7 +76,7 @@ def objects():
             add(CANAL, v, X + 0.5, Z + 0.5, deg + (180 if kind == 'straight' and rnd.random() < 0.5 else 0))
             add(CANAL, WATER, X + 0.5, Z + 0.5, 0)
     for X, Z, deg in O['people']:
-        out.append(dict(guid=1404008212, like=128749, pos=[S - X, Z], deg=-deg % 360))
+        out.append(dict(guid=1404008212, var=3, like=128749, pos=[S - X, Z], deg=-deg % 360))
     return out
 
 def canals():
@@ -111,12 +113,16 @@ def area():
 
 def green(n):
     from ground import blur
-    G = blur(mask(lambda ch: ch not in '_WN', n), 0.55 * n)
+    M = mask(lambda ch: ch not in '_WN', n)
+    for X, Z in CLEARED:
+        M[Z * n:(Z + 1) * n, (S - 1 - X) * n:(S - X) * n] = 0
+    G = blur(M, 0.55 * n)
     # uneven rim: shift the threshold with smooth noise
     r = np.random.RandomState(8)
     N = blur(r.rand(S * n, S * n), 0.7 * n)
     N = (N - N.mean()) / N.std()
-    return np.clip((G - 0.42 + 0.07 * N) / 0.3, 0, 1)
+    import pond
+    return np.maximum(np.clip((G - 0.42 + 0.07 * N) / 0.3, 0, 1), pond.green(n, N))
 
 def plants(ground):
     """[(file, x, y, z, turn, scale)], unmirrored; ground(x, z) = height"""
@@ -141,7 +147,7 @@ def plants(ground):
         if rnd.random() < 0.3:
             x, z = X + rnd.uniform(0.2, 0.8), Z + rnd.uniform(0.2, 0.8)
             out.append((BUSH + '.prp', S - x, ground(S - x, z), z, rnd.uniform(0, 6.283), rnd.uniform(0.5, 0.8)))
-    return out
+    return [p for p in out if (int(S - p[1]), int(p[3])) not in CLEARED]
 
 if __name__ == '__main__':
     import collections

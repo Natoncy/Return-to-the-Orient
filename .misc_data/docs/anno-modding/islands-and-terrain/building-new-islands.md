@@ -32,9 +32,26 @@ Measured on vanilla large islands and Crown Falls.
 - **Beaches:** three per large vanilla island (35-87 tiles long; Crown Falls 65-120). Nearly straight, facing a direction of the grid, bends under about 20 degrees. A trading post fits at 80-95 % of the places along them.
 - **Trading post** (1010517): 7 tiles wide, from 2 tiles behind its origin to 9 in front (the last 2 only 5 wide, `kontor_01.ifo`). Every tile must have AreaID 8193 and not be river; back on land, front in water.
 - **Coastline object** (1003910), one per beach: points 5-12 tiles apart, about 2.5 tiles INLAND of the waterline at 0.3-0.5 m, `d` = the seaward grid direction on every point.
+- **The tiles the waterline crosses count too:** vanilla gives them AreaID 8193 and the dry bit. A script that tests one corner per tile for "above water" leaves a strip one tile wide out, and then a trading post fits nowhere (0 of 72 places on a beach copied exactly, 70 with the strip).
 - Practical: building land down to the waterline without a gap, at least 15 tiles of harbour water in front, no props on the sand or in that water, no rocks behind it.
 - Whether the game itself needs the Coastline objects was never isolated; both were fixed together.
 - **Test after every coast change:** slide the 7 x 11 footprint along each beach in the exported files and count the places that fit; run the same test on a vanilla island for comparison.
+
+## New islands as a collage of vanilla pieces
+
+Whole mountains, coasts and beaches cut from shipped islands, turned by quarter turns, moved up or down and joined. Looks far more natural than generated mountains. Checked on the written files and in pictures, not yet in game.
+
+- **What a quarter turn changes** (+x becomes -z, `np.rot90` of arrays indexed [z, x]): positions and path points turn; `Direction` gets smaller by pi/2; mesh `Orientation` is multiplied from the left with a yaw of +90 degrees; the path vectors `i`, `o`, `d` turn; `u0` and `w` of a river stay. Rivers and coastlines have their points in the world and take no `Direction`.
+- **Carry objects whole.** Copy the complete object (mine slot with its work area and cart path, river, waterfall, coastline) and only move it; heights follow the new ground. Cut a coastline to the part of its piece that shows.
+- **Joints:** let each point belong to one piece, move both sides by half the height difference and fade that out over about 45 tiles, then smooth 2 tiles. Wide cross-fading makes ledges, because it mixes in ground from beyond a piece's outline.
+- **Raising or lowering a mountain:** change only its smoothed height (blur of about 9 tiles). Scaling the full height turns the foot into a smooth dome.
+- **A mountain that ends at its window's edge** must sink below its neighbour before that edge, along a wandering line, so that the visible foot is a contour. Cut off while still a few metres higher, it ends in a dead straight cliff. Hill-shaded close-ups without colours show such lines at once.
+- **Snow and pale peak rock** must follow the height on the new map, or they end in straight lines where a mountain was lowered.
+- **Under water** a piece's shallows must run out before its window ends, or a straight step shows through the water.
+- **Building land must stay one area.** Joined pieces leave plains behind cliffs and flat pockets high in the mountains. Test it on the finished map: tiles side by side, or a straight line over a river the player can bridge (lying on the same river is not enough, it may fall over a cliff in between). Join large parts with a gentle ramp, give small pockets no building land.
+- **Coasts that are only a cut edge** need a new shore; an uneven beach 13-42 tiles deep, wider where the cut was higher, looks natural.
+- Crown Falls carries props from its own DLC (three cypresses, one rock). Replace them if the mod should run without it.
+- Tiles far outside the playable area can do without fine height pages (no level 0 beyond about 48 tiles, no level 1 beyond 160) and with a coarser mesh. That saves more than half of the file size.
 
 ## Which land vanilla makes buildable (AreaID 8193)
 

@@ -84,6 +84,19 @@
 								</Values>
 							</TriggerAction>
 						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionSetIslandName</Template>
+								<Values>
+									<Action />
+									<ActionSetIslandName>
+										<SessionIsland>1404000000</SessionIsland>
+										<IslandAsset>1404008200</IslandAsset>
+										<NewIslandName>1404008373</NewIslandName>
+									</ActionSetIslandName>
+								</Values>
+							</TriggerAction>
+						</Item>
 					</TriggerActions>
 				</Trigger>
 				<TriggerSetup />
@@ -137,6 +150,19 @@
 										<SessionIsland>1404000000</SessionIsland>
 										<IslandAsset>1404000973</IslandAsset>
 										<NewIslandName>1404001002</NewIslandName>
+									</ActionSetIslandName>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionSetIslandName</Template>
+								<Values>
+									<Action />
+									<ActionSetIslandName>
+										<SessionIsland>1404000000</SessionIsland>
+										<IslandAsset>1404008200</IslandAsset>
+										<NewIslandName>1404008373</NewIslandName>
 									</ActionSetIslandName>
 								</Values>
 							</TriggerAction>
@@ -195,6 +221,19 @@
 										<SessionIsland>1404000000</SessionIsland>
 										<IslandAsset>1404000973</IslandAsset>
 										<NewIslandName>1404001002</NewIslandName>
+									</ActionSetIslandName>
+								</Values>
+							</TriggerAction>
+						</Item>
+						<Item>
+							<TriggerAction>
+								<Template>ActionSetIslandName</Template>
+								<Values>
+									<Action />
+									<ActionSetIslandName>
+										<SessionIsland>1404000000</SessionIsland>
+										<IslandAsset>1404008200</IslandAsset>
+										<NewIslandName>1404008373</NewIslandName>
 									</ActionSetIslandName>
 								</Values>
 							</TriggerAction>

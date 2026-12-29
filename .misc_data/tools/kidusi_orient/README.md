@@ -35,7 +35,7 @@ node island.js "<mod root>" <objects.json> <guidmap.json> <out.png> [json option
   `mirror_island.py` (`Ground`) to the meshes, height pages and the three map pictures. `check_ground.py <mirrored folder>` compares pages and meshes with the coarse heights.
 - `swallowed()` in `patch_island.py` deletes by position: buried under the new ground, in the library zone, or standing in an oasis tile. Loose props go in `reskin_terrain.py`.
 - Green ground is material ID 22 `colony02_grass_08_green`, the last one in the set.
-- `rocks.json`: boulders over the two emptied cliff niches and the former tunnel, added as PropGrid instances like the rocks around them.
+- `rocks.json`: boulders over the two emptied cliff niches and the former tunnel, added as PropGrid instances like the rocks around them; `move` shifts single props (two lopsided boulders lay on the harbour stairs after the mirroring, because a prop is turned, not mirrored); `remove` takes loose props out; `fences` are lines (mirrored coordinates) along which `reskin_terrain.py` sets fence pieces, tilted with the ground.
 
 ## Oasis
 
@@ -45,6 +45,20 @@ node island.js "<mod root>" <objects.json> <guidmap.json> <out.png> [json option
 - The cfg copies in `kidusi/oasis/` differ from the originals: condition 67108864 set to 0 (the watered look always shows), sequences 1000 and 3000 swapped (idle = working, so the wheels turn), models adapted to the terrain.
 - Canal water: the game's own water plane cfg stands on every canal tile (variation 13), because a VisualObject has no canal state. Not seen in game yet.
 - The canal bed falls 0.006 per tile away from the noria; on the raw sand the canals would have climbed.
+
+## Pond, paths and stairs
+
+All in mirrored coordinates.
+
+- `pond.py`: the pond in place of the ritual pool. One uneven outline drives the hollow and rim in the height map, the green ground, the plants and the water surface (1404008273: the grid of the canal water plane bent to the shore, level, ends inside the bank). The pier is three planked pieces in `extras.json`.
+- `paths.py "<mod root>"`: trodden paths, drawn from a list of lines into three ground decals (1404008272: bazaar, pond, market; they hand over to each other). Decal type `Terrain` with ShaderID 1, copied from a loose vanilla grass decal: as `Terrain-Baked` (the vanilla cobblestones, ShaderID 2) the market part stopped at z 112 in game, and `Terrain` with ShaderID 2 was not drawn at all. The decals are only cfgs and maps, so changing them needs a restart, not a new game. Run it after an edit of the lines or the colour, about 40 s; `build_all.sh` only writes their cfgs.
+- `stairs.py`: cuts the ground down along the two harbour stairs and the wall between them. In vanilla the uphill ends of the steps already dip into the cliff. It only lowers ground; it is part of `share` (new ground) but not of `soil` (new sand) in `out/ground.npz`.
+- `banner.py "<mod root>" [preview.png]`: the picture behind the name in the island bar, from `banner_source.webp`. The game draws it mirrored and cuts about 29 columns off the outer edge.
+- Tiles in `cleared` of `oasis.json` lose their palms and grass without moving the other plants (changing the letters shuffles all of them).
+
+## People on slopes
+
+The talk groups spread over 3 units but keep the height of their middle (`HeightAdaptationMode` 0), so on the ramp of the plateau they floated. Variation 3 of 1404008212 (`_ground`, mode 1) puts every figure on the ground; use it for new groups on land.
 
 ## Mirrored island
 
@@ -72,15 +86,17 @@ Everything above is written for the vanilla orientation: `extras.json`, `edits.j
 | Enbesa huts (120297), houses (128315), tents (123380) | the mod's nomad and envoy houses and tents as rigid copies, fitted into the old footprint by `fit.py` |
 | monastery kontor | `kidusi_kontor.cfg`: the 1404 caravanserai in its original size on a 7.2 x 7.2 foundation (blocks and planks in `extras.json`, `pier` = position in the frame of the harbour office). `loadingpier01` and the marker 100772 moved out to sea with it |
 | quest lighthouse 129034 | `karim_lighthouse.cfg`: city wall tower, on its platform the top of the round storage tower (cut at y 1.55 by `clip_rdm`, own mesh `rdm/karim_lighthouse_top_lod0.rdm`) centred between the turrets, a fire bowl on each turret, with the vanilla beacon light and fire. Not the lighthouse monument |
-| four stone houses with straw roofs | carpet workshop, perfumery, roast house, confectioner |
+| everything on the hill above the harbour (houses, terraces, tents, people), gates of the harbour stairs, ruins on the beach | removed |
+| ritual pool with its ruins, statue above it | natural pond with palms, reeds and a small pier; statue removed |
+| cemetery gate and walls of the camel yard, wall at the caravan camp | wooden fences, the entrance is open |
 | ruins in two cliff niches, `visible_ruins`, `scriptorium` | removed (`edits.json`), boulders in the niches |
 | tunnel (1404008267), hut at the start of the mountain path (1404008268) | removed with their lamps, poles and fences; boulders where the tunnel was. The tunnel cut its own hole into the ground (`cutout_objects/sphere.rdm` in its cfg), so the ground is closed without it |
 | blue and teal cloth | warm dyes (no teal) |
 | residents and strolling people | the mod's Orient inhabitants |
 | tombs of the cemetery, priests, dig props, hidden quest objects | removed |
 
-New small buildings come from `extras.json`: the bazaar on the plateau of the former library with a ring of 12 stalls and a ring of 13 tents, a fenced yard with two tents and eight camels where the cemetery was, stalls and two houses east of the plateau, a caravan
-camp with camels south of the dig (1404008293 has four variations, each starting with another idle animation), groups of talking people. They stand on the terrain height.
+New small buildings come from `extras.json`: the bazaar on the plateau of the former library with a ring of 12 stalls and a ring of 13 tents, a fenced yard with two tents and seven camels where the cemetery was, a caravan
+camp of three tents around an open middle with camels south of the dig, five tents on the hill above the harbour (1404008293 has four variations, each starting with another idle animation), groups of talking people. They stand on the terrain height.
 
 **Terrain adaption:** all of these use the mod's own terrain-adapted models. The swapped huts and tents (8290, 8291, 8296) have every model twice in their variation list, rigid first, then adapted; `patch_island.py` takes the adapted one unless a corner
 stands more than 0.45 above the ground (`adapt` in `edits.json` forces it for single objects). The harbour office and the lighthouse stay rigid: adapted, they would follow the sea floor.
@@ -91,10 +107,11 @@ Pure light sources (114222) stay vanilla: they have no mesh, so a lamp model wou
 
 - 1404008200 island (label `karim_orient_island`), 8201 kontor, 8202 profile (participant **Event_character_01_Arctic** = 41), 8203 PaMSy,
   8204 quest lighthouse, 8207 biography, 8210 item pool
-- 8212-8219 feedback copies, 8230-8244 recoloured kit, 8254-8269 former quest objects as scenery (8250-8253 and 8263-8265 are free again), 8270 oasis, 8271 its canals
+- 8212-8219 feedback copies, 8230-8244 recoloured kit, 8254-8269 former quest objects as scenery (8250-8253 and 8263-8265 are free again), 8270 oasis, 8271 its canals, 8272 paths, 8273 water of the pond
 - 8208/8209 player logos scale and crescent, 8220/8221 minimap icon (map and strategic map)
 - 8290 small houses, 8291 envoy house, 8292 new buildings, 8293 camels, 8296 tents
-- 8300-8372 sound bank, audio, texts, text pools
+- 8300-8372 sound bank, audio, texts, text pools; 8373 name of the island
+- Island name "Khan Al Karim": `ActionSetIslandName` next to the one for Kahina's island in the three triggers of `triggers/assets_enter_session.xml`. They run once, on the first visit to the session
 - Map template element: 2400 288, `Rotation90` 3 (belongs to the mirrored island, 2 to the unmirrored one)
 
 The branch `native_trader` has an older version on Angereb. It uses the **same GUIDs**, so never merge it on top of this one.

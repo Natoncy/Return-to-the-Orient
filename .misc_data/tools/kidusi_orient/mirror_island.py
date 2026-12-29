@@ -10,7 +10,7 @@ island_transform.py does the terrain; the objects are done here, because the mod
 - a model that is symmetric left-right gets Direction -d, one that is symmetric front-back pi - d (symmetry.js measures
   which fits better), and it is shifted when its box is not centred on its origin
 - harbour office and lighthouse are written for the mirrored island in build.py: pi - d, no shift
-- the oasis (oasis.py) is written for the mirrored island too: -d, no shift
+- the oasis (oasis.py), the paths and the pond are written for the mirrored island too: -d, no shift
 
 The new ground (ground.py: excavation filled, plateau level) is only in the CoarseHeightMap and the game's height map so far;
 the drawn terrain follows here. Height pages: vanilla's page - vanilla's coarse height is the fine relief of the old rock,
@@ -23,7 +23,7 @@ import numpy as np
 import filedb as F, island_transform as X
 
 NAME = 'colony02_storyisland_01'
-OWN = {1404008201: 'z', 1404008204: 'z', 1404008270: 'x', 1404008271: 'x'}          # built for the mirrored island: no shift
+OWN = {1404008201: 'z', 1404008204: 'z', 1404008270: 'x', 1404008271: 'x', 1404008272: 'x', 1404008273: 'x'}          # built for the mirrored island: no shift
 TEXCONV = 'C:/tools/texconv.exe'
 
 def rot(q, v):
@@ -96,7 +96,7 @@ def map_pictures(isl):
     here = os.path.dirname(os.path.abspath(__file__))
     z = np.load(os.path.join(here, 'out/paint.npz'))
     G, S = Ground(), isl.S
-    import oasis
+    import oasis, pond
     n = 4                                                               # texels per tile of the painting
     up = lambda g: np.asarray(Image.fromarray((g * 255).astype('u1')).resize((S * n, S * n), Image.BILINEAR)).astype(float) / 255
     sand, green = up(z['sand'][:, ::-1]), up(z['green'][:, ::-1])
@@ -120,6 +120,8 @@ def map_pictures(isl):
         for chars, c in (('dcpa', (0.55, 0.66, 0.28)), ('~', (0.75, 0.95, 0.92)), ('N', (0.95, 1.0, 0.9)), ('W', (1.35, 1.15, 0.80)), ('DCPA', (1.3, 1.15, 0.85))):
             b = block(chars) * 0.8
             new = new * (1 - b) + np.array(c) * lum * (0.85 + 0.3 * speck) * b
+        b = (pond.field((np.arange(S * n)[None] + 0.5) / n, (np.arange(S * n)[:, None] + 0.5) / n) < 0)[..., None] * 0.9
+        new = new * (1 - b) + np.array((0.45, 0.68, 0.70)) * lum * b
         out = (old * (1 - sand[..., None]) + new * sand[..., None]).clip(0, 255).astype('u1')[::-1]
         small = np.asarray(Image.fromarray(out).resize((size, size), Image.LANCZOS)).astype(float)
         keep = np.asarray(Image.fromarray(((sand[::-1]) * 255).astype('u1')).resize((size, size), Image.BILINEAR)).astype(float)[..., None] / 255
