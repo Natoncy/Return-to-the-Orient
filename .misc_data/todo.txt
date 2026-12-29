@@ -5,6 +5,7 @@ Enums:
         Mod8 (1404000018 OrientNomads)
         Mod9 (1404000019 OrientEnvoys)
         Mod12 (1404000975 Third_party_08 (Madame Kahina Orient))
+        Event_character_01_Arctic (1404008202 Third_party_Karim (Caravanserai Keeper))
     SocketScopeRadiusOverlapCategory
         Mod1 (1404000212 Noria)
     ItemAllocation:
@@ -28,7 +29,6 @@ Optional Mods: New Horizons
 
 
 TODO:
-- Wrong street texture on old world railroad crossings if used with certain other mods
 - Check readme and mod.io
 - Make a better oriental embassy model
 
