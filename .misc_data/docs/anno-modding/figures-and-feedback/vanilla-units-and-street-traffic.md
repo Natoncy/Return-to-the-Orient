@@ -28,7 +28,7 @@ Ways of carrying differ by region: Enbesa's women carry pots on the head (`stuff
 | 1010 / 1011 | talk |
 | 1020 / 1021 | 1021 = prayer (1404 homage clip) |
 | 1040 | look at |
-| 1061 / 5500, 5501 | lying / sitting (Tier 2 normal male has 1061) |
+| 1061 / 5500, 5501 | lying / sitting (Tier 2 normal male has 1061). Sitting needs a seat in the model: [placing-people.md](placing-people.md) |
 | 2000, 2100 | walk, run |
 | 2201 | buy |
 | 3003 / 3004 | bench work, no prop |

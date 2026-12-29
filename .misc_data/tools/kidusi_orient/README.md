@@ -3,7 +3,7 @@
 Vanilla Kidusi Anitoni (`colony02_storyisland_01`, the monastery with the dig site in Enbesa) sits in the east corner of
 the Orient session as the harbour of **Karim**, the Anno 1404 caravanserai keeper. The Enbesa island keeps its vanilla
 look: the Orient copy places its own assets. `preview.png` shows the result (software render: no normal maps, missing
-textures show white, the pier decks are such a case in vanilla too; the blue and red rocks on the dig site get the mountain texture in game).
+textures show white: the pier decks, in vanilla too, and the water in the canals; the red rocks get the mountain texture in game).
 
 ## Rebuild
 
@@ -23,17 +23,28 @@ node island.js "<mod root>" <objects.json> <guidmap.json> <out.png> [json option
 - **`island_gamedata_2021.xml` is needed for packing.** The stock interpreter writes `DisablePropGridHandling` and
   `IsInitialized` with 4 bytes instead of 1 and `EscortMetaID`, `MetaID`, `Collector` with 4 instead of 8. With this copy a
   repack of the untouched vanilla island has the same values and sizes in every node.
-- `preview/` is an extra root for `island.js`: a stand-in mesh for the excavation cover, whose vanilla model is a `.prp`
-  the renderer cannot draw.
+- `preview/` is an extra root for `island.js` with stand-ins for rock props, which the renderer cannot draw as `.prp`.
 
 ## Terrain
 
 `reskin_terrain.py` does what was done to the other Orient islands: Orient material set, dry bushes and all trees except stumps ->
 `empty.prp` (same index). `patch_island.py` sets `VegetationPropSetName` to `DLC10_Scenario02`. The painted layout stays vanilla.
 
-- **The height map is raised to the sand cover** (`out/cover.json`, made by `cover.js`) in both height maps, gamedata and rd3d, with the node bounds. Models that adapt to the terrain
-  then stand on the cover; without it they would drop into the pit under it. The height pages keep the pit, so the ground that is drawn stays hidden below the cover.
+- **The dig pit is filled for real.** `ground.py` works out the new ground from the vanilla height map and `cover.json` (surface of the vanilla sand cover, a frozen source made once by `cover.js`; that script no longer runs, the cover asset is gone).
+  The plateau of the former library is level at 9.6; the canals and buildings of the oasis get even ground. `patch_island.py` writes the result to the gamedata height map, `reskin_terrain.py` to the coarse height map, node bounds and paint,
+  `mirror_island.py` (`Ground`) to the meshes, height pages and the three map pictures. `check_ground.py <mirrored folder>` compares pages and meshes with the coarse heights.
+- `swallowed()` in `patch_island.py` deletes by position: buried under the new ground, in the library zone, or standing in an oasis tile. Loose props go in `reskin_terrain.py`.
+- Green ground is material ID 22 `colony02_grass_08_green`, the last one in the set.
 - `rocks.json`: boulders over the two emptied cliff niches and the former tunnel, added as PropGrid instances like the rocks around them.
+
+## Oasis
+
+`oasis.json` is the plan, one letter per tile, drawn in the **finished (mirrored)** coordinates; its legend is in the file. `oasis.py` turns it into objects, pads for `ground.py` and plants. Edit the letters and run `build_all.sh`.
+
+- 1404008270 `karim_oasis`: noria, two domed warehouses, four farms and their fields (date, chickpea, pomegranate, aniseed). 1404008271 `karim_oasis_canals`: canal pieces, chosen and turned by their neighbours. All of it is scenery.
+- The cfg copies in `kidusi/oasis/` differ from the originals: condition 67108864 set to 0 (the watered look always shows), sequences 1000 and 3000 swapped (idle = working, so the wheels turn), models adapted to the terrain.
+- Canal water: the game's own water plane cfg stands on every canal tile (variation 13), because a VisualObject has no canal state. Not seen in game yet.
+- The canal bed falls 0.006 per tile away from the noria; on the raw sand the canals would have climbed.
 
 ## Mirrored island
 
@@ -41,23 +52,23 @@ Everything above is written for the vanilla orientation: `extras.json`, `edits.j
 (`mirror_island.py`, x -> 192 - x). With `Rotation90` 3 instead of 2 in the session map the result is a mirror image along the diagonal through harbour and dig, and the harbour keeps its coast.
 
 - Models cannot be mirrored, only turned. `symmetry.js` measures for every model whether left-right or front-back symmetry fits better; the script picks Direction -d or pi - d from that and
-  shifts models whose box is not centred on their origin. All kit parts, the library and the pier fit to within a few hundredths of a unit.
-- Written for the mirrored island in `build.py`, so they look wrong in an unmirrored render: `kidusi_kontor.cfg`, `karim_lighthouse.cfg`, and the sand cover, which has a mirrored mesh of its own (`rdm/kidusi_sand_plane_lod0.rdm`).
+  shifts models whose box is not centred on their origin. All kit parts and the pier fit to within a few hundredths of a unit.
+- Written for the mirrored island in `build.py`, so they look wrong in an unmirrored render: `kidusi_kontor.cfg` and `karim_lighthouse.cfg`. `oasis.json` is mirrored back by `oasis.py`.
 - The terrain part takes 40 s. `-Reuse` keeps it when only objects changed; it is redone by itself when the height map changed.
-- `check_mirror.py` compares the drawn ground with the vanilla pages and mirrors the documents back. Expected: 99.9 % of the ground within 0.002 units, one difference in `MaxYArray` (a coarse node bound).
+- `check_mirror.py` compares the drawn ground with the vanilla pages and mirrors the documents back. It leaves out the new ground. Expected: 99.9 % of the rest within 0.002 units, one difference in `MaxYArray` (a coarse node bound).
 - `island_transform.py`, `filedb.py` and `rda.py` are copies from sister mods.
 
 - **This island needs its own set, `enbesa_orient_karim`.** Material ID 0 is painted under the whole island here, on the other islands only
   on about a tenth. `enbesa_orient` draws ID 0 over the sand IDs as the duller `beach_10`, so all beaches would turn grey-brown. The copy has ID 0
   first, as `beach_06`. The script writes it from `enbesa_orient.materialset`: run it again after an edit of that file.
-- The excavation cover is a prop of type Terrain with its own textures: `kidusi_sand_plane.prp` has the sand instead of Enbesa mud.
 
 ## What changes
 
 | vanilla | Orient |
 |---|---|
-| excavation cover 128878 (`Excavation_Dirt_Plane_01`, taken away by the vanilla quest) | 1404008263, a plain VisualObject: the dig site stays closed for good |
-| temple, library, ruins, gates, stairs, statues | same meshes, maps recoloured from grey stone to warm sandstone (`maps/kid_*`) |
+| excavation cover 128878, the dig under it, its props | removed; real sand terrain in the same shape, with the oasis on it |
+| library with shelves and tables | removed; level plateau with the bazaar |
+| temple, ruins, gates, stairs, statues | same meshes, maps recoloured from grey stone to warm sandstone (`maps/kid_*`) |
 | Enbesa huts (120297), houses (128315), tents (123380) | the mod's nomad and envoy houses and tents as rigid copies, fitted into the old footprint by `fit.py` |
 | monastery kontor | `kidusi_kontor.cfg`: the 1404 caravanserai in its original size on a 7.2 x 7.2 foundation (blocks and planks in `extras.json`, `pier` = position in the frame of the harbour office). `loadingpier01` and the marker 100772 moved out to sea with it |
 | quest lighthouse 129034 | `karim_lighthouse.cfg`: city wall tower, on its platform the top of the round storage tower (cut at y 1.55 by `clip_rdm`, own mesh `rdm/karim_lighthouse_top_lod0.rdm`) centred between the turrets, a fire bowl on each turret, with the vanilla beacon light and fire. Not the lighthouse monument |
@@ -68,12 +79,11 @@ Everything above is written for the vanilla orientation: `extras.json`, `edits.j
 | residents and strolling people | the mod's Orient inhabitants |
 | tombs of the cemetery, priests, dig props, hidden quest objects | removed |
 
-New small buildings come from `extras.json`: the bazaar in the middle of the excavation cover with a ring of 12 stalls and a ring of 13 tents, a fenced yard with two tents and eight camels where the cemetery was, stalls and two houses east of the library, a caravan
+New small buildings come from `extras.json`: the bazaar on the plateau of the former library with a ring of 12 stalls and a ring of 13 tents, a fenced yard with two tents and eight camels where the cemetery was, stalls and two houses east of the plateau, a caravan
 camp with camels south of the dig (1404008293 has four variations, each starting with another idle animation), groups of talking people. They stand on the terrain height.
-The diggers and the digging dust of the cover are gone, they would stand inside the stalls.
 
 **Terrain adaption:** all of these use the mod's own terrain-adapted models. The swapped huts and tents (8290, 8291, 8296) have every model twice in their variation list, rigid first, then adapted; `patch_island.py` takes the adapted one unless a corner
-stands more than 0.45 above the ground (two tents on the library terrace; `adapt` in `edits.json` forces it for single objects). The harbour office and the lighthouse stay rigid: adapted, they would follow the sea floor.
+stands more than 0.45 above the ground (`adapt` in `edits.json` forces it for single objects). The harbour office and the lighthouse stay rigid: adapted, they would follow the sea floor.
 
 Pure light sources (114222) stay vanilla: they have no mesh, so a lamp model would appear out of nowhere.
 
@@ -81,7 +91,7 @@ Pure light sources (114222) stay vanilla: they have no mesh, so a lamp model wou
 
 - 1404008200 island (label `karim_orient_island`), 8201 kontor, 8202 profile (participant **Event_character_01_Arctic** = 41), 8203 PaMSy,
   8204 quest lighthouse, 8207 biography, 8210 item pool
-- 8212-8219 feedback copies, 8230-8244 recoloured kit, 8250-8269 former quest objects as scenery
+- 8212-8219 feedback copies, 8230-8244 recoloured kit, 8254-8269 former quest objects as scenery (8250-8253 and 8263-8265 are free again), 8270 oasis, 8271 its canals
 - 8208/8209 player logos scale and crescent, 8220/8221 minimap icon (map and strategic map)
 - 8290 small houses, 8291 envoy house, 8292 new buildings, 8293 camels, 8296 tents
 - 8300-8372 sound bank, audio, texts, text pools

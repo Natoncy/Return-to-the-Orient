@@ -13,12 +13,16 @@ python patch_island.py <vanilla gamedata.xml> <out gamedata.xml> [out/island_map
     pos = model origin, center = middle of the model's box, pier = [u, v] in the frame of the harbour office (rel = turn
     against it); y = fixed height for things on decks
 - edits.json: placed objects to delete or move, by object ID
-- out/cover.json: height of the sand cover over the excavation. The gameplay height map is raised to it, so everything
-  that adapts to the terrain stands on the cover and not in the pit (reskin_terrain.py does the same in the rd3d)
+- ground.py: the filled excavation and the level plateau go into the gameplay height map (reskin_terrain.py does the same in
+  the rd3d); what is buried by it, the library's belongings and what stood where the oasis is now are deleted by position
+- oasis.py: noria, canals, farms, fields, warehouses; written for the mirrored island (pos_m / deg_m)
 - replaced buildings use the terrain-adapted half of their variation list where they stand on the ground, the rigid
   half on decks and terraces
 """
 import re, sys, json, collections, os, math
+import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import oasis
 
 src, dst = sys.argv[1], sys.argv[2]
 imap = json.load(open(sys.argv[3] if len(sys.argv) > 3 else __file__.replace('patch_island.py', 'out/island_map.json')))
@@ -43,8 +47,7 @@ PIER, PIER_ROT = (132.1549, 71.324646), 2 * math.asin(0.39227596)      # positio
 def pier(p):
     c, s = math.cos(PIER_ROT), math.sin(PIER_ROT)
     return PIER[0] + p[0] * c - p[1] * s, PIER[1] - p[0] * s - p[1] * c
-COVER_DOWN = 0.05            # the terrain stays this far below the sand cover, so it never shows through
-COVER = {tuple(map(int, k.split(','))): v - COVER_DOWN for k, v in json.load(open(os.path.join(HERE, 'out/cover.json'))).items()}
+GROUND = np.load(os.path.join(HERE, 'out/ground.npz'))
 ON_GROUND = 0.45             # a building whose base is nowhere higher than this above the ground adapts to it
 used = set()
 def QMUL(a, b):
@@ -53,18 +56,15 @@ def QMUL(a, b):
             aw * bz + ax * by - ay * bx + az * bw, aw * bw - ax * bx - ay * by - az * bz)
 
 t = open(src, encoding='utf-8').read()
-# height map of the game objects, raised to the sand cover
+# height map of the game objects on the new ground
 hm = re.search(r'<HeightMap>\s*<Width>(\d+)</Width>\s*<Height>\d+</Height>\s*<HeightMap>([^<]*)', t)
 HW = int(hm.group(1))
 RAW = [int(v) for v in hm.group(2).split()]
-HV = [(v - 65536 if v > 32767 else v) / 128 for v in RAW]
 raised = 0
-for (ix, iz), y in COVER.items():
-    k = iz * HW + ix
-    if y > HV[k]:
-        RAW[k] = round(y * 128)
-        HV[k] = RAW[k] / 128
-        raised += 1
+for iz, ix in zip(*np.nonzero(GROUND['N'] != GROUND['H'])):
+    RAW[iz * HW + ix] = round(float(GROUND['N'][iz, ix]) * 128)
+    raised += 1
+HV = [(v - 65536 if v > 32767 else v) / 128 for v in RAW]
 t = t[:hm.start(2)] + ' '.join(map(str, RAW)) + t[hm.end(2):]
 def ground(x, z):
     fx, fz = x * 2, z * 2
@@ -77,7 +77,7 @@ def corners(cfg, x, z, th, s):
     for bx in (b['x0'], (b['x0'] + b['x1']) / 2, b['x1']):
         for bz in (b['z0'], (b['z0'] + b['z1']) / 2, b['z1']):
             yield x + s * (bx * math.cos(th) + bz * math.sin(th)), z + s * (-bx * math.sin(th) + bz * math.cos(th))
-src_t = t                    # the input with the raised height map; the block offsets below belong to it
+src_t = t                    # the input with the new height map; the block offsets below belong to it
 tok = re.compile(r'<None>|<None\s*/>|</None>')
 starts = [m.start() for m in re.finditer(r'<None>\s*<guid>\d+</guid>', t)]
 blocks = []
@@ -93,8 +93,22 @@ for s in starts:
                 blocks.append((s, m.end()))
                 break
 assert len(blocks) == len(starts)
+KEEP = {1001475}                                              # paths: nothing to see
+TOPS = json.load(open(os.path.join(HERE, 'out/tops.json')))    # object ID -> top of its box, tops.js
+def swallowed(b, guid, oid):
+    p = re.search(r'<Position>([^<]*)<', b)
+    if not p or guid in KEEP:
+        return None
+    x, y, z = map(float, p.group(1).split())
+    if 99.5 < x < 121.5 and 103.5 < z < 119.5:
+        return 'library'
+    if oasis.at(int(192 - x), int(z)) != '_':
+        return 'in the oasis'
+    if not (0 < x < 191 and 0 < z < 191) or GROUND['share'][round(z * 2), round(x * 2)] < 0.3:
+        return None
+    return 'buried' if TOPS.get(oid, y) < ground(x, z) + 0.12 else None
 stats = collections.Counter()
-stats['height map vertices raised to the cover'] = raised
+stats['height map vertices changed'] = raised
 cycle_n = collections.Counter()
 deleted_ids = []
 out = []
@@ -105,7 +119,10 @@ for s, e in reversed(blocks):
     oid = re.search(r'<ID>(-?\d+)</ID>', b).group(1)
     rule = imap.get(str(guid))
     new = None
-    if oid in DELETE or rule and rule.get('delete'):
+    why = None if oid in DELETE or oid in MOVE or rule and rule.get('delete') else swallowed(b, guid, oid)
+    if why:
+        stats['deleted: ' + why] += 1
+    if oid in DELETE or why or rule and rule.get('delete'):
         used.add(oid)
         deleted_ids.append(oid)
         stats['deleted'] += 1
@@ -194,16 +211,18 @@ for s, e in reversed(blocks):
 out.append(t[:last])
 t = ''.join(reversed(out))
 # object groups / label lists: references to deleted objects
-n = 0
-for oid in deleted_ids:
-    t, k = re.subn(r'\s*<None>%s</None>' % re.escape(oid), '', t)
-    n += k
-    assert oid not in t, oid
+gone, n = set(deleted_ids), 0
+def ref(m):
+    global n
+    n += m.group(1) in gone
+    return '' if m.group(1) in gone else m.group(0)
+t = re.sub(r'\s*<None>(-?\d+)</None>', ref, t)
+assert not gone & set(re.findall(r'-?\d{15,}', t))
 stats['group refs removed'] = n
 assert used >= DELETE | set(MOVE) | ADAPT, (DELETE | set(MOVE) | ADAPT) - used
 # new objects
 EXTRA_FILE = __file__.replace('patch_island.py', 'extras.json')
-EXTRAS = [e for e in json.load(open(EXTRA_FILE)) if 'guid' in e] if os.path.exists(EXTRA_FILE) else []
+EXTRAS = [e for e in json.load(open(EXTRA_FILE)) if 'guid' in e] + oasis.objects()
 ids = [int(x) for x in re.findall(r'<ID>(-?\d+)</ID>', src_t)]
 U = lambda v: v & 0xFFFFFFFFFFFFFFFF
 low = max(U(i) & 0xFFFFFFFF for i in ids)
@@ -225,6 +244,8 @@ def outer(text, guid):
         depth += {'<None>': 1, '</None>': -1}.get(m.group(0), 0)
         if depth == 0:
             return s, m.end()
+PLACE = {m.group(1): m.start() for m in re.finditer(r'<ID>(-?\d+)</ID>', t)}
+INSERT = []
 for ex in EXTRAS:
     s, e = outer(src_t, ex['like'])
     b = src_t[s:e]
@@ -232,6 +253,9 @@ for ex in EXTRAS:
     if 'pier' in ex:
         x, z = pier(ex['pier'])
         d = -PIER_ROT + math.radians(ex['rel'])
+    elif 'pos_m' in ex:
+        x, z = 192 - ex['pos_m'][0], ex['pos_m'][1]
+        d = -math.radians(ex['deg_m'])
     elif 'center' in ex:
         bb = BBOX[GMAP[str(ex['guid'])][ex.get('var', 0)]]
         cx, cz = (bb['x0'] + bb['x1']) / 2 * ex['scale'], (bb['z0'] + bb['z1']) / 2 * ex['scale']
@@ -259,11 +283,16 @@ for ex in EXTRAS:
                     + m.group(1) + '<Orientation>0 %.7f 0 %.7f</Orientation>' % (-math.sin(d / 2), math.cos(d / 2)), b, 1)
     assert k1 == 1 and k2 == 1
     # next to the first object of the output that sits in the same bucket (the clone source may be gone or renamed)
-    src_id = re.search(r'<ID>(-?\d+)</ID>', src_t[s:e]).group(1)
-    i = t.index('<ID>%s</ID>' % src_id)
-    i = t.rindex('<None>', 0, i)
-    t = t[:i] + b + '\n                  ' + t[i:]
+    k = starts.index(s)
+    near = (re.search(r'<ID>(-?\d+)</ID>', src_t[slice(*blocks[j])]) for d_ in range(len(blocks)) for j in {k + d_, k - d_} if 0 <= j < len(blocks))
+    i = next(PLACE[m.group(1)] for m in near if m and m.group(1) in PLACE)
+    INSERT.append((t.rindex('<None>', 0, i), b + '\n                  '))
     stats['new objects'] += 1
+parts, last = [], 0
+for i, b in sorted(INSERT, key=lambda v: v[0]):
+    parts += [t[last:i], b]
+    last = i
+t = ''.join(parts) + t[last:]
 # runtime grass and pebbles: the desert set of all other Orient islands
 t, k = re.subn(r'(<VegetationPropSetName>)Colony02(</VegetationPropSetName>)', r'\1DLC10_Scenario02\2', t)
 assert k == 1, 'VegetationPropSetName'

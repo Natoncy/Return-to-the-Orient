@@ -4,6 +4,8 @@
 set -e -o pipefail
 M="$1"; T="$2"; K="$M/.misc_data/tools/kidusi_orient"
 python "$K/build.py" "$M" "$T/va" --notex | grep -E '!!|assets,|not adapted|->' || true
+python "$K/ground.py" "$T/van/rd3d.xml"
+[ -f "$K/out/tops.json" ] || node "$K/tops.js" "$M" "$T/van/objects.json" "$T/van/guidmap.json" "$K/out/tops.json"
 python "$K/reskin_terrain.py" "$M" "$T/van/rd3d.xml" "$T/rd3d.xml" | grep -v "kept terrain" &
 RESKIN=$!
 python - "$T" "$K" <<'P'
@@ -19,7 +21,7 @@ json.dump(g, open(T + '/map_all.json', 'w'))
 P
 node "$K/bbox.js" "$M" "$K/out/bbox_list.json" "$K/out/bbox.json" | grep boxes
 python "$K/fit.py" "$T/van/objects.json"
-python "$K/patch_island.py" "$T/van/gamedata.xml" "$T/gamedata.xml" | grep -E 'deleted|fitted|owner|new objects|group refs|rigid|adapted|raised'
+python "$K/patch_island.py" "$T/van/gamedata.xml" "$T/gamedata.xml" | grep -E 'deleted|fitted|owner|new objects|group refs|rigid|adapted|changed'
 python "$K/objects.py" "$T/gamedata.xml" "$T/new_objects.json"
 wait $RESKIN
 # how well each placed model survives being turned instead of mirrored (pack.ps1 / mirror_island.py)

@@ -292,4 +292,16 @@
 		<GritDirection>1.000000</GritDirection>
 		<GritSlopeThreshold>0.200000</GritSlopeThreshold>
 	</Material>
+	<Material>
+		<ID>22</ID>
+		<Type>0</Type>
+		<FileName>data/dlc06/graphics/landscape/terrain/colony02/colony02_grass_08_green.xml</FileName>
+		<Repetition>6.000000</Repetition>
+		<AlphaSharpness>5.000000</AlphaSharpness>
+		<GroundType></GroundType>
+		<ObjectFileName></ObjectFileName>
+		<GritEnabled>0</GritEnabled>
+		<GritDirection>1.000000</GritDirection>
+		<GritSlopeThreshold>0.200000</GritSlopeThreshold>
+	</Material>
 </MaterialSet>

@@ -63,8 +63,12 @@ Stretch only above the beach so the coast keeps working: `h' = 1 + k (h - 1)` fo
 3. For the `.ctt` pages use the **bilinear reading of the changes made to the coarse samples** as the delta. Then `page - coarse` stays what it was. Applying your analytic shape directly leaves mismatches.
 4. Let the build stop when the stamp is older than the settings.
 
-**A ground cover object over a pit** (excavation covers): models with terrain adaption drop into the pit below it. Raise only the two coarse height maps (gamedata `TerrainManager/HeightMap`, rd3d `CoarseHeightMap`) and `MaxYArray`
-to a little under the cover and leave the `.ctt` pages, so the drawn ground stays hidden. Untested in game.
+**A ground cover object over a pit** (excavation covers): models with terrain adaption drop into the pit below it. Two ways out, both untested in game:
+
+- Keep the cover: raise only the two coarse height maps (gamedata `TerrainManager/HeightMap`, rd3d `CoarseHeightMap`) and `MaxYArray` to a little under the cover and leave the `.ctt` pages, so the drawn ground stays hidden.
+- Turn the cover into terrain: sample its surface at every height-map vertex, take the higher one of cover and ground with a soft crease between, and write that to both coarse maps, `MaxYArray`, the `.tmc` vertices and normals and the `.ctt` pages.
+  Then repaint (the pit's rock and mud lie under the new sand), delete the objects and PropGrid instances whose top is below the new ground, and take the objects out of their groups too.
+- `mapimage`, `gamemapimage` and `activemapimage` keep showing the old ground until they are retouched.
 
 Terrain cannot be cut with an object, except for the visual holes in [paths-and-terrain-cutouts.md](paths-and-terrain-cutouts.md). A local dent at run time is only possible as a raised ring of earth on top of the ground (terrain adaption: [cfg-files.md](../models/cfg-files.md)).
 

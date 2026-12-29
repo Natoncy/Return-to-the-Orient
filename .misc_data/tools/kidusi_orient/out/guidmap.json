@@ -112,18 +112,6 @@
   "data/graphics/buildings/orient/kidusi/market_tent1_v2.cfg",
   "data/graphics/buildings/3rd_party/3rd_party_05_kontor/market_tent2_v1.cfg"
  ],
- "1404008250": [
-  "data/graphics/buildings/orient/kidusi/library_main.cfg"
- ],
- "1404008251": [
-  "data/graphics/buildings/orient/kidusi/library_wing_right.cfg"
- ],
- "1404008252": [
-  "data/graphics/buildings/orient/kidusi/library_wing_left.cfg"
- ],
- "1404008253": [
-  "data/graphics/buildings/orient/kidusi/library_wing_hind.cfg"
- ],
  "1404008254": [
   "data/graphics/buildings/orient/kidusi/kidusi_temple.cfg"
  ],
@@ -151,10 +139,6 @@
  "1404008262": [
   "data/dlc06/graphics/quest/quest_storyislands/storyisland_01/well.cfg"
  ],
- "1404008263": [
-  "data/dlc06/graphics/quest/quest_props/dirt_planes_excavation/dirt_plane_01.cfg",
-  "data/graphics/buildings/orient/kidusi/dirt_plane_01_feedback.cfg"
- ],
  "1404008266": [
   "data/dlc06/graphics/quest/quest_storyislands/storyisland_01/hibiscus_bags.cfg"
  ],
@@ -166,12 +150,6 @@
  ],
  "1404008269": [
   "data/graphics/buildings/orient/kidusi/table_layla.cfg"
- ],
- "1404008264": [
-  "data/dlc06/graphics/quest/quest_storyislands/storyisland_01/book_shelf_01.cfg"
- ],
- "1404008265": [
-  "data/dlc06/graphics/quest/quest_storyislands/storyisland_01/book_tables_01.cfg"
  ],
  "1404008290": [
   "data/graphics/buildings/orient/kidusi/s_ambassador_house_01_deck.cfg",
@@ -237,6 +215,58 @@
   "data/graphics/buildings/orient/kidusi/camel_idle_1.cfg",
   "data/graphics/buildings/orient/kidusi/camel_idle_2.cfg",
   "data/graphics/buildings/orient/kidusi/camel_idle_3.cfg"
+ ],
+ "1404008270": [
+  "data/graphics/buildings/orient/kidusi/oasis/s_noria.cfg",
+  "data/graphics/1404_import/buildings/public/south/oriental_market_building/s_oriental_market_building_01.cfg",
+  "data/graphics/1404_import/buildings/public/south/oriental_market_building/s_oriental_market_building_03.cfg",
+  "data/graphics/1404_import/buildings/farm/south/date_grove/s_date_grove.cfg",
+  "data/graphics/buildings/orient/agriculture_orient_10/agriculture_orient_10.cfg",
+  "data/graphics/1404_import/buildings/farm/south/coffee_plantation/s_coffee_plantation.cfg",
+  "data/graphics/buildings/orient/agriculture_orient_11/agriculture_orient_11.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/date_fields_field_01.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/date_fields_field_02.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/date_fields_field_03.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/date_fields_field_04.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/date_fields_field_05.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/date_fields_field_06.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/chickpea_fields_field_01.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/chickpea_fields_field_02.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/chickpea_fields_field_03.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/chickpea_fields_field_04.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/chickpea_fields_field_05.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/chickpea_fields_field_06.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/chickpea_fields_field_07.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/chickpea_fields_field_08.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/chickpea_fields_field_09.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/pomegranate_field_field_01.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/pomegranate_field_field_02.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/pomegranate_field_field_03.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/pomegranate_field_field_04.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/pomegranate_field_field_05.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/anise_fields_field_01.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/anise_fields_field_02.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/anise_fields_field_03.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/anise_fields_field_04.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/anise_fields_field_05.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/anise_fields_field_06.cfg",
+  "data/graphics/buildings/orient/kidusi/oasis/anise_fields_field_07.cfg"
+ ],
+ "1404008271": [
+  "data/graphics/buildings/orient/canal/irrigation_channel_end_01.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_short_01.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_short_02.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_short_03.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_short_04.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_short_05.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_long_01_01.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_long_01_02.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_long_01_03.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_long_01_04.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_curv_01.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_3way_01.cfg",
+  "data/graphics/buildings/orient/canal/irrigation_channel_cross_01.cfg",
+  "data/dlc06/graphics/effects/street/irrigation_system_01/irrigation_water_plane_01.cfg"
  ],
  "1404008201": [
   "data/graphics/buildings/orient/kidusi/kidusi_kontor.cfg"

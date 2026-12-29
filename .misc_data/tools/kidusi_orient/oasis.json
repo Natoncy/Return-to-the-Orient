@@ -1,0 +1,38 @@
+{
+ "note": "The oasis on the filled excavation, in coordinates of the finished (mirrored) island: X = 192 - x. One character per tile, first column X = x0, one row per Z.",
+ "legend": {
+  "_": "sand", ".": "fertile, free: palms and grass", "~": "canal", "N": "noria", "W": "warehouse",
+  "D": "date farm", "d": "date fields", "C": "chickpea farm", "c": "chickpea fields", "P": "pomegranate farm", "p": "pomegranate fields", "A": "aniseed farm", "a": "aniseed fields"
+ },
+ "x0": 70, "z0": 86,
+ "rows": [
+  "_______...______________",
+  "____...ccc~ppp..________",
+  "___.CCCccc~pppp.PPP_____",
+  "___.CCCccc~pppp.PPP_____",
+  "___.CCCcc.~.ppp.PPP_____",
+  "___~~~~~~~~~~~~~~~~~____",
+  "__.~.ddddd~aaaa.aaa~____",
+  "__.~.ddddd~aaaaAAAa~.___",
+  "__.~DDDddd~aaa.AAAa~.___",
+  "__..DDDddd~aa..AAAa..___",
+  "__..DDD...~..........___",
+  "__.....__NNNNNN_WWWW.___",
+  "_..WWWW._NNNNNN_WWWW.___",
+  "_..WWWW._NNNNNN_WWWW.___",
+  "_..WWWW._NNNNNN_WWWW.___",
+  "__.WWWW.________......__",
+  "___....__________.....__"
+ ],
+ "water": {"start": 8.6, "fall": 0.006, "note": "ground height at the noria and its fall per canal tile"},
+ "buildings": {
+  "N": {"deg": [90], "var": [0], "slope": 0.0, "height": 8.6, "edge": 1.2},
+  "W": {"deg": [180, 0], "var": [1, 2], "slope": 0.03, "edge": 1.0},
+  "D": {"deg": [180], "var": [3], "slope": 0.05, "edge": 0.8},
+  "C": {"deg": [0], "var": [4], "slope": 0.05, "edge": 0.8},
+  "P": {"deg": [0], "var": [5], "slope": 0.05, "edge": 0.8},
+  "A": {"deg": [180], "var": [6], "slope": 0.05, "edge": 0.8}
+ },
+ "palms": {"share": 0.62, "gap": 0.95},
+ "people": [[78.6, 96.6, 20], [90.6, 96.4, 200], [77.4, 91.95, 90], [85.8, 88.4, 300]]
+}

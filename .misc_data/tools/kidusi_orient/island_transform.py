@@ -902,12 +902,13 @@ def _page_patch(levels, values, change, passes=6):
     return new, worst, clipped
 
 
-def rebuild_height_pages(isl, source, coarse_src, mirror, log=None):
+def rebuild_height_pages(isl, source, coarse_src, mirror, log=None, detail=None):
     """every height page the copy has (rd3d AllNormalMapLevels flags), built again from the vanilla island's pages
     (`source` = its _gamedata/<name> folder, `coarse_src` = its CoarseHeightMap as (width, values)): the vanilla
     ground at the vertex each texel shows (x -> S - x when mirrored) with the vanilla page - lo, on the copy's lo; where
     vanilla has no page the game draws lo alone there, and so does the copy. The copy's CoarseHeightMap must be final
-    (mirrored, stretched, carved)."""
+    (mirrored, stretched, carved). detail(xs, zs, page - lo) -> page - lo: what the copy draws on top of its own lo (rows
+    zs, columns xs, world units of the copy), for ground that has nothing to do with the vanilla one any more."""
     import numpy as np
     S = isl.S
     ter = isl.rd3d.first("Terrain")
@@ -999,6 +1000,8 @@ def rebuild_height_pages(isl, source, coarse_src, mirror, log=None):
                             if free.any():
                                 page[block] = np.where(free, src[1][np.ix_(gz[rows] - B * 512 + 8, sx[cols] - A * 512 + 8)], page[block])
                 hi = np.where(np.isnan(page), 0.0, page - 32768 - lo(lo_src, sx * ts, gz * ts))
+                if detail is not None:
+                    hi = detail(gx * ts, gz * ts, hi)
                 want = 32768 + lo(lo_dst, gx * ts, gz * ts) + hi
                 # 3. add the rest
                 new, miss, clip = _page_patch(levels, values, want - _synthesize(levels, values))
@@ -1012,7 +1015,7 @@ def rebuild_height_pages(isl, source, coarse_src, mirror, log=None):
     return pages, worst, clipped
 
 
-def _height_pages(isl, t, source, log):
+def _height_pages(isl, t, source, log, detail=None):
     """which pages the copy has - vanilla's, mirrored; on a level whose pages do not fit the island exactly, where a
     mirrored page lies across two vanilla ones, every page - and their heights (rebuild_height_pages)"""
     ter = isl.rd3d.first("Terrain")
@@ -1047,7 +1050,7 @@ def _height_pages(isl, t, source, log):
             _ctt_write(os.path.join(folder, "%dx%d.ctt" % (a, b)), F.read(template))    # heights follow below
             flag[b * P + a] = 1
         fl.path("Flags/map").value = bytes(flag)
-    rebuild_height_pages(isl, source, isl.coarse0, t.mirror, log)
+    rebuild_height_pages(isl, source, isl.coarse0, t.mirror, log, detail)
 
 
 # --- tint pages (.dds) ---------------------------------------------------------------------------

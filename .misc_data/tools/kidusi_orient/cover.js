@@ -1,3 +1,4 @@
+// HISTORY: made cover.json once, from the cover asset 1404008263 that no longer exists. Kept to show where the numbers come from.
 // Raise-the-pit helper: node cover.js <modRoot> <cover.cfg (preview stand-in)> <objects.json> <guidmap.json> <out.json> <extraRoot>
 // Writes { cover: {"ix,iz": y} } = surface of the excavation cover at every height-map vertex (0.5 units) and
 // { box: {id: [x0,y0,z0,x1,y1,z1]} } = world box of every placed object (meshes only).

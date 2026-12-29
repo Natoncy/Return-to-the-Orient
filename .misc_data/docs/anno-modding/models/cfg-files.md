@@ -73,6 +73,9 @@ Two other mistakes in the same kind of clone:
 | 100663296 | Used by the DLC10 connect-only pipe, with state 67108864 → alpha 1 and `StartInvisible 1` |
 | 33554432 | Burnt ruin ground. Skip these models in any render |
 
+**A building as mere scenery** (its cfg on a placed `VisualObject`): such an object is assumed to have no canal, water or production state, so conditional parts would keep their unconnected look and wheels would stand still.
+In a cfg copy set `Conditions` 67108864 to 0 and swap the sequence IDs 1000 and 3000. For canal pieces add the game's canal water plane as an object of its own. Checked in files and renders only, not in game.
+
 ## Rotating parts
 
 Spinning meshes and lights need no skinning. These facts were read from vanilla cfgs and were not confirmed in game when they were written down.

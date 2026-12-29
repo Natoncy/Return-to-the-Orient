@@ -4,7 +4,9 @@
 import os, sys, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, filedb as F, island_transform as X
-from mirror_island import NAME
+from mirror_island import NAME, Ground
+G = Ground()                        # the filled excavation and the plateau differ on purpose (check_ground.py looks at them)
+SAME = (np.abs(G.N - G.H) < 0.002) & (G.share <= 0)
 src, work, van = sys.argv[1:4]
 A, B = [os.path.join(p, '_gamedata', NAME, 'normalmaps') for p in (van, work)]
 for li in range(3):
@@ -16,7 +18,10 @@ for li in range(3):
         m, v = X.page_decode(X._ctt_read(os.path.join(B, str(li), f))), X.page_decode(X._ctt_read(va))
         # texel t = vertex t - 8; vertex g -> 512 - g within the page pair
         e = np.abs(np.asarray(m)[8:520, 9:520] - np.asarray(v)[8:520, 9:520][:, ::-1]) / 256
-        err.append(e.ravel())
+        ts = 2.0 ** li / 32
+        same = X._lerp((b * 512 + np.arange(512)) * ts * 2, G.n) @ SAME.astype(float) @ X._lerp((a * 512 + 1 + np.arange(e.shape[1])) * ts * 2, G.n).T > 0.999
+        e = np.where(same, e, 0)
+        err.append(e[same])
         if e.max() > worst[0]:
             k = np.unravel_index(e.argmax(), e.shape); s = 2 ** li / 32
             worst = (float(e.max()), (round((a * 512 + k[1] + 1) * s, 1), round((b * 512 + k[0]) * s, 1)))

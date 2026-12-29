@@ -113,6 +113,7 @@ Vanilla multiplies some figures by a foreign, larger group (80 vanilla configs; 
 | STACK | figures of two configs start on one dummy (vanilla hides them in a hall; in the open they overlap) | one dummy each |
 | CLOSE | two standing places nearer than about 0.2 (cattle 0.3) | move one |
 | THROUGH | a walk passes nearer than 0.10 - 0.13 to another figure's place | move the place or a way point |
+| AIR | a figure plays a sit sequence (5500 / 5501) with no seat under it, or with its shins in something | put the dummy before a seat: [placing-people.md](placing-people.md) |
 
 - A gap in the dummy names stacks figures too, see "Dummies". So does an inverted FeedbackBlocker: [blockers-and-gates.md](../models/blockers-and-gates.md).
 - Not a fault: carriers of several configs stopping at one dummy of a shared route. They are let out one after the other, as in every vanilla warehouse.

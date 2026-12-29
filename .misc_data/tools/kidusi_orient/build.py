@@ -167,48 +167,6 @@ def is_cool(r, g, b):
 NO_PLANTS = re.compile(r'data[\\/]dlc06[\\/]graphics[\\/]props[\\/]terrain_props[\\/](?:trees[\\/][^<]*|grass[\\/][^<]*|bushes[\\/](?:bushes_dry[\\/][^<]*|bushes_dead[\\/]bush_dead_01_02))\.prp', re.I)
 EMPTY = 'data\\graphics\\props\\orient\\empty\\empty.prp'
 # the ground over the excavation: a terrain prop with its own textures (Enbesa mud) -> the sand of the Orient islands
-COVER = 'data/dlc06/graphics/props/terrain_props/rocks/dirt_planes/dirt_plane_01'
-
-def cover_prop():
-    s = open(os.path.join(VAN, COVER + '.prp'), encoding='latin1').read()
-    sand = 'data/dlc06/graphics/landscape/terrain/colony02/colony02_beach_06_'
-    for tag, kind in (('cPropDiffuseTex', 'diff'), ('cPropNormalTex', 'norm'), ('cPropTerrainDiffuseTex', 'diff'), ('cPropTerrainNormalTex', 'norm')):
-        s, k = re.subn('(<%s>)[^<]*' % tag, r'\g<1>' + sand + kind + '.psd', s)
-        assert k == 1, tag
-    s, k = re.subn(r'(<cTerrainTexRepetition>)[^<]*', r'\g<1>4.000000', s)   # as in enbesa_orient.materialset
-    assert k == 1
-    out = os.path.join(MOD, DST, 'kidusi_sand_plane')
-    open(out + '.prp', 'w', encoding='latin1', newline='').write(s)
-    shutil.copyfile(os.path.join(VAN, COVER + '.ifo'), out + '.ifo')
-    # the island is mirrored in the end (mirror_island.py) and the cover has to fit the mirrored pit
-    mesh = re.search(r'<MeshFileName>([^<]*)', s).group(1)
-    rel = DST + '/rdm/kidusi_sand_plane_lod0.rdm'
-    os.makedirs(os.path.join(MOD, DST, 'rdm'), exist_ok=True)
-    open(os.path.join(MOD, rel), 'wb').write(mirror_rdm(open(os.path.join(VAN, mesh), 'rb').read()))
-    s = s.replace(mesh, rel)
-    open(out + '.prp', 'w', encoding='latin1', newline='').write(s)
-
-def mirror_rdm(d):
-    """x -> -x for a static single-mesh .rdm with P4h_N4b_G4b_B4b_T2h vertices"""
-    d = bytearray(d)
-    u = lambda o: struct.unpack_from('<I', d, o)[0]
-    meta = u(32)
-    assert u(meta - 8) == 1 and u(40) == 0
-    vb, ib = u(meta + 12), u(meta + 16)
-    n, size = u(vb - 8), u(vb - 4)
-    assert size == 24 and u(ib - 4) == 2
-    for k in range(n):
-        o = vb + k * size
-        d[o + 1] ^= 0x80                          # half float x
-        for a in (8, 12, 16):                     # normal, tangent, bitangent
-            d[o + a] = 255 - d[o + a]
-    for k in range(0, u(ib - 8), 3):
-        a = ib + 2 * k
-        d[a + 2:a + 4], d[a + 4:a + 6] = d[a + 4:a + 6], d[a + 2:a + 4]
-    x0, x1 = struct.unpack_from('<f', d, meta + 28)[0], struct.unpack_from('<f', d, meta + 40)[0]
-    struct.pack_into('<f', d, meta + 28, -x1); struct.pack_into('<f', d, meta + 40, -x0)
-    return bytes(d)
-
 def clip_rdm(d, ymin):
     """keep the part of a static single-mesh .rdm (P4h_N4b_G4b_B4b_T2h) above y = ymin; crossing triangles are cut. The result
     has the old size, spare indices are degenerate: run rdm_compact/rebuild.js on it."""
@@ -255,30 +213,7 @@ def clip_rdm(d, ymin):
     struct.pack_into('<6f', d, meta + 28, *P.min(0), *P.max(0))
     return bytes(d), P
 
-def mirror_cfg(s):
-    """x -> -x for every transform of a cfg whose meshes are mirrored too"""
-    neg = lambda m: m.group(1) + '%f' % (0.0 - float(m.group(2)))
-    return re.sub(r'(<(?:Position|Center|MeshCenter)\.x>|<Rotation\.[yz]>)([^<]*)', neg, s)
-
 ADAPT_TOO = re.compile(r'/(tent0\d|ambassador|nomad_house|market_stalls)/')
-COVER_POS = (109.55997, 96.84321)           # where the cover object stands (Direction 0)
-
-def clear_market(s):
-    """The cover brings its own rocks and dead bushes; those on the market place would stick out of the stalls."""
-    n = 0
-    def f(m):
-        nonlocal n
-        b = m.group(0)
-        if 'dirt_plane' in b or 'empty.prp' in b or 'terrain_props' not in b.replace('\\', '/'):
-            return b
-        x, z = [float(re.search(r'<Position\.%s>([^<]*)<' % a, b).group(1)) for a in 'xz']
-        if math.hypot(x / 8.6, z / 8.0) > 1:
-            return b
-        n += 1
-        return re.sub(r'<FileName>[^<]*<', lambda _: '<FileName>' + EMPTY + '<', b, 1)
-    s = re.sub(r'<Config><ConfigType>PROP</ConfigType>(?:(?!</Config>).)*?</Config>', f, s, 0, re.S)
-    return s, n
-
 CANNON_PROP = re.compile(r'<Config><ConfigType>PROP</ConfigType>(?:(?!</Config>).)*?props.weapons.cannon[^<]*\.prp(?:(?!</Config>).)*?</Config>\s*', re.S | re.I)
 
 def adapt_models(s):
@@ -322,16 +257,9 @@ def convert_cfg(rel, depth=0, rigid=False, adapt=False):
     if adapt:
         s, k = adapt_models(s)
         n += k
-    if COVER.lower() in s.replace('\\', '/').lower():
-        s, k = clear_market(s)
-        n += k
-        s = re.sub(r'<Particles>.*?</Particles>\s*', '', s, 0, re.S)     # dust of the digging
-        s = mirror_cfg(s)
     s, k = CANNON_PROP.subn('', s)
     n += k
     s, k = NO_PLANTS.subn(lambda m: EMPTY, s)
-    n += k
-    s, k = re.subn(re.escape(COVER.replace('/', '\\')) + r'\.prp', lambda m: (DST + '/kidusi_sand_plane.prp').replace('/', '\\'), s, 0, re.I)
     n += k
     def tex(m):
         nonlocal n
@@ -376,8 +304,6 @@ def convert_cfg(rel, depth=0, rigid=False, adapt=False):
     open(os.path.join(MOD, out), 'w', encoding='latin1', newline='').write(s)
     for ext in ('.ifo', '.bfg', '.fc'):
         f = src[:-4] + ext
-        if ext == '.fc' and base.startswith('dirt_plane'):
-            continue                              # shovelling workers; the bazaar stands on the cover now
         if os.path.exists(f):
             shutil.copyfile(f, os.path.join(MOD, DST, base + ext))
     converted[(key, mode)] = out
@@ -414,6 +340,42 @@ NEW_BUILDINGS = [
     G(I + 'factory/south/confectioner/s_confectioner.cfg'),         # 16
 ]
 
+# the oasis on the filled excavation (oasis.py, oasis.json); the order is the variation number
+FIELD = 'buildings/orient/%s_fields/%s_field_%02d.cfg'
+OASIS = [
+    G('buildings/orient/noria2/s_noria.cfg'),                                       # 0
+    G(I + 'public/south/oriental_market_building/s_oriental_market_building_01.cfg'),   # 1 warehouse, golden dome
+    G(I + 'public/south/oriental_market_building/s_oriental_market_building_03.cfg'),   # 2 warehouse, slate dome
+    G(I + 'farm/south/date_grove/s_date_grove.cfg'),                                # 3
+    G('buildings/orient/agriculture_orient_10/agriculture_orient_10.cfg'),          # 4 chickpeas
+    G(I + 'farm/south/coffee_plantation/s_coffee_plantation.cfg'),                  # 5 pomegranates
+    G('buildings/orient/agriculture_orient_11/agriculture_orient_11.cfg'),          # 6 aniseed
+    *[G(FIELD % (a, b, i)) for a, b, n in (('date', 'date_fields', 6), ('chickpea', 'chickpea_fields', 9),
+                                           ('pomegranate', 'pomegranate_field', 5), ('anise', 'anise_fields', 7)) for i in range(1, n + 1)],   # 7 13 22 27
+]
+CANALS = [G('buildings/orient/canal/irrigation_channel_%s.cfg' % c) for c in (
+    'end_01', 'short_01', 'short_02', 'short_03', 'short_04', 'short_05', 'long_01_01', 'long_01_02', 'long_01_03', 'long_01_04',
+    'curv_01', '3way_01', 'cross_01')] + ['data/dlc06/graphics/effects/street/irrigation_system_01/irrigation_water_plane_01.cfg']
+
+def oasis_cfg(rel):
+    """Copy that always looks watered and at work: a VisualObject has no canal state (condition 67108864: plants on the fields,
+    pipe and water of the noria) and plays sequence 1000, which is the idle one of a building (3000 = working). Models adapt."""
+    s = open(os.path.join(MOD, rel), encoding='latin1').read()
+    s0, base = s, os.path.basename(rel)[:-4]
+    if '_field' in base or base == 's_noria':
+        s = s.replace('<Conditions>67108864<', '<Conditions>0<')
+    if '<SequenceID>3000<' in s:
+        s = s.replace('<SequenceID>1000<', '<SequenceID>@<').replace('<SequenceID>3000<', '<SequenceID>1000<').replace('<SequenceID>@<', '<SequenceID>3000<')
+    s = adapt_models(s)[0]
+    if s == s0:
+        return rel
+    out = '%s/oasis/%s.cfg' % (DST, base)
+    os.makedirs(os.path.join(MOD, DST, 'oasis'), exist_ok=True)
+    open(os.path.join(MOD, out), 'w', encoding='latin1', newline='').write(s)
+    if os.path.exists(os.path.join(MOD, rel[:-4] + '.ifo')):
+        shutil.copyfile(os.path.join(MOD, rel[:-4] + '.ifo'), os.path.join(MOD, out[:-4] + '.ifo'))
+    return out
+
 # vanilla guid -> (new guid, name, mode, payload)
 #   reskin: same cfgs with local maps     replace: list of mod cfgs, fitted into the old footprint (fit.py)
 #   extra: new asset, nothing replaced (placed by extras.json)      remap: other existing guid      delete
@@ -434,10 +396,6 @@ PLAN = [
     (101600, 1404008243, 'kidusi_cloth_hanging_orient', 'reskin', None),
     (100860, 1404008244, 'kidusi_market_tent_orient', 'reskin', None),
     # quest objects that stay, as plain scenery (VisualObject: always visible, no quest logic)
-    (123793, 1404008250, 'karim_library_main', 'reskin', None),
-    (123794, 1404008251, 'karim_library_east', 'reskin', None),
-    (123795, 1404008252, 'karim_library_west', 'reskin', None),
-    (123796, 1404008253, 'karim_library_north', 'reskin', None),
     (128283, 1404008254, 'karim_rock_temple', 'reskin', None),
     (123937, 1404008255, 'karim_eight_columns', 'reskin', None),
     (123792, 1404008256, 'karim_bazaar_gate', 'reskin', None),
@@ -447,16 +405,10 @@ PLAN = [
     (128348, 1404008260, 'karim_old_scriptorium', 'reskin', None),
     (128349, 1404008261, 'karim_old_statue', 'reskin', None),
     (128317, 1404008262, 'karim_well', 'reskin', None),
-    # the ground over the excavation site: in Enbesa the quest takes it away, here it stays for good
-    (128878, 1404008263, 'karim_excavation_cover', 'reskin', None),
     (128100, 1404008266, 'karim_hibiscus_bags', 'reskin', None),
     (123938, 1404008267, 'karim_tunnel', 'reskin', None),
     (123939, 1404008268, 'karim_mountain_path', 'reskin', None),
     (128316, 1404008269, 'karim_table', 'reskin', None),
-    (123797, 1404008264, 'karim_book_shelf', 'reskin', None),
-    (123798, 1404008265, 'karim_book_table', 'reskin', None),
-    *[(g, 1404008264, None, 'remap', {}) for g in (123799, 123800, 123801)],
-    *[(g, 1404008265, None, 'remap', {}) for g in (123802, 130661)],
     # Enbesa huts -> small Orient houses and tents, the one stone house on the hill -> an envoy house
     # (whole nomad compounds would shrink to 0.3 in the hut footprints, so tents and single houses come first)
     (120297, 1404008290, 'karim_small_houses', 'replace', ENVOY + TENTS + [NOMAD[1], NOMAD[2], G(STALL + 'n_market_stand01/n_market_stand01.cfg')]),
@@ -464,6 +416,8 @@ PLAN = [
     (123380, 1404008296, 'karim_tents', 'replace', TENTS),
     (0, 1404008292, 'karim_new_buildings', 'extra', NEW_BUILDINGS),
     (0, 1404008293, 'karim_camels', 'extra', [G('units/orient/camel/camel.cfg')]),
+    (0, 1404008270, 'karim_oasis', 'extra', None),                  # OASIS, see oasis.py
+    (0, 1404008271, 'karim_oasis_canals', 'extra', None),           # CANALS
     (100689, 1404008913, None, 'remap', {}),
     # tombs (a bazaar stands there now), priests, European scholar, hidden quest props, quest way points
     *[(g, None, None, 'delete', None) for g in (
@@ -472,7 +426,9 @@ PLAN = [
         128324, 128331, 128340, 128341, 128346, 128350, 128351, 128352, 128879, 129210, 131075,
         128370, 128371, 128372, 128373, 128374, 128375, 128376, 128377, 128378, 128379, 128380, 129092, 129093,
         131609, 131610, 131611, 131612, 131613,
-        80072, 80097, 80098)],   # murmur of the Enbesa priests, digging sounds
+        80072, 80097, 80098,     # murmur of the Enbesa priests, digging sounds
+        # the library with its shelves and tables (the bazaar stands there now), the sand cover (real terrain now: ground.py)
+        123793, 123794, 123795, 123796, 123797, 123798, 123799, 123800, 123801, 123802, 130661, 128878)],
 ]
 def file_block(name, cfg, pos, scale, yaw=0.0):
     """a FILE entry; yaw in degrees about y"""
@@ -707,7 +663,6 @@ def asset_xml(guid, name, cfgs, comment=None):
 def main():
     if not NOTEX:
         build_maps()
-    cover_prop()
     used = json.load(open(os.path.join(OUTD, 'used_variations.json')))  # guid -> [variation indices placed]
     assets, imap, gmap = [], {}, {}
     for old, new, name, mode, payload, *rest in PLAN:
@@ -735,7 +690,8 @@ def main():
             opt = {**opt, 'adapted': len(cfgs)}
             cfgs = [convert_cfg(c, rigid=True) or c for c in cfgs] + [convert_cfg(c, adapt=True) or c for c in cfgs]
         elif mode == 'extra':
-            cfgs = [convert_cfg(c, adapt=True) or c for c in payload]
+            cfgs = CANALS if new == 1404008271 else [oasis_cfg(c) for c in OASIS] if new == 1404008270 else \
+                [convert_cfg(c, adapt=True) or c for c in payload]
             if new == 1404008293:
                 cfgs = camel_idles()
         for c in cfgs:

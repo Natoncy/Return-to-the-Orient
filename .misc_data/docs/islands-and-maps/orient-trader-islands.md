@@ -30,7 +30,8 @@ Tool, rebuild steps and the list of swaps: `.misc_data/tools/kidusi_orient/READM
 - Trader emblem: a balance scale (player logo 1404008208, `CompanyIcon` of the profile). Minimap icon: the crescent and star of the session (MinimapDot 1404008220/8221). Both drawn by `.misc_data/tools/player_logos/`.
 - GUIDs (prefix 140400): island 8200, kontor 8201, profile 8202, PaMSy 8203, quest lighthouse 8204, biography 8207, item pool 8210, feedback 8212-8219, scenery 8230-8296, audio 8300-8372.
 - Files: `AI/buildings/assets_kidusi_orient.xml` (generated), `AI/buildings/assets_kontor_karim.xml`, `AI/assets_profile_karim_orient.xml`, `AI/islands/assets_orient_storyisland_01.xml`, `AI/reward_pools/trade/assets_karim_orient.xml`, `data/graphics/buildings/orient/kidusi/`.
-- **The excavation stays covered.** Vanilla hides the dig pit under 128878, which the Enbesa quest removes. Here it is 1404008263, plain scenery. Keep it: the pit is meant to stay closed.
+- **The excavation is gone.** The pit is filled up to the surface of the old sand cover as real terrain, with a decorative oasis on it (noria, canals, four farms with fields, two warehouses, palms; 8270/8271).
+  The library was removed; the bazaar with its stalls and tents stands on its levelled plateau. Not tested in game.
 - Terrain: reskinned like the other islands, but with its own material set `enbesa_orient_karim`, because material ID 0 is the base layer here. Reason and script: tool README. Keep it in step with `enbesa_orient`.
 - Same conventions as below: no teal, no military equipment, rigid cfg copies for buildable models on decks, terrain-adapted ones on the ground.
 - Portrait, voice, goods and prices are the ones described in the next section.
