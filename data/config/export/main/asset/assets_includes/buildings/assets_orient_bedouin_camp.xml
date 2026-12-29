@@ -395,8 +395,8 @@
                 <FeedbackController />
                 <Residence7>
                     <PopulationLevel7>1404000010</PopulationLevel7>
-                    <ResidentMax>20</ResidentMax>
-                    <ResidentsRequiredForUpgrade>20</ResidentsRequiredForUpgrade>
+                    <ResidentMax>30</ResidentMax>
+                    <ResidentsRequiredForUpgrade>30</ResidentsRequiredForUpgrade>
                 </Residence7>
                 <LogisticNode />
                 <AmbientMoodProvider>

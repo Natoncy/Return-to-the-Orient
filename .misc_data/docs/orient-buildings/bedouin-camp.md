@@ -32,7 +32,7 @@ Status: no in-game confirmation is recorded for the parts marked "untested".
 
 - Named "Bedouin Nomad Quarters" after vanilla's "<building> <population> Quarters" pattern (Hacienda Jornalero Quarters,
   this mod's Palace Envoy Quarters), in all 13 text files, following each language's palace phrasing.
-- 3x3, Nomads 1404000010, `ResidentMax` 20, five tent variations.
+- 3x3, Nomads 1404000010, `ResidentMax` 30 (20 until 2026-12-29), five tent variations.
 - **No `IsHaciendaDependent`.** Vanilla 24792 has it (the Research Outpost residence 1404001113 does not). It was removed
   because its "outside area of influence" warning shows the vanilla hacienda icon. The radius need 1404008102 ties the tents
   to a camp instead. Untested.
@@ -52,13 +52,16 @@ File `A/population_levels/assets_nomads.xml`.
 
 | Need | Value | `MinPopulationAmount` |
 |---|---|---|
-| camp radius 1404008102 | SupplyWeight 7 | - |
-| hummus 1404005087 | SupplyWeight 4 | 300 Envoys |
-| spiced tea 1400201044 | SupplyWeight 6 | 1000 Envoys |
-| roasted chickpeas 1400201065 (instead of rugs; candied dates were tried first) | HappinessValue 12, MoneyValue 24 | 300 Envoys |
+| camp radius 1404008102 | SupplyWeight 5 | - |
+| hummus 1404005087 | SupplyWeight 9, Amount 0.000078125, MoneyValue 50 | 300 Envoys |
+| spiced tea 1400201044 | SupplyWeight 13, Amount 0.00012, MoneyValue 40 | 1000 Envoys |
+| roasted chickpeas 1400201065 (instead of rugs; candied dates were tried first) | HappinessValue 12, MoneyValue 35 | 300 Envoys |
 
 - The population thresholds match the unlock of those chains (hummus and roasted chickpeas 2.1, spiced tea 2.3).
-- Supply sum: 7 + 4 + 6 + mosque 3 = 20 = `ResidentMax`. Keep that sum when you change a weight.
+- Supply sum: 5 + 9 + 13 + mosque 3 = 30 = `ResidentMax`. Keep that sum when you change a weight.
+- **Design:** the quarters trade the easy, land-hungry Nomad chains for difficult ones and pay back in inhabitants, workforce and
+  income. So the goods carry 22 of the 30 residents; camp and mosque alone give 8, fewer than a full Nomad house (10).
+  Numbers: `orient-need-balance.md`, "Bedouin quarters against Nomad houses".
 
 ## Decrees
 

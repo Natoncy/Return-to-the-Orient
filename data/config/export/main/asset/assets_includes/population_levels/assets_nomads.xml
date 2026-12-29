@@ -34,7 +34,7 @@
                         <!-- Bedouin Camp radius replaces the market for Bedouin Tents -->
                         <Item>
                             <Product>1404008102</Product>
-                            <SupplyWeight>7</SupplyWeight>
+                            <SupplyWeight>5</SupplyWeight>
                             <RequiredBuildings>
                                 <Item>
                                     <RequiredBuilding>1404008101</RequiredBuilding>
@@ -58,9 +58,9 @@
                         <!-- Bedouin Tents: hummus instead of dates, from the hummus unlock (300 Envoys) -->
                         <Item>
                             <Product>1404005087</Product>
-                            <Amount>0.00015625</Amount>
-                            <SupplyWeight>4</SupplyWeight>
-                            <MoneyValue>25</MoneyValue>
+                            <Amount>0.000078125</Amount>
+                            <SupplyWeight>9</SupplyWeight>
+                            <MoneyValue>50</MoneyValue>
                             <FullWeightPopulationCount>100</FullWeightPopulationCount>
                             <NoWeightPopulationCount>49</NoWeightPopulationCount>
                             <AdditionalGlobalUnlockRequirement>
@@ -90,9 +90,9 @@
                         <!-- Bedouin Tents: spiced tea instead of pomegranate juice, from the spiced tea unlock (1000 Envoys) -->
                         <Item>
                             <Product>1400201044</Product>
-                            <Amount>0.00024</Amount>
-                            <SupplyWeight>6</SupplyWeight>
-                            <MoneyValue>25</MoneyValue>
+                            <Amount>0.00012</Amount>
+                            <SupplyWeight>13</SupplyWeight>
+                            <MoneyValue>40</MoneyValue>
                             <FullWeightPopulationCount>300</FullWeightPopulationCount>
                             <NoWeightPopulationCount>199</NoWeightPopulationCount>
                             <AdditionalGlobalUnlockRequirement>
@@ -143,7 +143,7 @@
                             <Product>1400201065</Product>
                             <Amount>0.0002</Amount>
                             <HappinessValue>12</HappinessValue>
-                            <MoneyValue>24</MoneyValue>
+                            <MoneyValue>35</MoneyValue>
                             <FullWeightPopulationCount>350</FullWeightPopulationCount>
                             <NoWeightPopulationCount>299</NoWeightPopulationCount>
                             <AdditionalGlobalUnlockRequirement>

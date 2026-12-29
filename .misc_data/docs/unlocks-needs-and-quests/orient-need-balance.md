@@ -24,6 +24,25 @@ Per 1,000 residents:
 **Package B, not applied** (`proposal_AB.json`; the decision was A only): Smith and Workshop (all recipes) and pearl workshop on Envoy workforce, consulate workforce 1,000 to 100.
 Dropped from an earlier list: arak distillery speed, export need cuts, spice powder money, consulate upkeep cut.
 
+## Bedouin quarters against Nomad houses (changed 2026-12-29, untested in game)
+
+Goal: difficult chains in exchange for more inhabitants, workforce and income on less land. Only the entries limited to the
+quarters 1404008101 changed, so exports, Scholars and Nomad houses are untouched. Values: `../orient-buildings/bedouin-camp.md`.
+
+Per 1,000 residents with all needs met:
+
+| | Nomad house | Quarters before | Quarters now |
+|---|---|---|---|
+| Residents per 3x3 building | 10 | 20 | 30 |
+| Housing + Orient farm and factory tiles | 900 + 890 | 450 + 403 | 300 + 310 |
+| Income / upkeep (net) | 730 / 446 (+284) | 980 / 1,769 (-789) | 1,490 / 989 (+501) |
+| Nomads left after staffing the chains | 736 | 697 | 754 |
+| Envoy workforce | 0 | 214 | 107 |
+
+- The Hummus Kitchen's 900 upkeep is set by the export to Artisans. Do not lower it for the quarters; use their own Amount and MoneyValue.
+- Vanilla's Hacienda quarters hold 20 (Jornaleros) and 30 (Obreros) on 4x4, against 10 and 20 in the 3x3 houses.
+- Tiles count building footprints and field modules, without roads, services, slot and coastal buildings, or land in other regions.
+
 ## Things to know
 
 - **The consulate 1404000204 is a post box that produces Sultan's Seals** (`PostBoxBuildingWithPublicService`, like the Arctic post office: 400 gold, 45 workforce). Its storage list is 1404000205. Its 1,000 Envoy workforce is not a typo, but until an island
@@ -32,7 +51,7 @@ Dropped from an earlier list: arak distillery speed, export need cuts, spice pow
 - Silver: 4.4 mines per 1,000 Envoys at the old 90 s cycle. Islands have 0-5 deposits (mine sets).
 - Orient Scholars cost about the same as vanilla Scholars (5,431 vs 5,910 upkeep, 1,544 vs 1,541 workforce).
 - Market stalls: 1 good per 120 s (0.5 t/min), 10 gold + 10 Nomads, radius 44/45, 12 money.
-- SupplyWeight sums against ResidentMax: Nomad house 11/10, Envoy house 23/20, tent 20/20.
+- SupplyWeight sums against ResidentMax: Nomad house 11/10, Envoy house 23/20, Bedouin quarters 30/30.
 - The silk plantation's numbers are fixed by the comparison with New Horizons (`chains-and-building-costs.md`).
 
 ## Export goods
