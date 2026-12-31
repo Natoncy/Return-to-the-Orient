@@ -61,6 +61,7 @@ What holds for any Anno 1800 mod: file formats, engine behaviour, measured vanil
 | [blockers-and-gates.md](models/blockers-and-gates.md) | `FeedbackBlocker` (walkable), gates, dragged fences | You write an `.ifo` |
 | [own-building-models.md](models/own-building-models.md) | Looking vanilla, sizes, baking, skins | You make a building from scratch |
 | [building-kits-and-palaces.md](models/building-kits-and-palaces.md) | Vanilla kit parts, palace, Enbesan palace kit | You assemble from vanilla pieces |
+| [plants-and-farm-fields.md](models/plants-and-farm-fields.md) | How vanilla plants and field tiles are built, field sizes, making own ones | You need plants or a farm field |
 | [vanilla-props.md](models/vanilla-props.md) | Prop looks, lamps, service flags, trees, wares | You choose props |
 | [vanilla-copies-and-blurry-textures.md](models/vanilla-copies-and-blurry-textures.md) | Copying vanilla models, `.lnk` fix | A model looks blurry or you localize one |
 | [converter.md](models/converter.md) | The 1404 converter, faults, repairs | You convert a 1404 building |

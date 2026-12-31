@@ -4,8 +4,8 @@
 		<Name>BoundingBox</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>8.064</yf>
-			<zf>0.025</zf>
+			<yf>8.345</yf>
+			<zf>-0.018</zf>
 		</Position>
 		<Rotation>
 			<xf>0</xf>
@@ -14,9 +14,9 @@
 			<wf>1</wf>
 		</Rotation>
 		<Extents>
-			<xf>2.94</xf>
-			<yf>9.264</yf>
-			<zf>1.945</zf>
+			<xf>2.914</xf>
+			<yf>9.545</yf>
+			<zf>1.968</zf>
 		</Extents>
 	</BoundingBox>
 	<BuildBlocker>
@@ -41,8 +41,8 @@
 		<Name>DamageImpact0</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>2</yf>
-			<zf>-1.42</zf>
+			<yf>2.1</yf>
+			<zf>-1.36</zf>
 		</Position>
 		<Rotation>
 			<xf>0</xf>
@@ -60,7 +60,7 @@
 		<Name>DamageImpact1</Name>
 		<Position>
 			<xf>-2</xf>
-			<yf>1.4</yf>
+			<yf>1.96</yf>
 			<zf>-1</zf>
 		</Position>
 		<Rotation>
@@ -79,7 +79,7 @@
 		<Name>DamageImpact2</Name>
 		<Position>
 			<xf>2</xf>
-			<yf>2.4</yf>
+			<yf>2.96</yf>
 			<zf>-1</zf>
 		</Position>
 		<Rotation>
@@ -98,7 +98,7 @@
 		<Name>DamageImpact3</Name>
 		<Position>
 			<xf>-1.1</xf>
-			<yf>6.2</yf>
+			<yf>6.76</yf>
 			<zf>-0.74</zf>
 		</Position>
 		<Rotation>
@@ -117,7 +117,7 @@
 		<Name>DamageImpact4</Name>
 		<Position>
 			<xf>0.4</xf>
-			<yf>10.2</yf>
+			<yf>10.76</yf>
 			<zf>-0.76</zf>
 		</Position>
 		<Rotation>
@@ -136,7 +136,7 @@
 		<Name>infolayer</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>18</yf>
+			<yf>18.56</yf>
 			<zf>0.36</zf>
 		</Position>
 		<Rotation>
@@ -174,8 +174,8 @@
 		<Name>Hitbox_0</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>-0.425</yf>
-			<zf>0.025</zf>
+			<yf>-0.145</yf>
+			<zf>-0.018</zf>
 		</Position>
 		<Rotation>
 			<xf>0</xf>
@@ -184,16 +184,16 @@
 			<wf>1</wf>
 		</Rotation>
 		<Extents>
-			<xf>2.94</xf>
-			<yf>0.775</yf>
-			<zf>1.945</zf>
+			<xf>2.914</xf>
+			<yf>1.055</yf>
+			<zf>1.968</zf>
 		</Extents>
 	</IntersectBox>
 	<IntersectBox>
 		<Name>Hitbox_1</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>2.675</yf>
+			<yf>3.235</yf>
 			<zf>0.415</zf>
 		</Position>
 		<Rotation>
@@ -212,7 +212,7 @@
 		<Name>Hitbox_2</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>2.625</yf>
+			<yf>2.93</yf>
 			<zf>-1.3</zf>
 		</Position>
 		<Rotation>
@@ -223,7 +223,7 @@
 		</Rotation>
 		<Extents>
 			<xf>1.22</xf>
-			<yf>2.275</yf>
+			<yf>2.02</yf>
 			<zf>0.25</zf>
 		</Extents>
 	</IntersectBox>
@@ -231,7 +231,7 @@
 		<Name>Hitbox_3</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>6.75</yf>
+			<yf>7.31</yf>
 			<zf>0.36</zf>
 		</Position>
 		<Rotation>
@@ -250,7 +250,7 @@
 		<Name>Hitbox_4</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>10.25</yf>
+			<yf>10.81</yf>
 			<zf>0.36</zf>
 		</Position>
 		<Rotation>
@@ -269,7 +269,7 @@
 		<Name>Hitbox_5</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>12.8</yf>
+			<yf>13.36</yf>
 			<zf>0.36</zf>
 		</Position>
 		<Rotation>
@@ -288,7 +288,7 @@
 		<Name>Hitbox_6</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>14.8</yf>
+			<yf>15.36</yf>
 			<zf>0.36</zf>
 		</Position>
 		<Rotation>
@@ -307,7 +307,7 @@
 		<Name>Hitbox_7</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>16.665</yf>
+			<yf>17.225</yf>
 			<zf>0.36</zf>
 		</Position>
 		<Rotation>
@@ -326,8 +326,8 @@
 		<Name>MeshBoundingBox</Name>
 		<Position>
 			<xf>0</xf>
-			<yf>8.064</yf>
-			<zf>0.025</zf>
+			<yf>8.345</yf>
+			<zf>-0.018</zf>
 		</Position>
 		<Rotation>
 			<xf>0</xf>
@@ -336,9 +336,9 @@
 			<wf>1</wf>
 		</Rotation>
 		<Extents>
-			<xf>2.94</xf>
-			<yf>9.264</yf>
-			<zf>1.945</zf>
+			<xf>2.914</xf>
+			<yf>9.545</yf>
+			<zf>1.968</zf>
 		</Extents>
 	</MeshBoundingBox>
 </Info>

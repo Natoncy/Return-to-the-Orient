@@ -2,7 +2,7 @@
 
     <!-- Karim's harbour on the Orient copy of Kidusi Anitoni: his kontor is the 1404 caravanserai on the pier head of
          the vanilla kontor, the quest lighthouse is an Orient copy of the vanilla one (owner
-         Event_character_01_Arctic instead of Africa_Kidusi). The models come from .misc_data/tools/kidusi_orient/build.py. -->
+         GGJ_OldNate instead of Africa_Kidusi). The models come from .misc_data/tools/kidusi_orient/build.py. -->
     <ModOp Type="addNextSibling" GUID="100686">
         <Asset>
             <Template>HarborWarehouse7</Template>
@@ -54,7 +54,7 @@
                         </Item>
                     </Variations>
                     <AssignDefaultParticipant>1</AssignDefaultParticipant>
-                    <DefaultParticipant>Event_character_01_Arctic</DefaultParticipant>
+                    <DefaultParticipant>GGJ_OldNate</DefaultParticipant>
                 </Object>
                 <Constructable />
                 <Mesh />
@@ -138,7 +138,7 @@
                         </Item>
                     </Variations>
                     <AssignDefaultParticipant>1</AssignDefaultParticipant>
-                    <DefaultParticipant>Event_character_01_Arctic</DefaultParticipant>
+                    <DefaultParticipant>GGJ_OldNate</DefaultParticipant>
                 </Object>
             </Values>
         </Asset>

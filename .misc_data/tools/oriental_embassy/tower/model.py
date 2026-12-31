@@ -11,6 +11,8 @@ TAU = 2 * math.pi
 PAD = 1.5
 LOD = 0
 DEPTH = 1.2  # how far the foundation reaches below the ground; vanilla: 0.5 to 1.0
+RISE = .56  # top of the podium above the middle of the plot. The ground inside a 6 x 4 plot rises up to 0.43 above its middle on
+# 99.9 % of all plots of the Old World islands, 0.54 at most (tools/oriental_embassy/tower/plot_heights.py)
 
 
 def arc(n):
@@ -33,6 +35,7 @@ def strip(name, length, t):
 class Mesh:
     def __init__(self):
         self.faces = []  # (points, uvs, smooth)
+        self.banners = []  # where the cloths hang: top centre
 
     def face(self, pts, uvs, want=None, smooth=False):
         a = [0.0, 0.0, 0.0]
@@ -80,7 +83,7 @@ class Wall:
 
     def masonry(self, q, d=0.0):
         """wall field, cut at every full unit of height because the strips do not tile upwards"""
-        for k in range(int(min(z for _, z in q)), math.ceil(max(z for _, z in q) - 1e-6)):
+        for k in range(math.floor(min(z for _, z in q)), math.ceil(max(z for _, z in q) - 1e-6)):
             c = q
             for lim, s in ((k, 1), (k + 1, -1)):
                 o = []
@@ -251,6 +254,15 @@ def deck(m, poly, z, name="slate"):
         m.face([(*p, z) for p in t], [(p[0] * PX / N, 1 - (REGION[name][3] - 1.5 - ((p[1] - y0) % 9) * 252 / max(1.0, max(q[1] for q in poly) - y0)) / N) for p in t], (0, 0, 1))
 
 
+def pave(m, x0, x1, y0, y1, z):
+    """floor of investor slabs. The picture is one unit square and repeats, so the floor is cut at every full unit"""
+    xs, ys = ([a] + [k for k in range(math.ceil(a + 1e-6), math.ceil(b - 1e-6))] + [b] for a, b in ((x0, x1), (y0, y1)))
+    for xa, xb in zip(xs, xs[1:]):
+        for ya, yb in zip(ys, ys[1:]):
+            s, t = math.floor(xa + 1e-6), math.floor(ya + 1e-6)
+            m.face([(xa, ya, z), (xb, ya, z), (xb, yb, z), (xa, yb, z)], [cell("paving", x - s, y - t) for x, y in ((xa, ya), (xb, ya), (xb, yb), (xa, yb))], (0, 0, 1))
+
+
 MOTIF = {"frieze": 128, "muqarnas": 32, "cobaltband": 32, "jali": 32}
 CORNICE = [0, (.03, .04, "moulding", 0, .3), (.03, .10, "cobaltband", 0, 1), (.05, .02, "moulding", .5, .7), (.20, .26, "muqarnas", 0, 1),
            (.23, .03, "goldband", 0, .4), (.23, .06, "goldband", 0, 1), (.06, .0, "moulding", .2, .9)]
@@ -276,7 +288,7 @@ def merlons(m, poly, z, w=.17, h=.19, t=.07, gap=.05):
             uv = [cell("marble", .1 + (x - c + w / 2) * 3, .1 + y * 3) for x, y in pts]
             m.face([wl.p(x, y, 0) for x, y in pts], uv, wl.n)
             m.face([wl.p(x, y, -t) for x, y in pts], uv, tuple(-v for v in wl.n))
-            for (xa, ya), (xb, yb) in list(zip(pts[1:], pts[2:] + pts[:1]))[:99 if LOD == 0 else 0]:
+            for (xa, ya), (xb, yb) in list(zip(pts[1:], pts[2:] + pts[:1]))[:99 if LOD < 2 else 0]:
                 w_ = (yb - ya, -(xb - xa))
                 m.face([wl.p(xa, ya, 0), wl.p(xb, yb, 0), wl.p(xb, yb, -t), wl.p(xa, ya, -t)],
                        [strip("moulding", 0, .75), strip("moulding", .1, .75), strip("moulding", .1, .95), strip("moulding", 0, .95)],
@@ -355,7 +367,7 @@ def column(m, cx, cy, z, r, h, seg=8):
     if LOD > 1:
         return
     lathe(m, cx, cy, z, [(r * 1.5, 0), (r * 1.5, .04 * h), (r * 1.05, .07 * h), (r, .10 * h), (r * .92, .84 * h)], seg, "marble")
-    lathe(m, cx, cy, z + .84 * h, [(r * .92, 0), (r * 1.2, .02 * h), (r * 1.0, .04 * h), (r * 1.7, .13 * h), (r * 1.8, .16 * h)], seg, "gold")
+    lathe(m, cx, cy, z + .84 * h, [(r * .92, 0), (r * 1.2, .02 * h), (r * 1.0, .04 * h), (r * 1.7, .13 * h), (r * 1.8, .16 * h), (0, .16 * h)], seg, "gold")
 
 
 def chhatri(m, cx, cy, z, r, h, n=6, crescent=False, seg=18):
@@ -369,23 +381,28 @@ def chhatri(m, cx, cy, z, r, h, n=6, crescent=False, seg=18):
     for x, y in ngon(cx, cy, r * .90, n if LOD < 2 else 0):
         q = r * .085
         lathe(m, x, y, z, [(q * 1.3, 0), (q, h * .10), (q * .9, h * .86)], 5, "marble")
-        lathe(m, x, y, z + h * .86, [(q, 0), (q * 1.9, h * .14)], 5, "gold")
+        lathe(m, x, y, z + h * .86, [(q, 0), (q * 1.9, h * .14), (0, h * .14)], 5, "gold")
     top = belt(m, base, z + h, [-.25 * r, (-.02, 0, "moulding", .2, .8), (-.02, .07, "cobaltband", 0, 1), (r * .16, -.0, "goldband", 0, 1), (r * .16, .03, "goldband", 0, 1), (-.02, .06, "moulding", .3, .9), (-.02, .05, "goldband", 0, 1), (-.2 * r, 0, "moulding", .3, .9)])
-    deck(m, base, top - .002)
+    deck(m, grow(base, -.2 * r), top)  # inside the last ledge, not under it: two flat faces a hair apart flicker
     top = dome(m, cx, cy, top, r * .88, seg, 6 if seg == 18 else 8)
     finial(m, cx, cy, top, r * (1.3 if crescent else 1.0), crescent)
 
 
 # ---------- building ----------
 
-def banner(m, wall, cx, top, w, h, d=.05):
-    wall.box(cx - w * .62, cx + w * .62, top, top + .035, 0, d + .03, "goldband")
-    n = 4
-    for k in range(n):
-        za, zb = top - h * k / n, top - h * (k + 1) / n
-        da, db = (d + .02 * math.sin(math.pi * 1.5 * i / n) for i in (k, k + 1))
-        m.face([wall.p(cx - w / 2, za, da), wall.p(cx + w / 2, za, da), wall.p(cx + w / 2, zb, db), wall.p(cx - w / 2, zb, db)],
-               [cell("banner", 0, 1 - k / n), cell("banner", 1, 1 - k / n), cell("banner", 1, 1 - (k + 1) / n), cell("banner", 0, 1 - (k + 1) / n)], wall.n, True)
+BANNER = dict(x=1.40, w=.50, h=.90, cols=5, rows=7, d=.05)  # centre left and right, size, grid of the cloth, distance from the wall. It ends 0.1 above the battlements of the portal
+
+
+def banner_cloth():
+    """grid of one banner around its top centre: rows from the rod down, then (x, z, u, v) with v down. The cloth is a separate mesh that the game moves"""
+    b = BANNER
+    return [[((k / (b["cols"] - 1) - .5) * b["w"], -j / (b["rows"] - 1) * b["h"], *cell("banner", k / (b["cols"] - 1), 1 - j / (b["rows"] - 1))) for k in range(b["cols"])] for j in range(b["rows"])]
+
+
+def banner(m, wall, cx, top):
+    """the rod; the cloth hangs from it"""
+    w, d = BANNER["w"], BANNER["d"]
+    wall.box(cx - w * .54, cx + w * .54, top, top + .035, 0, d + .03, "goldband")
 
 
 def topiary(m, cx, cy, z, h, r):
@@ -418,15 +435,16 @@ def dormer(m, wl, cx, d0, d1, w=.30, h=.36):
     for s in (-1, 1):
         x = cx + s * w / 2
         m.face([wl.p(x, zb, d1), wl.p(x, top, d1), wl.p(x, top, d0), wl.p(x, zb, d0)], [cell("marble", *q) for q in ((0, 0), (0, 1), (1, 1), (1, 0))], (wl.u[0] * s, wl.u[1] * s, 0))
-        m.face([wl.p(x + s * .05, top - .03, d1 + .04), wl.p(cx, top + .21, d1 + .04), wl.p(cx, top + .21, d0), wl.p(x + s * .05, top - .03, d0)],
-               [strip("slate", 0, .1), strip("slate", 0, .4), strip("slate", .6, .4), strip("slate", .6, .1)], (wl.u[0] * s, wl.u[1] * s, 1))
+        for side in (1, -1)[:2 if LOD == 0 else 1]:  # slates, and the underside of the eaves
+            m.face([wl.p(x + s * .05, top - .03, d1 + .04), wl.p(cx, top + .21, d1 + .04), wl.p(cx, top + .21, d0), wl.p(x + s * .05, top - .03, d0)],
+                   [strip("slate", 0, .1), strip("slate", 0, .4), strip("slate", .6, .4), strip("slate", .6, .1)], (wl.u[0] * s * side, wl.u[1] * s * side, side))
 
 
 def chimney(m, cx, cy, z, h):
     p = [(cx - .11, cy - .19), (cx + .11, cy - .19), (cx + .11, cy + .19), (cx - .11, cy + .19)]
     t = belt(m, p, z, [0, (0, h * .7, "brick", 0, 1), (.03, .04, "moulding", .1, .5), (.03, .05, "moulding", .2, .8), (0, .02, "moulding", .7, .9),
                        (0, h * .14, "brick", 0, 1), (.045, .05, "moulding", 0, .5), (.045, .05, "moulding", .2, .8), (-.02, 0, "moulding", .3, .8)])
-    deck(m, p, t - .005)
+    deck(m, grow(p, -.02), t)
     for s in (-.09, .09) if LOD < 2 else ():
         lathe(m, cx, cy + s, t - .01, [(.055, 0), (.042, .15), (.055, .17), (0, .165)], 8, "terracotta")
 
@@ -465,39 +483,77 @@ def storey(m, poly, z, h, spec, mat="ashlar"):
             x += w
 
 
+FRONT, FLOOR = -1.45, .24  # front of the plinth, and its top (the terrace) above the podium
+ENTRY = .36  # landing before the portal above the middle of the plot; the ground there rises 0.32 at most. Lower than the terrace, or the stairs get steep
+GAP, STEP, FOOT = 1.20, -1.46, -1.985  # the entrance is cut into podium and plinth: half width, front edge of the landing, foot of the stairs
+NOOK, CORE = -1.18, .95  # the cut ends beside the portal at y = NOOK; behind the portal (|x| < CORE) it goes on to -1.0, clear of the door niche
+
+
+def notched(x, y0, y1):
+    """footprint with the entrance cut out of its front"""
+    return [(-x, y0), (-GAP, y0), (-GAP, NOOK), (-CORE, NOOK), (-CORE, -1.0), (CORE, -1.0), (CORE, NOOK), (GAP, NOOK), (GAP, y0), (x, y0), (x, y1), (-x, y1)]
+
+
+def podium(m):
+    """The building stays level (no terrain adaption), so it stands on a podium that is higher than the ground anywhere on the plot.
+    Stairs and landing are let into its front; walls and stairs go on below the ground for the downhill side."""
+    X, Y0, Y1 = 2.87, -1.77, 1.92
+    top, lip = RISE - .10, .03
+    plan = notched(X, Y0, Y1)
+    prof = [(0, top), (lip, top + .02), (lip, top + .08), (0, RISE)]
+    rings = [grow(plan, d) for d, _ in prof]
+    for i, (a, b) in enumerate(edges(plan)):
+        if 3 <= i <= 5:  # behind the portal
+            continue
+        wl, j = Wall(m, a, b, 0), (i + 1) % len(plan)
+        wl.rect(0, wl.L, 0 if 1 <= i <= 7 else -DEPTH, top, "ashlar")
+        for k, (t0, t1) in enumerate(((.02, .05), (.02, .09), (.05, .10))):  # coping
+            q = [(*rings[k][i], prof[k][1]), (*rings[k][j], prof[k][1]), (*rings[k + 1][j], prof[k + 1][1]), (*rings[k + 1][i], prof[k + 1][1])]
+            dz, dd = prof[k + 1][1] - prof[k][1], prof[k][0] - prof[k + 1][0]
+            m.face(q, [strip("ashlar", 0, t0), strip("ashlar", wl.L, t0), strip("ashlar", wl.L, t1), strip("ashlar", 0, t1)], (wl.n[0] * dz, wl.n[1] * dz, dd))
+    for x0, x1, y0, y1 in ((-X, -GAP, Y0, FRONT), (GAP, X, Y0, FRONT), (-X, .1 - X, FRONT, Y1), (X - .1, X, FRONT, Y1), (.1 - X, X - .1, Y1 - .1, Y1)):  # the plinth covers the rest
+        n = math.ceil(y1 - y0)
+        h = (y1 - y0) / n  # stones at their real size: the strip is one unit high
+        for y in (y0 + k * h for k in range(n)):
+            m.face([(x0, y, RISE), (x1, y, RISE), (x1, y + h, RISE), (x0, y + h, RISE)], [strip("ashlar", x0, 0), strip("ashlar", x1, 0), strip("ashlar", x1, h), strip("ashlar", x0, h)], (0, 0, 1))
+    # stairs and landing
+    pave(m, -GAP, GAP, STEP, NOOK, ENTRY)
+    n = (7, 7, 4, 2)[LOD]
+    rise, tread = ENTRY / n, (STEP - FOOT) / n
+    for k in range(n):
+        z1, y1, u = ENTRY - k * rise, STEP - k * tread, .37 * k
+        y0 = y1 - tread
+        m.face([(-GAP, y0, z1), (GAP, y0, z1), (GAP, y1, z1), (-GAP, y1, z1)], [strip("moulding", u, .02), strip("moulding", u + 2 * GAP, .02), strip("moulding", u + 2 * GAP, .37), strip("moulding", u, .37)], (0, 0, 1))
+        m.face([(-GAP, y0, z1 - rise), (GAP, y0, z1 - rise), (GAP, y0, z1), (-GAP, y0, z1)], [strip("ashlar", u, .01), strip("ashlar", u + 2 * GAP, .01), strip("ashlar", u + 2 * GAP, .115), strip("ashlar", u, .115)], (0, -1, 0))
+        for s in (-1, 1):  # cheeks of the steps that stand out before the podium
+            if min(y1, Y0) - y0 > 1e-6:
+                wl = Wall(m, *((s * GAP, y) for y in (y0, min(y1, Y0))[::s]), 0)
+                wl.rect(0, wl.L, -DEPTH, z1, "ashlar")
+    Wall(m, (-GAP, FOOT), (GAP, FOOT), 0).rect(0, 2 * GAP, -DEPTH, 0, "ashlar")
+
+
 def build(lod=0):
     global LOD
     LOD = lod
     m = Mesh()
-    # --- foundation slab: the building stays level (no terrain adaption), on a slope the downhill side of this comes out
-    slab = rect_poly(2.94, -1.92, 1.97)
-    z = belt(m, slab, -DEPTH, [0, (0, DEPTH - .60, "ashlar", 0, 1), (0, .625, "ashlar", 0, 1)])
-    deck(m, slab, z, "ashlar")
-    # --- plinth, stairs, forecourt
-    pl = rect_poly(2.88, -1.45, 1.92)
-    z = belt(m, pl, 0, [0, (0, .14, "ashlar", 0, .14), (.03, .02, "moulding", .3, .5), (.03, .06, "moulding", .2, .8), (0, .02, "moulding", .7, .9)])
-    deck(m, pl, z, "ashlar")
-    base = z  # .24
-    steps = 6
-    for k in range(steps):  # wide flight in front of the portal
-        zt, y0 = base * (steps - k) / steps, -1.45 - .07 * k
-        w = 1.02 + .03 * k
-        wl = Wall(m, (-w, y0 - .07), (w, y0 - .07), 0)
-        wl.rect(0, 2 * w, 0, zt, "moulding", planar=False)
-        m.face([(-w, y0 - .07, zt), (w, y0 - .07, zt), (w, y0 + .02, zt), (-w, y0 + .02, zt)],
-               [strip("moulding", 0, .65), strip("moulding", 2 * w, .65), strip("moulding", 2 * w, .95), strip("moulding", 0, .95)], (0, 0, 1))
-        for s in (-1, 1):
-            m.face([(s * w, y0 - .07, 0), (s * w, y0 + .02, 0), (s * w, y0 + .02, zt), (s * w, y0 - .07, zt)],
-                   [strip("ashlar", 0, .2), strip("ashlar", .1, .2), strip("ashlar", .1, .3), strip("ashlar", 0, .3)], (s, 0, 0))
+    podium(m)
+    done = len(m.faces)
+    # --- plinth. From here on z = 0 is the top of the podium; everything is lifted by RISE at the end
+    z = belt(m, notched(2.84, FRONT, 1.89), 0, [0, (0, .14, "ashlar", 0, .14), (.03, .02, "moulding", .3, .5), (.03, .06, "moulding", .2, .8), (0, .02, "moulding", .7, .9)])
+    for x0, x1, y0, y1 in ((GAP, 2.84, FRONT, NOOK), (CORE, 2.84, NOOK, -.90), (2.45, 2.84, -.90, 1.50)):  # terrace; the palace covers the middle
+        pave(m, x0, x1, y0, y1, z)
+        pave(m, -x1, -x0, y0, y1, z)
+    pave(m, -2.84, 2.84, 1.50, 1.89, z)
+    base = z  # FLOOR
     for s in (-1, 1):
-        bx = [(s * 1.22 - .10, -1.86), (s * 1.22 + .10, -1.86), (s * 1.22 + .10, -1.43), (s * 1.22 - .10, -1.43)]
+        bx = [(s * 1.34 - .10, -1.74), (s * 1.34 + .10, -1.74), (s * 1.34 + .10, FRONT - .035), (s * 1.34 - .10, FRONT - .035)]
         t = belt(m, bx, 0, [0, (0, .30, "ashlar", .1, .35), (.02, 0, "moulding", .3, .5), (.02, .05, "goldband", 0, 1), (0, 0, "moulding", .3, .5)])
         deck(m, bx, t)
-        lamp_post(m, s * 1.22, -1.74, t)
+        lamp_post(m, s * 1.34, -1.62, t)
         # planted beds
-        bed = [(s * 2.13 - .72, -1.86), (s * 2.13 + .72, -1.86), (s * 2.13 + .72, -1.47), (s * 2.13 - .72, -1.47)]
+        bed = [(s * 2.15 - .65, -1.74), (s * 2.15 + .65, -1.74), (s * 2.15 + .65, FRONT - .06), (s * 2.15 - .65, FRONT - .06)]
         t = belt(m, bed, 0, [0, (0, .10, "cobaltband", 0, 1), (.025, 0, "moulding", .3, .5), (.025, .04, "moulding", .2, .8), (-.05, 0, "moulding", .3, .9)])
-        hd = grow(bed, -.06)
+        hd = grow(bed, -.05)
         t2 = t + .09
         for i, (a, b) in enumerate(edges(hd)):
             wl = Wall(m, a, b, t - .03)
@@ -508,25 +564,28 @@ def build(lod=0):
         xs = [hd[0][0] + (hd[1][0] - hd[0][0]) * q / 3 for q in range(4)]
         for xa, xb in zip(xs, xs[1:]):
             m.face([(xa, hd[0][1], t2), (xb, hd[0][1], t2), (xb, hd[2][1], t2), (xa, hd[2][1], t2)], [cell("hedge", *q) for q in ((0, 0), (1, 0), (1, 1), (0, 1))], (0, 0, 1))
-        for x, h, r in ((1.60, .95, .17), (2.13, .42, .17), (2.66, .95, .17)):
-            topiary(m, s * x, -1.66, t2, h, r)
+        for x, h, r in ((1.70, .95, .15), (2.15, .38, .15), (2.60, .95, .15)):
+            topiary(m, s * x, (hd[0][1] + hd[2][1]) / 2, t2 - .01, h, r)
 
     # --- lower palace, two storeys
     CY = .36
     low = rect_poly(2.55, -.98, 1.60)
     z = belt(m, low, base, [.06, (.06, .10, "ashlar", 0, .05), (0, .04, "moulding", .7, 1)])
+    # Windows. The surround (2 a + 2 rw) has to be narrower than the bay, or neighbours lie in one plane and flicker. Widths are world
+    # units here (they add up to the wall), placed between the corner turrets (0.355 from the corners) and the portal (x 1.13)
     big = dict(a=.27, sill=.02, spring=.82, rise=.33, back="qamariya", depth=.13)
+    side = dict(big, a=.24, rise=.30, rw=.06)
+    front = dict(big, a=.20, rise=.26, rw=.05)
     small = dict(a=.155, sill=.12, spring=.50, rise=.20, back="mashrabiya", depth=.07, rw=.045, seg=4, ring="moulding")
+    slit = dict(small, a=.14, rise=.18, rw=.035)
 
     def ground(i, L):
-        if i == 2:
-            return [(.45, None)] + [(.70, big)] * 6 + [(.45, None)]
-        return [(.52, None), (.78, big), (.78, big), (.94, None), (.94, None), (.78, big), (.78, big), (.52, None)] if i % 2 == 0 else [(.42, None), (.8, big), (.8, big), (.8, big), (.42, None)]
+        return ([(.36, None), (.505, front), (.505, front), (2.36, None), (.505, front), (.505, front), (.36, None)], [(.375, None)] + [(.61, side)] * 3 + [(.375, None)],
+                [(.45, None)] + [(.70, big)] * 6 + [(.45, None)])[i % 2 or i]
 
     def upper(i, L):
-        n = 4
-        return [(.52, None)] + [(.39, small)] * n + [(1.88, None)] + [(.39, small)] * n + [(.52, None)] if i == 0 else \
-            [(.5, None)] + [(.41, small)] * (10 if i == 2 else 5) + [(.5, None)]
+        return ([(.36, None)] + [(.365, slit)] * 3 + [(2.19, None)] + [(.365, slit)] * 3 + [(.36, None)], [(.35, None)] + [(.47, small)] * 4 + [(.35, None)],
+                [(.5, None)] + [(.41, small)] * 10 + [(.5, None)])[i % 2 or i]
     storey(m, low, z, 1.34, ground)
     z = belt(m, low, z + 1.34, FRIEZE)
     storey(m, low, z, .86, upper, "brick")
@@ -542,18 +601,22 @@ def build(lod=0):
         for y in (-.93, 1.53):
             t = ngon(sx * 2.50, y, .33, 8)
             q = belt(m, t, base, [.06, (.06, .16, "ashlar", 0, .08), (0, .04, "moulding", .7, 1), (0, .65, "ashlar", 0, 1), (0, .64, "ashlar", 0, 1)] + FRIEZE[1:] + [(0, .84, "ashlar", .3, .72)] + SMALL[1:] + [(0, .30, "ashlar", .1, .25)] + SMALL[1:])
+            deck(m, grow(t, .02), q)  # eight corners below, six above
             chhatri(m, sx * 2.50, y, q, .33, .50, 6)
 
     # --- portal
-    px, py, ph = 1.02, -1.38, 3.72
+    px, py, ph = 1.02, -1.32, 3.72
+    foot = ENTRY - RISE
     por = [(-px, py), (px, py), (px, -.5), (-px, -.5)]
-    zp = belt(m, por, base, [.05, (.05, .12, "ashlar", 0, .06), (0, .03, "moulding", .7, 1)])
+    zp = belt(m, por, foot, [.05, (.05, .04, "ashlar", 0, .06), (0, .03, "moulding", .7, 1)])
     for a, b in edges(por)[1::2]:
-        Wall(m, a, b, zp).rect(0, .8, 0, 1.9, "ashlar")
-        Wall(m, a, b, zp + 1.9).rect(0, .8, 0, ph - 1.9, "ashlar")
+        Wall(m, a, b, zp).rect(0, -.5 - py, 0, 1.9, "ashlar")
+        Wall(m, a, b, zp + 1.9).rect(0, -.5 - py, 0, ph - 1.9, "ashlar")
     Wall(m, *edges(por)[2], lowtop - .3).rect(0, 2 * px, 0, zp + ph - lowtop + .3, "ashlar")
     f = Wall(m, por[0], por[1], zp)
     W = 2 * px
+    for x0, x1, z0 in ((.09, .35, 0), (W - .35, W - .09, 0), (.35, W - .35, ph - .27)):  # backing: one looks between the strips of the frame, they stand out by different amounts
+        f.rect(x0, x1, z0, ph, "moulding", planar=False)
     # frame: stone edge, tile border, gold line
     for x0, x1, nm, d in ((0, .09, "moulding", 0), (.09, .12, "goldband", .01), (.12, .32, "frieze", .015), (.32, .35, "goldband", .01)):
         for s in (0, 1):
@@ -561,14 +624,15 @@ def build(lod=0):
             m.face([f.p(xa, 0, d), f.p(xb, 0, d), f.p(xb, ph, d), f.p(xa, ph, d)], [strip(nm, 0, 0), strip(nm, 0, 1), strip(nm, 8.75, 1), strip(nm, 8.75, 0)], f.n)
     f.rect(.35, W - .35, ph - .27, ph - .24, "goldband", .012, planar=False)
     q = 8 * 128 / PX
-    m.face([f.p(.12, ph - .24, .02), f.p(W - .12, ph - .24, .02), f.p(W - .12, ph - .02, .02), f.p(.12, ph - .02, .02)],
+    m.face([f.p(.12, ph - .24, .027), f.p(W - .12, ph - .24, .027), f.p(W - .12, ph - .02, .027), f.p(.12, ph - .02, .027)],
            [strip("frieze", 0, 0), strip("frieze", q, 0), strip("frieze", q, 1), strip("frieze", 0, 1)], f.n)
-    f.rect(.09, W - .09, ph - .02, ph, "goldband", .012, planar=False)
+    f.rect(.09, W - .09, ph - .02, ph, "goldband", .022, planar=False)
     zi = ph - .27
     cx, a, spring, rise = px, .56, 1.95, .80
     f.opening(.35, W - .35, 0, zi, cx, a, 0, spring, rise, back=None, depth=.05, ring="ablaq", rw=.10, rd=.045, seg=8, skin="arabesque")
     # stepped, ever smaller arches lead to the door
     d, orders = -.05, [("muqarnas", .07), ("cobaltband", .035), ("muqarnas", .07), ("goldband", .03)]
+    deep = .055  # of each order. The niche has to end before the foot of the palace wall behind it (y -1.04)
     aa, sp, ri = a, spring, rise
     for nm, inset in orders:
         o1, o2 = arch(cx, aa, 0, sp, ri, arc(8)), arch(cx, aa - inset, 0, sp - inset * .3, ri - inset * .9, arc(8))
@@ -579,10 +643,11 @@ def build(lod=0):
             uv = lambda t: [strip(nm, run, t[0]), strip(nm, run + L, t[0]), strip(nm, run + L, t[1]), strip(nm, run, t[1])]
             m.face([f.p(*A, d), f.p(*B, d), f.p(*C, d - .015), f.p(*D, d - .015)], uv((1, 0)), f.n)
             w = (cx - (C[0] + D[0]) / 2, 1.0 - (C[1] + D[1]) / 2)
-            m.face([f.p(*D, d - .015), f.p(*C, d - .015), f.p(*C, d - .065), f.p(*D, d - .065)],
+            m.face([f.p(*D, d - .015), f.p(*C, d - .015), f.p(*C, d - deep), f.p(*D, d - deep)],
                    [strip("moulding", run, .3), strip("moulding", run + L, .3), strip("moulding", run + L, .8), strip("moulding", run, .8)], (f.u[0] * w[0], f.u[1] * w[0], w[1]))
             run += L
-        aa, sp, ri, d = aa - inset, sp - inset * .3, ri - inset * .9, d - .065
+        aa, sp, ri, d = aa - inset, sp - inset * .3, ri - inset * .9, d - deep
+    m.face([f.p(cx - a, 0, -.05), f.p(cx + a, 0, -.05), f.p(cx + a, 0, d), f.p(cx - a, 0, d)], [strip("moulding", 0, .02), strip("moulding", 2 * a, .02), strip("moulding", 2 * a, .9), strip("moulding", 0, .9)], (0, 0, 1))
     # back wall: door, lit star window above
     o = arch(cx, aa, 0, sp, ri, arc(8))
     top = sp + ri
@@ -594,15 +659,15 @@ def build(lod=0):
     m.face([f.p(x, zz, d + .012) for x, zz in wd], [cell("qamariya", (x - cx) / .34 + .5, (zz - 1.52) / .58) for x, zz in wd], f.n)
     f.ring(cx, .17, 1.52, 1.86, .24, "goldband", .035, .03, 5, d)
     zq = belt(m, por, zp + ph, CORNICE)
-    deck(m, grow(por, .07), zq)
+    deck(m, grow(por, .06), zq)
     merlons(m, grow(por, .20), zq - .01, w=.20, h=.25, gap=.05)
     for s in (-1, 1):  # slender engaged pillars with gilded domelets
         x = s * (px + .03)
-        lathe(m, x, py, base, [(.085, .18), (.078, ph + .10)], 10, "marble")
-        lathe(m, x, py, base, [(.13, 0), (.13, .12), (.09, .18)], 10, "gold")
-        lathe(m, x, py, base + 1.72, [(.085, 0), (.105, .03), (.105, .09), (.085, .12)], 10, "gold")
-        lathe(m, x, py, base + ph + .10, [(.08, 0), (.15, .20), (.17, .24), (.17, .32), (.12, .33), (.12, .60), (.15, .62), (.15, .66)], 10, "gold")
-        finial(m, x, py, dome(m, x, py, base + ph + .76, .16, 12, 4, .02), .5, False)
+        lathe(m, x, py, foot, [(.085, .18), (.078, ph + .10)], 10, "marble")
+        lathe(m, x, py, foot, [(.13, 0), (.13, .12), (.09, .18)], 10, "gold")
+        lathe(m, x, py, foot + 1.72, [(.085, 0), (.105, .03), (.105, .09), (.085, .12)], 10, "gold")
+        lathe(m, x, py, foot + ph + .10, [(.08, 0), (.15, .20), (.17, .24), (.17, .32), (.12, .33), (.12, .60), (.15, .62), (.15, .66), (0, .66)], 10, "gold")
+        finial(m, x, py, dome(m, x, py, foot + ph + .76, .16, 12, 4, .02), .5, False)
 
     # --- second block
     z = belt(m, mid, lowtop + .42, [.04, (.04, .12, "ashlar", 0, .06), (0, .04, "moulding", .7, 1)])
@@ -614,7 +679,8 @@ def build(lod=0):
         wl.box(wl.L - .17, wl.L, 0, 1.42, 0, .03)
     fr = Wall(m, mid[0], mid[1], z)
     for s in (-1, 1):
-        banner(m, fr, 1.86 + s * 1.40, 1.34, .50, 1.18)
+        banner(m, fr, 1.86 + s * BANNER["x"], 1.34)
+        m.banners.append((s * BANNER["x"], mid[0][1] - BANNER["d"], z + 1.34 + RISE))
     z = belt(m, mid, z + 1.42, FRIEZE)
     z = belt(m, mid, z, CORNICE)
     skirt = rect_poly(1.17, CY - 1.17, CY + 1.17)
@@ -628,7 +694,9 @@ def build(lod=0):
     for sx in (-1, 1):
         for sy in (-1, 1):
             c = (sx * 1.62, CY + sy * .86)
-            q = belt(m, ngon(*c, .30, 8), z, [0, (0, .42, "ashlar", 0, .13)] + SMALL[1:])
+            t = ngon(*c, .30, 8)
+            q = belt(m, t, z, [0, (0, .42, "ashlar", 0, .13)] + SMALL[1:])
+            deck(m, grow(t, .02), q)
             chhatri(m, *c, q, .30, .48, 6)
 
     # --- tower shaft
@@ -665,7 +733,7 @@ def build(lod=0):
         for x, y in grow(sh, .015) if LOD < 2 else ():
             lathe(m, x, y, zs + .10, [(.05, 0), (.05, h - .22)], 6, "marble")
             lathe(m, x, y, zs, [(.075, 0), (.075, .07), (.05, .10)], 6, "marble")
-            lathe(m, x, y, zs + h - .12, [(.05, 0), (.085, .08), (.085, .12)], 6, "gold")
+            lathe(m, x, y, zs + h - .12, [(.05, 0), (.085, .08), (.085, .12), (0, .12)], 6, "gold")
         z = belt(m, sh, zs + h, FRIEZE if lvl == 0 else SILL)
     z = belt(m, sh, z, FRIEZE)
     # gallery on a deep muqarnas crown
@@ -673,10 +741,10 @@ def build(lod=0):
     gal = grow(sh, .34)
     deck(m, gal, z)
     zt = belt(m, gal, z, [0, (0, .24, "jali", 0, 1), (.02, 0, "moulding", .3, .5), (.02, .04, "goldband", 0, 1), (-.05, 0, "moulding", .3, .8)])
-    belt(m, grow(gal, -.05)[::-1], zt, [0, (0, -.26, "jali", 1, 0)])
+    belt(m, grow(gal, -.05)[::-1], z, [0, (0, .24, "jali", 0, 1), (0, zt - z - .24, "moulding", .3, .5)])  # the side towards the tower
     for sx in (-1, 1):
         for sy in (-1, 1):
-            chhatri(m, sx * 1.04, CY + sy * 1.04, z, .27, .50, 6)
+            chhatri(m, sx * .90, CY + sy * .90, z, .27, .50, 6)  # between the crown and the railing
 
     # --- octagonal crown
     oc = ngon(0, CY, .90, 8)
@@ -693,4 +761,5 @@ def build(lod=0):
     z = belt(m, dn, z, [0, (0, .12, "ashlar", 0, .06), (0, .25, "frieze", 0, 1), (.03, .02, "goldband", 0, .3), (.03, .06, "goldband", 0, 1), (-.08, 0, "moulding", .2, .9)])
     z = dome(m, 0, CY, z - .01, .98, 64, 16, .05, 0)
     finial(m, 0, CY, z, 1.1)
+    m.faces[done:] = [([(x, y, z + RISE) for x, y, z in p], uv, smooth) for p, uv, smooth in m.faces[done:]]
     return m

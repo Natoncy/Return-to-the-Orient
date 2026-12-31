@@ -316,23 +316,26 @@ def door():
 
 
 def banner():
-    c = Cell("banner", GREEN, h=128, gloss=24)
-    for m, col in ((0, GOLD), (10, GREEN), (18, GOLD), (22, GREEN)):
-        c.rect(m, m, 256 - m, 512 - m, col)
-    cx, cy = 128, 210
-    pts = [(cx + 70 * math.cos(a), cy + 70 * math.sin(a)) for a in [2 * math.pi * k / 48 for k in range(48)]]
-    c.poly(pts, GOLD2)
-    c.poly([(cx + 24 + (x - cx) * .82, cy + (y - cy) * .82) for x, y in pts], GREEN)
-    c.poly(star(cx + 38, cy, 26), GOLD2)
-    for y in (80, 340):
-        for k in range(5):
-            c.poly(lozenge(48 + k * 40, y, 12, 16), GOLD if k % 2 else WHITE)
+    """drawn 256 x 461, the shape of the cloth (0.50 x 0.90, BANNER in model.py), and stretched over the cell"""
+    c = Cell("banner", GOLD, h=128, gloss=24)
+    H, V = 461, 44  # V: depth of the swallow tail
+    poly = lambda pts, col: c.poly([(x, y * 512 / H) for x, y in pts], col)
+    for m, col in ((9, GREEN), (17, GOLD), (21, GREEN)):  # the border follows the tail
+        k = m * math.hypot(V, 128) / 128
+        side = H - V * m / 128 - k
+        poly([(m, m), (256 - m, m), (256 - m, side), (128, H - V - k), (m, side)], col)
+    cx, cy = 128, 172
+    pts = [(cx + 68 * math.cos(a), cy + 68 * math.sin(a)) for a in [2 * math.pi * k / 48 for k in range(48)]]
+    poly(pts, GOLD2)
+    poly([(cx + 23 + (x - cx) * .82, cy + (y - cy) * .82) for x, y in pts], GREEN)
+    poly(star(cx + 36, cy, 25), GOLD2)
+    for y, k in [(y, k) for y in (66, 278) for k in range(5)]:
+        poly(lozenge(48 + k * 40, y, 11, 15), GOLD if k % 2 else WHITE)
     for k in range(3):
-        c.poly(drop(128 + (k - 1) * 62, 372, 470, 20), GOLD)
-        c.poly(drop(128 + (k - 1) * 62, 396, 460, 11), GREEN)
-    # swallow tail
-    m = c.im["alpha"]
-    ImageDraw.Draw(m).polygon([(0, 1024), (256, 940), (512, 1024)], fill=0)
+        x, low = 128 + (k - 1) * 58, 384 if k == 1 else 402
+        poly(drop(x, 310, low, 17), GOLD)
+        poly(drop(x, 330, low - 12, 9), GREEN)
+    ImageDraw.Draw(c.im["alpha"]).polygon([(0, 1024), (256, 1024 * (H - V) / H), (512, 1024)], fill=0)
     for x in range(0, 512):  # hanging folds
         f = .86 + .14 * math.cos(x / 512 * 6 * math.pi)
         col = c.im["diff"].crop((x, 0, x + 1, 1024)).point(lambda v: round(v * f))
@@ -438,7 +441,7 @@ if __name__ == "__main__":
              ("goldband", goldband(), .3), ("cobaltband", cobaltband(), .3), ("jali", jali(), .8), ("mashrabiya", mashrabiya(), .4),
              ("qamariya", qamariya(), .3), ("door", door(), .4), ("banner", banner(), .3), ("gore", gore(), .3), ("arabesque", arabesque(), .3),
              ("slate", slate(), .8), ("brick", brick(), .8), ("clock", clock(), .2), ("gold", simple("gold", GOLD, h=128, metal=235, gloss=175), .3), ("marble", marble(), .3), ("iron", simple("iron", (44, 46, 48), metal=120, gloss=110), .4),
-             ("hedge", hedge(), .5), ("terracotta", simple("terracotta", (150, 82, 58)), 1), ("water", simple("water", (38, 66, 92), gloss=250), .2),
+             ("hedge", hedge(), .5), ("terracotta", simple("terracotta", (150, 82, 58)), 1), ("paving", simple("paving", (38, 66, 92), gloss=250), .2),
              ("lamp", simple("lamp", (250, 206, 128), glow=255, gloss=120), 0), ("dark", simple("dark", DARK), .3)]
     for name, c, wear in cells:
         for k, im in c.im.items():

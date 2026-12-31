@@ -18,6 +18,8 @@ Others: dromedary 1000063 (scale 0.5), pigeon 1000142, African dog 118199, AF Po
 
 Figures of a vanilla prison island: 101141 (prisoner, `data/graphics/campaign/units/prisoner_m_01/prisoner_normal_m_01.cfg`, a full resident animation set), 101142 / 1000183 (police officer), 1000162 (mounted police), 101590 (foreman).
 
+The prisoner's stoop is only in three animation files of his own (`prisoner_m_01/anim`: stand01, idle03, walk01). For a man who stands and walks normally copy his `.cfg` and `.ifo`, point sequences 1000 / 1002 / 2000 at a resident's stand, idle and `m_resident_normal_walk_01` (Scale 0.5, EndTime 640 keeps his speed), and set the new Duration in the `.ifo`. The rest of his sequences are the residents' already. (Checked in Blender, not in game.)
+
 Ways of carrying differ by region: Enbesa's women carry pots on the head (`stuff_carried`), many box carriers carry a crate on a bent back (sequences 2004 / 1002), Old World tier 1 women hold a basket in front (2001117, 2001118, 141089), Enbesa's travelling vendor (123970, class 123971) holds a tray in front and has only stand / walk / offer.
 
 ## Sequence IDs
@@ -35,7 +37,8 @@ Ways of carrying differ by region: Enbesa's women carry pots on the head (`stuff
 | 3000 / 3001 | hammer |
 | 3002 / 3005 | workers: shovel / broom |
 | 3009 | sledgehammer |
-| prisoner 5200, 1010 / 1011, 1002, 2000 | pray, talk, idle, its own chained walk |
+| prisoner 5200, 1010 / 1011 | pray, talk |
+| prisoner 1000, 1002, 2000 | stand, idle, walk: bent over, arms behind the back (see below) |
 | 5100 / 5102 | bucket: get water / empty water (bucket prop) |
 | firefighter 3002 / 3005 / 3003, 3004 | pumping / repair / work |
 | doctor 1001 | reads a paper |

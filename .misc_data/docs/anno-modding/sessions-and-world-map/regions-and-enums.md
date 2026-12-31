@@ -65,8 +65,9 @@ Keep a generated list of every enum value and InternalID the mod claims, like a 
 - Alternative: vanilla participants of a scenario, for example the Seasons of Silver ones GGJ_Isabel 121, GGJ_OldNate 122, GGJ_SA_ResidentTier01 123, _AtWork 124, GGJ_SA_ResidentTier02 125, _AtWork 126, GGJ_Fisherman 129, GGJ_Maya 131.
   - Vanilla already has a profile for each: 139000 Isabel, 137931-137934 the scenario's Jornalero / Obrero, 137935 Old Nate, 139617 Fisherman, 139993 Maya. An own profile with the same participant is a second one; remove the vanilla one with
     a ModOp so that the game cannot pick it.
+  - Taken: `GGJ_OldNate` by Return to the Orient (removes 137935; nothing else in `assets.xml` refers to that profile).
   - Accepted side effect: that scenario is then not playable with the mod (dangling references in CharacterNotifications and DefaultPlayerProfile).
-- `Event_character_01_Arctic` (41) is in the enum, but no vanilla asset uses it (searched in `assets.xml`), so nothing has to be removed. Return to the Orient uses it.
+- `Event_character_01_Arctic` (41) is in the enum, but no vanilla asset uses it (searched in `assets.xml`), so nothing has to be removed. No known mod uses it now.
 - Island files store a participant as its `datasets.xml` Id. Read the Id from that file instead of computing it.
 - **Street InternalID:** vanilla uses up to 83; released mods 90-302 with gaps (210-229 were free in one survey). Own copies of a road need an own value. Copies that reuse the vanilla InternalIDs (1, 2) did not work in game. Using the vanilla roads themselves needs neither.
 - **SlotType** per region: see [deposit-build-button.md](../islands-and-terrain/deposit-build-button.md).

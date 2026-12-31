@@ -62,24 +62,37 @@ half circle beside the temple), highlights are near-white with a crisp edge beve
 
 ## Tower model (2026-12-29)
 
-Skyscraper-like seat of the Sultan's envoy, 17.3 high (investor skyscrapers 5.4 to 13.9, monument 23.8), made for the Old World climate: brick and
+Skyscraper-like seat of the Sultan's envoy, 17.9 high (investor skyscrapers 5.4 to 13.9, monument 23.8), made for the Old World climate: brick and
 sandstone, slate roofs, dormers, chimneys, glazed windows, turret clocks, clipped yews. All domes are gilded, because blue, green and grey roofs already mean
 engineers, investors and New Horizons magnates. **Untested in game.**
 
-- Files in `G/oriental_embassy/`: `rdm/oriental_embassy_tower_lod0..3.rdm` (34,000 / 20,300 / 6,700 / 4,600 triangles), `maps/oriental_embassy_tower_{diff,norm,metal,mask,ground_diff}_0..2.dds`.
+- Files in `G/oriental_embassy/`: `rdm/oriental_embassy_tower_lod0..3.rdm` (34,400 / 21,800 / 6,900 / 4,900 triangles), `rdm/oriental_embassy_tower_banner_cloth.rdm`, `maps/oriental_embassy_tower_{diff,norm,metal,mask,ground_diff,ground_norm,ground_height}_0..2.dds`.
   One model, one material, no vanilla or 1404 geometry.
 - The gold is real metal: `_metal` R 215 to 235, gloss (alpha of `_norm`) 165 to 170. Cobalt ribs and drops are not metallic.
-- **Stands level on slopes, like vanilla:** `ADJUST_TO_TERRAIN_HEIGHT` 0 and the lights' `AdaptTerrainHeight` 0; a stone slab reaches 1.2 below the ground and shows on the downhill side.
-  With 1 the whole tower leaned with the slope (seen in game). This is an exception to the project rule in `orient-model-status.md`.
+- **Stands level on slopes, like vanilla:** `ADJUST_TO_TERRAIN_HEIGHT` 0 and the lights' `AdaptTerrainHeight` 0. It stands on a podium from 1.2 below to 0.56 above the middle of the plot.
+  The first slab ended at 0.025 and the uphill side sank into the ground (seen in game). Measured on 914,577 plots of 6 x 4 on the 35 L, M and S islands: the ground
+  rises at most 0.43 above the middle on 99.9 % of them, 0.54 at most, and falls as far.
+  With `ADJUST_TO_TERRAIN_HEIGHT` 1 the whole tower leaned with the slope (seen in game). This is an exception to the project rule in `orient-model-status.md`.
+- **The entrance is cut into the podium**, 0.44 below the terrace: landing at 0.36, seven steps, 34 degrees. The first stairs ran up to the terrace at 56 degrees and looked too steep in game.
+  On the same plots the ground before the portal rises 0.32 above the middle at most. The door niche has to end before the foot of the palace wall (y -1.04 in `model.py`).
 - Relief per material: `RELIEF` in `build_textures.py` (sharp edge, wide bevel, roughness).
 - `cAlphaRef` 0.4 and `RenderPropertyFlags` + 256 for the pierced railings and the banners.
 - Night: `_mask` R lights all windows, G leaves the small ones dark, B lights them late; each instance picks one channel.
   The first version glowed far too bright in game (seen 2026-12-29). Now glass, mask and `cEmissiveColor` 1.333 follow `monument_05_04`; the clock and the lamps have a low mask value.
-- BuildBlocker unchanged (x +-3, z +-2). `infolayer` at y 18, above the tip, as vanilla does on `monument_05_04` (25 at a height of 23.8). Eight stacked hit boxes follow the outline.
-- The decal keeps the paving's `oriental_embassy_ground_norm` and `_metal`; only the diffuse is new (shadow of the tower).
+- BuildBlocker unchanged (x +-3, z +-2). `infolayer` at y 18.56, above the tip, as vanilla does on `monument_05_04` (25 at a height of 23.8). Eight stacked hit boxes follow the outline.
+- **Ground:** slabs and kerb of the investor residence `residence_tier05_04`, laid out anew for 6 x 4 (`build_textures.py`). The kerb is 1.8 times as wide as the original and lighter,
+  or it would not show beside the podium. The same slabs lie on the terrace (atlas region `paving`).
+- **The older decal was not drawn in game** (seen 2026-12-29: bare grass and no shadow), although its name was empty. The cause is not known. It lacked the `Detail*` tags that 908 of 947
+  vanilla `Terrain` decals have, had no height map, and its texture was 1040 high. The new decal is a copy of the residence's block with other maps and extents (3 x 2, no overlap with the street). **Untested in game.**
+- **Flicker of the window surrounds** (seen in game): they were wider than their bays and overlapped in one plane, also on the upper storey; roof ledges lay 0.002 apart. `overlaps.py` finds such faces.
+  The front has two larger windows per side now, the sides three, the upper storey three and four.
+- **Banners are cloth:** prop `oriental_embassy_tower_banner.cfg` (settings and collision plane of the vanilla wall flag `flag_queen.cfg`), placed twice by the building's cfg at (+-1.40, 5.90, -0.79). The rod belongs to the tower mesh.
+  Size, grid and place: `BANNER` in `model.py`; they end 0.1 above the battlements of the portal. The movement is **untested in game**.
+- **Holes** (seen in game beside the stairs, and the gallery railing had no inner side): the game does not draw the back of a face. `holes.py` finds them on the shipped mesh.
+- `oriental_embassy_ground_norm_*` and `_metal_*` are no longer used by the cfg.
 - Tools and rebuild steps: `.misc_data/tools/oriental_embassy/tower/README.md`.
 - The previous model's files (`indian_warehouse_*`, `s_ambassador_house03_*`, `s_sultan_residence_*`, `warehouse_*`, `oriental_embassy_ground_diff_*`) were deleted on 2026-12-29; git has them. Its tools and the embassy entries of `uv_repack` and `night_glow/masks.json` need them back to run.
-- Look at in game: brightness of the brick and gold, the icon height, clicking the shaft, LOD changes, the new night windows, a sloped plot.
+- Look at in game: brightness of the brick and gold, the icon height, clicking the shaft, LOD changes, the new night windows, a sloped plot, the paving and its kerb, the stairs.
 
 ## Club-based model (2026-12-28, not in this checkout)
 

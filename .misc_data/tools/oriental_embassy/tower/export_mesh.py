@@ -17,6 +17,7 @@ import model  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOD = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "../../../..")
 TEMPLATE = os.path.join(MOD, "data/graphics/buildings/orient/fountain02/rdm/n_well03_lod0.rdm")
+CLOTH_TEMPLATE = os.path.join(MOD, "data/graphics/buildings/orient/harbor_orient_04/rdm/harbor_14_cloth_lod0.rdm")
 OUT = os.path.join(MOD, "data/graphics/buildings/orient/oriental_embassy/rdm")
 
 sub = lambda a, b: [x - y for x, y in zip(a, b)]
@@ -89,13 +90,13 @@ def byte3(v):
     return bytes(q + [1 if q[2] < 128 else 0])
 
 
-def write(verts, idx, path):
-    b = open(TEMPLATE, "rb").read()
+def write(verts, idx, path, template=TEMPLATE, stride=24):
+    b = open(template, "rb").read()
     u32 = lambda o: struct.unpack_from("<I", b, o)[0]
     entry = u32(32)
     assert u32(entry - 8) == 1, "template must have one Meta block"
     vb, ib, mi = u32(entry + 12), u32(entry + 16), u32(entry + 20)
-    assert u32(vb - 4) == 24 and u32(ib - 4) == 2 and u32(mi - 8) == 1
+    assert u32(vb - 4) == stride and u32(ib - 4) == 2 and u32(mi - 8) == 1
     assert len(verts) < 65536, f"{len(verts)} vertices do not fit 16 bit indices"
     old_tail = ib + 2 * u32(ib - 8)
     vbuf, ibuf = b"".join(verts), struct.pack("<%dH" % len(idx), *idx)
@@ -110,7 +111,7 @@ def write(verts, idx, path):
     struct.pack_into("<I", head, vb - 8, len(verts))
     struct.pack_into("<I", head, entry + 16, new_ib)
     struct.pack_into("<2I", head, mi, 0, len(idx))
-    pos = [struct.unpack_from("<3e", v) for v in verts]
+    pos = [struct.unpack_from("<3e" if stride == 24 else "<3f", v) for v in verts]
     lo, hi = [min(p[k] for p in pos) for k in range(3)], [max(p[k] for p in pos) for k in range(3)]
     struct.pack_into("<6f", head, entry + 28, *lo, *hi)
     with open(path, "wb") as f:
@@ -118,6 +119,23 @@ def write(verts, idx, path):
     print(f"{os.path.basename(path)}: {len(verts)} vertices, {len(idx) // 3} triangles, box {[round(x, 3) for x in lo]} .. {[round(x, 3) for x in hi]}")
 
 
+def cloth():
+    """the banner as a sheet the game moves: 60 byte vertices (position, normal, tangent, bitangent, uv, pins), held along the rod, facing the street"""
+    grid = model.banner_cloth()
+    verts, idx, n = [], [], len(grid[0])
+    for j, row in enumerate(grid):
+        for x, z, u, v in row:
+            verts.append(struct.pack("<14f", x, z, 0, 0, 0, -1, -1, 0, 0, 0, 1, 0, u, 1 - v) + (b"\xff\0\0\xff" if j == 0 else b"\0\0\0\xff"))
+    for j in range(len(grid) - 1):
+        for k in range(n - 1):
+            a, b, c, d = j * n + k, j * n + k + 1, (j + 1) * n + k + 1, (j + 1) * n + k
+            idx += [a, b, c, a, c, d] if (j + k) % 2 else [a, b, d, b, c, d]
+    return verts, idx
+
+
 if __name__ == "__main__":
     for lod in range(4):
-        write(*triangles(model.build(lod)), os.path.join(OUT, f"oriental_embassy_tower_lod{lod}.rdm"))
+        mesh = model.build(lod)
+        write(*triangles(mesh), os.path.join(OUT, f"oriental_embassy_tower_lod{lod}.rdm"))
+    write(*cloth(), os.path.join(OUT, "oriental_embassy_tower_banner_cloth.rdm"), CLOTH_TEMPLATE, 60)
+    print("banners hang in the cfg at", [tuple(round(c, 3) for c in (x, z, y)) for x, y, z in mesh.banners])

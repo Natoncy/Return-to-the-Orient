@@ -105,7 +105,7 @@ Pure light sources (114222) stay vanilla: they have no mesh, so a lamp model wou
 
 ## Assets (1404008200-1404008399)
 
-- 1404008200 island (label `karim_orient_island`), 8201 kontor, 8202 profile (participant **Event_character_01_Arctic** = 41), 8203 PaMSy,
+- 1404008200 island (label `karim_orient_island`), 8201 kontor, 8202 profile (participant **GGJ_OldNate** = 122; `OWNER_NEW` in `patch_island.py` writes it into the island file), 8203 PaMSy,
   8204 quest lighthouse, 8207 biography, 8210 item pool
 - 8212-8219 feedback copies, 8230-8244 recoloured kit, 8254-8269 former quest objects as scenery (8250-8253 and 8263-8265 are free again), 8270 oasis, 8271 its canals, 8272 paths, 8273 water of the pond
 - 8208/8209 player logos scale and crescent, 8220/8221 minimap icon (map and strategic map)

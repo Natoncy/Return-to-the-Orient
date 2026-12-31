@@ -28,7 +28,7 @@ The lettering is one-sided in effect: it reads mirrored from behind. Check from 
 
 ## Swapping trees
 
-To swap trees, change only the PROP file names and scale the new tree to the old one's height. Base-game palms: `data/graphics/props/terrain_props/vegetation/trees/jungle/tree_jungle_palm_*`; DLC 08 has coconut palms (`palm_tree_coconut_01..03`), which would add a second DLC's files.
+To swap trees, change only the PROP file names and scale the new tree to the old one's height. Base-game palms: `data/graphics/props/terrain_props/vegetation/trees/jungle/tree_jungle_palm_*`; DLC 08 has coconut palms (`palm_tree_coconut_01..03`), which would add a second DLC's files. Making own plants: [plants-and-farm-fields.md](plants-and-farm-fields.md).
 
 ## Market stalls
 

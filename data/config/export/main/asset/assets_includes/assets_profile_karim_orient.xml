@@ -5,6 +5,10 @@
          caravanserai keeper (shared_portraits 31), voice lines = PaMSy 1404008203 (profiles/assets_pamsy_karim.xml).
          Sells caravan goods, Orient items and ships (Dhow, Baghlah); pays extra for hookahs. -->
 
+    <!-- Karim uses the participant GGJ_OldNate (122) of the scenario Seasons of Silver. Its vanilla profile 137935 (Old Nate) is
+         removed, so that Karim's is the only one. The scenario is not meant to be played with this mod. -->
+    <ModOp Type="remove" GUID="137935" AllowNoMatch="1" />
+
     <ModOp Type="addNextSibling" GUID="78">
         <Asset>
             <Template>Profile_3rdParty</Template>
@@ -28,7 +32,7 @@
                     <CompanyIcon>1404008208</CompanyIcon>
                     <InfoCornerInfoTip>25000162</InfoCornerInfoTip>
                     <InfoCornerDescription>4080</InfoCornerDescription>
-                    <ParticipantID>Event_character_01_Arctic</ParticipantID>
+                    <ParticipantID>GGJ_OldNate</ParticipantID>
                     <NotificationBackground>data/ui/2kimages/main/assets/character_bg/bgr_character_07.png</NotificationBackground>
                     <QuestStarterObject>1404008204</QuestStarterObject>
                     <QuestPoolList />
@@ -696,7 +700,7 @@
                   </MessageTriggers>
                 </ParticipantMessages>
                 <Object>
-                    <DefaultParticipant>Event_character_01_Arctic</DefaultParticipant>
+                    <DefaultParticipant>GGJ_OldNate</DefaultParticipant>
                 </Object>
                 <Trader>
                     <ShipTrader>1</ShipTrader>

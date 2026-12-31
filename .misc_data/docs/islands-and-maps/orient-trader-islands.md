@@ -23,7 +23,7 @@ Goal: a Middle Eastern look **without touching the Old World Kahina island**, wh
 
 ## Karim's island: `colony02_storyisland_01` (Kidusi Anitoni)
 
-An Orient copy of the monastery island in the east corner, harbour of the third-party trader Karim (ParticipantID **Event_character_01_Arctic** = 41, chosen instead of Mod13). A first version loaded in game; the later round (mirrored island, market, foundation, lighthouse, minimap icon) is **not tested in game yet.**
+An Orient copy of the monastery island in the east corner, harbour of the third-party trader Karim (ParticipantID **GGJ_OldNate** = 122 from the Seasons of Silver scenario; its vanilla profile 137935 is removed in `assets_profile_karim_orient.xml`, so that scenario is not playable with the mod). A first version loaded in game; the later round (mirrored island, market, foundation, lighthouse, minimap icon) is **not tested in game yet.**
 Tool, rebuild steps and the list of swaps: `.misc_data/tools/kidusi_orient/README.md`.
 
 - Map element 2400/288, `Rotation90` 3, label `karim_orient_island`. The island files are mirrored (x -> S - x) as the last build step; the rotation belongs to that. Map changes only show in a new game.

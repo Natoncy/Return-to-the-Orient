@@ -1,6 +1,7 @@
 """Preview render in Cycles.
-blender -b --python render.py -- <texture dir> <out.png> <view> [samples] [scale %] [lod]     view: main, front, back, portal, crown, night, top, slope (hillside)
+blender -b --python render.py -- <texture dir> <out.png> <view> [samples] [scale %] [lod]     view: main, front, back, portal, crown, night, top, street, corner, banner, gallery, slope and uphill (hillside)
 With a lod (0..3) it draws the shipped .rdm and DDS files instead of the draft, back faces culled as in the game.
+Runs in Blender 3.5 and 4.x.
 """
 import math
 import os
@@ -23,10 +24,13 @@ GAME = int(rest[2]) if len(rest) > 2 else None
 MAPS = os.path.join(HERE, "../../../../data/graphics/buildings/orient/oriental_embassy/maps")
 RDM = os.path.join(HERE, "../../../../data/graphics/buildings/orient/oriental_embassy/rdm")
 night = VIEW == "night"
+NEW = bpy.app.version >= (4, 1, 0)
+EMIT = "Emission Color" if NEW else "Emission"
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
-hill = (lambda x, y: .15 * y - .11 * x) if VIEW == "slope" else (lambda x, y: 0.0)  # height of the ground
+# steepest plots of the Old World: the ground reaches 0.54 above and below the middle at the corners
+hill = (lambda x, y: .12 * y - .10 * x) if VIEW == "slope" else (lambda x, y: -.12 * y - .10 * x) if VIEW == "uphill" else (lambda x, y: 0.0)  # height of the ground
 
 
 def add(name, faces, mat, smooth=True):
@@ -51,7 +55,10 @@ def add(name, faces, mat, smooth=True):
     if uvs:
         me.uv_layers.new(name="UVMap").data.foreach_set("uv", uvs)
     me.polygons.foreach_set("use_smooth", sm)
-    me.set_sharp_from_angle(angle=math.radians(50))
+    if NEW:
+        me.set_sharp_from_angle(angle=math.radians(50))
+    else:
+        me.use_auto_smooth, me.auto_smooth_angle = True, math.radians(50)
     me.materials.append(mat)
     ob = bpy.data.objects.new(name, me)
     sc.collection.objects.link(ob)
@@ -96,7 +103,7 @@ def atlas_material():
         warm.inputs[0].default_value = 1
         warm.inputs[7].default_value = (1, .50, .17, 1)
         nt.links.new(diff.outputs[0], warm.inputs[6])
-        nt.links.new(warm.outputs[2], bsdf.inputs["Emission Color"])
+        nt.links.new(warm.outputs[2], bsdf.inputs[EMIT])
         nt.links.new(glow.outputs[0], bsdf.inputs["Emission Strength"])
     return mat
 
@@ -138,6 +145,8 @@ def shipped(lod):
     uvs = uv[order.ravel()].copy()
     uvs[:, 1] = 1 - uvs[:, 1]
     me.uv_layers.new(name="UVMap").data.foreach_set("uv", uvs.ravel())
+    if not NEW:
+        me.use_auto_smooth = True
     me.normals_split_custom_set(d[:, 0][order.ravel()][:, [0, 2, 1]].tolist())
     mat = bpy.data.materials.new("game")
     mat.use_nodes = True
@@ -186,23 +195,45 @@ def shipped(lod):
             nt.links.new(math_("MULTIPLY", bw.outputs[0], f), col.inputs[i])
         s3 = nt.nodes.new("ShaderNodeSeparateColor")
         nt.links.new(img("mask").outputs[0], s3.inputs[0])
-        nt.links.new(col.outputs[0], bsdf.inputs["Emission Color"])
+        nt.links.new(col.outputs[0], bsdf.inputs[EMIT])
         level = math_("MINIMUM", 1.0, math_("MULTIPLY", math_("MULTIPLY", s3.outputs[0], s3.outputs[0]), 11.4))
         nt.links.new(math_("MULTIPLY", level, 4.0), bsdf.inputs["Emission Strength"])
     me.materials.append(mat)
     ob = bpy.data.objects.new("game", me)
     sc.collection.objects.link(ob)
 
+    # the banner cloth at rest: 60 byte vertices, one sheet seen from both sides, hung twice
+    b = open(os.path.join(RDM, "oriental_embassy_tower_banner_cloth.rdm"), "rb").read()
+    e = u(32)
+    vb, ib = u(e + 12), u(e + 16)
+    v = np.frombuffer(b, np.uint8, u(vb - 8) * 60, vb).reshape(-1, 60)[:, :56].copy().view("<f4")
+    tri = np.frombuffer(b, "<u2", u(ib - 8), ib).reshape(-1, 3)
+    c = bpy.data.materials.new("cloth")
+    c.use_nodes = True
+    q, bs = c.node_tree.nodes.new("ShaderNodeTexImage"), next(x for x in c.node_tree.nodes if x.type == "BSDF_PRINCIPLED")
+    q.image = bpy.data.images.load(os.path.join(MAPS, "oriental_embassy_tower_diff_0.dds"))
+    q.image.colorspace_settings.name = "sRGB"
+    q.image.alpha_mode = "CHANNEL_PACKED"
+    cut = c.node_tree.nodes.new("ShaderNodeMath")
+    cut.operation = "GREATER_THAN"
+    cut.inputs[1].default_value = .4
+    c.node_tree.links.new(q.outputs[1], cut.inputs[0])
+    c.node_tree.links.new(cut.outputs[0], bs.inputs["Alpha"])
+    c.node_tree.links.new(q.outputs[0], bs.inputs["Base Color"])
+    for x, y, z in m.banners:
+        add("cloth", [([(x + v[i, 0], y + v[i, 2], z + v[i, 1]) for i in t], [(v[i, 12], 1 - v[i, 13]) for i in t], False) for t in tri[:, ::-1].tolist()], c)
+
     g = bpy.data.materials.new("decal")
     g.use_nodes = True
     nt = g.node_tree
     q = nt.nodes.new("ShaderNodeTexImage")
     q.image = bpy.data.images.load(os.path.join(MAPS, "oriental_embassy_tower_ground_diff_0.dds"))
+    q.image.colorspace_settings.name = "sRGB"
     bsdf = next(x for x in nt.nodes if x.type == "BSDF_PRINCIPLED")
     bsdf.inputs["Roughness"].default_value = .9
     nt.links.new(q.outputs[0], bsdf.inputs["Base Color"])
     nt.links.new(q.outputs[1], bsdf.inputs["Alpha"])
-    c = [(-3.05, -2.05), (3.05, -2.05), (3.05, 2.05), (-3.05, 2.05)]  # image row 0 is the +z edge
+    c = [(-3, -2), (3, -2), (3, 2), (-3, 2)]  # image row 0 is the +z edge
     add("decal", [([(*x, .012 + hill(*x)) for x in c], [(0, 0), (1, 0), (1, 1), (0, 1)], False)], g)
 
 
@@ -224,7 +255,7 @@ if GAME is None:
 VIEWS = {
     "top": ((0, 0, 7), 32, 52, 36, 50, (1500, 1600)),
     "main": ((.5, 0, 8.35), 32, 19, 33, 58, (1500, 2000)), "front": ((0, 0, 7.8), 0, 5, 40, 70, (1200, 1900)),
-    "back": ((0, 0, 7.4), 205, 30, 36, 58, (1200, 1600)), "slope": ((0, 0, 2.0), 38, 14, 15, 50, (1600, 1100)), "portal": ((0, -.8, 2.1), 16, 12, 12.5, 58, (1600, 1300)),
+    "back": ((0, 0, 7.4), 205, 30, 36, 58, (1200, 1600)), "uphill": ((0, 0, 2.0), 38, 24, 15, 50, (1600, 1100)), "corner": ((2.2, -1.7, .35), 24, 36, 4.6, 50, (1800, 1100)), "banner": ((-.3, -.9, 5.5), -14, 34, 7, 50, (1600, 1000)), "gallery": ((0, .36, 13.4), 6, 44, 9, 50, (1400, 1200)), "street": ((-.6, -1.6, .7), 14, 34, 9, 50, (1800, 1100)), "slope": ((0, 0, 2.0), 38, 14, 15, 50, (1600, 1100)), "portal": ((0, -.8, 2.1), 16, 12, 12.5, 58, (1600, 1300)),
     "crown": ((0, .4, 12), 30, 20, 15, 62, (1300, 1500)), "night": ((.3, 0, 8.4), 32, 13, 33, 58, (1500, 2000)),
 }
 tgt, az, el, dist, lens, res = VIEWS[VIEW]
@@ -272,8 +303,8 @@ sc.cycles.samples = SAMPLES
 sc.cycles.use_denoising = True
 sc.cycles.denoiser = "OPENIMAGEDENOISE"
 sc.cycles.max_bounces = 6
-sc.view_settings.view_transform = "AgX"
-sc.view_settings.look = "AgX - Medium High Contrast"
+sc.view_settings.view_transform = "AgX" if NEW else "Filmic"
+sc.view_settings.look = "AgX - Medium High Contrast" if NEW else "Medium High Contrast"
 sc.view_settings.exposure = .9 if night else .15
 sc.render.resolution_x, sc.render.resolution_y = res
 sc.render.resolution_percentage = SCALE

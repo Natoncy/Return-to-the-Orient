@@ -32,6 +32,9 @@ The game's water surface is at about **y -0.5 in ship space** (read off screensh
 - The sail lies in its local x/y plane (z = 0, normal +z), the anchor row on local y = 0 along x, the rest hanging into -y. The `.cfg`'s ORIENTATION_TRANSFORM (quaternion x y z w, v' = q v q*, checked on the Schooner's jib) puts it on the ship.
 - Flag byte 0: `0xC0` = anchor row, held; `0x80` = the opposite pinned edge that the engine pulls to the anchor when it shortens the sails of a stopped ship; `0` = free cloth. Byte 3 is `0xFF`.
 - Triangles counter-clockwise seen from +z.
+- **Choose a straight spar as the anchor.** In the sails of the schooner, clipper, frigate, gunboat and man of war the anchor row is a straight line on local y = 0 (mostly within 0.02, at most about 0.2 off); a curved spar belongs on the `0x80` edge. Anchors are level, sloping (gaffs) or steep (jibs at 50 to 60 degrees); no vanilla ship sail has an upright one.
+- The other vertices need not be flat: jibs reach up to 0.33 out of the plane.
+- `LocalWindDirection` belongs to the side the normal faces: fore-and-aft sails with the normal to ship +z have 1.570796, to -z mostly -1.570796, square sails (normal along x) 0. If you turn the anchor round, check which way the normal points.
 - Idle is condition 512 (sequence 1000), moving is 64 (sequence 2000). The furled roll model fades in at 512; the Schooner's bundles fade 20/5.
 - Player colour appears where the dye mask is white. The logo has its own UV set, see below.
 - Which way the engine furls was inferred from the files, not seen.
@@ -43,6 +46,9 @@ Failures met with a sail on a **diagonal** spar:
 | anchor `0xC0` on one spar, `0x80` on the other, Gravity 0.1 like the Schooner | the set sail hangs off the spar like a curtain: the `0x80` edge is not held once set |
 | both spars `0xC0`, visibility toggled | the sail stays put but only pops on and off, nothing left to furl |
 | `0xC0` + `0x80` with cloth Gravity 0, visible in both states | theory: without gravity the released edge keeps its spread; not confirmed in game |
+| the same, but anchored on the straight upright mast with `0x80` on the diagonal spar | should furl towards the mast; not confirmed in game |
+
+A downloaded model often hangs its sails beside the spars, which shows as soon as the ship is seen from the front. Take only the shape of the free edges from it and lay the held edges on the centre lines of the spars.
 
 ## Sails: player logo
 

@@ -30,6 +30,15 @@ Goes directly after `</Models>`:
 - Material: ShaderID 0, VertexFormat `P3f_N3b,T2f`, `cClothDiffuseTex` / `cClothNormalTex` (the building's own maps work), `cAlphaRef` 0.1, `RIPPLES_ENABLED`, `ADJUST_TO_TERRAIN_HEIGHT` (1 in 50 of 142 vanilla building cloths).
 - Values in 649 vanilla CLOTH configs: buildings WindStrength 0.1 / 0.3 / 0.6 / 1.0, Gravity 0.01 / 0.05 / 0.1; flags 0.3 to 0.5 and 0.1. WindStrength 0.3 with Gravity 0.1 is a sensible start (not confirmed in game).
 
+### Banner on a wall
+
+Vanilla wall flags (`props/flags/building_playerlogo_flag/`, `flag_queen.cfg`) are props of their own that a building places as `FILE`. Copy that when a banner hangs close to a wall:
+
+- `<Collisions>` with one `COLLISION` of type `Plane` keeps the cloth out of the wall; the cloth points at it with `<CollisionIndex>0</CollisionIndex>`. The plane faces along its local +y: rotation x -0.7071, w 0.7071 turns it to -z. It lies 0.013 behind the cloth.
+- UniqueSimulation 1, AllowLocalWind 0, WindStrength 0.1, Gravity 0.05.
+- One sheet of triangles is enough: `cloth.fx` draws both sides and turns the normal of the back. It cuts by diffuse alpha (`cAlphaRef`), so a swallow tail can be painted.
+- Vanilla grids are coarse: 3 x 4 vertices for 0.5 x 1.4.
+
 ### Cloth .rdm of buildings
 
 - 60-byte vertex: position, normal, tangent, bitangent (3 floats each), uv (2 floats), 4 flag bytes.

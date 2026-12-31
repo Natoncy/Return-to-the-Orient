@@ -5,7 +5,7 @@ python patch_island.py <vanilla gamedata.xml> <out gamedata.xml> [out/island_map
 - objects listed in island_map.json (written by build.py) get their Orient GUID, variation and scale, or are deleted
   (tombs, priests, hidden quest props); a deleted object's ID is also taken out of the object groups
 - kontor and quest lighthouse become Karim's assets; everything that belonged to Africa_Kidusi (participant 99) now
-  belongs to Event_character_01_Arctic (41)
+  belongs to GGJ_OldNate (122)
 - the directly placed Enbesa residents become the mod's Orient inhabitants
 - out/fit.json (fit.py): replacement models get their own model choice, turn, scale and centre so they stay inside
   the footprint of the object they replace
@@ -28,7 +28,7 @@ src, dst = sys.argv[1], sys.argv[2]
 imap = json.load(open(sys.argv[3] if len(sys.argv) > 3 else __file__.replace('patch_island.py', 'out/island_map.json')))
 FIT_FILE = __file__.replace('patch_island.py', 'out/fit.json')
 FIT = json.load(open(FIT_FILE)) if os.path.exists(FIT_FILE) else {}   # per object: model, turn, scale, centre (fit.py)
-OWNER_OLD, OWNER_NEW = '99', '41'           # ParticipantID dataset: Africa_Kidusi -> Event_character_01_Arctic
+OWNER_OLD, OWNER_NEW = '99', '122'          # ParticipantID dataset: Africa_Kidusi -> GGJ_OldNate
 FIXED = {
     119404: 1404008201,                      # monastery kontor -> Karim's caravanserai
     129034: 1404008204,                      # quest lighthouse

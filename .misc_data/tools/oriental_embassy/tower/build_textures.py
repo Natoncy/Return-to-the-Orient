@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Embassy tower textures: turns the layers of paint.py into the shipped DDS files and puts the tower's shadow on the ground.
+"""Embassy tower textures: turns the layers of paint.py into the shipped DDS files and paves the plot.
 
-Usage: python3 build_textures.py <layer dir> <texconv> [mod root] [--best]        (layer dir = output of paint.py; needs Pillow)
+Usage: python3 build_textures.py <layer dir> <texconv> <extracted> [mod root] [--best] [--ground]        (layer dir = output of paint.py; needs Pillow and numpy)
+<extracted> = folder with the unpacked game data; the paving comes from the investor residence. --ground writes only the ground.
 Encodes BC7 with mode 6 only: half a minute, mean error of the colours 1.5 of 255. --best tries every mode, about ten minutes on the processor.
 norm: R = 128 - k dh/dx, G = 128 + k dh/dy (OpenGL, y down in the picture), B = 0 (blue would glow by day), A = gloss
 metal: R = metallic, A = ambient occlusion from the hollows of the height layer
@@ -14,6 +15,7 @@ import subprocess
 import sys
 import tempfile
 
+import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 sys.dont_write_bytecode = True
@@ -21,10 +23,11 @@ import model  # noqa: E402
 from regions import REGION, N  # noqa: E402
 
 QUICK = () if "--best" in sys.argv else ("-bc", "q")
-sys.argv = [a for a in sys.argv if a != "--best"]
-SRC, TEXCONV = sys.argv[1:3]
+ONLY_GROUND = "--ground" in sys.argv
+sys.argv = [a for a in sys.argv if not a.startswith("--")]
+SRC, TEXCONV, GAME = sys.argv[1:4]
 HERE = os.path.dirname(os.path.abspath(__file__))
-MOD = sys.argv[3] if len(sys.argv) > 3 else os.path.join(HERE, "../../../..")
+MOD = sys.argv[4] if len(sys.argv) > 4 else os.path.join(HERE, "../../../..")
 OUT = os.path.join(MOD, "data/graphics/buildings/orient/oriental_embassy/maps")
 TMP = tempfile.mkdtemp()
 ALPHA_REF = .4  # cAlphaRef in the cfg
@@ -109,10 +112,20 @@ def relief(height):
 def model_maps():
     lay = {k: Image.open(os.path.join(SRC, f"embassy_tower_{k}.png")) for k in ("diff", "height", "metal", "gloss", "glow")}
     lay = {k: v if k == "diff" else v.convert("L") for k, v in lay.items()}
+    box = REGION["paving"]  # 7 x 7 slabs for the terrace
+    floor = np.rint(slabs(7, 7, 7)[0].clip(0, 255))
+    pic = [Image.fromarray(floor[..., k].astype(np.uint8)) for k in range(12)]
+    lay["diff"] = lay["diff"].convert("RGBA")  # the model's cDiffuseColor is 0.75, the decal's 1
+    lay["diff"].paste(Image.merge("RGBA", (*(c.point(lambda v: min(255, round(v * .75 ** (-1 / 2.2)))) for c in pic[:3]), Image.new("L", pic[0].size, 255))), box)
+    lay["gloss"].paste(pic[7], box)
+    for k, v in (("metal", 0), ("glow", 0), ("height", 128)):
+        lay[k].paste(v, box)
     zero = Image.new("L", (N, N), 0)
     ship(lay["diff"].convert("RGBA"), "oriental_embassy_tower_diff", coverage=True)
     h = lay["height"].filter(ImageFilter.GaussianBlur(.6))
     r, g = relief(lay["height"])
+    r.paste(pic[4], box)
+    g.paste(pic[5].point(lambda v: min(255, 256 - v)), box)  # green of a model runs the other way than on a decal
     ship(Image.merge("RGBA", (r, g, zero, lay["gloss"])), "oriental_embassy_tower_norm")
     ao = ImageChops.subtract(h, h.filter(ImageFilter.GaussianBlur(7)), 1 / 1.6, 235).point(lambda v: max(110, min(255, v)))
     ship(halve(Image.merge("RGBA", (lay["metal"], zero, zero, ao))), "oriental_embassy_tower_metal")
@@ -128,34 +141,86 @@ def model_maps():
     ship(halve(Image.merge("RGB", (glow, dark, late))), "oriental_embassy_tower_mask", "BC1_UNORM")
 
 
+def slabs(nx, ny, seed):
+    """nx x ny investor slabs from residence_tier05_04 (28 slabs on 3 units): blocks out of its two lit strips, laid out anew.
+    Channels: diff rgba, norm rgba, height rgba. Returns the slabs and the whole source."""
+    src = os.path.join(GAME, "data/graphics/buildings/residence/residence_tier05_04/maps/residence_tier05_04_ground_%s_0.dds")
+    maps = np.concatenate([np.asarray(Image.open(src % k).convert("RGBA")) for k in ("diff", "norm", "height")], 2).astype(np.float32)
+    out = np.zeros((at(ny) + 1, at(nx) + 1, 12), np.float32)
+    # clean slabs (row, column): without litter, the drain, the broken corner and the residence's shadow
+    good = {(r, c) for r in (1, 24, 25, 26) for c in range(1, 27)}
+    good -= {(r, c) for r in (24, 25, 26) for c in range(13, 21)} | {(26, 25), (26, 26), (1, 2)} | {(1, c) for c in range(20, 27)}
+    rnd, free = random.Random(seed), {(j, i) for j in range(ny) for i in range(nx)}
+    level = np.mean([maps[at(r):at(r + 1), at(c):at(c + 1), :3].mean() for r, c in good])
+    for j in range(ny):
+        for i in range(nx):
+            if (j, i) not in free:
+                continue
+            h, w = rnd.choice((1, 2, 2, 3)), rnd.randint(2, 6)
+            while any((j + b, i + a) not in free for b in range(h) for a in range(w)):
+                h, w = (h - 1, w) if h > 1 else (h, w - 1)
+            r, c = rnd.choice([(r, c) for r, c in sorted(good) if all((r + b, c + a) in good for b in range(h) for a in range(w))])
+            s = maps[at(r):at(r) + at(h) + 1, at(c):at(c) + at(w) + 1].copy()
+            for b in range(h):  # every slab close to the average brightness, or the blocks show as patches
+                for a in range(w):
+                    q = s[at(b):at(b + 1) + (b == h - 1), at(a):at(a + 1) + (a == w - 1), :3]
+                    q *= (level / q.mean()) ** .7
+            y, x = at(j), at(i)
+            s = s[:out.shape[0] - y, :out.shape[1] - x]
+            out[y:y + s.shape[0], x:x + s.shape[1]] = s
+            free -= {(j + b, i + a) for b in range(h) for a in range(w)}
+    return out[:at(ny), :at(nx)], maps
+
+
+def at(i):
+    """first pixel of slab i in the source"""
+    return round(1024 / 28 * i)
+
+
 def ground():
-    """paving of the old embassy (its normal and metal maps stay in use) with the tower's shadow in place of the old one"""
-    old = os.path.join(HERE, "source/oriental_embassy_ground_diff_0.dds")
-    im = Image.open(old).convert("RGBA")
-    W, H = im.size
-    rgb, alpha = im.convert("RGB"), im.split()[3]
-    low = rgb.convert("L").filter(ImageFilter.GaussianBlur(9))
-    lit = sorted(low.crop((300, 40, W - 300, 100)).getdata())[1300]
-    inner = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(inner).rounded_rectangle((40, 40, W - 40, H - 40), 40, fill=255)
-    inner = inner.filter(ImageFilter.GaussianBlur(4))
-    gain = [min(4.0, lit / max(1, v)) for v in range(256)]
-    lowb, inb = low.tobytes(), inner.tobytes()
-    chans = []
-    for c in rgb.split():
-        chans.append(Image.frombytes("L", (W, H), bytes(min(255, int(v * (1 + (gain[l] - 1) * i / 255) + .5)) for v, l, i in zip(c.tobytes(), lowb, inb))))
-    K = W / 6.10
-    foot = Image.new("L", (W, H), 0)
+    """The 6 x 4 plot: slabs, the source's kerb on all four sides, then the shadow of the podium. Both normal channels fall with the
+    height's slope (R with u, G with v, picture y down), so turning a piece swaps them and mirroring turns one round.
+    Picture row 0 is the +z edge."""
+    K, NX, NY = 18, 56, 37  # kerb in pixels (the source has 10: next to the podium that is too thin to see), slabs across and down
+    floor, maps = slabs(NX, NY, 1800)
+    out = np.pad(floor, ((K, K), (K, K), (0, 0)))
+    # kerb: the lower edge of the source, 16 slabs without the drain, turned for the other sides
+    run = maps[-10:, at(1):at(17)]
+    big = [np.asarray(Image.fromarray(run[..., k]).resize((round(run.shape[1] * 1.6), K), Image.BICUBIC)) for k in range(12)]
+    low = np.concatenate([np.stack(big, 2)] * 3, 1)
+    low[..., :3] *= 1.3  # lighter than the slabs, as it looks on the residence in the sun
+    low[:2, :, :3] *= .45  # joint towards the slabs
+    top = low[::-1].copy()
+    top[..., 5] = 256 - top[..., 5]
+    right = low.transpose(1, 0, 2).copy()
+    right[..., [4, 5]] = right[..., [5, 4]]
+    left = right[:, ::-1].copy()
+    left[..., 4] = 256 - left[..., 4]
+    H, W = out.shape[:2]
+    out[:, :K], out[:, -K:] = left[:H], right[:H]
+    for side, rows in ((top, slice(0, K)), (low, slice(H - K, H))):
+        for q in range(K):  # mitred corners
+            d = K - q if rows.start == 0 else q + 1
+            d = K - d  # columns that belong to the kerbs left and right
+            out[rows][q, d:W - d] = side[q, d:W - d]
+    out = out.clip(0, 255)
+    size = (2048, 1344)
+    pic = [Image.fromarray(np.rint(out[..., k]).astype(np.uint8)).resize(size, Image.LANCZOS) for k in range(12)]
+    foot = Image.new("L", size, 0)
     d = ImageDraw.Draw(foot)
-    for pts, _, _ in model.build(2).faces:
-        if min(p[2] for p in pts) < .6:
-            d.polygon([((x + 3.05) * K, (2.05 - y) * K) for x, y, _ in pts], fill=255, outline=255)
-    a, b = foot.filter(ImageFilter.GaussianBlur(7)), foot.filter(ImageFilter.GaussianBlur(26))
-    shade = Image.merge("L", (ImageChops.multiply(a.point(lambda v: 255 - v * .52), b.point(lambda v: 255 - v * .28)),))
-    out = [ImageChops.multiply(c, shade) for c in chans]
-    im = Image.merge("RGBA", (*out, alpha))
-    ship(im, "oriental_embassy_tower_ground_diff")
+    for x0, x1, y0, y1 in ((-2.87, 2.87, -1.18, 1.92), (-2.87, -1.20, -1.77, -1.18), (1.20, 2.87, -1.77, -1.18)):  # podium. Not the stairs: uphill the ground covers the lower ones
+        d.rectangle(((x0 + 3) / 6 * size[0], (2 - y1) / 4 * size[1], (x1 + 3) / 6 * size[0], (2 - y0) / 4 * size[1]), fill=255)
+    a, b = foot.filter(ImageFilter.GaussianBlur(8)), foot.filter(ImageFilter.GaussianBlur(30))
+    shade = ImageChops.multiply(a.point(lambda v: 255 - v * .55), b.point(lambda v: 255 - v * .30))
+    kerb = Image.new("L", size, 90)  # the shadow is weaker on the kerb, so the edge stays visible all around
+    ImageDraw.Draw(kerb).rectangle((K, K, size[0] - K - 1, size[1] - K - 1), fill=255)
+    shade = Image.composite(shade, Image.new("L", size, 255), kerb)
+    full = Image.new("L", size, 255)
+    ship(Image.merge("RGBA", (*(ImageChops.multiply(c, shade) for c in pic[:3]), full)), "oriental_embassy_tower_ground_diff")
+    ship(Image.merge("RGBA", (*pic[4:6], Image.new("L", size, 0), pic[7])), "oriental_embassy_tower_ground_norm")
+    ship(Image.merge("RGBA", (pic[8], pic[8], pic[8], full)), "oriental_embassy_tower_ground_height")
 
 
-model_maps()
+if not ONLY_GROUND:
+    model_maps()
 ground()
