@@ -7996,5 +7996,15 @@
       <!-- Text | Notif2 Text | The Orient -->
       <Text>東洋</Text>
     </Text>
+    <Text>
+      <GUID>1404005250</GUID>
+      <!-- FactoryBuilding7 | Compost Yard | Compost Yard -->
+      <Text>堆肥場</Text>
+    </Text>
+    <Text>
+      <GUID>1404005256</GUID>
+      <!-- Text | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. -->
+      <Text>菌類学者が捨てるものを、農民は喜んで引き取ります。ここではカビの生えたパンが腐熟し、肥料になります。</Text>
+    </Text>
   </ModOp>
 </ModOps>

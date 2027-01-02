@@ -45,7 +45,7 @@ Seen in December 2026:
 
 Gaps of 20 or more with no use on any branch or in the working tree. Some were used by deleted content, see "Freed GUIDs" below.
 
-`1698-2000, 2077-2100, 2110-2200, 2217-2300, 2308-2499, 2589-2750, 2839-3199, 3216-3299, 3336-3399, 3401-3499, 3501-3599, 3602-3899, 3914-4009, 4033-4102, 4122-4199, 4270-4299, 4302-4399, 4401-4499, 4575-4599, 4634-4699, 4721-4799, 4802-4849, 4936-4999, 5244-5999, 6001-6049, 6051-6070, 6072-6999, 7047-7099, 7124-7199, 7324-7499, 7524-7699, 7724-7999, 8002-8099, 8144-8199, 8373-8899, 8920-8999, 9006-9099, 9148-9199, 9245-9399, 9403-9499, 9521-9599, 9612-9699, 9703-9799, 9869-9899, 9910-9999`
+`1698-2000, 2077-2100, 2110-2200, 2217-2300, 2308-2499, 2589-2750, 2839-3199, 3216-3299, 3336-3399, 3401-3499, 3501-3599, 3602-3899, 3914-4009, 4033-4102, 4122-4199, 4270-4299, 4302-4399, 4401-4499, 4575-4599, 4634-4699, 4721-4799, 4802-4849, 4936-4999, 5300-5999, 6001-6049, 6051-6070, 6072-6999, 7047-7099, 7124-7199, 7324-7499, 7524-7699, 7724-7999, 8002-8099, 8144-8199, 8373-8899, 8920-8999, 9006-9099, 9148-9199, 9245-9399, 9403-9499, 9521-9599, 9612-9699, 9703-9799, 9869-9899, 9910-9999`
 
 Not really free although they look empty:
 
@@ -162,6 +162,8 @@ History of the quest block: develop and the former `quests` branch once used the
 ### 5000-5999: Intetsch
 
 5000-5243 in use: Elmore modules, honey, tea, lokum, pistachio, incense, oud, mushrooms, olive and hummus, aniseed, alembics, arak, roasteries, coffee, astrolabes, infotip texts, fast street 5165-5166, Orient Dhow 5167, ship voices 5168-5225, session movie and triggers 5227-5236, influence buffs 5237-5240. Details up to 5224 are in `.misc_data/GUIDs Intetsch.txt`. 5233 and 5235 are used only on branch `mp_music_fix`.
+
+5250-5256 in use: compost yard (building, chain, pool, unhide, unlock and creative trigger, description). The story branch uses more of 5240-5299.
 
 ### 6000-9999
 

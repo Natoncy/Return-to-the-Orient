@@ -7995,5 +7995,15 @@
       <!-- Text | Notif2 Text | The Orient -->
       <Text>Восток</Text>
     </Text>
+    <Text>
+      <GUID>1404005250</GUID>
+      <!-- FactoryBuilding7 | Compost Yard | Compost Yard -->
+      <Text>Компостный двор</Text>
+    </Text>
+    <Text>
+      <GUID>1404005256</GUID>
+      <!-- Text | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. -->
+      <Text>То, что выбрасывают микологи, охотно забирают фермеры: здесь заплесневелый хлеб перегнивает в удобрение.</Text>
+    </Text>
   </ModOp>
 </ModOps>

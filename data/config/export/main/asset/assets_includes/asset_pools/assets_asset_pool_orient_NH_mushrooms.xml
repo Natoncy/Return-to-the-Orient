@@ -35,6 +35,29 @@
 				</AssetPool>
 			</Values>
 		</Asset>
+		<!-- Own pool: unlocked only together with Seeds of Change (24961). 24808 is the vanilla fertiliser -->
+		<Asset>
+			<Template>AssetPool</Template>
+			<Values>
+				<Standard>
+					<GUID>1404005252</GUID>
+					<Name>asset pool NH compost yard</Name>
+				</Standard>
+				<AssetPool>
+					<AssetList>
+						<Item>
+							<Asset>1404005250</Asset>
+						</Item>
+						<Item>
+							<Asset>1404005251</Asset>
+						</Item>
+						<Item>
+							<Asset>24808</Asset>
+						</Item>
+					</AssetList>
+				</AssetPool>
+			</Values>
+		</Asset>
 	</ModOp>
 
 </ModOps>

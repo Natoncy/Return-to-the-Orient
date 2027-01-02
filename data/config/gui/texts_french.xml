@@ -7996,5 +7996,15 @@
       <!-- Text | Notif2 Text | The Orient -->
       <Text>L'Orient</Text>
     </Text>
+    <Text>
+      <GUID>1404005250</GUID>
+      <!-- FactoryBuilding7 | Compost Yard | Compost Yard -->
+      <Text>Cour de compostage</Text>
+    </Text>
+    <Text>
+      <GUID>1404005256</GUID>
+      <!-- Text | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. -->
+      <Text>Ce que les mycologues jettent fait le bonheur des fermiers : ici, le pain moisi se décompose en engrais.</Text>
+    </Text>
   </ModOp>
 </ModOps>
