@@ -83,22 +83,6 @@
 				</Text>
 			</Values>
 		</Asset>
-		<Asset>
-			<Template>Text</Template>
-			<Values>
-				<Standard>
-					<GUID>1404005244</GUID>
-					<Name>Alt Region Name</Name>
-				</Standard>
-				<Text>
-					<LocaText>
-						<English>
-							<Text>Region: Wadi Al Zahir</Text>
-						</English>
-					</LocaText>
-				</Text>
-			</Values>
-		</Asset>
     </ModOp>
 
 </ModOps>
