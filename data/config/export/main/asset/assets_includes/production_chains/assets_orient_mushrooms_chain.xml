@@ -67,6 +67,30 @@
                 </Text>
             </Values>
         </Asset>
+        <Asset>
+            <Template>ProductionChain</Template>
+            <Values>
+                <Standard>
+                    <GUID>1404005251</GUID>
+                    <Name>NH compost yard chain</Name>
+                    <IconFilename>data/ui/2kimages/main/3dicons/scenario/goods/icon_fertilizer_good.png</IconFilename>
+                </Standard>
+                <ProductionChain>
+                    <Building>1404005250</Building>
+                    <Tier1>
+                        <Item>
+                            <Building>1404005066</Building>
+                        </Item>
+                    </Tier1>
+                </ProductionChain>
+                <Locked>
+                    <DLCDependency>24961</DLCDependency>
+                </Locked>
+                <Text>
+                    <TextOverride>24808</TextOverride>
+                </Text>
+            </Values>
+        </Asset>
     </ModOp>
 
     <ModOp Type="addNextSibling" GUID="25000194" Path="/Values/ConstructionCategory/BuildingList/Item[Building='101276']" Condition="#new_horizons_session">
@@ -75,6 +99,9 @@
 		</Item>
         <Item>
             <Building>1404005074</Building>
+        </Item>
+        <Item>
+            <Building>1404005251</Building>
         </Item>
 	</ModOp>
 

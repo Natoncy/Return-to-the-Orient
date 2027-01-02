@@ -7997,9 +7997,14 @@
       <Text>Der Orient</Text>
     </Text>
     <Text>
-      <GUID>1404005244</GUID>
-      <!-- Text | Alt Region Name | Region: Wadi Al Zahir -->
-      <Text>Region: Wadi Al Zahir</Text>
+      <GUID>1404005250</GUID>
+      <!-- FactoryBuilding7 | Compost Yard | Compost Yard -->
+      <Text>Komposthof</Text>
+    </Text>
+    <Text>
+      <GUID>1404005256</GUID>
+      <!-- Text | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. -->
+      <Text>Was die Mykologen wegwerfen, nehmen die Bauern gern: Hier verrottet verschimmeltes Brot zu Dünger.</Text>
     </Text>
   </ModOp>
 </ModOps>

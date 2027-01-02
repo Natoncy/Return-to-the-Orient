@@ -7997,9 +7997,14 @@
       <Text>동양</Text>
     </Text>
     <Text>
-      <GUID>1404005244</GUID>
-      <!-- Text | Alt Region Name | Region: Wadi Al Zahir -->
-      <Text>지역: Wadi Al Zahir</Text>
+      <GUID>1404005250</GUID>
+      <!-- FactoryBuilding7 | Compost Yard | Compost Yard -->
+      <Text>퇴비장</Text>
+    </Text>
+    <Text>
+      <GUID>1404005256</GUID>
+      <!-- Text | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. -->
+      <Text>균류학자들이 버리는 것을 농부들은 기꺼이 가져갑니다. 이곳에서 곰팡이 핀 빵이 썩어 비료가 됩니다.</Text>
     </Text>
   </ModOp>
 </ModOps>

@@ -7997,9 +7997,14 @@
       <Text>东方</Text>
     </Text>
     <Text>
-      <GUID>1404005244</GUID>
-      <!-- Text | Alt Region Name | Region: Wadi Al Zahir -->
-      <Text>地区：Wadi Al Zahir</Text>
+      <GUID>1404005250</GUID>
+      <!-- FactoryBuilding7 | Compost Yard | Compost Yard -->
+      <Text>堆肥场</Text>
+    </Text>
+    <Text>
+      <GUID>1404005256</GUID>
+      <!-- Text | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. -->
+      <Text>真菌学家丢弃的东西，农夫们求之不得：发霉的面包在这里腐熟成肥料。</Text>
     </Text>
   </ModOp>
 </ModOps>

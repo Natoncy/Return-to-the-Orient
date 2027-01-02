@@ -229,6 +229,22 @@
 			<Template>Text</Template>
 			<Values>
 				<Standard>
+					<GUID>1404005256</GUID>
+					<Name>Compost yard Fluff</Name>
+				</Standard>
+				<Text>
+					<LocaText>
+						<English>
+							<Text>What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser.</Text>
+						</English>
+					</LocaText>
+				</Text>
+			</Values>
+		</Asset>
+		<Asset>
+			<Template>Text</Template>
+			<Values>
+				<Standard>
 					<GUID>1404005106</GUID>
 					<Name>RecipeList Roastery Fluff</Name>
 				</Standard>

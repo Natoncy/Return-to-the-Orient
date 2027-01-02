@@ -7997,11 +7997,6 @@
       <Text>O Oriente</Text>
     </Text>
     <Text>
-      <GUID>1404005244</GUID>
-      <!-- Text | Alt Region Name | Region: Wadi Al Zahir -->
-      <Text>Região: Wadi Al Zahir</Text>
-    </Text>
-    <Text>
       <GUID>1742200042</GUID>
       <!-- Text | Silver Smelter ([Shared] Silver) | Silver Smelter -->
       <Text>Fundição de prata</Text>
@@ -8035,6 +8030,16 @@
       <GUID>1999005648</GUID>
       <!-- Text | Foreign Trading Company menu (Taludas) | Foreign Trading Company -->
       <Text>Companhia de Comércio Exterior</Text>
+    </Text>
+    <Text>
+      <GUID>1404005250</GUID>
+      <!-- FactoryBuilding7 | Compost Yard | Compost Yard -->
+      <Text>Pátio de Compostagem</Text>
+    </Text>
+    <Text>
+      <GUID>1404005256</GUID>
+      <!-- Text | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. -->
+      <Text>O que os micologistas jogam fora, os fazendeiros aceitam de bom grado: aqui o pão com bolor se decompõe e vira fertilizante.</Text>
     </Text>
   </ModOp>
 </ModOps>

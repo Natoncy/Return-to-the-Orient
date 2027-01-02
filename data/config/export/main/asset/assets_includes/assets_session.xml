@@ -179,13 +179,6 @@
         </Asset>
     </ModOp>
 
-    
-    <ModOp GUID="1404000000" Type="replace" Path="/Values/Text" Condition="#Community_Patch">
-        <Text>
-            <TextOverride>1404005244</TextOverride>
-        </Text>
-    </ModOp>
-
     <ModOp Type="addNextSibling" GUID="114620">
         <Asset>
             <Template>Portrait</Template>

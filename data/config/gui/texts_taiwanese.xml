@@ -7997,11 +7997,6 @@
       <Text>東方</Text>
     </Text>
     <Text>
-      <GUID>1404005244</GUID>
-      <!-- Text | Alt Region Name | Region: Wadi Al Zahir -->
-      <Text>地區：Wadi Al Zahir</Text>
-    </Text>
-    <Text>
       <GUID>1742200042</GUID>
       <!-- Text | Silver Smelter ([Shared] Silver) | Silver Smelter -->
       <Text>銀冶煉廠</Text>
@@ -8010,6 +8005,16 @@
       <GUID>1957006102</GUID>
       <!-- Text | Silver Ore Mine ([Shared] Silver) | Silver Ore Mine -->
       <Text>銀礦</Text>
+    </Text>
+    <Text>
+      <GUID>1404005250</GUID>
+      <!-- FactoryBuilding7 | Compost Yard | Compost Yard -->
+      <Text>堆肥場</Text>
+    </Text>
+    <Text>
+      <GUID>1404005256</GUID>
+      <!-- Text | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. | What the mycologists throw out, the farmers are glad to have: here mouldy bread rots down into fertiliser. -->
+      <Text>真菌學家丟棄的東西，農夫們求之不得：發霉的麵包在這裡腐熟成肥料。</Text>
     </Text>
   </ModOp>
 </ModOps>

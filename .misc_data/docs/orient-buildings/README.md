@@ -36,6 +36,7 @@ UniqueTypes in use: `Hacienda` = Bedouin Camp and Research Outpost; `Mod16` = pa
 | [trading-company-and-docks.md](trading-company-and-docks.md) | trading company, docks, Docklands goods, compatibility docks | add a dock or a Docklands trade good |
 | [museum-modules.md](museum-modules.md) | museum pieces with own modules, creative exhibits | add a museum item |
 | [farm-modules.md](farm-modules.md) | fertilizer, tractor, camel silo, honey module | edit farm modules or make a desert copy of a vanilla building |
+| [compost-yard.md](compost-yard.md) | New World compost yard (moldy bread to fertiliser), generated model | edit the yard or cut parts off a vanilla building |
 | [walls-and-fences.md](walls-and-fences.md) | neighbour system, fence, city wall, stone walls | make anything that connects to its neighbours |
 | [smith-and-workshops.md](smith-and-workshops.md) | Oriental Smith, Workshop, pearl necklaces | edit a multi-recipe building |
 | [rammed-earth.md](rammed-earth.md) | rammed earth product, works, sand pits | edit the producer or swap a cost product |
